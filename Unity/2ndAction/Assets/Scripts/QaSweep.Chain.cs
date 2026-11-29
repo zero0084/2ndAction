@@ -290,6 +290,7 @@ public partial class QaSweep
                 }
                 yield return AeEnd();
             }
+        L($"[chain] PRESSAUDIT swingCycle={PlayerAttackInfo.SwingCycle} cycled={PlayerAttackInfo.SwingCycled} {PlayerAttackInfo.PressAuditSummary()}"); // 2026-11-29 ③
         L("== chain summary: inputs / H(hit) / W(whiff) / A(accepted, no move) / R(rejected) / P(pending), latency avg/max(s)");
         foreach (var kv in sum.OrderBy(k => k.Key))
         {

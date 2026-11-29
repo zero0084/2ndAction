@@ -1378,6 +1378,8 @@ public partial class NetAutoTest : MonoBehaviour
         L(WorldSummary());
         { var g = GameManager.Instance; if (g != null) L($"REWARD mode={NetMatch.Mode} {RewardState(g)}"); } // 2026-10-15: 協力の MILE の分配
         L($"SUMMARY reason={reason} role={role} exceptions={exceptions} errors={errors} remoteShownSeconds={remoteShownSeconds} maxStepErr={totalMaxStepErr:F3} maxStep={totalMaxStep:F3} backSteps={totalBackSteps}/{totalFrames} sigA={sigA} sigB={sigB} sigC={sigC} ping avg={NetStats.SessionAvgPingMs:F0} max={NetStats.SessionMaxPingMs:F0} sim={NetLatencySim.DelayMs}");
+        L($"SISDMG role={role} {SisterDamageAudit.Summary()} moves={ReaperSisterBoss.TotalMoves} sisAlive={ReaperSisterBoss.StatAliveSeconds:F1} sisBroken={ReaperSisterBoss.StatBrokenSeconds:F1} shieldBlocksAll={GameManager.ShieldBlocks}"); // 2026-11-29 ②
+        L($"PRESSAUDIT role={role} swingCycle={PlayerAttackInfo.SwingCycle} cycled={PlayerAttackInfo.SwingCycled} {PlayerAttackInfo.PressAuditSummary()}"); // 2026-11-29 ③
         Invoke(nameof(Quit), 1f);
     }
 

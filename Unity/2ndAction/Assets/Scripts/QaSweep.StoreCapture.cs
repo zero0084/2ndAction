@@ -109,6 +109,7 @@ public partial class QaSweep
                 "pf_launch" => PfLaunchShot(s), // 2026-11-28 宣伝動画「スマホでの遊び方」(QaSweep.PromoFlick.cs)
                 "pf_combo" => PfComboShot(s),
                 "pf_land" => PfLandShot(s),
+                "pf_boss" => PfBossShot(s), // 2026-11-29: 2km の関門のボス(普通に走って迎える)
                 _ => PvShot(s), // 2026-11-08 X の宣伝動画(QaSweep.PromoCapture.cs)
             };
             if (body == null) { L($"[capture] unknown shot {s}"); continue; }

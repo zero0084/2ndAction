@@ -199,6 +199,8 @@ public partial class ReaperSisterBoss : WildBossBase
         while (!IsDead)
         {
             bobT += Time.deltaTime;
+            ShareTick(); // 2026-11-29: マルチの狙いの順番(ReaperSisterBoss.Share.cs)
+            if (!Retreating && !NetPuppet) { StatAliveSeconds += Time.deltaTime; if (Broken || BreakRecovering) StatBrokenSeconds += Time.deltaTime; } // 確認用
             // 2026-10-22: 三女のスキップのコマ(loopFrames)を、跳ねと同じ時計で回す(着地のコマと実際の着地がずれていた)
             if (sister == ReaperSister.Youngest && loopFrames != null) loopTimeOffset = bobT - Time.time;
             if (bob && !Retreating && !Broken && DebugAct != "Flinch")
@@ -257,7 +259,11 @@ public partial class ReaperSisterBoss : WildBossBase
 #endif
             // 三人同時の連携技(ReaperFinaleBattle の合図): 今の技を終えてから、合図の時刻に自分の番を出す
             if (comboAt > 0f) { yield return ComboTurn(); continue; }
+            yield return ShareTurn(!shareFirstMoveDone); // 2026-11-29: マルチは技と技の間だけ狙いを回す(後ろの近接キャラも戦える)。最初の技の前は隙を見せずにすぐ技へ(出だしが遅れないように)
+            if (Retreating || IsDead) continue;
             n++;
+            TotalMoves++; // 確認用
+            shareFirstMoveDone = true;
             yield return NextMove(n);
             yield return Wait(Mathf.Lerp(1.4f, 0.9f, Mathf.Clamp01(aggression - 1f)) * (slotIndex > 0 ? 1.2f : 1f));
         }

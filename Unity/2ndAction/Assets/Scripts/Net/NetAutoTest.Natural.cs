@@ -74,6 +74,7 @@ public partial class NetAutoTest
             case "-netAutoNatChar": natChar = next; return true;
             case "-netAutoNatReaperMin": int.TryParse(next, out natReaperMin); return true;
         }
+        if (ParseSisArg(a, next)) return true; // 2026-11-29: 実際のデッキ/育成段階(NetAutoTest.SisShare)
         return ParseCondArg(a, next); // 2026-11-28: 条件を作る補助試験(NetAutoTest.Cond)
     }
 
@@ -113,6 +114,7 @@ public partial class NetAutoTest
             if (SaveStore.GetInt("QA.NatSeedV1", 0) == 0) NatSeedSave(gm);
             else L($"NATSEED already seeded (profile {SaveStore.GetInt("QA.NatSeedV1", 0)})");
         }
+        NatApplyBuild(gm); // 2026-11-29: -netAutoNatBuild(実際のデッキ/育成段階)
         // キャラはこの保存の選択(準備で選んだ物)。起動の処理が選び直すので、出発までの間は確かめるだけ
         if (role == "HOST" && natReaperMin >= 0 && NetRunLauncher.SelectedReaperMinutes != natReaperMin) { NetRunLauncher.SelectedReaperMinutes = natReaperMin; L($"NATEV reaperMin set {natReaperMin} (room rule)"); }
         NatSnap("before");
@@ -201,6 +203,7 @@ public partial class NetAutoTest
         if (overlapTest && NetMatch.QaOutHook == null) OverlapSetup(); // 補助試験: 退出と撃破が重なる場合
         OverlapTick();
         CondTick(gm); // 2026-11-28: 条件を作る補助試験
+        CondDeckTick(gm); SisShareTick(); // 2026-11-29: デッキの Lv / 三姉妹戦の人ごとの記録
         var pc = PlayerController.Instance;
         bool hold = false;
         if (gm == null) { NatPadFrame(false); return; }

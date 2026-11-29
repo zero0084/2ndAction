@@ -1889,6 +1889,9 @@ public partial class PlayerController : MonoBehaviour
         // GameManager.PresentationDamageLockでも防いでいるが、Finish演出中
         // (RUN正常終了)はPlayerController側でも二重に無敵化しておく。
         if (hasDied || IsFinishing) return;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        if (!isFall && !IsAlly) SisterDamageAudit.Enter(source, hitInvincibleTimer > 0f || IsReacting); // 2026-11-29 確認用: 三姉妹の攻撃が触れた時の行方
+#endif
         // #100 ULTIMATE: 発動中(+終わってから少し)は接触/敵の攻撃を受けない。発動中の落下は地面へ戻すだけ(終わった後の無敵は残さない)
         if (!isFall && UltimateArt.ProtectsFromHit) return;
         if (!isFall && DebugIgnoreHits) return; // 確認用(自動テストの決まった条件: のけぞり/押し戻しで位置関係が変わらない)

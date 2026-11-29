@@ -528,6 +528,7 @@ public partial class QaSweep
 
     void BlWrite()
     {
+        L($"[buildlab] SISDMG {SisterDamageAudit.Summary()} moves={ReaperSisterBoss.TotalMoves} sisAlive={ReaperSisterBoss.StatAliveSeconds:F1} sisBroken={ReaperSisterBoss.StatBrokenSeconds:F1} shieldBlocksAll={GameManager.ShieldBlocks} {PlayerAttackInfo.PressAuditSummary()}"); // 2026-11-29 依頼⑦続き②③
         if (gm != null)
         {
             bl.maxDistance = gm.MaxDistance; bl.level = gm.Level;

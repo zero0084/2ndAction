@@ -346,7 +346,7 @@ public abstract partial class WildBossBase : MonoBehaviour, IBossBattleDebug
         if (Broken && netTarget == null && pc != null && !DebugBreakNominalSpeed) baseSpeed = Mathf.Max(0f, pc.MotionVelocity.x);
         // マルチ Phase 3.1: 後ろの人が離れていたら並走を少し遅くし、追い越されたら後ろの人へ狙いを替える(BossLeash)
         BossLeash.Result leash = default;
-        bool leashOn = BossLeash.Enabled && !entering;
+        bool leashOn = BossLeash.Enabled && !entering && !OwnTargeting; // 2026-11-29: 狙いを自分で回すボス(三姉妹のマルチ)は置き去り防止の狙い替えを使わない
         if (leashOn)
         {
             leash = BossLeash.Evaluate(worldX, player, netTarget != null ? netTarget.TargetPlayer : 0, ref leashTime);
@@ -380,6 +380,10 @@ public abstract partial class WildBossBase : MonoBehaviour, IBossBattleDebug
             {
                 // ボス戦の強化(2026-10-01): 追い越し/画面の外からの突進の直後だけ、瞬間移動させずに素早く戻す(それ以外は従来どおり即座に範囲内へ)
                 bool soft = Time.time - lastFreeGapTime < 1.5f;
+                // 2026-11-29 依頼⑦続き: 狙いの相手を替えた直後(三姉妹のマルチ)は、新しい相手の間合いまで決まった速さで移動する(瞬間移動しない)
+                float travel = GapTravelSpeed;
+                if (travel > 0f && (gap > hi + 0.5f || gap < lo - 0.5f)) { worldX = Mathf.MoveTowards(worldX, gap > hi ? px + hi : px + lo, travel * dt); GapTravelFrames++; }
+                else
                 // 2026-10-18: BREAK の後(立ち直ってから約2.5秒)は、近くへ寄った位置から普段の間合いへ滑らかに戻る(一瞬で数m戻って見えた)
                 if (Time.time - BreakEndedAt < 2.5f && (gap > hi || gap < lo)) worldX = Mathf.MoveTowards(worldX, gap > hi ? px + hi : px + lo, 12f * dt);
                 else if (gap > hi) worldX = soft && gap > hi + 3f ? Mathf.MoveTowards(worldX, px + hi, 22f * dt) : px + hi;
@@ -1262,6 +1266,16 @@ public abstract partial class WildBossBase : MonoBehaviour, IBossBattleDebug
     public static int CloseIns; // 確認用
     protected virtual bool CloseInAllowed => true; // 技の都合で近づけないボスは上書き
     protected virtual bool CloseInWhileRunning => false; // 2026-11-28 依頼⑦: 並走の戦い(死神三姉妹)でも近くへ来て隙を見せる
+    // 2026-11-29 依頼⑦続き(マルチの後ろの近接キャラ): 狙いの相手をボス自身が決める(BossLeash の狙い替えを使わない)/
+    //  間合いの外にいる時に寄る速さ(0 = 従来どおり、範囲の外なら即座に範囲の端へ)
+    protected virtual bool OwnTargeting => false;
+    protected virtual float GapTravelSpeed => 0f;
+    public static int GapTravelFrames; // 確認用
+    protected EnemyTargetSelector NetTargetSelector => netTarget;
+
+    protected IEnumerator CloseInNow(float seconds) => CloseIn(seconds); // 2026-11-29: 狙いを替えた直後に近くへ来て隙を見せる(三姉妹のマルチ)
+    protected void ResetMeleeClock() { lastMeleeTime = Time.time; } // 狙いを替えた: 「近接が届かない時間」を新しい相手で数え直す
+    public bool MeleeReachableFor(Vector3 p) { if (hurtCol == null || !hurtCol.enabled || invulnerable || dead) return false; var lb = LiveHurtBounds; float e = lb.min.x > p.x ? lb.min.x - p.x : lb.max.x < p.x ? p.x - lb.max.x : 0f; return e <= MeleeEdge && lb.min.y <= p.y + MeleeUp; }
     bool CloseInDue
     {
         get

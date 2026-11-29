@@ -82,6 +82,46 @@ public class PlayerAttackInfo : MonoBehaviour
         for (int i = 0; i < a.Length - 1; i++) if (a[i] == "-swingCycle" && a[i + 1] == "0") SwingCycle = false;
     }
 #endif
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    // 2026-11-29 依頼⑦続き③(確認用): 1回の入力(押し = seqMoveId、無い時は振り)が同じボスへ何回当たったか。
+    //  技の種類ごとに「1回の押しで同じ相手へ当たった回数」の分布を数える(元から多段の技はその回数、1回の技は 1 のまま か)
+    static readonly System.Collections.Generic.Dictionary<(int, Component), (PlayerAttackKind kind, int n, int swings)> pressHits = new System.Collections.Generic.Dictionary<(int, Component), (PlayerAttackKind, int, int)>();
+    static readonly System.Collections.Generic.Dictionary<(int, Component), int> pressLastSwing = new System.Collections.Generic.Dictionary<(int, Component), int>();
+    static readonly System.Collections.Generic.Dictionary<(int, Component), string> pressType = new System.Collections.Generic.Dictionary<(int, Component), string>();
+    public static int PressAuditSameSwing; // 同じ振りの番号で同じ相手へ2回目が入った数(AlreadyHit を抜けた二重。0 のはず)
+    static void PressAudit(PlayerAttackInfo li, Component victim)
+    {
+        if (li == null || victim == null) return;
+        Component vb = victim.GetComponentInParent<WildBossBase>();
+        if (vb == null) vb = victim.GetComponentInParent<DragonController>();
+        if (vb == null) vb = victim.GetComponentInParent<MajinController>();
+        if (vb == null) return;
+        var key = (li.seqMoveId > 0 ? li.seqMoveId : -li.SwingId, victim);
+        pressHits.TryGetValue(key, out var v);
+        bool newSwing = !pressLastSwing.TryGetValue(key, out int ls) || ls != li.SwingId;
+        if (!newSwing) PressAuditSameSwing++;
+        pressLastSwing[key] = li.SwingId;
+        if (!pressType.ContainsKey(key)) pressType[key] = vb.GetType().Name.Replace("Controller", "").Replace("Boss", "");
+        pressHits[key] = (li.kind, v.n + 1, v.swings + (newSwing ? 1 : 0));
+        if (pressHits.Count > 4000) { pressHits.Clear(); pressLastSwing.Clear(); pressType.Clear(); }
+    }
+    // 技の種類ごとに: 押しの数 / 1回の押しで同じ相手へ当たった回数の分布(1/2/3/4+)/最大
+    public static string PressAuditSummary()
+    {
+        var by = new System.Collections.Generic.SortedDictionary<string, int[]>();
+        foreach (var kv in pressHits)
+        {
+            string k = kv.Value.kind + "@" + (pressType.TryGetValue(kv.Key, out string tn) ? tn : "?");
+            if (!by.TryGetValue(k, out var a)) by[k] = a = new int[6];
+            int n = kv.Value.n;
+            a[0]++; a[Mathf.Clamp(n, 1, 4)]++; a[5] = Mathf.Max(a[5], n);
+        }
+        var sb = new System.Text.StringBuilder();
+        foreach (var kv in by) sb.Append($" {kv.Key}[presses={kv.Value[0]} x1={kv.Value[1]} x2={kv.Value[2]} x3={kv.Value[3]} x4+={kv.Value[4]} max={kv.Value[5]}]");
+        return $"sameSwingDup={PressAuditSameSwing}{sb}";
+    }
+    public static void PressAuditReset() { pressHits.Clear(); pressLastSwing.Clear(); pressType.Clear(); PressAuditSameSwing = 0; }
+#endif
     public static readonly System.Collections.Generic.List<PlayerAttackInfo> Active = new System.Collections.Generic.List<PlayerAttackInfo>();
     [System.NonSerialized] public Collider2D col;
     [System.NonSerialized] public bool wasEnabled;
@@ -124,7 +164,7 @@ public class PlayerAttackInfo : MonoBehaviour
     public static int ScaleDamage(Collider2D attack, Component victim, int damage)
     {
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
-        { var li = attack != null ? attack.GetComponent<PlayerAttackInfo>() : null; LastHitSwingId = li != null ? li.SwingId : 0; } // 確認用: 直前に当たった振りの番号(どの入力の技が当たったか)
+        { var li = attack != null ? attack.GetComponent<PlayerAttackInfo>() : null; LastHitSwingId = li != null ? li.SwingId : 0; PressAudit(li, victim); } // 確認用: 直前に当たった振りの番号(どの入力の技が当たったか)
 #endif
         if (attack != null && victim != null) NotifyFlair(attack, victim);
         // 高速時の相打ち対策(2026-09-30): 命中した相手との体の接触ダメージだけを短時間受けない(PlayerController.ContactGrace.cs)。
