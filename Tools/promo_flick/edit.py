@@ -65,6 +65,33 @@ def touches(path):
     return strokes
 
 
+EDGE = 20          # 矢印の先端と画面の端の間(px)
+SHORTENED = []     # 縮めた回数の記録(確認用)
+
+
+def arrow_extent(ex, ey, ang, L):
+    import math
+    xs = [ex - 12, ex + 12, ex + L * math.cos(ang)]
+    ys = [ey - 12, ey + 12, ey + L * math.sin(ang)]
+    for da in (2.4, -2.4):
+        xs.append(ex + L * 0.75 * math.cos(ang + da)); ys.append(ey + L * 0.75 * math.sin(ang + da))
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def fit_arrow(sx, sy, ex, ey, ang, L, box):
+    # 矢印(線の終わり + 三角 + 丸)が box の内側に収まる、元の長さに対する割合(0〜1)
+    def ok(k):
+        x0, y0, x1, y1 = arrow_extent(sx + (ex - sx) * k, sy + (ey - sy) * k, ang, L)
+        return x0 >= box[0] + EDGE and y0 >= box[1] + EDGE and x1 <= box[2] - EDGE and y1 <= box[3] - EDGE
+    if ok(1.0): return 1.0
+    lo, hi = 0.0, 1.0
+    for _ in range(20):
+        m = (lo + hi) / 2
+        if ok(m): lo = m
+        else: hi = m
+    return lo
+
+
 def draw_touch(img, strokes, src_f, to_xy, clip=None):
     # 指: 置いた所に白い丸、今の所まで金の線と矢印。離した後 0.3 秒で消える
     d = ImageDraw.Draw(img)
@@ -80,9 +107,15 @@ def draw_touch(img, strokes, src_f, to_xy, clip=None):
         d.ellipse([sx - r - 6, sy - r - 6, sx + r + 6, sy + r + 6], fill=(255, 255, 255, int(70 * a)))
         d.ellipse([sx - r, sy - r, sx + r, sy + r], outline=(255, 255, 255, A), width=6)
         if len(pts) >= 2 and (abs(ex - sx) + abs(ey - sy)) > 4:
-            d.line([(sx, sy), (ex, ey)], fill=(240, 200, 90, A), width=12)
             import math
             ang = math.atan2(ey - sy, ex - sx); L = 34
+            # 最終版(2026-11-29): 矢印の先が画面(拡大なら切り出しの枠)の外へ出る時は、表示上の長さだけ縮める。
+            #  始点(白い丸)・向き・時刻は記録どおり。先端の三角と丸まで枠の内側 EDGE px に収まる長さにする
+            k = fit_arrow(sx, sy, ex, ey, ang, L, clip or (0, 0, OW, OH))
+            if k < 1.0:
+                ex, ey = sx + (ex - sx) * k, sy + (ey - sy) * k
+                SHORTENED.append(k)
+            d.line([(sx, sy), (ex, ey)], fill=(240, 200, 90, A), width=12)
             p1 = (ex + L * math.cos(ang), ey + L * math.sin(ang))
             p2 = (ex + L * 0.75 * math.cos(ang + 2.4), ey + L * 0.75 * math.sin(ang + 2.4))
             p3 = (ex + L * 0.75 * math.cos(ang - 2.4), ey + L * 0.75 * math.sin(ang - 2.4))
