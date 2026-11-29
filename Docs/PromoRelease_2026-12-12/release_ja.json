@@ -1,0 +1,39 @@
+{
+ "note": "公開予定日の告知動画(日本語、15秒)の編集データ。start/end = 元映像の秒(等速)。crop = [幅の割合, 左, 上](縦の元映像は縦横比そのまま、landscape=true は横の元映像から 9:16 を切り出す(幅の割合は高さに対する割合))。文字の位置は 1080x1920 の画素。python Tools/promo_release/release_teaser.py <この json> <出力.mp4> <作業フォルダ>",
+ "capture_dir": "Docs\\PromoFlick_2026-11-28\\capture3",
+ "segments": [
+  {"name": "打ち上げ〜空中コンボ×4〜急降下(拡大)", "view": "side", "shot": "pf_combo", "start": 2.73, "end": 5.73, "crop": [0.5, 0.12, 0.42]},
+  {"name": "時速115kmで疾走しながら前フリック(横の映像から縦に切り出し)", "view": "land", "shot": "pf_land", "start": 0.60, "end": 2.60, "crop": [0.62, 0.241, 0.096], "landscape": true},
+  {"name": "2回目の打ち上げ〜急降下(拡大)", "view": "side", "shot": "pf_combo", "start": 6.13, "end": 8.63, "crop": [0.5, 0.12, 0.42]},
+  {"name": "ボス: 空中で前 → 急降下 → 前×3 → 打ち上げ → 空中 → 急降下(拡大)", "view": "side", "shot": "pf_boss", "start": 5.60, "end": 8.60, "crop": [0.66, 0.06, 0.34]},
+  {"name": "締めの背景1: ボスが倒れる", "view": "side", "shot": "pf_boss", "start": 8.60, "end": 9.90, "crop": [0.66, 0.06, 0.34]},
+  {"name": "締めの背景2: 走り(幕の下で動き続ける)", "view": "side", "shot": "pf_launch", "start": 0.30, "end": 3.50, "crop": [0.5, 0.12, 0.42]}
+ ],
+ "open_until": 3.0,
+ "copy_text": "フリックで、コンボをつなげ。",
+ "copy_from": 3.1,
+ "copy_until": 10.3,
+ "date_text": "12月12日",
+ "release_text": "公開予定",
+ "year_text": "2026年",
+ "date_size": 96,
+ "release_size": 80,
+ "year_size": 58,
+ "copy_size": 60,
+ "end_card_seconds": 4.5,
+ "end_fade": 0.5,
+ "end_date_delay": 0.25,
+ "end_veil_alpha": 215,
+ "colors": {"navy": "#0B1430", "gold": "#E8C466", "white": "#FFFFFF", "veil": "#060A1C"},
+ "layout": {
+  "open_logo_w": 820, "open_logo_y": 150, "open_date_gap": 26,
+  "mid_logo_w": 420, "mid_logo_y": 72, "mid_date_gap": 10, "mid_date_scale": 0.62,
+  "copy_y": 1640,
+  "end_logo_w": 940, "end_logo_y": 540, "end_date_y": 1010, "end_date_scale": 1.25
+ },
+ "bgm_volume": 0.3,
+ "se_volume": 1.0,
+ "lufs": -14.0,
+ "audio_crossfade": 0.06,
+ "audio_fade_out": 2.0
+}
