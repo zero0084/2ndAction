@@ -86,9 +86,10 @@ public partial class QaSweep
         foreach (var cam in Camera.allCameras)
         {
             if (cam == null || !cam.isActiveAndEnabled || (cam.cullingMask & layer) == 0) continue;
-            for (int i = 0; i <= 4; i++)
+            // 上下2段の上の段(FoldUpperCamera)は左右反転の投影なので、画面の左端が先の方。左右の両端を調べる
+            for (int i = 0; i <= 9; i++)
             {
-                Ray r = cam.ViewportPointToRay(new Vector3(1f, i / 4f, 0f));
+                Ray r = cam.ViewportPointToRay(new Vector3(i < 5 ? 1f : 0f, (i % 5) / 4f, 0f));
                 float x;
                 if (cam.orthographic) x = r.origin.x;
                 else { if (Mathf.Abs(r.direction.z) < 1e-4f) continue; float t = -r.origin.z / r.direction.z; if (t < 0f) continue; x = r.origin.x + r.direction.x * t; }
@@ -171,12 +172,18 @@ public partial class QaSweep
         var e0 = PfSpawnOff("goblin");
         yield return ScWait(0.3f);
         yield return TutWaitAhead(e0, 2.2f, 7f);
-        var pair = PfLaunchPair(true); // 次の2体を画面の外に(2体目は打ち上げの間に追い越して、後ろフリックの相手にする)
+        var en = PfSpawnOff("goblin_elite"); // 次の打ち上げの相手を画面の外に
+        if (en != null) { AeHp.SetValue(en, -1); HaEnsureHp.Invoke(en, null); }
         yield return PfFlick(PlayerController.FlickDirection.Forward);
         yield return ScWait(0.5f);
-        yield return PfLaunchRoutine(4, pair.en); // 空中の前フリックは 4回(5回目からは着地していた)
-        // 後ろフリック: 打ち上げの間に追い越した2体目。着地して後ろにいるのを待つ
-        var e2 = pair.en2;
+        // 後ろフリックの相手: 打ち上げの空中コンボの間もプレイヤーは走り続ける(試し撮り: 約 1.6 秒で 21m 進んだ)。
+        //  上フリックの直前に、空中で追い越して着地の少し後ろになる所(画面の外)へ出しておく(空中で頭の上を越える)
+        yield return TutWaitAhead(en, AeUpReach() + 1.2f, 7f);
+        float travel = pc.CurrentAutoRunSpeed * 1.62f;
+        var e2 = HaSpawn(Mathf.Max(PfOffscreenAhead(0.5f), travel - 2.0f), "goblin");
+        L($"[pf] back target spawned at +{(e2 != null ? e2.transform.position.x - pc.transform.position.x : -1f):F1}m (travel estimate {travel:F1}m, offscreen {PfOffscreenAhead(0.5f):F1}m)");
+        yield return PfLaunchRoutine(4, en); // 空中の前フリックは 4回(5回目からは着地していた)
+        // 後ろフリック: 打ち上げの間に追い越した敵。着地して後ろにいるのを待つ
         float w = 0f;
         while (e2 != null && e2.isActiveAndEnabled && (!pc.IsGrounded || e2.transform.position.x > pc.transform.position.x - 0.4f) && w < 1.6f) { yield return null; w += Time.deltaTime; }
         float back = e2 != null && e2.isActiveAndEnabled ? pc.transform.position.x - e2.transform.position.x : -99f;
@@ -265,32 +272,22 @@ public partial class QaSweep
         L($"[pf] boss {boss.GetType().Name} hp {boss.Hp} entering={boss.IsEntering} gap {boss.transform.position.x - pc.transform.position.x:F1}m");
         w = 0f; while (boss.IsEntering && w < 8f) { yield return null; w += Time.deltaTime; }
         yield return ScWait(0.3f);
-        // 崩れるまで前フリック(届く所で。0.27秒ごと)
+        // 試し撮り(2026-11-29): 2km のオオカミは前フリック 40回でも崩れなかった(崩しを待つと長い)。
+        //  → 地上の前 ×3 → 上(打ち上げの技)→ 空中で前 ×2 → 下(急降下)をくり返して倒す(ボスは打ち上がらないが、空中から当てる)。崩れたらそのまま続ける
         int n = 0; w = 0f;
-        while (!boss.IsDead && !boss.Broken && w < 14f && n < 40)
+        while (!boss.IsDead && w < 30f)
         {
             float edge = boss.LiveHurtBounds.min.x - pc.transform.position.x;
-            if (edge < 2.6f) { yield return PfFlick(PlayerController.FlickDirection.Forward); n++; yield return ScWait(0.17f); w += 0.27f; }
-            else { yield return null; w += Time.deltaTime; }
-        }
-        L($"[pf] boss broken={boss.Broken} after {n} flicks hp {boss.Hp}");
-        if (boss.Broken && !boss.IsDead)
-        {
-            yield return ScWait(0.25f);
-            yield return PfFlick(PlayerController.FlickDirection.Up);
-            yield return ScWait(0.22f);
-            for (int i = 0; i < 4 && !boss.IsDead; i++) { yield return PfFlick(PlayerController.FlickDirection.Forward); yield return ScWait(0.17f); }
+            if (!pc.IsGrounded || edge > 2.6f) { yield return null; w += Time.deltaTime; continue; }
+            for (int i = 0; i < 3 && !boss.IsDead; i++) { yield return PfFlick(PlayerController.FlickDirection.Forward); yield return ScWait(0.17f); w += 0.27f; }
+            if (boss.IsDead) break;
+            yield return PfFlick(PlayerController.FlickDirection.Up); yield return ScWait(0.22f);
+            for (int i = 0; i < 2 && !boss.IsDead; i++) { yield return PfFlick(PlayerController.FlickDirection.Forward); yield return ScWait(0.17f); }
             yield return ScWait(0.2f);
             if (!boss.IsDead) yield return PfFlick(PlayerController.FlickDirection.Down);
+            yield return ScWait(0.35f); w += 2.2f; n++;
         }
-        // 倒れるまで前フリック(最大 10 秒)
-        w = 0f;
-        while (!boss.IsDead && w < 10f)
-        {
-            float edge = boss.LiveHurtBounds.min.x - pc.transform.position.x;
-            if (pc.IsGrounded && edge < 2.6f) { yield return PfFlick(PlayerController.FlickDirection.Forward); yield return ScWait(0.2f); w += 0.3f; }
-            else { yield return null; w += Time.deltaTime; }
-        }
+        L($"[pf] boss cycles {n} broken={boss.Broken} hp {boss.Hp}");
         L($"[pf] boss dead={boss.IsDead}");
         yield return ScWait(4.0f); // 撃破の演出
         ScStill("boss_end");

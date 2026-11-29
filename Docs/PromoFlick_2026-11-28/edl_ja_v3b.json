@@ -1,0 +1,126 @@
+{
+ "capture_dir": "C:\\GameProject\\2ndAction\\Docs\\PromoFlick_2026-11-28\\capture3",
+ "segments": [
+  {
+   "shot": "pf_combo",
+   "view": "side",
+   "layout": "portrait",
+   "start": 2.633,
+   "end": 4.65,
+   "caption": "フリックで、コンボをつなげ。",
+   "zoom": [
+    0.5,
+    0.12,
+    0.42
+   ]
+  },
+  {
+   "shot": "pf_land",
+   "view": "land",
+   "layout": "land2",
+   "start": 0.1,
+   "end": 5.6,
+   "inset": [
+    0.42,
+    0.12,
+    0.18
+   ],
+   "caption": "横でも、縦でも。"
+  },
+  {
+   "shot": "pf_launch",
+   "view": "side",
+   "layout": "portrait",
+   "start": 0.967,
+   "end": 5.167,
+   "caption": "縦画面は、3つの見え方から。",
+   "label": "① 横から見る"
+  },
+  {
+   "shot": "pf_launch",
+   "view": "fold",
+   "layout": "portrait",
+   "start": 2.65,
+   "end": 6.85,
+   "caption": "縦画面は、3つの見え方から。",
+   "label": "② 上下2段で見る",
+   "caption_y": 600,
+   "caption_size": 64,
+   "note": "下：今の走り ／ 上：その先（右端で折り返し）",
+   "note_y": 1700
+  },
+  {
+   "shot": "pf_launch",
+   "view": "oblique",
+   "layout": "portrait",
+   "start": 0.6,
+   "end": 4.8,
+   "caption": "縦画面は、3つの見え方から。",
+   "label": "③ 斜め上から見る",
+   "caption_y": 600,
+   "caption_size": 60
+  },
+  {
+   "shot": "pf_combo",
+   "view": "side",
+   "layout": "portrait",
+   "start": 4.65,
+   "end": 6.033,
+   "caption": "走りは自動。攻撃はフリック。"
+  },
+  {
+   "shot": "pf_combo",
+   "view": "side",
+   "layout": "portrait",
+   "start": 6.033,
+   "end": 8.617,
+   "caption": "走りは自動。攻撃はフリック。",
+   "zoom": [
+    0.5,
+    0.12,
+    0.42
+   ]
+  },
+  {
+   "shot": "pf_combo",
+   "view": "side",
+   "layout": "portrait",
+   "start": 8.617,
+   "end": 10.667,
+   "caption": "走りは自動。攻撃はフリック。"
+  },
+  {
+   "shot": "pf_boss",
+   "view": "side",
+   "layout": "portrait",
+   "start": 2.983,
+   "end": 4.683,
+   "caption": ""
+  },
+  {
+   "shot": "pf_boss",
+   "view": "side",
+   "layout": "portrait",
+   "start": 4.683,
+   "end": 6.733,
+   "caption": "",
+   "zoom": [
+    0.66,
+    0.06,
+    0.3
+   ]
+  },
+  {
+   "shot": "pf_boss",
+   "view": "side",
+   "layout": "portrait",
+   "start": 7.433,
+   "end": 11.433,
+   "caption": ""
+  }
+ ],
+ "end_card_seconds": 2.0,
+ "bgm_volume": 0.28,
+ "se_volume": 1.0,
+ "note": "start/end = 撮影の映像の秒(等速)。shot = raw の名前、view = 撮影のフォルダ(side/fold/oblique/land)。zoom/inset = [幅の割合, 左, 上]"
+}

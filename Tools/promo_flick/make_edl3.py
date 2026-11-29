@@ -73,19 +73,20 @@ bd = [t for t, d, r in boss if d == "Down"]
 first = bf[0] if bf else 1.0
 s_in = max(0.0, first - 1.3)                       # 入ってきて構える所から
 if bu:
+    # 撮影はボスが倒れるまで「前×3 → 上 → 空中で前×2 → 下」をくり返す(約 2.2 秒ごと)。動画は
+    #  入ってくる〜最初の前×3(全体)→ 最初の 上〜下(拡大)→ 最後の一連〜撃破(全体、ロゴが重なる)。間の くり返しは詰める
     pre_end = bu[0] - 0.4
-    # 前フリックの連打は長いので、最初の 1.6 秒と崩れる直前の 1.0 秒だけ(間は詰める)
-    if pre_end - first > 3.2:
-        segs.append(seg("side", "pf_boss", s_in, first + 1.6, caption=""))
-        segs.append(seg("side", "pf_boss", pre_end - 1.0, pre_end, caption=""))
-    else:
-        segs.append(seg("side", "pf_boss", s_in, pre_end, caption=""))
+    segs.append(seg("side", "pf_boss", s_in, pre_end, caption=""))
     zb1 = (bd[0] + 0.6) if bd else bu[0] + 2.0
     segs.append(seg("side", "pf_boss", pre_end, zb1, caption="", zoom=ZOOM_BOSS))
-    segs.append(seg("side", "pf_boss", zb1, min(LB - 0.05, (boss[-1][0] if boss else zb1) + 3.4), caption="", actions=False))
+    # 最後の一連(急降下で倒す)〜倒れて崩れる〜「2,000m CLEAR」まで。急降下から 3.0 秒後に「BOSS REWARD」(報酬の3択)が出るので、その手前で終える。
+    #  ロゴ(end_card_seconds = 2.0)は急降下の 1 秒後から重なる(倒れる所を見せてから)
+    last = boss[-1][0]
+    fin0 = max(zb1, last - 1.0)
+    segs.append(seg("side", "pf_boss", fin0, min(LB - 0.05, last + 3.0), caption=""))
 else:
     segs.append(seg("side", "pf_boss", s_in, min(LB - 0.05, (boss[-1][0] if boss else s_in) + 3.4), caption=""))
-edl = {"capture_dir": cap, "segments": segs, "end_card_seconds": 2.4, "bgm_volume": 0.28, "se_volume": 1.0,
+edl = {"capture_dir": cap, "segments": segs, "end_card_seconds": 2.0, "bgm_volume": 0.28, "se_volume": 1.0,
        "note": "start/end = 撮影の映像の秒(等速)。shot = raw の名前、view = 撮影のフォルダ(side/fold/oblique/land)。zoom/inset = [幅の割合, 左, 上]"}
 io.open(out, "w", encoding="utf-8").write(json.dumps(edl, ensure_ascii=False, indent=1))
 print(f"[edl] total {sum(s['end'] - s['start'] for s in segs):.2f}s -> {out}")
