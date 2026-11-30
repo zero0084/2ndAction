@@ -222,6 +222,8 @@ public partial class QaSweep
         bool lastDungeon = bl.stage == BossManager.LastStageId;
         bool lastDungeonPartialFinale = lastDungeon && partialAt >= 99999f; // ラスダン 100km の部分試験は最終戦の突破まで
         float lastProgressT = 0f, lastProgressD = 0f, snapAt = 0f, progressAt = 0f, memAt = 0f;
+        // 2026-11-30(ラスダンのボス間隔の比較): 5km ごとの成長の控え(km イベント)と、指定の距離で止める(-blStopAt m。ボス戦の外で止める)
+        float blKmNext = 5000f, blStopAt = float.Parse(Arg("-blStopAt", "0"), System.Globalization.CultureInfo.InvariantCulture);
         bool wasBoss = false;
         while (true)
         {
@@ -296,6 +298,8 @@ public partial class QaSweep
             if (!boss && wasBoss && blCurBoss != null) { blCurBoss.seconds = blT - blCurBoss.t0; blCurBoss.defeated = true; blCurBoss.playerHpEnd = gm.Lives; blCurBoss.swings = PlayerAttackInfo.SwingCount - blCurBossSwing0; BlEvent("boss_end", $"{blCurBoss.names} {blCurBoss.seconds:F1}s"); }
             if (partialAt > 0f && !lastDungeonPartialFinale && !boss && wasBoss && blCurBoss != null && blCurBoss.dist >= partialAt - 1f) { bl.outcome = "partial_cleared"; bl.success = false; BlEvent("partial_cleared", $"{blCurBoss.names} {blCurBoss.seconds:F1}s"); wasBoss = false; break; }
             wasBoss = boss;
+            if (d >= blKmNext) { blKmNext = (Mathf.Floor(d / 5000f) + 1f) * 5000f; BlEvent("km", BlGrowth()); }
+            if (blStopAt > 0f && d >= blStopAt && !boss) { bl.outcome = "stop_at"; bl.success = false; BlEvent("stop_at", BlGrowth()); break; }
 
             // 状態の控え(倒れた直前を残す)
             if (blT >= snapAt) { snapAt = blT + 0.5f; blSnapshot = BlSnapshot(); }
@@ -467,6 +471,16 @@ public partial class QaSweep
         var kmh = p != null ? SpeedKmhOf(p.CurrentAutoRunSpeed) : 0f;
         var hsa = HighSpeedAssist.Instance;
         return $"HP {gm.Lives}/{gm.MaxLives} Lv{gm.Level} {gm.MaxDistance:F0}m {kmh:F0}km/h assist={(hsa != null ? hsa.CurrentStatus.ToString() : "-")} boss={(BossManager.Instance != null && BossManager.Instance.IsBossPhase)} {terr} near[{BlNear(6f)}] abilities[{BlAbilities()}]";
+    }
+
+    // 成長の控え(2026-11-30): レベル / 累計EXP / MILE(内訳)/ 能力の段の合計と数 / ボス撃破 / HP / 次の関門
+    string BlGrowth()
+    {
+        var abil = BlAbilities().Split(',').Where(x => x.Contains(':')).ToList();
+        int stacks = abil.Sum(x => int.TryParse(x.Substring(x.LastIndexOf(':') + 1), out int s) ? s : 0);
+        var bmG = BossManager.Instance;
+        return $"Lv={gm.Level} exp={gm.TotalExpEarned:F0} mile={gm.RunMile} bossMile={gm.RunBossMile} bonusMile={gm.RunBonusMile} enemyMile={gm.RunEnemyMile} distMile={gm.RunDistanceMile}"
+            + $" abil={abil.Count} stacks={stacks} lv9={abil.Count(x => x.EndsWith(":9"))} bossKills={gm.BossKillCount} hp={gm.Lives}/{gm.MaxLives} nextGate={(bmG != null ? bmG.NextBossDistance : 0f):F0} [{string.Join(",", abil)}]";
     }
 
     string BlAbilities()

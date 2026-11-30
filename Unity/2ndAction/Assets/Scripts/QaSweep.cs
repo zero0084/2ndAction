@@ -186,6 +186,7 @@ public partial class QaSweep : MonoBehaviour
             if (a[i] == "-qaTextShots") { mode = "textshots"; dir = a[i + 1]; }
             if (a[i] == "-qaLocUi") { mode = "locui"; dir = a[i + 1]; }
             if (a[i] == "-qaMapFinale") { mode = "mapfinale"; dir = a[i + 1]; }
+            if (a[i] == "-qaLdGate") { mode = "ldgate"; dir = a[i + 1]; } // 2026-11-30 ラスダンのボス間隔(5km ごと)
             if (a[i] == "-qaFinalBoss") { mode = "finalboss"; dir = a[i + 1]; } // 2026-11-06 通常マップの専用ラスボス
             if (a[i] == "-qaMaxSpeed") { mode = "maxspeed"; dir = a[i + 1]; }
             if (a[i] == "-qaEscape") { mode = "escape"; dir = a[i + 1]; }
@@ -427,6 +428,7 @@ public partial class QaSweep : MonoBehaviour
         else if (mode == "textshots") yield return TextShotsMode();
         else if (mode == "locui") yield return LocUiMode();
         else if (mode == "mapfinale") yield return MapFinaleMode();
+        else if (mode == "ldgate") yield return LdGateMode();
         else if (mode == "finalboss") yield return FinalBossMode();
         else if (mode == "maxspeed") yield return MaxSpeedMode();
         else if (mode == "escape") yield return EscapeMode();

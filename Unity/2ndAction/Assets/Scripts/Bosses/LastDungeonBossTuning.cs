@@ -34,6 +34,12 @@ public class LastDungeonBossTuning : ScriptableObject
     [Tooltip("ラン再開したボスが残ったまま、ボスラッシュの入口のこの距離(m)手前まで来たら、再び足止めする(ボスラッシュを飛ばさない)")]
     public float rushEntranceHoldMeters = 300f;
 
+    [Header("0〜89km の関門の間隔(2026-11-30 中盤のテンポ)")]
+    [Tooltip("true = everyKmUntilK を過ぎたら 5km ごと(5km = 中ボス / 10km = 大ボス)。90〜98km のボスラッシュ・99km の静寂・100km の三姉妹・ONE MORE MILE? の後は対象外")]
+    public bool fiveKmGatesAfter = true;
+    [Tooltip("この km までは 1km ごと(この km のボスの次から 5km ごと)")]
+    public int everyKmUntilK = 20;
+
     [Header("希少な強敵(2026-10-13、メカドラゴン)。ラスダンだけ・通常の抽選より前に低い確率で判定する")]
     [Tooltip("希少な強敵のボス(ラスダンのプールには入れない。ここでだけ選ぶ)")]
     public string rareKey = "Sky/MechDragon";

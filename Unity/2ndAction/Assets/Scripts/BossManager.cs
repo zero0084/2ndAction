@@ -302,6 +302,7 @@ public partial class BossManager : MonoBehaviour
         bool beyond = LastDungeonFlow.BeyondActive && k > 100; // ONE MORE MILE? の YES の後(2026-10-13 第3弾): 101km 以降は通常の関門が戻る
         if (!beyond && RushEnabled && k >= RushFirstK) return k <= RushLastK; // 90〜98k=ボスラッシュ(StartRushGateが出す)、99k以降=関門なし(静寂区間→三姉妹)
         if (k < 1 || (k >= 100 && !beyond)) return false;          // 100,000m = 三姉妹/死神
+        if (!beyond && LastTempoSkipsGate(k)) return false;        // 2026-11-30: 21〜89km は 5km ごとだけ(間の 1km は関門なし)
         // 関門はある(種類は戦闘の開始時にプールから抽選する: StartLastMilestoneGate)。ここでは格のプールの先頭を返す(確認用)
         var ld = LastDungeonBossTuning.I;
         var pool = k % 10 == 0 ? ld.pool10k : k % 5 == 0 ? ld.pool5k : ld.pool1k;
@@ -311,6 +312,15 @@ public partial class BossManager : MonoBehaviour
 
     // 2026-11-03(中盤のテンポ): 通常マップの 20〜90km は 5km ごとの関門だけ(DifficultyTuning)。0〜20km と 90km 以降は今までどおり
     bool TempoSkipsGate(int k) => !IsLastStage && DifficultyTuning.SkipsGate(k, gateIntervalMeters);
+    // 2026-11-30(ラスダン中盤のテンポ): ボスの間隔だけ通常マップと同じ形にする(HP/被ダメージ/回復などの DifficultyTuning はラスダンへ当てない)。
+    //  0〜20km は 1km ごと、21〜89km は 5km ごと(5km = 中 / 10km = 大の格はそのまま)。90km からのボスラッシュは対象外
+    public static bool DevLastEveryKm; // 開発用(変更前との比較だけ): ラスダンの関門を今までどおり 1km ごとにする(-ldEveryKm 1)
+    bool LastTempoSkipsGate(int k)
+    {
+        var ld = LastDungeonBossTuning.I;
+        if (!ld.fiveKmGatesAfter || (Debug.isDebugBuild && DevLastEveryKm)) return false;
+        return k > ld.everyKmUntilK && k < RushFirstK && k % 5 != 0;
+    }
 
     void SkipEmptyGates()
     {

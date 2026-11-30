@@ -64,8 +64,8 @@ public partial class LastDungeonQa
         Check(repeat10 == 0, "B: 10,000m class never repeats one of the last 3");
         Check(repeatShort == 0, "B: short pools (3 bosses) never repeat the previous boss");
 
-        // ---- C: 実際の関門(10km=10,000m格 / 15km=5,000m格 / 21km=1,000m格)
-        foreach (int k in new[] { 10, 15, 21 })
+        // ---- C: 実際の関門(10km=10,000m格 / 15km=5,000m格 / 19km=1,000m格。2026-11-30: 21〜89km は 5km ごとなので 1,000m格は 20km まで)
+        foreach (int k in new[] { 10, 15, 19 })
         {
             yield return WaitNoBoss(bm);
             WarpQa(k * 1000f - 40f);
@@ -84,13 +84,13 @@ public partial class LastDungeonQa
 
         // ---- D: ラン再開 → ボスラッシュの入口で足止め → 撃破後に 90km のボスラッシュが飛ばされずに始まる
         yield return WaitNoBoss(bm);
-        WarpQa(88960f);
+        WarpQa(84960f); // 2026-11-30: ボスラッシュの前の最後の関門は 85km(86〜89km は関門なし)
         float wd = 0f;
         while (!(bm.IsBossPhase && bm.AliveBossCount > 0) && wd < 25f) { yield return null; wd += Time.unscaledDeltaTime; }
         yield return new WaitForSeconds(2.5f);
         bm.DebugForceResume();
         yield return new WaitForSeconds(0.5f);
-        Check(bm.RunResumed, "D: a 89km boss can resume the run (milestone gates)");
+        Check(bm.RunResumed, "D: a 85km boss can resume the run (milestone gates)");
         PlayerController.DebugSpeedScale = 4f;
         float dStart = gm.MaxDistance; wd = 0f; bool held = false; float heldAt = 0f;
         while (wd < 90f) { if (bm.HoldsRun && bm.RushEntranceHolds > 0) { held = true; heldAt = gm.MaxDistance; break; } wd += Time.deltaTime; yield return null; }

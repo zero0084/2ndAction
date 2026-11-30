@@ -273,8 +273,10 @@ public partial class QaSweep
             else Check(gm.IsGameOver && gained == 0 && ringMile > 0, $"{tag}: GAME OVER loses the ring MILE with the rest of the run MILE (wallet +{gained}, ring MILE was {ringMile})");
         }
         deck.Clear(); deck.AddRange(deckBackup);
+        if (sprintAfterArrival != null) { var f = sprintAfterArrival; sprintAfterArrival = null; yield return f(); } // 2026-11-30: 到着後のランの続きを確かめる(-qaLdGate)
         yield return EndRun();
     }
+    System.Func<IEnumerator> sprintAfterArrival;
 
     int HitCountQa() => FreezeDiagnosticsHits;
     static int FreezeDiagnosticsHits;

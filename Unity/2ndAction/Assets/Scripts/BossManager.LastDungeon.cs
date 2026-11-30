@@ -135,6 +135,7 @@ public partial class BossManager
             if (a[i] == "-ldForceRare" && a[i + 1] == "1") DevForceRare = true;
             if (a[i] == "-ldForceRareRush" && a[i + 1] == "1") DevForceRareRush = true;
             if (a[i] == "-ldForceRareAtK" && int.TryParse(a[i + 1], out int fk)) DevForceRareAtK = fk;
+            if (a[i] == "-ldEveryKm" && a[i + 1] == "1") DevLastEveryKm = true; // 2026-11-30: 変更前(1km ごと)との比較用
             if (a[i] == "-ldForceBoss") DevForceLdBoss = a[i + 1]; // 例 Sky/Majin: 0〜89km の次の関門をこのボスに(開発版の調査用。1回だけ)
         }
     }
