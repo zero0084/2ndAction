@@ -6164,6 +6164,15 @@ public partial class GameManager : MonoBehaviour
             float current = PlayerController.Instance.DistanceFromStart;
             // 2026-10-01: ボス戦で除外した移動ぶんも足す(以前は除外ぶんの距離だけワープ後に距離が止まっていた)
             FloatingOrigin.LogicalWarp(targetDistance + distanceExclusionOffset - current);
+            // 2026-12-01: マルチ: 全端末で同じ論理X へ置き、同じ所から地形を作り直す(ずらす量が端末ごとに違い、その先の地形がずっと食い違っていた)
+            if (WorldRng.IsDeterministic && TerrainManager.Instance != null)
+            {
+                var pcW = PlayerController.Instance;
+                float pl = FloatingOrigin.ToLogical(pcW.transform.position.x);
+                FloatingOrigin.LogicalWarp(targetDistance - pl);
+                TerrainManager.Instance.DevRestartAtLogical(Mathf.Floor((targetDistance - 120f) / 10f) * 10f, targetDistance + 80f);
+                pcW.PlaceOnGroundForResume();
+            }
         }
         Debug.Log($"[Debug] Warped to {targetDistance}m");
     }

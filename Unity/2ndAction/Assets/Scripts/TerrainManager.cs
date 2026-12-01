@@ -1737,6 +1737,46 @@ public class TerrainManager : MonoBehaviour
     public float NextGenerateX => nextStartX;
 
     // 通常の Update と同じ生成を、worldX まで今すぐ行う(準備画面の前に地形を確定させる)
+    // 2026-12-01: 開発用のワープ(マルチ)。ワープは論理X の基準だけをずらし、生成済みの前方の地形を新しい距離の地形として使い続けるため、
+    //  ずらす量(ワープした瞬間の各端末の位置で決まる)が端末ごとに違うと、その先の地形がずっと食い違っていた(JOIN の画面でボスが浮く/埋まる)。
+    //  全端末で同じ論理X(logicalStart)・同じ状態(高さ 0 / 平地から / 乱数の位置)から作り直す。flatUntilLogical までは平地(着地の足場)。
+    //  製品版のマルチにワープは無い(開発版・試験・撮影だけ)
+    public static int DevRestarts { get; private set; } // 確認用
+    public void DevRestartAtLogical(float logicalStart, float flatUntilLogical)
+    {
+        foreach (RuntimeChunk c in chunks)
+        {
+            if (c.visual != null) Destroy(c.visual);
+            if (c.fillVisual != null) Destroy(c.fillVisual);
+            for (int e = 0; e < c.enemies.Count; e++) if (c.enemies[e] != null) Destroy(c.enemies[e]);
+        }
+        chunks.Clear();
+        foreach (SkyChunk s in skyChunks) { if (s.visual != null) Destroy(s.visual); DestroyUnderFill(s.underFill); }
+        skyChunks.Clear();
+        branchRanges.Clear();
+        float sx = (float)(logicalStart - FloatingOrigin.Offset);
+        nextStartX = sx;
+        nextStartY = 0f;
+        lastType = ChunkType.Flat;
+        lastEnemyX = float.NegativeInfinity;
+        nextSkyStartX = sx + skyPathStartDistance;
+        nextBranchX = sx + branchStartDistance;
+        forcedFlatChunksRemaining = 0;
+        if (WorldRng.IsDeterministic)
+        {
+            int key = Mathf.RoundToInt(logicalStart) ^ 0x5A17;
+            WorldRng.Terrain.ReseedAt(key); WorldRng.Sky.ReseedAt(key + 1); WorldRng.Branch.ReseedAt(key + 2);
+            WorldRng.Formation.ReseedAt(key + 3); WorldRng.Obstacle.ReseedAt(key + 4);
+        }
+        AddChunk(ChunkType.Flat, flatLength * 2f);
+        RequestFlatRun(Mathf.Max(0, Mathf.CeilToInt((flatUntilLogical - logicalStart - flatLength * 2f) / Mathf.Max(1f, flatLength))));
+        if (cave != null && cave.Active) cave.DevRestartAt(sx);
+        if (WorldRng.IsDeterministic && player != null) UpdateDeterministic();
+        else if (player != null) GenerateNow(player.position.x + EffectiveGenerateAhead);
+        DevRestarts++;
+        Debug.Log($"[Terrain] dev restart at logical {logicalStart:F0} (flat until {flatUntilLogical:F0}) next={FloatingOrigin.ToLogical(nextStartX):F0} chunks={chunks.Count} deterministic={WorldRng.IsDeterministic}");
+    }
+
     public void GenerateNow(float worldX)
     {
         if (WorldRng.IsDeterministic) return;

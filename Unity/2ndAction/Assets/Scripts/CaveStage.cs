@@ -309,6 +309,20 @@ public partial class CaveStage : MonoBehaviour
         if (fillMat != null) Destroy(fillMat);
     }
 
+    // 2026-12-01: 開発用のワープ(マルチ)で地形を作り直す時、天井も同じ所(シーンの X)から作り直す(TerrainManager.DevRestartAtLogical)
+    public void DevRestartAt(float sceneX)
+    {
+        if (!Active) return;
+        Clear();
+        bandMat = SpriteMaterialFor(ceilingBandTexture);
+        fillMat = SpriteMaterialFor(ceilingFillTexture);
+        nodeBaseX = sceneX;
+        spikeClusterBlockedUntilX = sceneX;
+        sectionMode = 0;
+        sectionEndX = sceneX + 24f; // 出だしは通常天井(SetActive と同じ)
+        nextTorchX = sceneX + 14f;
+    }
+
     void DebugWarp(float x)
     {
         var tm = TerrainManager.Instance;
