@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c509ae012e7314ca0850f4420bc2d8, type: 3}
+  m_Name: star_rain
+  m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
+  cardId: star_rain
+  cardName: STAR RAIN
+  icon: {fileID: 2800000, guid: 3772ab5ebbc7a5f4db4e1405f52de593, type: 3}
+  description: "\u524D\u65B9\u306B\u6575\u304C\u3044\u308B\u6642\u3001\u4E00\u5B9A\u306E\u9593\u9694\u3067\u6575\u306E\u3044\u308B\u8FBA\u308A\u3078\u5149\u306E\u77E2\u3092\u6570\u672C\u964D\u3089\u305B\u308B\u30023\u672C(Lv5\u30674\u672C\u3001Lv9\u30675\u672C)\u3002\u9593\u9694\u306F3.0\u79D2(Lv9\u30672.2\u79D2)"
+  category: 1
+  sortOrder: 264
+  recommendPriority: 5
+  effects:
+  - type: 201
+    value: 1
+    scaling: 0
+  rarity: 2
+  unlockDistance: 0
+  gachaStage: 1
+  element: 0

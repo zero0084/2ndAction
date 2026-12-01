@@ -314,6 +314,7 @@ public static partial class CardProcs
         }
         ComboOnShieldBlock(pc); // COMBO(AEGIS COUNTER): 最後の Shield が割れた時
         MapShieldBurst(pc); // 2026-11-06 SHIELD BURST(一時シールドも含む)
+        CardWeapons.OnShieldBlock(pc); // 2026-12-01 MIRROR SHIELD / CRYSTAL MOON
     }
 
     // ===================================================================== SONIC BLADE(主攻撃の1押し)

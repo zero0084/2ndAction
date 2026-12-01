@@ -58,6 +58,11 @@ public class PlayerAttackInfo : MonoBehaviour
     public static int LastHitSwingId; // 検証用(2026-10-21): 直前に敵/ボスへ当たった振りの番号
     public int SwingId { get; private set; }
     public void NewSwing() { SwingId = ++swingCounter; }
+    // 2026-12-01 カード200枚化: 回る刃は同じカードの刃どうしで同じ振りの番号を持つ(同じ敵へは間隔ごとに1回。CardOrbit)
+    public void ShareSwing(int id) { SwingId = id; wasEnabled = false; }
+    // 2026-12-01 カード200枚化(CardShot / CardOrbit): 相手ごとの倍率(貫いた後の減り/印/遠撃)と、当たった後の知らせ(ダメージが決まった後)
+    [System.NonSerialized] public System.Func<Component, float> victimScale;
+    [System.NonSerialized] public System.Action<Component, int> cardHit;
     // 判定を別の位置/大きさで出し直した(前の位置からの掃引はしない)
     public void Rearm() { NewSwing(); wasEnabled = false; }
     public static void RearmOf(Component c) { if (c == null) return; var i = c.GetComponent<PlayerAttackInfo>(); if (i != null) i.Rearm(); }
@@ -186,7 +191,9 @@ public class PlayerAttackInfo : MonoBehaviour
             float ct = seq + pc.CardTargetCondition(info, victim);
             if (ct != 0f) damage = Mathf.Max(1, Mathf.RoundToInt(damage * CardRules.CondMultiplier(cs + ct) / CardRules.CondMultiplier(cs)));
             damage += flat;
+            damage = CardWeapons.MainHitDamage(info, victim, damage); // 2026-12-01: 主攻撃だけの代償(SPLIT PACT)/ 貯めた一撃(CRYSTAL MOON / SYNERGY BLADE)
         }
+        if (info != null && info.victimScale != null && victim != null) damage = Mathf.Max(1, Mathf.RoundToInt(damage * info.victimScale(victim))); // 2026-12-01 カードの弾/回る刃
         int result = ScaleDamage(attack, damage, true);
         // 2026-10-31 カード拡張: TEMPEST の続けて飛ぶ風刃はボスへ半分(竜巻と同じ。ボス1体へ集中しないように)
         if (info != null && info.bossScale < 0.999f && victim != null && !(victim is EnemyController)) result = Mathf.Max(1, Mathf.RoundToInt(result * info.bossScale));
@@ -196,6 +203,8 @@ public class PlayerAttackInfo : MonoBehaviour
             ElementSystem.OnPlayerHit(victim, info, result);
             CardProcs.OnPlayerHit(victim, info, attack, result); // v3: DOUBLE ATTACK / 衝撃波 / 貫通 など
             FinalEvolution.OnPlayerHit(victim, info); // FINAL EVOLUTION(ATTACK RANGE UP): 斬撃波
+            if (info != null && info.cardHit != null) { info.cardHit(victim, result); ComboCounterUI.SkipNextFromCard(); } // 2026-12-01 カードの弾/回る刃(連続ヒットに数えない)
+            else if (info != null && !info.elementProc) CardWeapons.OnMainHitLanded(victim, info, result); // 2026-12-01 主攻撃の命中(印/連携)
         }
         return result;
     }

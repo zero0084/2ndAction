@@ -31,10 +31,16 @@ public class ComboCounterUI : MonoBehaviour
         Instance = this;
     }
 
+    // 2026-12-01 カード200枚化: カードの弾/回る刃の命中は連続ヒットに数えない(自動で撃つカードで COMBO が途切れなくならない)。
+    //  当たった側の ScaleDamage(カードの武器)で印を付け、同じフレームのこの後の RegisterHit を1回飛ばす
+    static int skipFrame = -1, skipN;
+    public static int CardHitsSkipped; // 確認用
+    public static void SkipNextFromCard() { if (skipFrame != Time.frameCount) { skipFrame = Time.frameCount; skipN = 0; } skipN++; }
     public void RegisterHit()
     {
+        if (skipFrame == Time.frameCount && skipN > 0) { skipN--; CardHitsSkipped++; return; }
         ComboCount++;
-        timer = resetWindow;
+        timer = resetWindow + CardWeapons.ComboWindowBonus; // 2026-12-01 COMBO ECHO(猶予)
         CardRewards.OnHit(ComboCount); // 2026-11-06 COMBO PAY / COMBO TRAINING(10HIT ごと)
     }
 

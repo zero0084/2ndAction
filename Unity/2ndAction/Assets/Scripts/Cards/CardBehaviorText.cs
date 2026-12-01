@@ -119,6 +119,7 @@ public static class CardBehaviorText
                     Mathf.RoundToInt(UltimateTuning.At(u.bossDamageFraction, lv) * 100f).ToString(), M(UltimateTuning.At(u.buffSeconds, lv)));
             }
         }
+        if (NewCards.IsNewType(t)) return NewCards.Describe(t, lv); // 2026-12-01 カード200枚化(新しい50枚)
         return "";
     }
 }

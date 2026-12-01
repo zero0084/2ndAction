@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c509ae012e7314ca0850f4420bc2d8, type: 3}
+  m_Name: siege_pact
+  m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
+  cardId: siege_pact
+  cardName: SIEGE PACT
+  icon: {fileID: 2800000, guid: eefbd5cd69b2d5b45b52dbefd6f24582, type: 3}
+  description: "\u3010\u5951\u7D04\u3011\u30AB\u30FC\u30C9\u306E\u76F4\u9032\u5F3E\u30FB\u7832\u5F3E\u30FB\u5F80\u5FA9\u306E\u5203\u306E\u5A01\u529B+20%(Lv9\u3067+50%)\u30FB\u8CAB\u901A+1(Lv9\u3067+2)\u3002\u4EE3\u308F\u308A\u306B\u305D\u308C\u3089\u306E\u767A\u5C04\u306E\u9593\u9694\u304C25%\u9577\u304F\u306A\u308B"
+  category: 6
+  sortOrder: 241
+  recommendPriority: 5
+  effects:
+  - type: 178
+    value: 1
+    scaling: 0
+  rarity: 3
+  unlockDistance: 5000
+  gachaStage: 2
+  element: 0

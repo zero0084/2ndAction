@@ -113,6 +113,8 @@ public class PlayerAttackSweeper : MonoBehaviour
         found.Sort((x, y) => x.t.CompareTo(y.t));
 
         var kit = a.GetComponent<KitProjectile>();
+        var cardShot = a.GetComponent<CardShot>();
+        bool cardWeapon = a.GetComponent<CardWeaponHit>() != null; // 2026-12-01: カードの弾/回る刃(障害物を壊さない)
         var bullet = kit == null ? a.GetComponent<PlayerBullet>() : null;
         foreach (var (t, hit) in found)
         {
@@ -120,6 +122,12 @@ public class PlayerAttackSweeper : MonoBehaviour
             var obs = hit.GetComponent<ObstacleController>();
             var enemy = obs == null ? hit.GetComponent<EnemyController>() : null;
             SweptTargets++;
+            if (cardWeapon)
+            {
+                if (enemy != null) enemy.ReceiveSweptAttack(col);
+                if (cardShot != null && cardShot.SweptHit(hit)) return;
+                continue;
+            }
             if (kit != null)
             {
                 // 弾: 弾側の処理(障害物で止まる/貫通回数)がダメージも含めて行う。雑魚は相手側が受ける。

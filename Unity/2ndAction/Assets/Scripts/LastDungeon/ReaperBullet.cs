@@ -217,7 +217,7 @@ public class ReaperBullet : MonoBehaviour
                 foreach (var a in PlayerAttackInfo.Active)
                 {
                     var c = a != null ? (a.col != null ? a.col : a.GetComponent<Collider2D>()) : null;
-                    if (c != null && c.enabled && c.gameObject.activeInHierarchy && c.CompareTag("PlayerAttack") && c.bounds.Intersects(me)) { hazardTouched = true; HazardIgnored++; break; }
+                    if (c != null && c.enabled && c.gameObject.activeInHierarchy && c.CompareTag("PlayerAttack") && c.GetComponent<CardWeaponHit>() == null && c.bounds.Intersects(me)) { hazardTouched = true; HazardIgnored++; break; }
                 }
             return false;
         }
@@ -226,6 +226,7 @@ public class ReaperBullet : MonoBehaviour
             if (a == null) continue;
             var c = a.col != null ? a.col : a.GetComponent<Collider2D>();
             if (c == null || !c.enabled || !c.gameObject.activeInHierarchy || !c.CompareTag("PlayerAttack")) continue;
+            if (a.GetComponent<CardWeaponHit>() != null) continue; // 2026-12-01: カードの弾/回る刃は死神の弾を壊さない/返さない(三姉妹の決まりのまま)
             if (!c.bounds.Intersects(me)) continue;
             OnPlayerAttack(c, a);
             return true;

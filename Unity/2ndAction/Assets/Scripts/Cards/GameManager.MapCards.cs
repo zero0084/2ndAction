@@ -26,7 +26,7 @@ public partial class GameManager
         CardProcs.ResetMapCards(); // SHIELD BURST の間隔
     }
 
-    int MLv(EffectType t) => Mathf.Clamp(Mathf.RoundToInt(Card.Get(t)), 0, 9);
+    int MLv(EffectType t) => Mathf.Clamp(Mathf.RoundToInt(Card.Get(t)), 0, NewCards.MaxLv); // 2026-12-01: FINAL EVOLUTION の増幅で 13 まで(通常は 9)
 
     // ---- CONTINUE(RunCheckpoint)へ: 1ランに1回のカードを使ったか
     //  チェックポイントの保存 = 今の状態のまま / 中断の保存(台帳だけ)= 使った印だけ足す(消さない)/ 新しいラン・倒れた・ホームから新しく = 消える

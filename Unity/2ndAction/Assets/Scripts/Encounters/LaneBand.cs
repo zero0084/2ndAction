@@ -251,7 +251,7 @@ public class LaneSweeper : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("PlayerAttack"))
+        if (other.CompareTag("PlayerAttack") && !CardWeaponHit.Is(other)) // 2026-12-01: カードの弾/回る刃は数えない
         {
             group.kills++; // 当てた回数(止まらない)
             if (Time.time >= nextSpark)

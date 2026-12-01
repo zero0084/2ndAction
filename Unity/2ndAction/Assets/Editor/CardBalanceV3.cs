@@ -199,6 +199,9 @@ public static class CardBalanceV3
         // ---- 2026-11-06 マップ専用カード 20 枚(map_cards_v2.md)。名前・説明・レア度は LocCardMap、数値は MapCardRules
         foreach (var c in MapTable()) yield return c;
 
+        // ---- 2026-12-01 カード200枚化(エステル案の50枚)。名前・説明・レア度・効果は NewCards(数値の式も NewCards)
+        foreach (var c in NewTable()) yield return c;
+
         // ---- #100 ULTIMATE(2026-10-04): 新しい cardId。数値は UltimateTuning(Lv1/5/9 の前進・威力・BUFF・Gauge の溜まりやすさ)
         yield return Named(Card(UltimateCardId, "Gaugeが100%で発動(左下のボタン)。キャラ固有の必殺技で画面内の通常の敵を一撃で倒し、ボスには最大HPの20〜40%のダメージ(Lvで上がる)。そのまま大きく前進し(Lv1 300m → Lv9 1000m。ボス関門などの手前で止まり、ボス戦中は前進しない)、しばらく強化が続く(Lv1 5秒 → Lv9 12秒)。Gaugeは距離・撃破・ボスへのダメージで溜まる",
             new E(EffectType.UltimateLevel, 1f)), "ULTIMATE");
@@ -303,9 +306,27 @@ public static class CardBalanceV3
         yield return X("one_more_chance", 5, new E(EffectType.OneMoreChanceLevel, 1f));
     }
 
+    // 2026-12-01 カード200枚化(エステル案の50枚): どれも新しい挙動の種類1つ(Lv が強さ)+ 既存の種類(ジャンプ/封印/Shield/最大HP/主攻撃の速さ)
+    static IEnumerable<C> NewTable()
+    {
+        foreach (var n in NewCards.Cards)
+        {
+            var fx = new List<E>();
+            foreach (var e in NewCards.EffectsFor(n.id)) fx.Add(new E(e.type, e.value, e.scaling));
+            var c = Rar(Named(Card(n.id, n.desc, n.element, fx.ToArray()), n.name), n.rarity, NewCards.StageOf(n.rarity), NewCards.UnlockOf(n.rarity));
+            c.rec = 5;
+            yield return c;
+        }
+    }
+
+    // 2026-12-01: 新しい50枚のアセットを作り(CardDatabaseBuilder.Build)、表の値を入れる。batchmode: -executeMethod CardBalanceV3.ApplyNew50
+    [MenuItem("Tools/OneMoreMile/Apply new cards (2026-12-01, 50 cards)")]
+    public static void ApplyNew50() => ApplyFiltered(new HashSet<string>(NewCards.Ids));
+
     // マップ専用カードの効果(CardDatabaseBuilder.Build が新しいアセットを作る時に入れる。ApplyMap と同じ値)
     public static List<CardEffect> MapEffectsFor(string id)
     {
+        if (NewCards.Has(id)) return NewCards.EffectsFor(id); // 2026-12-01 新しい50枚
         foreach (var c in MapTable())
         {
             if (c.id != id) continue;

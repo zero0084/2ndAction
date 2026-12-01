@@ -14,12 +14,12 @@ public static class MapCardRules
     public static int Lv(EffectType t)
     {
         var gm = GameManager.Instance;
-        return gm != null ? Mathf.Clamp(Mathf.RoundToInt(gm.Card.Get(t)), 0, 9) : 0;
+        return gm != null ? Mathf.Clamp(Mathf.RoundToInt(gm.Card.Get(t)), 0, NewCards.MaxLv) : 0; // 2026-12-01: FINAL EVOLUTION の増幅で 13 まで(通常は 9)
     }
     // Lv1 = a / Lv5 = b / Lv9 = c(間は直線)
     public static float At3(int lv, float a, float b, float c)
     {
-        lv = Mathf.Clamp(lv, 1, 9);
+        lv = Mathf.Clamp(lv, 1, NewCards.MaxLv); // 2026-12-01: Lv10〜13 は FINAL EVOLUTION の間だけ(Lv5→9 と同じ傾きで先へ)
         return lv <= 5 ? a + (b - a) * (lv - 1) / 4f : b + (c - b) * (lv - 5) / 4f;
     }
     // 枚数/回数(1 / 2 / 3 の段)は切り捨て(Lv1〜4 = 1、Lv5〜8 = 2、Lv9 = 3)

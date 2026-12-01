@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c509ae012e7314ca0850f4420bc2d8, type: 3}
+  m_Name: impact_charm
+  m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
+  cardId: impact_charm
+  cardName: IMPACT CHARM
+  icon: {fileID: 2800000, guid: 4f225cfab57a64c42bf772a13b1f4e11, type: 3}
+  description: "\u58C1\u30FB\u969C\u5BB3\u7269\u30FB\u5929\u4E95\u306E\u91DD\u306B\u3076\u3064\u304B\u3063\u305F\u6642\u306E\u30C0\u30E1\u30FC\u30B8-20%(Lv9\u3067-50%)\u3002\u6575\u306E\u653B\u6483\u30FB\u843D\u4E0B\u306B\u306F\u52B9\u304B\u306A\u3044"
+  category: 2
+  sortOrder: 253
+  recommendPriority: 5
+  effects:
+  - type: 190
+    value: 1
+    scaling: 0
+  rarity: 1
+  unlockDistance: 0
+  gachaStage: 1
+  element: 0

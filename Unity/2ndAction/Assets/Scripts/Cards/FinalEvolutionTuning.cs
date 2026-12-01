@@ -209,7 +209,24 @@ public class FinalEvolutionTuning : ScriptableObject
             T("ultimate", Module.Special, 10f, 1.6f, "万能の完成", "10秒間 攻撃/最大HP/速さ×1.6(どれも専門のカードには及ばない)"),
             D("one_more_mile", Module.Mile, 2000f, 1.6f, "もう1マイル", "次の2,000m MILE/ボス MILE/経験値の効果×1.6"),
         };
+        // 2026-12-01 カード200枚化: 新しい50枚 + これまで無かった38枚 + ULTIMATE。長さは全カード共通の60秒(UnifiedSeconds)。
+        //  増幅 13/9 = そのカードの Lv を Lv13 相当へ(NewCards / MapCardRules は Lv13 まで読む)。カード固有の変化は CardWeapons(FE の間だけ)
+        foreach (var c in NewCards.Cards)
+            l.Add(T(c.id, NewModule(c), 60f, NewCards.FeAmplify, c.feTitle, c.feDesc));
+        foreach (var r in FeExtraTable.Rows)
+            l.Add(T(r.id, r.module, 60f, r.id == FeExtraTable.UltimateId ? 1f : NewCards.FeAmplify, r.title, r.desc));
         return l;
+    }
+
+    static Module NewModule(NewCards.Card c)
+    {
+        switch (c.category)
+        {
+            case CardCategory.Defense: return Module.Guard;
+            case CardCategory.Movement: return Module.Air;
+            case CardCategory.Risk: return Module.Special;
+            default: return c.map == CardMapCategory.Cave ? Module.Ground : Module.RangeProjectile;
+        }
     }
 
     static FinalEvolutionTuning cached;

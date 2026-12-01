@@ -285,7 +285,7 @@ public class CreditWall : MonoBehaviour, IWorldSolid
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (!Broken && other.CompareTag("PlayerAttack")) OnAttack(other);
+        if (!Broken && other.CompareTag("PlayerAttack") && !CardWeaponHit.Is(other)) OnAttack(other); // 2026-12-01: カードの弾/回る刃では反応しない
     }
 
     void OnAttack(Collider2D atk)

@@ -185,7 +185,7 @@ public class ChoiceWord : MonoBehaviour, IWorldSolid
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("PlayerAttack")) OnAttack(other);
+        if (other.CompareTag("PlayerAttack") && !CardWeaponHit.Is(other)) OnAttack(other); // 2026-12-01: カードの弾/回る刃で選ばれない
     }
 
     public void OnAttack(Collider2D atk)

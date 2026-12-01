@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c509ae012e7314ca0850f4420bc2d8, type: 3}
+  m_Name: aegis_wings
+  m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
+  cardId: aegis_wings
+  cardName: AEGIS WINGS
+  icon: {fileID: 2800000, guid: 949f3be64481dd046b3984a729aab09f, type: 3}
+  description: "\u7A7A\u4E2D\u30B8\u30E3\u30F3\u30D7+1\u3002\u5730\u9762\u3092\u96E2\u308C\u305F\u5F8C\u3001\u7A7A\u4E2D\u3067\u6700\u521D\u306B\u53D7\u3051\u308B\u30C0\u30E1\u30FC\u30B8-30%(Lv9\u3067-60%)\u3002\u7740\u5730\u3059\u308B\u3068\u6E96\u5099\u3057\u76F4\u3059"
+  category: 0
+  sortOrder: 266
+  recommendPriority: 5
+  effects:
+  - type: 203
+    value: 1
+    scaling: 0
+  - type: 3
+    value: 1
+    scaling: 1
+  rarity: 4
+  unlockDistance: 20000
+  gachaStage: 3
+  element: 0

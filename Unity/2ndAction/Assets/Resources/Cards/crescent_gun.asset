@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c509ae012e7314ca0850f4420bc2d8, type: 3}
+  m_Name: crescent_gun
+  m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
+  cardId: crescent_gun
+  cardName: CRESCENT GUN
+  icon: {fileID: 2800000, guid: 60085050c823940498aa1b389407fe47, type: 3}
+  description: "\u524D\u65B9\u306B\u6575\u304C\u3044\u308B\u6642\u3001\u4E00\u5B9A\u306E\u9593\u9694\u3067\u5C71\u306A\u308A\u306E\u7832\u5F3E\u3092\u6483\u3061\u3001\u7740\u5F3E\u3057\u305F\u6240\u3067\u5C0F\u3055\u304F\u7206\u767A\u3059\u308B\u3002\u9593\u9694\u306F2.4\u79D2(Lv9\u30671.8\u79D2)"
+  category: 1
+  sortOrder: 240
+  recommendPriority: 5
+  effects:
+  - type: 177
+    value: 1
+    scaling: 0
+  rarity: 2
+  unlockDistance: 0
+  gachaStage: 1
+  element: 0

@@ -121,6 +121,7 @@ public class UltimateArt : MonoBehaviour
         if (Active) return 0f;
         float s = 1f + T.gaugeLevelBonus * Mathf.Max(0, Level - 1);
         if (BuffActive) s *= T.gaugeDuringBuff;
+        if (FinalEvolution.IsActive(FeExtraTable.UltimateId)) s *= FeExtraTable.UltimateGaugeMul; // 2026-12-01 FINAL EVOLUTION(消費/条件/マルチの制限は変えない)
         return s;
     }
 
@@ -531,7 +532,7 @@ public class UltimateArt : MonoBehaviour
         int maxHp = Mathf.Max(1, BossMaxHp(c));
         if (!bossBudget.TryGetValue(c, out var b))
         {
-            float frac = Mathf.Min(T.bossDamageCap, UltimateTuning.At(T.bossDamageFraction, lv)); // カードの攻撃力では増やさない(2026-10-09)
+            float frac = Mathf.Min(T.bossDamageCap, UltimateTuning.At(T.bossDamageFraction, lv) * (FinalEvolution.IsActive(FeExtraTable.UltimateId) ? FeExtraTable.UltimateBossMul : 1f)); // カードの攻撃力では増やさない(2026-10-09)。2026-12-01 FE: ×1.2(上限は同じ)
             b = (Mathf.Max(1, Mathf.RoundToInt(maxHp * frac)), 0, 0, BossHp(c));
             if (r != null) r.bossesHit++;
         }

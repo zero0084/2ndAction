@@ -110,7 +110,7 @@ public class CreditLetter : MonoBehaviour, IWorldSolid
     // ---- 攻撃 ----
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (Broken || !other.CompareTag("PlayerAttack")) return;
+        if (Broken || !other.CompareTag("PlayerAttack") || CardWeaponHit.Is(other)) return; // 2026-12-01: カードの弾/回る刃では壊れない
         var info = other.GetComponent<PlayerAttackInfo>();
         int swing = info != null ? info.SwingId : 0;
         for (int i = 0; i < hitCols.Length; i++) if (hitCols[i] == other && hitSwings[i] == swing) return; // この振りでは当たり済み

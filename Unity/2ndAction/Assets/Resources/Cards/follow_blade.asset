@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c509ae012e7314ca0850f4420bc2d8, type: 3}
+  m_Name: follow_blade
+  m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
+  cardId: follow_blade
+  cardName: FOLLOW BLADE
+  icon: {fileID: 2800000, guid: 8b72a61c33486dd479b2292a30e703ef, type: 3}
+  description: "\u4E3B\u653B\u6483\u3092\u51FA\u3059\u3068\u3001\u5C0F\u3055\u306A\u5263\u304C\u524D\u3078\u307E\u3063\u3059\u3050\u98DB\u3076(\u653B\u64831\u56DE\u306B1\u672C\u30010.45\u79D2\u306B1\u56DE\u307E\u3067)\u3002SONIC BLADE\u306E\u65AC\u6483\u3068\u306F\u5225\u306E\u5B9F\u4F53\u306E\u5263\u3067\u3001PIERCE TUNING\u306A\u3069\u306E\u76F4\u9032\u306E\u88DC\u52A9\u304C\u52B9\u304F"
+  category: 1
+  sortOrder: 234
+  recommendPriority: 5
+  effects:
+  - type: 171
+    value: 1
+    scaling: 0
+  rarity: 1
+  unlockDistance: 0
+  gachaStage: 1
+  element: 0

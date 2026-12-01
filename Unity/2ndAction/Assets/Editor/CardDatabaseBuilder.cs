@@ -1075,6 +1075,24 @@ public static class CardDatabaseBuilder
         // --- 2026-11-06 マップ専用カード 20 枚(map_cards_v2.md)。名前/説明/レア度/カテゴリ/属性は LocCardMap、効果は Editor/CardBalanceV3.cs(MapTable)が入れる。
         //     アイコンは Assets/Art/Icons/CardIcons/<id>.png(マスターが別に制作)。無い間は手続き生成の仮のアイコン(Generated/Icon_<id>.png) --- //
         foreach (var x in MapSpecs()) { var sp = x; sp.sortOrder = so++; yield return sp; }
+
+        // --- 2026-12-01 カード200枚化(エステル案の50枚)。名前/説明/レア度/分類/効果は NewCards。
+        //     アイコンは Assets/Art/Icons/CardIcons/<id>.png(エステルと制作)。無い間は手続き生成の仮のアイコン --- //
+        foreach (var x in NewSpecs()) { var sp = x; sp.sortOrder = so++; yield return sp; }
+    }
+
+    static IEnumerable<Spec> NewSpecs()
+    {
+        IconGlyph GlyphOf(CardCategory c) => c == CardCategory.Movement ? IconGlyph.WingSword : c == CardCategory.Defense ? IconGlyph.Shield : c == CardCategory.Risk ? IconGlyph.CrossSwords
+            : c == CardCategory.Special ? IconGlyph.Ring : IconGlyph.SpeedLines;
+        Color ColorOf(CardMapCategory m) => m == CardMapCategory.Wilderness ? new Color(1f, 0.6f, 0.3f) : m == CardMapCategory.Cave ? new Color(0.5f, 0.85f, 0.6f)
+            : m == CardMapCategory.Sky ? new Color(0.55f, 0.8f, 1f) : new Color(0.75f, 0.5f, 1f);
+        foreach (var c in NewCards.Cards)
+        {
+            yield return new Spec { id = c.id, name = c.name, category = c.category, description = c.desc, glyph = GlyphOf(c.category), glyphColor = ColorOf(c.map),
+                effects = new[] { (c.type, 1f) }, recommendPriority = 5,
+                rarity = c.rarity, unlockDistance = NewCards.UnlockOf(c.rarity), gachaStage = NewCards.StageOf(c.rarity), element = c.element };
+        }
     }
 
     static IEnumerable<Spec> MapSpecs()

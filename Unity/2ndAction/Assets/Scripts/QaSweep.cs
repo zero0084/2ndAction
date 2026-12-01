@@ -189,6 +189,7 @@ public partial class QaSweep : MonoBehaviour
             if (a[i] == "-qaLdGate") { mode = "ldgate"; dir = a[i + 1]; } // 2026-11-30 ラスダンのボス間隔(5km ごと)
             if (a[i] == "-qaLdReward") { mode = "ldreward"; dir = a[i + 1]; } // 2026-12-01 ラスダンの MILE ×2 / 敵の攻撃 ×1.1
             if (a[i] == "-qaLdName") { mode = "ldname"; dir = a[i + 1]; } // 2026-12-01 正式名称「終焉ノ路」の表示
+            if (a[i] == "-qaCards200") { mode = "cards200"; dir = a[i + 1]; } // 2026-12-01 カード200枚化(新しい50枚・FE・組み合わせ)
             if (a[i] == "-qaFinalBoss") { mode = "finalboss"; dir = a[i + 1]; } // 2026-11-06 通常マップの専用ラスボス
             if (a[i] == "-qaMaxSpeed") { mode = "maxspeed"; dir = a[i + 1]; }
             if (a[i] == "-qaEscape") { mode = "escape"; dir = a[i + 1]; }
@@ -433,6 +434,7 @@ public partial class QaSweep : MonoBehaviour
         else if (mode == "ldgate") yield return LdGateMode();
         else if (mode == "ldreward") yield return LdRewardMode();
         else if (mode == "ldname") yield return LdNameMode();
+        else if (mode == "cards200") yield return Cards200Mode();
         else if (mode == "finalboss") yield return FinalBossMode();
         else if (mode == "maxspeed") yield return MaxSpeedMode();
         else if (mode == "escape") yield return EscapeMode();

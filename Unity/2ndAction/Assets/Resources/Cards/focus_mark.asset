@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c509ae012e7314ca0850f4420bc2d8, type: 3}
+  m_Name: focus_mark
+  m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
+  cardId: focus_mark
+  cardName: FOCUS MARK
+  icon: {fileID: 2800000, guid: d2eac04591d130249bf9624f312b91e4, type: 3}
+  description: "\u4E3B\u653B\u6483\u3092\u5F53\u3066\u305F\u6575\u306B3\u79D2(Lv9\u30675\u79D2)\u5370\u3092\u4ED8\u3051\u308B\u3002\u30AB\u30FC\u30C9\u306E\u8FFD\u5C3E\u5F3E\u306F\u5370\u306E\u6575\u3092\u5148\u306B\u72D9\u3044\u3001\u5370\u306E\u6575\u3078\u306E\u30AB\u30FC\u30C9\u306E\u5F3E+10%(Lv9\u3067+30%)"
+  category: 1
+  sortOrder: 272
+  recommendPriority: 5
+  effects:
+  - type: 209
+    value: 1
+    scaling: 0
+  rarity: 1
+  unlockDistance: 0
+  gachaStage: 1
+  element: 0

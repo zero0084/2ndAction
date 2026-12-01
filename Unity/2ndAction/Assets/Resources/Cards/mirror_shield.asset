@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c509ae012e7314ca0850f4420bc2d8, type: 3}
+  m_Name: mirror_shield
+  m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
+  cardId: mirror_shield
+  cardName: MIRROR SHIELD
+  icon: {fileID: 2800000, guid: db9994cc2111f2a4d95f1f06e2864b93, type: 3}
+  description: "Shield\u30921\u3064\u6301\u3066\u308B(\u6700\u59273\u307E\u3067)\u3002Shield\u3067\u6575\u306E\u5F3E\u3092\u9632\u3050\u3068\u3001\u5F31\u3044\u53CD\u5C04\u5F3E\u3067\u8FD1\u304F\u306E\u6575\u3078\u6483\u3061\u8FD4\u3059(1\u79D2\u306B1\u56DE\u307E\u3067)"
+  category: 2
+  sortOrder: 255
+  recommendPriority: 5
+  effects:
+  - type: 192
+    value: 1
+    scaling: 0
+  - type: 75
+    value: 1
+    scaling: 1
+  rarity: 4
+  unlockDistance: 20000
+  gachaStage: 3
+  element: 0

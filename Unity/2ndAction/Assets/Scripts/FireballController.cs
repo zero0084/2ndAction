@@ -125,7 +125,7 @@ public class FireballController : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (!reflected && other.CompareTag("PlayerAttack"))
+        if (!reflected && other.CompareTag("PlayerAttack") && !CardWeaponHit.Is(other)) // 2026-12-01: カードの弾/回る刃は跳ね返さない
         {
             reflected = true;
             launched = true; // a held fireball that gets hit immediately flies back

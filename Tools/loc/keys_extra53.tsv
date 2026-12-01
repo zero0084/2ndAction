@@ -1,0 +1,284 @@
+11130	card	カード FOLLOW BLADE の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	主攻撃を出すと、小さな剣が前へまっすぐ飛ぶ(攻撃1回に1本、0.45秒に1回まで)。SONIC BLADEの斬撃とは別の実体の剣で、PIERCE TUNINGなどの直進の補助が効く
+11131	card	カード BREAK SEAL の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	地上での主攻撃で、ボスのBREAKが溜まりやすくなる(+10%、Lv9で+30%)。空中の攻撃・カードの追加攻撃には効かない
+11132	card	カード CRUISE SHOT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	前方に敵がいる時、一定の間隔で前へまっすぐ弾を撃つ(主攻撃は要らない)。間隔は1.6秒(Lv9で1.0秒)
+11133	card	カード CROSSFIRE の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	前方に敵がいる時、一定の間隔で直進弾と追尾弾を1発ずつ撃つ。間隔は2.0秒(Lv9で1.4秒)
+11134	card	カード FINISH MARK の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	残りHPが少ない敵(30%以下、Lv9で40%以下)への主攻撃+15%(Lv9で+39%)
+11135	card	カード INTERCEPT SEAL の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	攻撃の動作中の敵(攻撃の判定が出ている間)への主攻撃+12%(Lv9で+36%)
+11136	card	カード CRESCENT GUN の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	前方に敵がいる時、一定の間隔で山なりの砲弾を撃ち、着弾した所で小さく爆発する。間隔は2.4秒(Lv9で1.8秒)
+11137	card	カード SIEGE PACT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	【契約】カードの直進弾・砲弾・往復の刃の威力+20%(Lv9で+50%)・貫通+1(Lv9で+2)。代わりにそれらの発射の間隔が25%長くなる
+11138	card	カード VANGUARD CHARM の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	主攻撃を当てた敵から受ける体当たり・近接攻撃のダメージを、2秒間(Lv9で3秒間)15%(Lv9で35%)軽くする
+11139	card	カード HERD SPLITTER の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	主攻撃で雑魚を倒すと、近くの雑魚(2.0m、Lv9で3.0m)を最大2体(Lv9で4体)小さく押しのける(ダメージなし)。ボス・押されない敵・イベントの敵には効かない
+11140	card	カード COMBO ECHO の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	連続ヒットが途切れるまでの猶予+0.3秒(Lv9で+0.9秒)。コンボの数や倍率そのものは増えない。カードの追加攻撃の命中は連続ヒットに数えない
+11141	card	カード PIERCE TUNING の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	新しいカードの直進弾・直進の剣(FOLLOW BLADE/CRUISE SHOT/CROSSFIREの直進弾/BLOODFROST)が敵をさらに1体(Lv5で2体、Lv9で3体)貫く。単独では攻撃しない
+11142	card	カード GUARD RING の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	周りを回る刃(Lv1〜4で1枚、Lv5〜9で2枚)。同じ敵へは0.5秒に1回まで当たる
+11143	card	カード SHOT WARD の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	敵の飛び道具(弾・火球)から受けるダメージ-10%(Lv9で-30%)。体当たり・近接・障害物には効かない
+11144	card	カード STEEL CAGE の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	【契約】強い回る刃3枚。代わりに最大HPのハートを1つ封印する
+11145	card	カード WARD ORBIT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	回る刃2枚。さらに一定の間隔(6秒、Lv9で4秒)で、近くの壊せる敵の弾を1発消す(Shieldとは別。消せない弾・死神の特別な弾は消さない)
+11146	card	カード ECHO CRYSTAL の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	前方に敵がいる時、一定の間隔で結晶の弾を撃つ。当たると近くの別の敵へ1回跳ねる(跳ねた後は威力70%)。間隔は1.8秒(Lv9で1.2秒)
+11147	card	カード BLOODFROST の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	前方に敵がいる時、一定の間隔で槍を撃ち、当たった敵を冷やし(遅く)出血させる。敵を1体貫く。間隔は2.6秒(Lv9で1.8秒)
+11148	card	カード GROUND ANCHOR の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	地上で被弾した時に押し戻される距離-25%(Lv9で-65%)。Lv5からは立て直しも早い(Lv9で-20%)。ダメージは変わらない
+11149	card	カード IMPACT CHARM の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	壁・障害物・天井の針にぶつかった時のダメージ-20%(Lv9で-50%)。敵の攻撃・落下には効かない
+11150	card	カード SEALED ARMOR の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	【契約】最大HP+ハート1つ(Lv4で2つ、Lv7で3つ)・受けるダメージ-8%(Lv9で-16%)。代わりに受ける回復が30%少なくなる
+11151	card	カード MIRROR SHIELD の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	Shieldを1つ持てる(最大3まで)。Shieldで敵の弾を防ぐと、弱い反射弾で近くの敵へ撃ち返す(1秒に1回まで)
+11152	card	カード CRYSTAL MOON の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	弱い結晶が1つ周りを回る。Shieldで防ぐと結晶が光り、次の主攻撃の命中1回が強くなって小さな衝撃が出る(貯めは1回分まで)
+11153	card	カード ORBIT PACT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	【契約】回る刃の威力+20%(Lv9で+50%)・同じ敵へ当たる間隔が短くなる(0.5秒→0.375秒)。代わりに回る半径が20%小さくなる
+11154	card	カード GUIDING LIGHT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	主攻撃を出すと、敵を追いかける光の弾が飛ぶ(攻撃1回に1発、0.5秒に1回まで)
+11155	card	カード WIND READER の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	カードの追尾弾が曲がりやすくなる(+25%、Lv9で+65%)。単独では攻撃しない
+11156	card	カード FAMILIAR PACT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	【契約】使い魔がついてきて、一定の間隔で追尾魔法を2発撃つ。間隔は2.4秒(Lv9で1.6秒)。代わりに最大HPのハートを1つ封印する
+11157	card	カード SEEKER WINGS の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	空中ジャンプ+1。空中で主攻撃を出すと追尾魔法が飛ぶ(0.6秒に1回まで)
+11158	card	カード RANGE MARK の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	3.5m以上離れた敵への攻撃+8%(Lv9で+24%)。飛び道具のキャラとカードの弾で効きやすい
+11159	card	カード RETURN BLADE の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	前方に敵がいる時、一定の間隔で刃を前へ投げる。刃はプレイヤーの所へ戻り、行きと帰りで1回ずつ当たる。間隔は2.2秒(Lv9で1.6秒)
+11160	card	カード STAR RAIN の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	前方に敵がいる時、一定の間隔で敵のいる辺りへ光の矢を数本降らせる。3本(Lv5で4本、Lv9で5本)。間隔は3.0秒(Lv9で2.2秒)
+11161	card	カード DIVE WARD の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	下攻撃で降りている間、敵の攻撃のダメージ-25%(Lv9で-55%)
+11162	card	カード AEGIS WINGS の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	空中ジャンプ+1。地面を離れた後、空中で最初に受けるダメージ-30%(Lv9で-60%)。着地すると準備し直す
+11163	card	カード TAILWIND の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	カードの弾(直進/追尾/砲弾/往復)の飛ぶ距離+15%(Lv9で+45%)。単独では攻撃しない
+11164	card	カード LANDING WINGS の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	空中ジャンプ+1。空中で攻撃を当ててから着地すると、2秒以内の次の地上の主攻撃でボスのBREAKが+20%(Lv9で+50%)溜まる
+11165	card	カード LEAP PACT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	【契約】空中ジャンプ+1(Lv4で+2、Lv7で+3)・空中での攻撃の範囲+10%(Lv9で+30%)。代わりに最大HPのハートを1つ封印する
+11166	card	カード CRUISE CAST の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	自動で撃つカードの発射の間隔-8%(Lv9で-20%)・飛ぶ距離+10%(Lv9で+30%)。単独では攻撃しない
+11167	card	カード ARCANE LANTERN の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	前方に敵がいる時、一定の間隔で敵を追いかける魔法の球を撃つ(主攻撃は要らない)。間隔は1.8秒(Lv9で1.2秒)
+11168	card	カード FOCUS MARK の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	主攻撃を当てた敵に3秒(Lv9で5秒)印を付ける。カードの追尾弾は印の敵を先に狙い、印の敵へのカードの弾+10%(Lv9で+30%)
+11169	card	カード SPLIT PACT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	【契約】カードの直進弾・追尾弾が、威力40%(Lv9で60%)の小さな分身を1発出す(分身からは出ない。回る刃は分身しない)。代わりに主攻撃の威力-10%(カードの弾は下がらない)
+11170	card	カード SWORD ARRAY の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	剣2本が周りを回り、一定の間隔(3.0秒、Lv9で2.0秒)で1本を近くの敵へ撃ち出す。撃った剣は1秒で戻る
+11171	card	カード SHADOW SPIKE の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	主攻撃を当てた敵に影の印を付け、少し後に頭上から黒い剣が落ちる。1.2秒(Lv9で0.8秒)に1回
+11172	card	カード CONVERGENCE の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	同じ敵へ1秒の間に、別々の2種類のカードの追加攻撃が当たると、追撃が1回出る(同じ敵へは1.5秒に1回。この追撃は数えない)
+11173	card	カード SYNERGY BLADE の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	同じ敵へ1.5秒の間に主攻撃とカードの追加攻撃の両方が当たると、次の主攻撃の命中1回+25%(Lv9で+55%)(貯めは1回分まで)
+11174	card	カード DEFLECT PACT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	【契約】敵の飛び道具のダメージ-15%(Lv9で-35%)・飛び道具でのけぞる距離も短くなる。代わりに敵の体当たりのダメージ+20%
+11175	card	カード ARCANE ARMOR の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	カードの弾を12回(Lv9で8回)当てると装甲が1つたまり、次に受ける敵の攻撃のダメージ-40%(Lv9で-70%)(装甲は1つまで・使った後3秒は貯まらない)
+11176	card	カード RETARGET SEAL の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	カードの追尾弾の狙った敵が先に倒れた時、別の敵を探し直す(1回、Lv5で2回)
+11177	card	カード CASTING PACT の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	【契約】自動で撃つカードの威力+15%(Lv9で+35%)・間隔-10%(Lv9で-20%)。代わりに主攻撃の攻撃速度-12%
+11178	card	カード ELEMENT WEAVE の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	カードの弾に、持っている属性1種類を弱く乗せる(デッキで前にある属性カードを優先。確率25%、Lv9で55%)。選ばれた属性は弾の色と詳細で分かる
+11179	card	カード RECAST の説明(カード詳細/ガチャ/図鑑。長い文は折り返す)	カードの弾が敵に当たらずに消えると、そのカードの次の発射までの待ちが15%(Lv9で35%)短くなる(分身は数えない・間隔の下限は変わらない)
+11180	card	カード FOLLOW BLADE の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	主攻撃で小剣 威力{0}・{1}秒に1回
+11181	card	カード BREAK SEAL の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	地上の主攻撃のBREAKの溜まり+{0}%
+11182	card	カード CRUISE SHOT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	{1}秒ごとに直進弾 威力{0}
+11183	card	カード CROSSFIRE の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	{2}秒ごとに 直進弾 威力{0}+追尾弾 威力{1}
+11184	card	カード FINISH MARK の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	HP{1}%以下の敵へ 主攻撃+{0}%
+11185	card	カード INTERCEPT SEAL の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	攻撃中の敵へ 主攻撃+{0}%
+11186	card	カード CRESCENT GUN の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	{2}秒ごとに砲弾 爆発 威力{0}・半径{1}m
+11187	card	カード SIEGE PACT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	直進/砲弾/往復の威力+{0}%・貫通+{1}・間隔+25%
+11188	card	カード VANGUARD CHARM の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	当てた敵からの接触/近接 {1}秒 -{0}%
+11189	card	カード HERD SPLITTER の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	撃破で半径{0}mの雑魚を{1}体まで押しのける
+11190	card	カード COMBO ECHO の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	連続ヒットの猶予+{0}秒
+11191	card	カード PIERCE TUNING の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	カードの直進弾の貫通+{0}
+11192	card	カード GUARD RING の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	回る刃{1}枚 威力{0}
+11193	card	カード SHOT WARD の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	敵の飛び道具のダメージ-{0}%
+11194	card	カード STEEL CAGE の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	回る刃3枚 威力{0}・ハート1つ封印
+11195	card	カード WARD ORBIT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	回る刃2枚 威力{0}・{1}秒ごとに敵の弾を1発消す
+11196	card	カード ECHO CRYSTAL の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	{1}秒ごとに結晶 威力{0}・{2}回跳ねる
+11197	card	カード BLOODFROST の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	{1}秒ごとに槍 威力{0}・冷え+出血
+11198	card	カード GROUND ANCHOR の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	地上の被弾の押し戻し-{0}%・立て直し-{1}%
+11199	card	カード IMPACT CHARM の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	壁/障害物のダメージ-{0}%
+11200	card	カード SEALED ARMOR の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	受けるダメージ-{0}%・回復-30%
+11201	card	カード MIRROR SHIELD の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	Shield+1・防いだ弾を撃ち返す 威力{0}
+11202	card	カード CRYSTAL MOON の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	回る結晶 威力{0}・Shieldで防ぐと次の主攻撃+{1}%と衝撃
+11203	card	カード ORBIT PACT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	回る刃の威力+{0}%・当たる間隔-25%・半径-20%
+11204	card	カード GUIDING LIGHT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	主攻撃で追尾弾 威力{0}・{1}秒に1回
+11205	card	カード WIND READER の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	カードの追尾弾の曲がりやすさ+{0}%
+11206	card	カード FAMILIAR PACT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	{1}秒ごとに追尾魔法2発 威力{0}・ハート1つ封印
+11207	card	カード SEEKER WINGS の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	空中ジャンプ+1・空中の主攻撃で追尾魔法 威力{0}
+11208	card	カード RANGE MARK の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	3.5m以上離れた敵へ+{0}%
+11209	card	カード RETURN BLADE の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	{1}秒ごとに往復の刃 威力{0}(行き/帰り)
+11210	card	カード STAR RAIN の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	{2}秒ごとに光の矢{1}本 威力{0}
+11211	card	カード DIVE WARD の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	下攻撃の降下中 敵の攻撃-{0}%
+11212	card	カード AEGIS WINGS の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	空中ジャンプ+1・離陸後の最初の空中の被弾-{0}%
+11213	card	カード TAILWIND の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	カードの弾の飛距離+{0}%
+11214	card	カード LANDING WINGS の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	空中ジャンプ+1・空中で当てて着地 → 次の地上の主攻撃のBREAK+{0}%
+11215	card	カード LEAP PACT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	空中ジャンプ+{1}・空中の攻撃範囲+{0}%・ハート1つ封印
+11216	card	カード CRUISE CAST の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	自動のカードの間隔-{0}%・飛距離+{1}%
+11217	card	カード ARCANE LANTERN の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	{1}秒ごとに追尾の魔法球 威力{0}
+11218	card	カード FOCUS MARK の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	主攻撃で{1}秒の印・印の敵へカードの弾+{0}%
+11219	card	カード SPLIT PACT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	カードの弾に分身1発 威力{0}%・主攻撃-10%
+11220	card	カード SWORD ARRAY の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	回る剣2本 威力{0}・{2}秒ごとに追尾の剣 威力{1}
+11221	card	カード SHADOW SPIKE の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	主攻撃の印 → 影の剣 威力{0}・{1}秒に1回
+11222	card	カード CONVERGENCE の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	2種類のカードの弾が重なると追撃 威力{0}
+11223	card	カード SYNERGY BLADE の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	主攻撃とカードの弾の連携 → 次の主攻撃+{0}%
+11224	card	カード DEFLECT PACT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	飛び道具-{0}%・体当たり+20%
+11225	card	カード ARCANE ARMOR の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	カードの弾{1}回で装甲 → 次の被弾-{0}%
+11226	card	カード RETARGET SEAL の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	追尾弾の探し直し{0}回
+11227	card	カード CASTING PACT の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	自動のカードの威力+{0}%・間隔-{1}%・主攻撃の速さ-12%
+11228	card	カード ELEMENT WEAVE の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	カードの弾に属性({1})確率{0}%
+11229	card	カード RECAST の効果の行(カード詳細の Lv ごとの1行。{0}{1}{2} は数値/属性名が入る。短く)	外れた弾 → 次の発射の待ち-{0}%
+11230	card	カード FOLLOW BLADE の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	三連の追撃剣
+11231	card	カード BREAK SEAL の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	砕けの大印
+11232	card	カード CRUISE SHOT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	巡行の二連射
+11233	card	カード CROSSFIRE の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	十字砲火
+11234	card	カード FINISH MARK の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	止めの刻印
+11235	card	カード INTERCEPT SEAL の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	迎撃の極み
+11236	card	カード CRESCENT GUN の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	満月砲
+11237	card	カード SIEGE PACT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	攻城の契約
+11238	card	カード VANGUARD CHARM の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	先陣の盾
+11239	card	カード HERD SPLITTER の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	群れ割り
+11240	card	カード COMBO ECHO の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	響き続ける連撃
+11241	card	カード PIERCE TUNING の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	研ぎ澄ました貫通
+11242	card	カード GUARD RING の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	四重の輪刃
+11243	card	カード SHOT WARD の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	弾除けの結晶壁
+11244	card	カード STEEL CAGE の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	鋼の檻
+11245	card	カード WARD ORBIT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	守護の結晶
+11246	card	カード ECHO CRYSTAL の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	共鳴晶
+11247	card	カード BLOODFROST の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	血氷の大槍
+11248	card	カード GROUND ANCHOR の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	不動の錨
+11249	card	カード IMPACT CHARM の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	衝撃の護り
+11250	card	カード SEALED ARMOR の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	封じられた心臓
+11251	card	カード MIRROR SHIELD の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	鏡の城壁
+11252	card	カード CRYSTAL MOON の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	満ちる月晶
+11253	card	カード ORBIT PACT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	密環の極み
+11254	card	カード GUIDING LIGHT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	導きの双光
+11255	card	カード WIND READER の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	風を読む者
+11256	card	カード FAMILIAR PACT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	使い魔の群舞
+11257	card	カード SEEKER WINGS の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	天翔の導き
+11258	card	カード RANGE MARK の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	千里の刻印
+11259	card	カード RETURN BLADE の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	大往還
+11260	card	カード STAR RAIN の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	流星群
+11261	card	カード DIVE WARD の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	降下の聖盾
+11262	card	カード AEGIS WINGS の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	守りの翼
+11263	card	カード TAILWIND の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	大追い風
+11264	card	カード LANDING WINGS の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	帰着の衝撃
+11265	card	カード LEAP PACT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	天への契約
+11266	card	カード CRUISE CAST の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	永劫の詠唱
+11267	card	カード ARCANE LANTERN の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	双子の魔導灯
+11268	card	カード FOCUS MARK の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	絶対照準
+11269	card	カード SPLIT PACT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	多重分裂
+11270	card	カード SWORD ARRAY の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	千剣陣
+11271	card	カード SHADOW SPIKE の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	影の大杭
+11272	card	カード CONVERGENCE の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	収束点
+11273	card	カード SYNERGY BLADE の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	共鳴の刃
+11274	card	カード DEFLECT PACT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	偏向の極み
+11275	card	カード ARCANE ARMOR の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	魔弾の城
+11276	card	カード RETARGET SEAL の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	帰還の印
+11277	card	カード CASTING PACT の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	詠唱の対価
+11278	card	カード ELEMENT WEAVE の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	七色の織り糸
+11279	card	カード RECAST の FINAL EVOLUTION の名前(60秒の限界突破。短い題。2〜4語)	連続詠唱
+11280	card	カード FOLLOW BLADE の FINAL EVOLUTION の説明(1〜2行)	60秒間 小剣の左右に小さな剣が2本加わる(合計 約1.5倍)・威力も上がる
+11281	card	カード BREAK SEAL の FINAL EVOLUTION の説明(1〜2行)	60秒間 地上の主攻撃のBREAKの溜まりがさらに上がる
+11282	card	カード CRUISE SHOT の FINAL EVOLUTION の説明(1〜2行)	60秒間 2発ずつ撃つ(合計 約1.5倍)・間隔も短くなる
+11283	card	カード CROSSFIRE の FINAL EVOLUTION の説明(1〜2行)	60秒間 両方の弾が強くなり、直進弾が敵を1体貫く
+11284	card	カード FINISH MARK の FINAL EVOLUTION の説明(1〜2行)	60秒間 強化量と、対象になる残りHPの範囲が広がる
+11285	card	カード INTERCEPT SEAL の FINAL EVOLUTION の説明(1〜2行)	60秒間 強化が上がり、攻撃中のボスへのBREAKも+10%
+11286	card	カード CRESCENT GUN の FINAL EVOLUTION の説明(1〜2行)	60秒間 爆発の範囲と威力が上がる
+11287	card	カード SIEGE PACT の FINAL EVOLUTION の説明(1〜2行)	60秒間 威力がさらに上がり、貫いた後の威力の落ち方がゆるくなる
+11288	card	カード VANGUARD CHARM の FINAL EVOLUTION の説明(1〜2行)	60秒間 軽くする量と時間が上がる
+11289	card	カード HERD SPLITTER の FINAL EVOLUTION の説明(1〜2行)	60秒間 押しのける範囲と数が上がる
+11290	card	カード COMBO ECHO の FINAL EVOLUTION の説明(1〜2行)	60秒間 猶予がさらに延びる
+11291	card	カード PIERCE TUNING の FINAL EVOLUTION の説明(1〜2行)	60秒間 貫通がさらに+1
+11292	card	カード GUARD RING の FINAL EVOLUTION の説明(1〜2行)	60秒間 刃が4枚になり、威力も上がる
+11293	card	カード SHOT WARD の FINAL EVOLUTION の説明(1〜2行)	60秒間 軽くする量が上がる
+11294	card	カード STEEL CAGE の FINAL EVOLUTION の説明(1〜2行)	60秒間 刃が5枚になり、威力も上がる
+11295	card	カード WARD ORBIT の FINAL EVOLUTION の説明(1〜2行)	60秒間 弾を消す間隔が短くなり、消した弾は弱い追尾の結晶になって飛ぶ
+11296	card	カード ECHO CRYSTAL の FINAL EVOLUTION の説明(1〜2行)	60秒間 跳ねる回数+1
+11297	card	カード BLOODFROST の FINAL EVOLUTION の説明(1〜2行)	60秒間 槍の威力と冷え/出血が強くなる
+11298	card	カード GROUND ANCHOR の FINAL EVOLUTION の説明(1〜2行)	60秒間 押し戻しをさらに抑え、立て直しも早い
+11299	card	カード IMPACT CHARM の FINAL EVOLUTION の説明(1〜2行)	60秒間 軽くする量が上がる
+11300	card	カード SEALED ARMOR の FINAL EVOLUTION の説明(1〜2行)	60秒間 最大HPと軽くする量が上がる(終われば戻る)
+11301	card	カード MIRROR SHIELD の FINAL EVOLUTION の説明(1〜2行)	60秒間 反射弾の威力と追尾が上がる
+11302	card	カード CRYSTAL MOON の FINAL EVOLUTION の説明(1〜2行)	60秒間 結晶と、防いだ後の一撃が強くなる
+11303	card	カード ORBIT PACT の FINAL EVOLUTION の説明(1〜2行)	60秒間 回る刃の威力がさらに上がる(狭い軌道のまま)
+11304	card	カード GUIDING LIGHT の FINAL EVOLUTION の説明(1〜2行)	60秒間 2発ずつ飛ぶ(合計 約1.5倍)
+11305	card	カード WIND READER の FINAL EVOLUTION の説明(1〜2行)	60秒間 さらに曲がりやすくなる
+11306	card	カード FAMILIAR PACT の FINAL EVOLUTION の説明(1〜2行)	60秒間 3発ずつ撃つ
+11307	card	カード SEEKER WINGS の FINAL EVOLUTION の説明(1〜2行)	60秒間 空中ジャンプが増え、追尾魔法が2発になる
+11308	card	カード RANGE MARK の FINAL EVOLUTION の説明(1〜2行)	60秒間 強化量が上がる
+11309	card	カード RETURN BLADE の FINAL EVOLUTION の説明(1〜2行)	60秒間 刃が大きくなり、帰りが強くなる
+11310	card	カード STAR RAIN の FINAL EVOLUTION の説明(1〜2行)	60秒間 本数と範囲が増える
+11311	card	カード DIVE WARD の FINAL EVOLUTION の説明(1〜2行)	60秒間 軽くする量が上がり、着地の直後(0.5秒)まで続く
+11312	card	カード AEGIS WINGS の FINAL EVOLUTION の説明(1〜2行)	60秒間 空中ジャンプが増え、軽くする量も上がる
+11313	card	カード TAILWIND の FINAL EVOLUTION の説明(1〜2行)	60秒間 飛距離がさらに延びる
+11314	card	カード LANDING WINGS の FINAL EVOLUTION の説明(1〜2行)	60秒間 空中ジャンプが増え、着地の後の一撃で小さな衝撃も出る
+11315	card	カード LEAP PACT の FINAL EVOLUTION の説明(1〜2行)	60秒間 空中ジャンプと空中の攻撃範囲が上がる
+11316	card	カード CRUISE CAST の FINAL EVOLUTION の説明(1〜2行)	60秒間 間隔がさらに短くなる(短縮の合計の上限は変わらない)
+11317	card	カード ARCANE LANTERN の FINAL EVOLUTION の説明(1〜2行)	60秒間 2発ずつ撃つ(合計 約1.5倍)
+11318	card	カード FOCUS MARK の FINAL EVOLUTION の説明(1〜2行)	60秒間 印が長く、印の敵への威力も上がる
+11319	card	カード SPLIT PACT の FINAL EVOLUTION の説明(1〜2行)	60秒間 分身が2発になる(分身の合計には上限)
+11320	card	カード SWORD ARRAY の FINAL EVOLUTION の説明(1〜2行)	60秒間 回る剣が4本、撃ち出しが2本になる
+11321	card	カード SHADOW SPIKE の FINAL EVOLUTION の説明(1〜2行)	60秒間 剣が大きくなり、落ちた所の周りに小さな衝撃
+11322	card	カード CONVERGENCE の FINAL EVOLUTION の説明(1〜2行)	60秒間 追撃が小さな範囲の攻撃になる
+11323	card	カード SYNERGY BLADE の FINAL EVOLUTION の説明(1〜2行)	60秒間 強化が上がり、ボスのBREAKも溜まる
+11324	card	カード DEFLECT PACT の FINAL EVOLUTION の説明(1〜2行)	60秒間 飛び道具の軽減が上がる
+11325	card	カード ARCANE ARMOR の FINAL EVOLUTION の説明(1〜2行)	60秒間 装甲の軽減が上がる
+11326	card	カード RETARGET SEAL の FINAL EVOLUTION の説明(1〜2行)	60秒間 探し直しの回数+1
+11327	card	カード CASTING PACT の FINAL EVOLUTION の説明(1〜2行)	60秒間 自動のカードの威力がさらに上がる
+11328	card	カード ELEMENT WEAVE の FINAL EVOLUTION の説明(1〜2行)	60秒間 属性が乗る確率が上がる
+11329	card	カード RECAST の FINAL EVOLUTION の説明(1〜2行)	60秒間 短くなる量が上がる
+11330	card	既存カード combo_pay の FINAL EVOLUTION の名前(短い題)	連撃の稼ぎ
+11331	card	既存カード hunt_pay の FINAL EVOLUTION の名前(短い題)	狩りの稼ぎ
+11332	card	既存カード boss_pay の FINAL EVOLUTION の名前(短い題)	王の報酬
+11333	card	既存カード road_pay の FINAL EVOLUTION の名前(短い題)	道の稼ぎ
+11334	card	既存カード survival_pay の FINAL EVOLUTION の名前(短い題)	生存の稼ぎ
+11335	card	既存カード combo_training の FINAL EVOLUTION の名前(短い題)	連撃の修練
+11336	card	既存カード hunt_training の FINAL EVOLUTION の名前(短い題)	狩りの修練
+11337	card	既存カード boss_training の FINAL EVOLUTION の名前(短い題)	王との修練
+11338	card	既存カード road_training の FINAL EVOLUTION の名前(短い題)	道の修練
+11339	card	既存カード survival_training の FINAL EVOLUTION の名前(短い題)	生存の修練
+11340	card	既存カード danger_bounty の FINAL EVOLUTION の名前(短い題)	危険な賞金
+11341	card	既存カード sky_siege の FINAL EVOLUTION の名前(短い題)	空の包囲網
+11342	card	既存カード crossroads の FINAL EVOLUTION の名前(短い題)	運命の分かれ道
+11343	card	既存カード high_stakes の FINAL EVOLUTION の名前(短い題)	大勝負
+11344	card	既存カード chain_bounty の FINAL EVOLUTION の名前(短い題)	連鎖の賞金
+11345	card	既存カード iron_marathon の FINAL EVOLUTION の名前(短い題)	鉄の行軍
+11346	card	既存カード trophy_hunt の FINAL EVOLUTION の名前(短い題)	戦利品狩り
+11347	card	既存カード horizon の FINAL EVOLUTION の名前(短い題)	地平の先へ
+11348	card	既存カード last_bastion の FINAL EVOLUTION の名前(短い題)	不落の砦
+11349	card	既存カード overflow_ward の FINAL EVOLUTION の名前(短い題)	溢れる守り
+11350	card	既存カード revenge_armor の FINAL EVOLUTION の名前(短い題)	報復の極み
+11351	card	既存カード break_feast の FINAL EVOLUTION の名前(短い題)	破砕の饗宴
+11352	card	既存カード iron_heart の FINAL EVOLUTION の名前(短い題)	不壊の心臓
+11353	card	既存カード air_combo の FINAL EVOLUTION の名前(短い題)	空中乱舞
+11354	card	既存カード sky_breaker の FINAL EVOLUTION の名前(短い題)	天空粉砕
+11355	card	既存カード dive_boost の FINAL EVOLUTION の名前(短い題)	急降下の極み
+11356	card	既存カード launch_master の FINAL EVOLUTION の名前(短い題)	打ち上げの極意
+11357	card	既存カード sonic_edge の FINAL EVOLUTION の名前(短い題)	超音速の刃
+11358	card	既存カード second_rise の FINAL EVOLUTION の名前(短い題)	再起の炎
+11359	card	既存カード shield_burst の FINAL EVOLUTION の名前(短い題)	盾の大爆発
+11360	card	既存カード blood_armor の FINAL EVOLUTION の名前(短い題)	血の城壁
+11361	card	既存カード elemental_chaos の FINAL EVOLUTION の名前(短い題)	混沌の極み
+11362	card	既存カード elemental_focus の FINAL EVOLUTION の名前(短い題)	一意専心
+11363	card	既存カード break_dominion の FINAL EVOLUTION の名前(短い題)	破砕の覇者
+11364	card	既存カード endless_growth の FINAL EVOLUTION の名前(短い題)	無限の成長
+11365	card	既存カード final_drive の FINAL EVOLUTION の名前(短い題)	最終加速
+11366	card	既存カード last_gamble の FINAL EVOLUTION の名前(短い題)	破滅の賭け
+11367	card	既存カード one_more_chance の FINAL EVOLUTION の名前(短い題)	もう一度の先へ
+11368	card	既存カード UltimateId の FINAL EVOLUTION の名前(短い題)	必殺の覚醒
+11369	card	既存カード combo_pay の FINAL EVOLUTION の説明(1〜2行)	60秒間 連続ヒットで得るMILEがLv9を超えて増える(Lv13相当)
+11370	card	既存カード hunt_pay の FINAL EVOLUTION の説明(1〜2行)	60秒間 雑魚の撃破で得るMILEがLv9を超えて増える(Lv13相当)
+11371	card	既存カード boss_pay の FINAL EVOLUTION の説明(1〜2行)	60秒間 ボスのMILEの増加がLv9を超えて大きくなる(Lv13相当)
+11372	card	既存カード road_pay の FINAL EVOLUTION の説明(1〜2行)	60秒間 1kmごとのMILEがLv9を超えて増える(Lv13相当)
+11373	card	既存カード survival_pay の FINAL EVOLUTION の説明(1〜2行)	60秒間 30秒ごとのMILEがLv9を超えて増える(Lv13相当)
+11374	card	既存カード combo_training の FINAL EVOLUTION の説明(1〜2行)	60秒間 連続ヒットで得るEXPがLv9を超えて増える(Lv13相当・EXPの曲線は通す)
+11375	card	既存カード hunt_training の FINAL EVOLUTION の説明(1〜2行)	60秒間 雑魚の撃破で得るEXPがLv9を超えて増える(Lv13相当・EXPの曲線は通す)
+11376	card	既存カード boss_training の FINAL EVOLUTION の説明(1〜2行)	60秒間 ボスのEXPの増加がLv9を超えて大きくなる(Lv13相当・EXPの曲線は通す)
+11377	card	既存カード road_training の FINAL EVOLUTION の説明(1〜2行)	60秒間 1kmごとのEXPがLv9を超えて増える(Lv13相当・EXPの曲線は通す)
+11378	card	既存カード survival_training の FINAL EVOLUTION の説明(1〜2行)	60秒間 30秒ごとのEXPがLv9を超えて増える(Lv13相当・EXPの曲線は通す)
+11379	card	既存カード danger_bounty の FINAL EVOLUTION の説明(1〜2行)	60秒間 危険と報酬の両方がLv9を超えて強まる(Lv13相当)
+11380	card	既存カード sky_siege の FINAL EVOLUTION の説明(1〜2行)	60秒間 空からの攻撃と報酬の両方がLv9を超えて強まる(Lv13相当)
+11381	card	既存カード crossroads の FINAL EVOLUTION の説明(1〜2行)	60秒間 分かれ道の危険と報酬の両方がLv9を超えて強まる(Lv13相当)
+11382	card	既存カード high_stakes の FINAL EVOLUTION の説明(1〜2行)	60秒間 ボスから受けるダメージとボスの報酬の両方がLv9を超えて強まる(Lv13相当)
+11383	card	既存カード chain_bounty の FINAL EVOLUTION の説明(1〜2行)	60秒間 連鎖の報酬がLv9を超えて増える(Lv13相当)
+11384	card	既存カード iron_marathon の FINAL EVOLUTION の説明(1〜2行)	60秒間 走り続けた報酬がLv9を超えて増える(Lv13相当)
+11385	card	既存カード trophy_hunt の FINAL EVOLUTION の説明(1〜2行)	60秒間 戦利品の報酬がLv9を超えて増える(Lv13相当)
+11386	card	既存カード horizon の FINAL EVOLUTION の説明(1〜2行)	60秒間 距離の報酬がLv9を超えて増える(Lv13相当)
+11387	card	既存カード last_bastion の FINAL EVOLUTION の説明(1〜2行)	60秒間 一時シールドの枚数と再発動の速さがLv9を超えて上がる(合計3枚までは変わらない)
+11388	card	既存カード overflow_ward の FINAL EVOLUTION の説明(1〜2行)	60秒間 回復の超過を一時シールドへ変える割合がLv9を超えて上がる(合計3枚までは変わらない)
+11389	card	既存カード revenge_armor の FINAL EVOLUTION の説明(1〜2行)	60秒間 強い被弾の後の軽減時間と攻撃の上昇がLv9を超えて上がる
+11390	card	既存カード break_feast の FINAL EVOLUTION の説明(1〜2行)	60秒間 BREAKでの回復がLv9を超えて増える(間隔は変わらない)
+11391	card	既存カード iron_heart の FINAL EVOLUTION の説明(1〜2行)	60秒間 最大HPによる回復とShieldの回復の上昇がLv9を超えて大きくなる
+11392	card	既存カード air_combo の FINAL EVOLUTION の説明(1〜2行)	60秒間 着地せずに当てる回数が減り、攻撃の上昇も大きくなる
+11393	card	既存カード sky_breaker の FINAL EVOLUTION の説明(1〜2行)	60秒間 空中の攻撃のBREAKの溜まりがLv9を超えて上がる
+11394	card	既存カード dive_boost の FINAL EVOLUTION の説明(1〜2行)	60秒間 急降下の着地の後の速さと攻撃の上昇がLv9を超えて上がる
+11395	card	既存カード launch_master の FINAL EVOLUTION の説明(1〜2行)	60秒間 打ち上げた敵への攻撃とゆっくり落ちる効果がLv9を超えて上がる
+11396	card	既存カード sonic_edge の FINAL EVOLUTION の説明(1〜2行)	60秒間 130km/h以上の攻撃とBREAKの上昇がLv9を超えて上がる
+11397	card	既存カード second_rise の FINAL EVOLUTION の説明(1〜2行)	60秒間 再起の回復と強化がLv9を超えて上がる(1ランに1回は変わらない)
+11398	card	既存カード shield_burst の FINAL EVOLUTION の説明(1〜2行)	60秒間 Shieldが壊れた時の衝撃が強く、間隔も短くなる
+11399	card	既存カード blood_armor の FINAL EVOLUTION の説明(1〜2行)	60秒間 血の盾へ変える割合と最大数がLv9を超えて上がる
+11400	card	既存カード elemental_chaos の FINAL EVOLUTION の説明(1〜2行)	60秒間 属性の種類による強化がLv9を超えて上がる
+11401	card	既存カード elemental_focus の FINAL EVOLUTION の説明(1〜2行)	60秒間 属性1種類での強化がLv9を超えて上がる
+11402	card	既存カード break_dominion の FINAL EVOLUTION の説明(1〜2行)	60秒間 BREAK中の敵への攻撃と報酬の上昇がLv9を超えて上がる
+11403	card	既存カード endless_growth の FINAL EVOLUTION の説明(1〜2行)	60秒間 撃破ごとの攻撃の上昇と上限がLv9を超えて上がる(終われば戻る)
+11404	card	既存カード final_drive の FINAL EVOLUTION の説明(1〜2行)	60秒間 80km以降の速さ・攻撃・BREAKの上昇がLv9を超えて上がる
+11405	card	既存カード last_gamble の FINAL EVOLUTION の説明(1〜2行)	60秒間 危険も報酬もLv9を超えて強まる
+11406	card	既存カード one_more_chance の FINAL EVOLUTION の説明(1〜2行)	60秒間 踏みとどまった後の強化がLv9を超えて上がる(1ランに1回は変わらない)
+11407	card	既存カード UltimateId の FINAL EVOLUTION の説明(1〜2行)	60秒間 必殺技のゲージが1.5倍溜まりやすく、ボスへの必殺技のダメージ+20%(上限・消費・発動の条件は変わらない)
+11408	card	ELEMENT WEAVE の効果の行の {1} に入る語(まだ属性カードを持っていない時。「カードの弾に属性(持っている属性)確率25%」)	持っている属性
+11409	card	ELEMENT WEAVE の効果の行の {1} に入る属性の名前(短く)	炎の属性
+11410	card	ELEMENT WEAVE の効果の行の {1} に入る属性の名前(短く)	氷の属性
+11411	card	ELEMENT WEAVE の効果の行の {1} に入る属性の名前(短く)	雷の属性
+11412	card	ELEMENT WEAVE の効果の行の {1} に入る属性の名前(短く)	風の属性
+11413	card	ELEMENT WEAVE の効果の行の {1} に入る属性の名前(短く)	血の属性

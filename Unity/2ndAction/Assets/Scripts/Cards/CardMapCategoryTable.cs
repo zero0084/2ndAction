@@ -171,11 +171,13 @@ public static class CardMapCategoryTable
     public static void Fill()
     {
         foreach (var r in Rows) CardMapCategories.Set(r.id, r.cat);
+        foreach (var c in NewCards.Cards) CardMapCategories.Set(c.id, c.map); // 2026-12-01 カード200枚化(エステル案の50枚: 荒野12/洞窟12/天空13/終焉ノ路13)
     }
 
     public static string ReasonOf(string cardId)
     {
         foreach (var r in Rows) if (r.id == cardId) return r.reason;
+        if (NewCards.Has(cardId)) return "2026-12-01 エステル案の追加(" + NewCards.Find(cardId).nameJa + ")";
         return "";
     }
 }

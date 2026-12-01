@@ -93,7 +93,7 @@ public class ObstacleController : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other)
     {
         if (Broken) return;
-        if (other.CompareTag("PlayerAttack")) { ReceiveAttack(other); return; }
+        if (other.CompareTag("PlayerAttack")) { if (!CardWeaponHit.Is(other)) ReceiveAttack(other); return; } // 2026-12-01: カードの弾/回る刃は障害物を壊さない
         if (other.CompareTag("Player")) pendingContact = true; // 同じフレームに攻撃で壊れたら被弾させない(LateUpdateで判定)
     }
 

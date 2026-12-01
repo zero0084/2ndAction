@@ -108,6 +108,7 @@ public partial class PlayerController
         }
         if (sky > 0 && airTarget) c += ElementSystem.UpdraftPct(sky);
         c += MapCardsTargetPct(victim); // 2026-11-06 BREAK DOMINION(BREAK 中の敵)/ LAUNCH MASTER(打ち上げた敵)
+        c += CardWeapons.TargetCondition(info, victim); // 2026-12-01 FINISH MARK / INTERCEPT SEAL / RANGE MARK
         return c;
     }
 
@@ -257,6 +258,7 @@ public partial class PlayerController
         if (CT(EffectType.BrakeLevel) > 0f) brakeTimer = 0.4f;
         float sonic = CT(EffectType.SonicBladeLevel);
         if (sonic > 0f) CardProcs.TrySonicSlash(this, Mathf.RoundToInt(sonic));
+        CardWeapons.OnMainAttackPress(this); // 2026-12-01 FOLLOW BLADE / GUIDING LIGHT / SEEKER WINGS
     }
 
     // 攻撃が敵/ボスに命中した(PlayerAttackInfo.ScaleDamage → NotifyAttackLanded)

@@ -48,6 +48,7 @@ public static class CardEffectFormat
     // Lv が強さになる「挙動」のカード(数値欄を出さない)
     public static bool IsBehaviorLevel(EffectType t)
     {
+        if (NewCards.IsNewType(t)) return true; // 2026-12-01 カード200枚化(新しい50枚。表示は NewCards.Describe)
         switch (t)
         {
             case EffectType.OverdriveLevel: case EffectType.SonicBladeLevel: case EffectType.CounterLevel: case EffectType.PerfectGuardLevel:

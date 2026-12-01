@@ -2296,15 +2296,17 @@ public partial class PlayerController : MonoBehaviour
             ? (charHurtInvincible > 0f ? charHurtInvincible : hurtInvincibleDuration)
             : (charRecoveryInvincible > 0f ? charRecoveryInvincible : recoveryInvincibleDuration);
         reactionTotal = Mathf.Max(0.05f, dur);
+        float invBase = reactionTotal; // 2026-12-01: 無敵の長さは立て直しの短縮(GROUND ANCHOR)の前のまま
+        if (kind == ReactionKind.Hurt) reactionTotal = Mathf.Max(0.05f, reactionTotal * CardWeapons.AnchorRecoverMul(isGrounded));
         reactionTimer = reactionTotal;
         if (kind == ReactionKind.Hurt) inv += CardHurtInvincibleBonus; // v3: CLOSE CALL
         // 無敵はリアクション中から効かせる(Hurt終了直後に接触中の敵から二重に被弾しない)。
-        hitInvincibleTimer = Mathf.Max(hitInvincibleTimer, reactionTotal + inv);
+        hitInvincibleTimer = Mathf.Max(hitInvincibleTimer, invBase + inv);
         velocityY = 0f;
         lungeVelocityX = 0f;
         moveSlowTimer = 0f;
         if (kind == ReactionKind.Hurt && damageKnockbackEnabled)
-            ApplyKnockback(-hurtKnockbackSpeed * charHurtKnockbackMultiplier * CardHurtKnockbackScale, reactionTotal); // v3: FORTRESS
+            ApplyKnockback(-hurtKnockbackSpeed * charHurtKnockbackMultiplier * CardHurtKnockbackScale * CardWeapons.AnchorKnockMul(isGrounded) * CardDefense.KnockMul(CardWeapons.IncomingReason), reactionTotal); // v3: FORTRESS / 2026-12-01 GROUND ANCHOR・DEFLECT PACT
         else
             knockbackTimer = 0f; // Recoveryは復帰位置でその場停止(押し戻さない)
     }

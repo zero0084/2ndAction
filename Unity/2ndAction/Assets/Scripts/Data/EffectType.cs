@@ -237,5 +237,58 @@ public enum EffectType
     EndlessGrowthLevel,     // ラスダン: 撃破ごとに攻撃(そのランだけ)
     FinalDriveLevel,        // ラスダン: 80km 以降の移動速度・攻撃・BREAK
     LastGambleLevel,        // ラスダン: 危険(敵の攻撃 +1 ハート等)。報酬は既存の MILE/EXP の種類
-    OneMoreChanceLevel      // ラスダン: 1ランに1回 倒れるダメージでハート1つ残る
+    OneMoreChanceLevel,     // ラスダン: 1ランに1回 倒れるダメージでハート1つ残る
+    // 2026-12-01 カード 200 種類化: 新カード 50 枚(Docs/Cards200_2026-12-01)。どれも Lv が強さになる挙動
+    // (数値は Cards/Weapons/CardWeaponRules.cs、処理は CardWeapons / CardShot / CardOrbit / CardDefense、表示は CardBehaviorText)。
+    // アセットには数(int)で入るので、必ず末尾へ足す(途中に入れない)
+    ChaseSwordLevel,        // 01 荒野: 主攻撃に連動して小剣を直進
+    BreakSealLevel,         // 02 荒野: 地上の主攻撃の BREAK 蓄積
+    CruiseShotLevel,        // 03 荒野: 一定間隔の直進弾
+    CrossFireLevel,         // 04 荒野: 一定間隔の直進弾+追尾弾
+    PursuitMarkLevel,       // 05 荒野: 残り HP の少ない敵への主攻撃
+    InterceptMarkLevel,     // 06 荒野: 攻撃動作中の敵への主攻撃
+    ArcCannonLevel,         // 07 荒野: 一定間隔の放物線の砲弾
+    HeavyGunPactLevel,      // 08 荒野: 弾の威力・貫通↑ / 発射間隔↑(代償)
+    VanguardCharmLevel,     // 09 荒野: 主攻撃を当てた敵の次の接触ダメージを軽減
+    HordePathLevel,         // 10 荒野: 雑魚の撃破で近くの雑魚を押し退ける
+    ComboLingerLevel,       // 11 荒野: 連続 HIT の猶予
+    PierceKitLevel,         // 12 荒野: 新カードの直進弾/直進剣の貫通
+    GuardRingLevel,         // 13 洞窟: 回転刃
+    ArrowWardLevel,         // 14 洞窟: 敵の飛び道具のダメージ軽減
+    SteelCagePactLevel,     // 15 洞窟: 強い回転刃 / 最大 HP↓(代償)
+    GuardOrbitLevel,        // 16 洞窟: 回転刃+弾消し
+    EchoCrystalLevel,       // 17 洞窟: 跳ねる結晶弾
+    BloodFrostLanceLevel,   // 18 洞窟: 冷えと出血の槍
+    BraceLevel,             // 19 洞窟: 地上の被弾の押し戻し↓
+    ImpactCharmLevel,       // 20 洞窟: 壁/障害物の衝突ダメージ軽減
+    SealedArmorPactLevel,   // 21 洞窟: 最大 HP と軽減↑ / 受ける回復↓(代償)
+    MirrorShieldLevel,      // 22 洞窟: 盾で防いだ弾を反射
+    CrystalSatelliteLevel,  // 23 洞窟: 結晶の回転刃+盾の防御で装填
+    TightRingPactLevel,     // 24 洞窟: 回転刃の威力/頻度↑ / 半径↓(代償)
+    GuidingArrowLevel,      // 25 天空: 主攻撃に連動して追尾弾
+    WindReadingLevel,       // 26 天空: 追尾弾の曲がりやすさ
+    FamiliarPactLevel,      // 27 天空: 使い魔の追尾魔法 / 最大 HP↓(代償)
+    GuidingWingsLevel,      // 28 天空: ジャンプ回数+空中の主攻撃に追尾魔法
+    FarStrikeLevel,         // 29 天空: 離れた敵への攻撃
+    ReturnBladeLevel,       // 30 天空: 往復する刃
+    StardustRainLevel,      // 31 天空: 光の矢が降る
+    DiveGuardLevel,         // 32 天空: 下攻撃の降下中の軽減
+    WardingWingsLevel,      // 33 天空: ジャンプ回数+最初の空中被弾の軽減
+    TailwindRangeLevel,     // 34 天空: 追加弾の飛距離
+    HomecomingWingsLevel,   // 35 天空: ジャンプ回数+着地後の地上の一撃の BREAK
+    LeapPactLevel,          // 36 天空: ジャンプ回数と空中攻撃の範囲 / 最大 HP↓(代償)
+    CruiseChantLevel,       // 37 天空: 自動で弾を作るカードの間隔短縮と飛距離
+    ArcaneLampLevel,        // 38 終焉ノ路: 一定間隔の追尾の魔法球
+    FocusMarkLevel,         // 39 終焉ノ路: 主攻撃の相手を追尾の優先標的に
+    SplitPactLevel,         // 40 終焉ノ路: 追加弾のコピー / 主攻撃の威力↓(代償)
+    SwordArrayLevel,        // 41 終焉ノ路: 周回剣と追尾発射
+    ShadowStakeLevel,       // 42 終焉ノ路: 印の後に頭上から剣
+    FocusFireLevel,         // 43 終焉ノ路: 2種類のカードの追加攻撃で追撃
+    SynergyEdgeLevel,       // 44 終焉ノ路: 主攻撃+カードの攻撃で次の主攻撃を強化
+    DeflectPactLevel,       // 45 終焉ノ路: 弾の軽減 / 接触ダメージ↑(代償)
+    ArcaneArmorLevel,       // 46 終焉ノ路: 追加弾の命中で装甲
+    RecallMarkLevel,        // 47 終焉ノ路: 追尾弾の探し直し
+    PriceChantLevel,        // 48 終焉ノ路: 自動魔法の威力/速度↑ / 主攻撃が遅く(代償)
+    ElementWeaveLevel,      // 49 終焉ノ路: 属性を追加弾に乗せる
+    RecastLevel             // 50 終焉ノ路: 外れた追加弾で次の発射待ちを短く
 }

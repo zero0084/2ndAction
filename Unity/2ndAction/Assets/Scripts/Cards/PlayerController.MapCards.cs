@@ -48,7 +48,7 @@ public partial class PlayerController
     public bool OneMoreActive => Time.time < oneMoreUntil;
     public int AirComboHitCount => airComboHits;
 
-    int MLv(EffectType t) => Mathf.Clamp(Mathf.RoundToInt(CT(t)), 0, 9);
+    int MLv(EffectType t) => Mathf.Clamp(Mathf.RoundToInt(CT(t)), 0, NewCards.MaxLv); // 2026-12-01: FINAL EVOLUTION の増幅で 13 まで(通常は 9)
 
     public void StartRevenge() { int lv = MLv(EffectType.RevengeArmorLevel); if (lv > 0) revengeUntil = Time.time + MapCardRules.RevengeSeconds(lv); }
     public void StartSecondRise() { secondRiseUntil = Time.time + MapCardRules.SecondRiseSeconds; }
@@ -155,6 +155,7 @@ public partial class PlayerController
             if ((lv = MLv(EffectType.SonicEdgeLevel)) > 0 && CurrentRunKmh >= MapCardRules.SonicEdgeKmh) b += MapCardRules.SonicBreak(lv);
             if ((lv = MLv(EffectType.FinalDriveLevel)) > 0 && FinalDriveOn) b += MapCardRules.FinalBreak(lv);
             if ((lv = MLv(EffectType.OneMoreChanceLevel)) > 0 && OneMoreActive) b += MapCardRules.OneMoreBreak(lv);
+            b += CardWeapons.MainBreakBonus; // 2026-12-01 BREAK SEAL / LANDING WINGS / INTERCEPT SEAL・SYNERGY BLADE の FE(主攻撃の命中のフレームだけ)
             return b;
         }
     }

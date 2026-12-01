@@ -3533,6 +3533,7 @@ public partial class GameManager : MonoBehaviour
     public DamageResult TryDamagePlayer(bool bypassInvincibleMode = false, string reason = "Other", int amount = CombatScale.PlayerHit)
     {
         LastDamageShielded = false;
+        CardWeapons.IncomingReason = reason; // 2026-12-01 MIRROR SHIELD(防いだのが弾か)/ DEFLECT PACT(のけぞり)
         Vector3 dmgPos = PlayerController.Instance != null ? PlayerController.Instance.transform.position : Vector3.zero;
         if (IsGameOver) { DamageAfterDeathIgnored++; return DamageResult.Ignored; } // 死亡済み: 以後のダメージ/死亡要求は無視
         if (IgnoreAfterEscape($"damage reason={reason} amount={amount}")) return DamageResult.Ignored; // 脱出の成功が確定した後は敗北にしない(2026-10-24)
@@ -3558,6 +3559,7 @@ public partial class GameManager : MonoBehaviour
         // 2026-11-06 REVENGE ARMOR の軽減 / BLOOD ARMOR の血の盾(ハート単位で消す。全部消えたら被弾なし)
         if (!IsFallReason(reason)) dmg = MapCardsReduceIncoming(dmg); // 落下は外す(血の盾で消すと足場へ戻らず落ち続けるため。Shield は LastDamageShielded で戻す)
         if (dmg <= 0) { FreezeDiagnostics.LogEvent($"[Damage] BloodShield reason={reason}"); return DamageResult.Ignored; }
+        dmg = CardDefense.Reduce(dmg, reason); // 2026-12-01 カード200枚化: 新しいカードの軽減(合計 60% まで・1点は必ず通る)
         // 2026-12-01: ラスダンの敵の攻撃 ×enemyAttackMul。ハート単位のカードの処理(HIGH STAKES/HEAVY ARMOR/血の盾など)を終えた最後の量に 1 回だけ掛ける
         //  (先に掛けると 11 が「ハート2つ分」と数えられ、血の盾が2つ減る等、急に倍になるため)。HP の点数で四捨五入、落下/障害物は対象外
         dmg = LastDungeonDamage.Apply(dmg, reason);

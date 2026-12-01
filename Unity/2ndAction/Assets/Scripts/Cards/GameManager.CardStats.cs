@@ -49,6 +49,7 @@ public partial class GameManager
         CardInvincibleUntil = -1f;
         ChallengeSystem.ResetRun();
         MapCardsResetRun(); // 2026-11-06 マップ専用カード(血の盾 / 1ランに1回 / 撃破の数 / 間隔)
+        CardWeapons.ResetRun(); CardDefense.ResetRun(); // 2026-12-01 カード200枚化(弾/回る刃/印/貯め)
         if (PlayerController.Instance != null) PlayerController.Instance.ResetCardFactors();
     }
 
@@ -301,7 +302,8 @@ public partial class GameManager
     public int HealScaled(int amount)
     {
         // 2026-11-06 IRON HEART: 5ハートを超えた最大HPで回復量が増える(上限あり)。終盤の倍率の前に掛ける(端数は持ち越し)
-        int ih = Mathf.Clamp(Mathf.RoundToInt(Card.Get(EffectType.IronHeartLevel)), 0, 9);
+        amount = CardDefense.ScaleHeal(amount); // 2026-12-01 SEALED ARMOR: 受ける回復 -30%
+        int ih = Mathf.Clamp(Mathf.RoundToInt(Card.Get(EffectType.IronHeartLevel)), 0, NewCards.MaxLv);
         if (ih > 0 && amount > 0)
         {
             ironHealCarry += amount * MapCardRules.IronHeartBonus(ih, maxLives);

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c509ae012e7314ca0850f4420bc2d8, type: 3}
+  m_Name: crystal_moon
+  m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
+  cardId: crystal_moon
+  cardName: CRYSTAL MOON
+  icon: {fileID: 2800000, guid: 0b06f1d069dda6b4bb87213dbef514bd, type: 3}
+  description: "\u5F31\u3044\u7D50\u6676\u304C1\u3064\u5468\u308A\u3092\u56DE\u308B\u3002Shield\u3067\u9632\u3050\u3068\u7D50\u6676\u304C\u5149\u308A\u3001\u6B21\u306E\u4E3B\u653B\u6483\u306E\u547D\u4E2D1\u56DE\u304C\u5F37\u304F\u306A\u3063\u3066\u5C0F\u3055\u306A\u885D\u6483\u304C\u51FA\u308B(\u8CAF\u3081\u306F1\u56DE\u5206\u307E\u3067)"
+  category: 2
+  sortOrder: 256
+  recommendPriority: 5
+  effects:
+  - type: 193
+    value: 1
+    scaling: 0
+  rarity: 4
+  unlockDistance: 20000
+  gachaStage: 3
+  element: 0

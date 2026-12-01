@@ -752,7 +752,7 @@ public class CaveHazard : MonoBehaviour
     void Touch(Collider2D other)
     {
         if (released || !col.enabled) return;
-        if (kind == CaveHazardKind.Pillar && other.CompareTag("PlayerAttack"))
+        if (kind == CaveHazardKind.Pillar && other.CompareTag("PlayerAttack") && !CardWeaponHit.Is(other)) // 2026-12-01: カードの弾/回る刃では壊れない
         {
             if (Time.time - lastHitTime < 0.15f) return;
             lastHitTime = Time.time;
