@@ -413,7 +413,7 @@ public abstract partial class WildBossBase : MonoBehaviour, IBossBattleDebug
         BreakComboStep(dt); // BREAK 中に打ち上げたボスの位置 / 大型の膝つき(2026-10-18)
         // 2026-11-25: 止まって戦うボス戦(ソロ)で、プレイヤーの踏み込みに押されて範囲より前へ逃げ続けない(BossHalt.ClampBossForward)
         if (!entering && !freeGap && !Broken && !breakRecovering && !IntentionallyAway && !FlyingAway && !NetPuppet && !UltimateArt.ArenaFreeGap)
-            worldX = BossHalt.ClampBossForward(worldX, wx0, halfWidth);
+            worldX = BossHalt.ClampBossForward(worldX, wx0, halfWidth, px); // 2026-12-01: プレイヤーが範囲より前の時はプレイヤーのすぐ前まで
         DebugMoveSplit = new Vector4(wxB - wx0, wxC - wxB, wxS - wxC, worldX - wxS); // 確認用: このフレームの移動(並走/間合いの補正/回り込み/BREAK の寄せ)
         BattleTick(dt);
         OffArenaWatch(dt, px);

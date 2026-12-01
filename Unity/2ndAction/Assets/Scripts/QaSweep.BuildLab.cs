@@ -123,7 +123,7 @@ public partial class QaSweep
         SaveStore.SetInt("HighSpeedAssistEnabled", 1);
         SaveStore.SetFloat("HighSpeedAssistEngageKmh", bl.engageKmh);
         SaveStore.SetInt(HighSpeedAssist.BossPrefKey, 1); SaveStore.SetInt(HighSpeedAssist.AttackPrefKey, 1); SaveStore.SetInt(HighSpeedAssist.AvoidPrefKey, 1);
-        int lv = bl.growth >= 9 ? 9 : 1;
+        int lv = Mathf.Clamp(bl.growth, 1, 9); // 2026-12-01: 育成の途中(例 -blGrowth 5 = 所持 Lv5)も。0 は Lv1(従来どおり)
         string Key(string id) => string.IsNullOrEmpty(id) ? "" : lv > 1 ? CardDataMigration.LegacyToKey(id, lv) : id;
         var deckKeys = (b.deck ?? new string[0]).Select(Key).ToList();
         foreach (var id in (b.deck ?? new string[0]).Concat(b.charCards ?? new string[0]).Where(x => !string.IsNullOrEmpty(x)).Distinct())
@@ -491,7 +491,7 @@ public partial class QaSweep
         int stacks = abil.Sum(x => int.TryParse(x.Substring(x.LastIndexOf(':') + 1), out int s) ? s : 0);
         var bmG = BossManager.Instance;
         return $"Lv={gm.Level} exp={gm.TotalExpEarned:F0} mile={gm.RunMile} bossMile={gm.RunBossMile} bonusMile={gm.RunBonusMile} enemyMile={gm.RunEnemyMile} distMile={gm.RunDistanceMile}"
-            + $" timeoutKills={blTimeoutKills} abil={abil.Count} stacks={stacks} lv9={abil.Count(x => x.EndsWith(":9"))} bossKills={gm.BossKillCount} hp={gm.Lives}/{gm.MaxLives} nextGate={(bmG != null ? bmG.NextBossDistance : 0f):F0} [{string.Join(",", abil)}]";
+            + $" timeoutKills={blTimeoutKills} abil={abil.Count} stacks={stacks} lv9={abil.Count(x => x.EndsWith(":9"))} bossKills={gm.BossKillCount} bonusZones={(BonusZone.Instance != null ? BonusZone.Instance.ZonesStarted : -1)} hp={gm.Lives}/{gm.MaxLives} nextGate={(bmG != null ? bmG.NextBossDistance : 0f):F0} [{string.Join(",", abil)}]";
     }
 
     string BlAbilities()

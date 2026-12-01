@@ -5,7 +5,7 @@ import glob, json, os, re, sys
 D = sys.argv[1]
 KM = [5, 10, 20, 25, 30, 40, 50, 60, 70, 80, 85, 90]
 rows = []
-for d in sorted(glob.glob(os.path.join(D, 'grow_*'))):
+for d in sorted(glob.glob(os.path.join(D, 'grow_*')) + [x for x in glob.glob(os.path.join(D, '*')) if os.path.basename(x).startswith(('ld_', 'wr_'))]):
     ev = os.path.join(d, 'events.tsv'); rs = os.path.join(d, 'result.json')
     if not os.path.exists(ev): continue
     snaps = {}
@@ -24,11 +24,11 @@ def g(s, k, key, fmt='{}'):
 
 for name, snaps, r in rows:
     print(f'== {name}: outcome {r.get("outcome")} maxD {r.get("maxDistance", 0):.0f} game {r.get("gameSeconds", 0) / 60:.1f}min bosses {r.get("bossesDefeated")} hits {r.get("hitsTaken")}')
-    print('  km   min    Lv   exp      MILE  boss  bonus enemy  abil stacks lv9 kills hp')
+    print('  km   min    Lv   exp      MILE  boss  bonus enemy  MILE/min zones abil stacks lv9 kills hp')
     for k in KM:
         if k not in snaps: continue
         s = snaps[k]
-        print(f'  {k:>3} {s["t"] / 60:5.1f} {s.get("Lv", "-"):>4} {s.get("exp", "-"):>7} {s.get("mile", "-"):>6} {s.get("bossMile", "-"):>5} {s.get("bonusMile", "-"):>5} {s.get("enemyMile", "-"):>5} {s.get("abil", "-"):>5} {s.get("stacks", "-"):>6} {s.get("lv9", "-"):>3} {s.get("bossKills", "-"):>5} {s.get("hp", "-")}')
+        print(f'  {k:>3} {s["t"] / 60:5.1f} {s.get("Lv", "-"):>4} {s.get("exp", "-"):>7} {s.get("mile", "-"):>6} {s.get("bossMile", "-"):>5} {s.get("bonusMile", "-"):>5} {s.get("enemyMile", "-"):>5} {float(s.get("mile", 0)) / max(0.1, s["t"] / 60):8.0f} {s.get("bonusZones", "-"):>5} {s.get("abil", "-"):>5} {s.get("stacks", "-"):>6} {s.get("lv9", "-"):>3} {s.get("bossKills", "-"):>5} {s.get("hp", "-")}')
 # 同じ条件の new / old の差(90km 時点)
 by = {n: (s, r) for n, s, r in rows}
 for n in list(by):

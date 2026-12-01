@@ -36,7 +36,7 @@ public static class BossHaltWatch
         }
     }
     // 1回の止まった戦いのまとめ(止まり終わりに1行): 長さ・減速の滑り・止まった所からの最大の前のずれ・前にボスがいるのに踏み込みが止まった時間(壁)
-    static float holdT, wallT, maxAhead, bossFrontMax; static bool sumOn;
+    static float holdT, wallT, maxAhead, bossFrontMax; static bool sumOn; static double actualMove, lastLX = double.NaN;
     public static float WallMaxSec, AheadMaxM; public static int Walls; // 確認用
 
     public static void ResetCounters()
@@ -109,7 +109,9 @@ public static class BossHaltWatch
         }
 
         // まとめ
-        if (want && !wasHolding) { holdT = wallT = 0f; maxAhead = 0f; bossFrontMax = -99f; sumOn = true; }
+        if (want && !wasHolding) { holdT = wallT = 0f; maxAhead = 0f; bossFrontMax = -99f; sumOn = true; PlayerController.HaltMoveAuto = PlayerController.HaltMoveLunge = PlayerController.HaltMoveKnock = PlayerController.HaltMovePlanned = 0f; BossHalt.MaxBossForwardStep = 0f; actualMove = 0.0; lastLX = double.NaN; }
+        // 2026-12-01: 止まっている間の実際の前後の動き(論理X)。プレイヤーの移動の計算(Planned)との差 = それ以外(位置の直接の書き換え)
+        if (want && BossHalt.Stopped) { double lx = x + FloatingOrigin.Offset; if (!double.IsNaN(lastLX)) actualMove += lx - lastLX; lastLX = lx; } else lastLX = double.NaN;
         if (want)
         {
             holdT += dt;
@@ -124,7 +126,8 @@ public static class BossHaltWatch
         {
             sumOn = false;
             AheadMaxM = Mathf.Max(AheadMaxM, maxAhead); WallMaxSec = Mathf.Max(WallMaxSec, wallT); if (wallT >= 1f) Walls++;
-            Debug.Log($"[HaltWatch] fight hold={holdT:F1}s slide={BossHalt.AnchorLX - BossHalt.HoldStartLX:F1}m maxAhead={maxAhead:F1}m bossFront={bossFrontMax:F1}m wall={wallT:F1}s clamps={BossHalt.BossFrontClamps} {Where(pc)}");
+            Debug.Log($"[HaltWatch] fight hold={holdT:F1}s slide={BossHalt.AnchorLX - BossHalt.HoldStartLX:F1}m maxAhead={maxAhead:F1}m bossFront={bossFrontMax:F1}m wall={wallT:F1}s clamps={BossHalt.BossFrontClamps} playerRoom={BossHalt.BossFrontPlayerRoomUses} bossStepMax={BossHalt.MaxBossForwardStep:F2}m {Where(pc)}");
+            Debug.Log($"[HaltWatch] moves(stopped) actual={actualMove:F1}m planned={PlayerController.HaltMovePlanned:F1}m (auto={PlayerController.HaltMoveAuto:F1} lunge={PlayerController.HaltMoveLunge:F1} knock={PlayerController.HaltMoveKnock:F1}) other={actualMove - PlayerController.HaltMovePlanned:F1}m");
         }
         // -haltTrace 1(開発版): 止まっている間 0.25 秒ごとに、止まった所からのプレイヤー/ボスの位置
         if (Trace && want && Time.time >= nextTrace)

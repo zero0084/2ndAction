@@ -191,10 +191,30 @@ public static class BossHalt
 
     // ② ソロの止まって戦うボス戦: ボスの体の手前の端を、止まった所から BossFrontMax m より前へ出さない(前へ動いた分だけ戻す。
     //  すでに範囲の外から入って来る/技でわざと離れる/BREAK/飛び去る などは呼ぶ側で除く)
-    public static float ClampBossForward(float worldX, float worldXBefore, float halfWidth)
+    //  2026-12-01: プレイヤーが範囲より前にいる時(前の別のボスへの踏み込み等)は、プレイヤーの後ろにいるボスだけ、プレイヤーのすぐ前(体の手前の端が PlayerFrontRoom m)までは出られる。
+    //  以前は範囲の端で止まり、プレイヤーの後ろに居座って前へ回り込めなかった(ラスダン 35/70/80km の 2 体の関門で 300 秒 当たらない)
+    public static float PlayerFrontRoom = 3f;
+    public static int BossFrontPlayerRoomUses { get; private set; } // 確認用
+    public static float ClampBossForward(float worldX, float worldXBefore, float halfWidth, float playerX = float.NegativeInfinity)
     {
         if (!ArenaV2 || !Holding || !Stopped || NetRunLauncher.IsMultiplayerRun) return worldX;
+        float r = ClampBossForwardCore(worldX, worldXBefore, halfWidth, playerX);
+        if (r - worldXBefore > MaxBossForwardStep) MaxBossForwardStep = r - worldXBefore; // 確認用: 1 フレームの前への移動の最大(止まっている間)
+        return r;
+    }
+    public static float MaxBossForwardStep; // 確認用(BossHaltWatch が戦いごとに 0 へ)
+    static float ClampBossForwardCore(float worldX, float worldXBefore, float halfWidth, float playerX)
+    {
         float edge = (float)(AnchorLX - FloatingOrigin.Offset) + BossFrontMax + halfWidth;
+        float byPlayer = playerX + PlayerFrontRoom + halfWidth;
+        // ボスの中心がまだプレイヤーの体の前の端より後ろの間だけ(前へ回った後は今までどおり止める = プレイヤーの踏み込みと一緒に前へずれ続けない)。
+        //  前へ出る速さは回り込み(BalanceTuning.BossReturnSpeed)と同じに抑える(間合いの補正で 1 フレームに十数 m 跳ばない)
+        if (byPlayer > edge && worldXBefore < playerX + halfWidth)
+        {
+            float step = Mathf.Max(edge, Mathf.Min(byPlayer, worldXBefore + Mathf.Max(1f, BalanceTuning.BossReturnSpeed) * Time.deltaTime));
+            if (worldX > edge && worldX > worldXBefore) BossFrontPlayerRoomUses++;
+            edge = step;
+        }
         if (worldX <= edge || worldX <= worldXBefore) return worldX;
         BossFrontClamps++;
         return Mathf.Max(edge, worldXBefore);

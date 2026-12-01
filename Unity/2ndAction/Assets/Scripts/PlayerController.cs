@@ -891,6 +891,7 @@ public partial class PlayerController : MonoBehaviour
     public float screenStepMax = 2.6f;
     float prevLungeForFx;
     float lungeScaleNow = 1f;
+    public static float HaltMoveAuto, HaltMoveLunge, HaltMoveKnock, HaltMovePlanned; // 確認用(BossHaltWatch が戦いごとに 0 へ戻して出す)
     public float LungeScaleNow => lungeScaleNow;
     void UpdateScreenStep(float dt)
     {
@@ -1522,6 +1523,8 @@ public partial class PlayerController : MonoBehaviour
         }
         // ラストダンジョンのエンディング: 通り抜けられない物(THANK YOU FOR PLAYINGの石板、YES/NOの石)の手前で止まる
         if (WorldPlatforms.Any) newX = WorldPlatforms.ClampMove(prevX, newX, transform.position.y - groundOffset, transform.position.y - groundOffset + 1.5f, 0.35f);
+        // 2026-12-01(ボスが後ろに居座る件の調査、確認用の数え): 止まって戦うボス戦の間の前後の動きを、走り/踏み込み/ノックバック/実際に分けて足す
+        if (BossHalt.Stopped && !IsAlly) { HaltMoveAuto += autoSpeed * dt; HaltMoveLunge += EffectiveLungeX * lungeScaleNow * dt; HaltMoveKnock += effectiveKnockback * dt; HaltMovePlanned += newX - prevX; }
         UpdateScreenStep(dt);
 
         // Two independent, parallel surfaces the player can stand on - the

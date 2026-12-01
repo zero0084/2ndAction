@@ -91,7 +91,7 @@ public class BonusZone : MonoBehaviour
         if (km != lastKmMark)
         {
             if (lastKmMark >= 0 && km > lastKmMark && !boss && State == Phase.Idle && pendingAtDistance < 0f && DifficultyTuning.I.bonusRollAtSkippedGates
-                && DifficultyTuning.SkipsGate(km, 1000f))
+                && (DifficultyTuning.SkipsGate(km, 1000f) || BossManager.LastStageSkipsGateKm(km))) // 2026-12-01: ラスダンで省いた 1km の地点も(通常マップと同じ確率・条件)
             { pendingAtDistance = km * 1000f + Profile.delayAfterBoss; pendingChance = DifficultyTuning.I.bonusSkippedGateChance; }
             lastKmMark = km;
         }
