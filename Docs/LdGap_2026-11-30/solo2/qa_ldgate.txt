@@ -1,0 +1,31 @@
+== S: schedule ==
+[S] gates 1-100: 1,2,3,4,55,6,7,8,9,100,11,12,13,14,155,16,17,18,19,200,255,300,355,400,455,500,555,600,655,700,755,800,855,90r,91r,92r,93r,94r,95r,96r,97r,98r (42)
+[S] after ONE MORE MILE? YES: 101,102,103,104,105,106,107,108,109,110
+[S] from 19500m next gate 20000m
+[S] from 20000m next gate 25000m
+[S] from 20500m next gate 25000m
+[S] from 22000m next gate 25000m
+[S] from 24990m next gate 25000m
+[S] from 25000m next gate 30000m
+[S] from 29000m next gate 30000m
+[S] from 44000m next gate 45000m
+[S] from 84000m next gate 85000m
+[S] from 85000m next gate 90000m
+[S] from 86000m next gate 90000m
+[S] from 88500m next gate 90000m
+[S] from 89500m next gate 90000m
+== P: sprint departure ==
+[LG30] ring rewards: success 0 = card 0 + MILE 0 + none 0; ring MILE 0 (x100); allMaxed start=False notices=0; feed 'no card' rows 0; pool [deck 12: pickable 12, runLv9 0, sacrifice-blocked 0, ultimate-blocked 0, missing 0, pool 12]; charH 208/1080 ringAlign 0.718
+[LG30] last_corridor -> 30000m: grants 29 (+no candidate 0) / expected 29, rings 0/5 missed 5 choices 0, sprint 25.0s (x3 = 8.3s real) paused 0.0s, enemies 0, boss frames 0, deck 12
+[LG30] arrival: d=29750 (exp 29750) gate=30000 gateK=30 speed=99km/h naturalMul=5.56 Lv=28 exp=1 skipped=29750 mileDist=0.4589844 checkpoint=29750 history=29 lifetime +0 fixedPits=2 safeAhead=55m
+[LG30] go: resumed 0.00s after the overlay ended its run, worst frame 39ms, d at go 29750
+[watch] boss phase start d=30000 gateK=30 class=10 key= decision=
+[LG30] boss at the destination: Wild/BlackKnight 30km: ラスダン 10,000m格 Wild/BlackKnight(候補27/27、直近3体を除外) HP×1.4 被弾×1.2 alive=2 d=30000
+[P] after the 30km boss: next 35000m
+[watch] boss phase start d=35000 gateK=35 class=5 key=Wild/BlackKnight decision=next 31000m
+[all] boss phase starts: 30000m gate=30km(10) rush=False | 35000m gate=35km(5) rush=False
+[ldgate] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

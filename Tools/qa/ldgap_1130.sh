@@ -61,14 +61,15 @@ fi
 
 if on grow; then
   # 変更前(-ldEveryKm 1)/ 変更後、通常の育成(G0)と育ちきり(G9 + MASTERY★5)。0〜90.5km(ボスラッシュの入口)で止める
-  for cfg in ${GROW_CFGS:-"G9 new" "G9 old" "G0 new" "G0 old"}; do
+  if [ -n "$GROW_ONE" ]; then CFGL=("$GROW_ONE"); else CFGL=("G9 new" "G9 old" "G0 new" "G0 old"); fi
+  for cfg in "${CFGL[@]}"; do
     set -- $cfg; g=${1#G}; v=$2
     ch=${GROW_CHAR:-swordsman}; d=$D/grow_${ch}_G${g}_$v; mkdir -p "$d"
     MAST=$([ "$g" = 9 ] && echo 5 || echo 0); X=$([ "$v" = old ] && echo "-ldEveryKm 1" || echo "")
     step "grow $ch G$g $v"
     timeout 10800 "$EXE" -screen-fullscreen 0 -screen-width 960 -screen-height 540 -titleScreen 0 -memSave \
       -qaBuildLab "$(W $d)" -blBuilds "$(W $ROOT/Docs/BuildLab/builds_v1.json)" -blBuild ${ch}_B -blStage last_corridor -blGrowth $g -blMastery $MAST \
-      -blSeed 11 -encounterSeed 11 -blStopAt 90500 -blBossLimit 300 -blMaxMin 170 $X -logFile "$(W $d/run.log)" > /dev/null 2>&1
+      -blSeed 11 -encounterSeed 11 -blAssistAlways 1 -blTimeoutKill 1 -blStopAt 90500 -blBossLimit 300 -blMaxMin 170 $X -logFile "$(W $d/run.log)" > /dev/null 2>&1
     echo "exit=$?"
     "$PY" -I -X utf8 -c "
 import json,sys

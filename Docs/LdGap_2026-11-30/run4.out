@@ -1,0 +1,7 @@
+######## grow swordsman G9 new 01:26:31
+exit=0
+  outcome boss_timeout maxD 70000 game 48.4min Lv 64 bosses 41 hits 34
+######## grow swordsman G9 old 02:21:29
+exit=0
+  outcome boss_timeout maxD 35000 game 30.4min Lv 55 bosses 42 hits 5
+######## grow swordsman G0 new 02:56:34

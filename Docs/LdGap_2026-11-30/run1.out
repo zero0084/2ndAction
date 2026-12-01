@@ -1,0 +1,17 @@
+######## build dev 23:51:57
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 2496)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 43016)
+VBCSCompiler prewarm took 103.89 ms
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+######## solo qaLdGate 23:56:00
+exit=0
+[S] gates 1-100: 1,2,3,4,55,6,7,8,9,100,11,12,13,14,155,16,17,18,19,200,255,300,355,400,455,500,555,600,655,700,755,800,855,90r,91r,92r,93r,94r,95r,96r,97r,98r (42)
+[FAIL] S: 25-85km keeps 5km (mid) / 10km (big) classes (7 + 7)
+[FAIL] P: after the sprint's 30km boss the next gate is 35km (1000)
+[FAIL] P: the 35km gate boss appears (gate 1km, d=0, )
+[FAIL] P: only the 35km boss between 30 and 35km ()
+[all] boss phase starts: 20000m gate=20km(10) rush=False | 25000m gate=25km(5) rush=False | 30000m gate=30km(10) rush=False | 85000m gate=85km(5) rush=False | 90001m gate=90km(R) rush=True | 20000m gate=20km(10) rush=False | 25000m gate=25km(5) rush=False | 25000m gate=25km(5) rush=False | 25000m ga
+4 CHECK(S) FAILED
+4 CHECK(S) FAILED
+exceptions 0
+######## all done 00:11:39

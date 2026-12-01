@@ -1,0 +1,44 @@
+######## multi coop 20km 00:15:59
+== nat4 (local coop) after 1200s
+p1_host: SUMMARY reason=NAT time limit 10 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=573 maxStepE | Exception 2
+p2_join: SUMMARY reason=NAT time limit 10 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=577 maxStepE | Exception 1
+p3_join: SUMMARY reason=NAT time limit 10 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=571 maxStepE | Exception 0
+p4_join: SUMMARY reason=NAT time limit 10 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=575 maxStepE | Exception 0
+######## multi coop 85km 00:36:29
+== nat4 (local coop) after 250s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=148 maxStepErr=4.938 maxSte | Exception 0
+NATRESULT run=0 me=P1 kind=lost shownMile=227 walletShown=0 savedMile=0 runMile=227 dist=85000.4 hud=85000.4 lv=3 up=2 kills=4 bkills=0 reason= share=4 vs=- rows=[P1:Down:0.0/85067.9:k4:b0 P3:Down:0.0
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=150 maxStepErr=2.672 maxSte | Exception 0
+NATRESULT run=0 me=P2 kind=lost shownMile=227 walletShown=0 savedMile=0 runMile=227 dist=85000.4 hud=85000.4 lv=3 up=2 kills=0 bkills=0 reason= share=4 vs=- rows=[P1:Down:0.0/85067.9:k4:b0 P3:Down:0.0
+p3_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=152 maxStepErr=2.672 maxSte | Exception 0
+NATRESULT run=0 me=P3 kind=lost shownMile=227 walletShown=0 savedMile=0 runMile=227 dist=85000.4 hud=85000.4 lv=3 up=2 kills=1 bkills=0 reason= share=4 vs=- rows=[P1:Down:0.0/85067.9:k4:b0 P3:Down:0.0
+p4_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=149 maxStepErr=2.672 maxSte | Exception 0
+NATRESULT run=0 me=P4 kind=lost shownMile=227 walletShown=0 savedMile=0 runMile=227 dist=84931.0 hud=85000.4 lv=3 up=2 kills=2 bkills=0 reason= share=4 vs=- rows=[P1:Down:0.0/85067.9:k4:b0 P3:Down:0.0
+######## multi versus 20km 00:40:57
+== nat4 (local versus) after 1200s
+p1_host: SUMMARY reason=NAT time limit 10 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=580 maxStepE | Exception 2
+p2_join: SUMMARY reason=NAT time limit 10 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=582 maxStepE | Exception 0
+p3_join: SUMMARY reason=NAT time limit 10 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=580 maxStepE | Exception 0
+p4_join: SUMMARY reason=NAT time limit 10 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=583 maxStepE | Exception 0
+== mp_coop20
+HOST gates: 20 25 30  off-schedule: none  exceptions 2
+HOST next-gate decisions: next 21000m -> 25km | next 26000m -> 30km | next 31000m -> 35km
+HOST boss spawns(own log) 0; rush lines 0
+P2 JOIN puppet spawns 4: SpiderBoss@20000 ScorpionBoss@24992 WolfBoss@30000 HydraBoss@30000  exceptions 1
+P3 JOIN puppet spawns 4: SpiderBoss@19984 ScorpionBoss@24992 WolfBoss@30000 HydraBoss@30000  exceptions 0
+P4 JOIN puppet spawns 4: SpiderBoss@20000 ScorpionBoss@24992 WolfBoss@30000 HydraBoss@30000  exceptions 0
+== mp_coop85
+HOST gates: 85  off-schedule: none  exceptions 0
+HOST next-gate decisions: 
+HOST boss spawns(own log) 0; rush lines 0
+P2 JOIN puppet spawns 2: LeviathanBoss@85000 MajinController@85000  exceptions 0
+P3 JOIN puppet spawns 2: LeviathanBoss@85000 MajinController@85000  exceptions 0
+P4 JOIN puppet spawns 2: LeviathanBoss@85000 MajinController@85000  exceptions 0
+== mp_vs20
+HOST gates: 20 25 30  off-schedule: none  exceptions 2
+HOST next-gate decisions: next 21000m -> 25km | next 26000m -> 30km | next 31000m -> 35km
+HOST boss spawns(own log) 0; rush lines 0
+P2 JOIN puppet spawns 4: SkyTitanBoss@19998 ScorpionBoss@24989 BasiliskBoss@29998 ReaperEldest@31379  exceptions 0
+P3 JOIN puppet spawns 4: SkyTitanBoss@19998 ScorpionBoss@24989 BasiliskBoss@29998 ReaperEldest@31379  exceptions 0
+P4 JOIN puppet spawns 4: SkyTitanBoss@19998 ScorpionBoss@24989 BasiliskBoss@29998 ReaperEldest@31379  exceptions 0
+######## all done 01:01:31

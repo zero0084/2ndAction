@@ -1,0 +1,1 @@
+64.0min 99000m 72.4min-real HP 284/284 Lv86 99000m 0km/h assist=Active boss=True grounded=True y=-3.0 groundY=-3.0 pitHere=False pitNear=False near[boss:AncientDemon@4.4] abilities[attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]

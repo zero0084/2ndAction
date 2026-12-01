@@ -1,0 +1,63 @@
+== S: schedule ==
+[S] gates 1-100: 1,2,3,4,55,6,7,8,9,100,11,12,13,14,155,16,17,18,19,200,255,300,355,400,455,500,555,600,655,700,755,800,855,90r,91r,92r,93r,94r,95r,96r,97r,98r (42)
+[FAIL] S: 25-85km keeps 5km (mid) / 10km (big) classes (7 + 7)
+[S] after ONE MORE MILE? YES: 101,102,103,104,105,106,107,108,109,110
+[S] from 19500m next gate 20000m
+[S] from 20000m next gate 25000m
+[S] from 20500m next gate 25000m
+[S] from 22000m next gate 25000m
+[S] from 24990m next gate 25000m
+[S] from 25000m next gate 30000m
+[S] from 29000m next gate 30000m
+[S] from 44000m next gate 45000m
+[S] from 84000m next gate 85000m
+[S] from 85000m next gate 90000m
+[S] from 86000m next gate 90000m
+[S] from 88500m next gate 90000m
+[S] from 89500m next gate 90000m
+== B: 20km -> 25km ==
+[watch] boss phase start d=20000 gateK=20 class=10 key= decision=
+[B] after 20km: next 25000m decision=next 21000m
+[watch] boss phase start d=25000 gateK=25 class=5 key=Sky/Fenrir decision=next 21000m
+[B] after 25km: next 30000m
+[watch] boss phase start d=30000 gateK=30 class=10 key=Sky/Majin decision=next 26000m
+== C: 85km -> 90km ==
+[watch] boss phase start d=85000 gateK=85 class=5 key= decision=
+[C] after 85km: next 90000m decision=next 86000m
+[watch] boss phase start d=90001 gateK=90 class=R key= decision=next 86000m
+[C] rush active=True at 90001m rushGate=90
+== R: run resumed past skipped gates ==
+[watch] boss phase start d=20000 gateK=20 class=10 key= decision=
+[R] ran to 23201m with the 20km boss alive=1 resumed=True
+[R] after the kill: next 25000m decision=skipped 21000-23000m pendingSkipped=3 phase=False
+[watch] boss phase start d=25000 gateK=25 class=5 key=Cave/Basilisk decision=skipped 21000-23000m
+== K: CONTINUE ==
+K 20km: saved checkpoint 20034m (d=20034)
+K 20km: resumed at 20034m next gate 25000m
+[watch] boss phase start d=25000 gateK=25 class=5 key= decision=
+K 22.5km: saved checkpoint 22534m (d=22534)
+K 22.5km: resumed at 22534m next gate 25000m
+[watch] boss phase start d=25000 gateK=25 class=5 key= decision=
+K 85km: saved checkpoint 85034m (d=85034)
+K 85km: resumed at 85034m next gate 90000m
+[watch] boss phase start d=90002 gateK=90 class=R key= decision=
+K 87km: saved checkpoint 87034m (d=87034)
+K 87km: resumed at 87034m next gate 90000m
+[watch] boss phase start d=90001 gateK=90 class=R key= decision=
+== P: sprint departure ==
+[LG30] ring rewards: success 0 = card 0 + MILE 0 + none 0; ring MILE 0 (x100); allMaxed start=False notices=0; feed 'no card' rows 0; pool [deck 12: pickable 12, runLv9 0, sacrifice-blocked 0, ultimate-blocked 0, missing 0, pool 12]; charH 208/1080 ringAlign 0.714
+[LG30] last_corridor -> 30000m: grants 29 (+no candidate 0) / expected 29, rings 0/5 missed 5 choices 0, sprint 25.0s (x3 = 8.3s real) paused 0.0s, enemies 0, boss frames 0, deck 12
+[LG30] arrival: d=29751 (exp 29750) gate=30000 gateK=30 speed=112km/h naturalMul=5.56 Lv=28 exp=1 skipped=29750 mileDist=0.515625 checkpoint=29750 history=29 lifetime +0 fixedPits=0 safeAhead=62m
+[LG30] go: resumed 0.00s after the overlay ended its run, worst frame 46ms, d at go 29751
+[watch] boss phase start d=30000 gateK=30 class=10 key= decision=
+[LG30] boss at the destination: Cave/Mole 30km: ラスダン 10,000m格 Cave/Mole(候補27/27、直近3体を除外) HP×2.6 被弾×1.2 alive=2 d=30000
+[P] after the 30km boss: next 1000m
+[FAIL] P: after the sprint's 30km boss the next gate is 35km (1000)
+[FAIL] P: the 35km gate boss appears (gate 1km, d=0, )
+[FAIL] P: only the 35km boss between 30 and 35km ()
+[all] boss phase starts: 20000m gate=20km(10) rush=False | 25000m gate=25km(5) rush=False | 30000m gate=30km(10) rush=False | 85000m gate=85km(5) rush=False | 90001m gate=90km(R) rush=True | 20000m gate=20km(10) rush=False | 25000m gate=25km(5) rush=False | 25000m gate=25km(5) rush=False | 25000m gate=25km(5) rush=False | 90002m gate=90km(R) rush=True | 90001m gate=90km(R) rush=True | 30000m gate=30km(10) rush=False
+[ldgate] test machine save restored
+
+failures=4 warnings=0
+4 CHECK(S) FAILED
+NO EXCEPTIONS LOGGED

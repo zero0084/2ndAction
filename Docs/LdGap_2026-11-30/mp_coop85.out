@@ -1,0 +1,9 @@
+== nat4 (local coop) after 250s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=148 maxStepErr=4.938 maxSte | Exception 0
+NATRESULT run=0 me=P1 kind=lost shownMile=227 walletShown=0 savedMile=0 runMile=227 dist=85000.4 hud=85000.4 lv=3 up=2 kills=4 bkills=0 reason= share=4 vs=- rows=[P1:Down:0.0/85067.9:k4:b0 P3:Down:0.0/85053.5:k1:b0 P2:Down:0.0/85060.1:k0:b0 P4:Down:0.0/85065.1:k2:b0] ops=38/39/miss1
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=150 maxStepErr=2.672 maxSte | Exception 0
+NATRESULT run=0 me=P2 kind=lost shownMile=227 walletShown=0 savedMile=0 runMile=227 dist=85000.4 hud=85000.4 lv=3 up=2 kills=0 bkills=0 reason= share=4 vs=- rows=[P1:Down:0.0/85067.9:k4:b0 P3:Down:0.0/85053.5:k1:b0 P2:Down:0.0/85060.1:k0:b0 P4:Down:0.0/85065.1:k2:b0] ops=31/33/miss2
+p3_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=152 maxStepErr=2.672 maxSte | Exception 0
+NATRESULT run=0 me=P3 kind=lost shownMile=227 walletShown=0 savedMile=0 runMile=227 dist=85000.4 hud=85000.4 lv=3 up=2 kills=1 bkills=0 reason= share=4 vs=- rows=[P1:Down:0.0/85067.9:k4:b0 P3:Down:0.0/85053.5:k1:b0 P2:Down:0.0/85060.1:k0:b0 P4:Down:0.0/85065.1:k2:b0] ops=47/49/miss2
+p4_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=149 maxStepErr=2.672 maxSte | Exception 0
+NATRESULT run=0 me=P4 kind=lost shownMile=227 walletShown=0 savedMile=0 runMile=227 dist=84931.0 hud=85000.4 lv=3 up=2 kills=2 bkills=0 reason= share=4 vs=- rows=[P1:Down:0.0/85067.9:k4:b0 P3:Down:0.0/85053.5:k1:b0 P2:Down:0.0/85060.1:k0:b0 P4:Down:0.0/85065.1:k2:b0] ops=138/148/miss10

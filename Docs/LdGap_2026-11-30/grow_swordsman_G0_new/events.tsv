@@ -1,0 +1,337 @@
+t	dist	kind	detail
+0.0	0	start	swordsman_B swordsman last_corridor growth0 seed11 normal engage100
+0.1	0	assist	always on
+20.5	91	hit	HPZero:Obstacle:Rock -10 -> 50 near[obstacle:Obstacle_Rock@1.6]
+29.1	135	pick	levelup [sonic_blade,boss_killer,vampire] -> boss_killer (priority#2)
+29.1	135	pick	levelup [sonic_blade,boss_killer,vampire] -> boss_killer (priority#2)
+36.6	183	hit	HPZero:Obstacle:Rock -10 -> 50 near[enemy:Enemy@1.4;obstacle:Obstacle_Rock@1.4]
+41.6	214	pick	levelup [shield,sonic_blade,boss_killer] -> boss_killer (priority#2)
+41.6	214	pick	levelup [shield,sonic_blade,boss_killer] -> boss_killer (priority#2)
+47.7	249	hit	HPZero:Obstacle:Rock -10 -> 50 near[obstacle:Obstacle_Rock@1.6]
+68.1	375	pick	levelup [shield,heart_up,vampire] -> heart_up (priority#1)
+68.1	375	pick	levelup [shield,heart_up,vampire] -> heart_up (priority#1)
+106.4	624	pick	levelup [attack_up,speed_up,phoenix] -> attack_up (priority#0)
+106.4	624	pick	levelup [attack_up,speed_up,phoenix] -> attack_up (priority#0)
+106.5	625	hit	HPZero:EnemyMelee:DiveHitbox -10 -> 60 near[enemy:Enemy@-1.6;enemy:Enemy@-0.2]
+139.8	874	pick	levelup [second_wind,vampire,iron_will] -> vampire (priority#5)
+139.8	874	pick	levelup [second_wind,vampire,iron_will] -> vampire (priority#5)
+139.9	875	hit	HPZero:EnemyMelee:DiveHitbox -10 -> 70 near[enemy:Enemy@0.9]
+156.7	1000	boss_start	
+162.5	1000	hit	HPZero:BossCombatPart:Hitbox_Bite -10 -> 62 near[boss:Wolf@-1.4]
+169.1	1000	pick	boss [iron_will,boss_killer,second_wind] -> boss_killer (priority#2)
+169.1	1000	pick	boss [iron_will,boss_killer,second_wind] -> boss_killer (priority#2)
+169.1	1000	boss_end	Wolf 12.4s
+192.0	1190	pick	levelup [vampire,attack_speed_up,double_attack] -> attack_speed_up (priority#4)
+192.0	1190	pick	levelup [vampire,attack_speed_up,double_attack] -> attack_speed_up (priority#4)
+198.8	1252	hit	HPZero:Enemy:Enemy -10 -> 70 near[enemy:Enemy@1.9]
+230.0	1562	hit	HPZero:Obstacle:GiantRock -10 -> 66 near[enemy:Enemy@2.6;enemy:Enemy@-3.8;obstacle:Obstacle_GiantRock@1.7]
+233.2	1595	pick	levelup [attack_up,phoenix,sonic_blade] -> attack_up (priority#0)
+233.2	1595	pick	levelup [attack_up,phoenix,sonic_blade] -> attack_up (priority#0)
+267.1	2000	boss_start	
+270.6	2000	hit	HPZero:BossCombatPart:Hitbox_Rush -10 -> 70 near[boss:Centipede@2.6]
+273.3	2000	hit	HPZero:BossCombatPart:Hitbox_Sweep -10 -> 61 near[boss:Centipede@-1.6]
+276.7	2000	pick	boss [speed_up,attack_up,attack_speed_up] -> attack_up (priority#0)
+276.7	2000	pick	boss [speed_up,attack_up,attack_speed_up] -> attack_up (priority#0)
+276.7	2000	boss_end	Centipede 9.6s
+277.5	2004	pick	levelup [double_attack,shield,second_wind] -> shield (priority#3)
+277.5	2004	pick	levelup [double_attack,shield,second_wind] -> shield (priority#3)
+291.9	2205	pick	levelup [attack_speed_up,heart_up,double_attack] -> heart_up (priority#1)
+291.9	2205	pick	levelup [attack_speed_up,heart_up,double_attack] -> heart_up (priority#1)
+306.0	2409	pick	levelup [double_attack,vampire,second_wind] -> vampire (priority#5)
+306.0	2409	pick	levelup [double_attack,vampire,second_wind] -> vampire (priority#5)
+334.0	2909	hit	DeathY -10 -> 90 near[]
+339.2	3000	boss_start	
+347.5	3000	pick	boss [phoenix,double_attack,attack_speed_up] -> attack_speed_up (priority#4)
+347.5	3000	pick	boss [phoenix,double_attack,attack_speed_up] -> attack_speed_up (priority#4)
+347.5	3000	boss_end	Dragon 8.3s
+348.3	3006	pick	levelup [attack_up,phoenix,speed_up] -> attack_up (priority#0)
+348.3	3006	pick	levelup [attack_up,phoenix,speed_up] -> attack_up (priority#0)
+367.9	3470	hit	HPZero:CeilingSpike -10 -> 90 near[enemy:Enemy@2.4;enemy:Enemy@0.6;enemy:Enemy@1.2;enemy:Enemy@-1.2]
+376.5	3699	pick	levelup [heart_up,sonic_blade,attack_speed_up] -> heart_up (priority#1)
+376.5	3699	pick	levelup [heart_up,sonic_blade,attack_speed_up] -> heart_up (priority#1)
+387.4	4000	boss_start	
+397.1	4000	pick	boss [vampire,double_attack,shield] -> shield (priority#3)
+397.1	4000	pick	boss [vampire,double_attack,shield] -> shield (priority#3)
+397.1	4000	boss_end	Wolf 9.7s
+409.8	4344	pick	levelup [attack_up,iron_will,second_wind] -> attack_up (priority#0)
+409.8	4344	pick	levelup [attack_up,iron_will,second_wind] -> attack_up (priority#0)
+411.4	4389	hit	HPZero:CeilingSpike -10 -> 100 near[enemy:Enemy@2.3;enemy:Enemy@-1.1;enemy:Enemy@1.1;enemy:Enemy@0.5]
+433.5	5000	boss_start	
+433.5	5000	km	Lv=14 exp=7413 mile=2035 bossMile=776 bonusMile=857 enemyMile=402 distMile=0 timeoutKills=0 abil=6 stacks=20 lv9=0 bossKills=4 hp=110/110 nextGate=5000 [attack_up:6,heart_up:4,boss_killer:4,shield:2,attack_speed_up:2,vampire:2]
+445.5	5000	pick	boss [speed_up,heart_up,second_wind] -> heart_up (priority#1)
+445.5	5000	pick	boss [speed_up,heart_up,second_wind] -> heart_up (priority#1)
+445.5	5000	boss_end	GoblinRider 12.0s
+446.3	5009	pick	levelup [attack_speed_up,attack_up,iron_will] -> attack_up (priority#0)
+446.3	5009	pick	levelup [attack_speed_up,attack_up,iron_will] -> attack_up (priority#0)
+469.6	5668	pick	levelup [speed_up,vampire,iron_will] -> vampire (priority#5)
+469.6	5668	pick	levelup [speed_up,vampire,iron_will] -> vampire (priority#5)
+481.5	6000	boss_start	
+489.7	6000	pick	boss [heart_up,boss_killer,speed_up] -> heart_up (priority#1)
+489.7	6000	pick	boss [heart_up,boss_killer,speed_up] -> heart_up (priority#1)
+489.7	6000	boss_end	Dragon 8.2s
+505.0	6417	pick	levelup [speed_up,vampire,second_wind] -> vampire (priority#5)
+505.0	6417	pick	levelup [speed_up,vampire,second_wind] -> vampire (priority#5)
+525.9	7000	boss_start	
+535.5	7000	pick	boss [sonic_blade,attack_speed_up,double_attack] -> attack_speed_up (priority#4)
+535.5	7000	pick	boss [sonic_blade,attack_speed_up,double_attack] -> attack_speed_up (priority#4)
+535.5	7000	boss_end	Wolf 9.6s
+540.9	7139	hit	DeathY -10 -> 130 near[]
+544.1	7215	pick	levelup [sonic_blade,attack_speed_up,second_wind] -> attack_speed_up (priority#4)
+544.1	7215	pick	levelup [sonic_blade,attack_speed_up,second_wind] -> attack_speed_up (priority#4)
+562.5	7728	hit	DeathY -10 -> 130 near[]
+572.7	8000	boss_start	
+581.2	8000	pick	boss [attack_speed_up,speed_up,sonic_blade] -> attack_speed_up (priority#4)
+581.2	8000	pick	boss [attack_speed_up,speed_up,sonic_blade] -> attack_speed_up (priority#4)
+581.2	8000	boss_end	Dragon 8.5s
+584.9	8091	pick	levelup [iron_will,shield,attack_up] -> attack_up (priority#0)
+584.9	8091	pick	levelup [iron_will,shield,attack_up] -> attack_up (priority#0)
+617.3	9000	boss_start	
+623.2	9000	hit	HPZero:BossCombatPart:Hitbox_Bite -10 -> 130 near[boss:Centipede@-1.9]
+626.6	9000	pick	boss [iron_will,heart_up,phoenix] -> heart_up (priority#1)
+626.6	9000	pick	boss [iron_will,heart_up,phoenix] -> heart_up (priority#1)
+626.6	9000	boss_end	Centipede 9.4s
+627.4	9008	pick	levelup [sonic_blade,attack_up,shield] -> attack_up (priority#0)
+627.4	9008	pick	levelup [sonic_blade,attack_up,shield] -> attack_up (priority#0)
+662.9	10000	boss_start	
+662.9	10000	km	Lv=20 exp=14339 mile=5035 bossMile=2165 bonusMile=2257 enemyMile=613 distMile=0 timeoutKills=0 abil=6 stacks=31 lv9=1 bossKills=9 hp=150/150 nextGate=10000 [attack_up:9,heart_up:7,boss_killer:4,shield:2,attack_speed_up:5,vampire:4]
+679.0	10000	pick	boss [second_wind,boss_killer,sonic_blade] -> boss_killer (priority#2)
+679.0	10000	pick	boss [second_wind,boss_killer,sonic_blade] -> boss_killer (priority#2)
+679.0	10000	boss_end	Spider 16.1s
+679.8	10009	pick	levelup [shield,boss_killer,heart_up] -> heart_up (priority#1)
+679.8	10009	pick	levelup [shield,boss_killer,heart_up] -> heart_up (priority#1)
+692.1	10345	pick	levelup [phoenix,attack_speed_up,boss_killer] -> boss_killer (priority#2)
+692.1	10345	pick	levelup [phoenix,attack_speed_up,boss_killer] -> boss_killer (priority#2)
+715.6	11000	boss_start	
+725.3	11000	pick	boss [speed_up,heart_up,double_attack] -> heart_up (priority#1)
+725.3	11000	pick	boss [speed_up,heart_up,double_attack] -> heart_up (priority#1)
+725.3	11000	boss_end	Wolf 9.7s
+736.3	11297	pick	levelup [second_wind,phoenix,shield] -> shield (priority#3)
+736.3	11297	pick	levelup [second_wind,phoenix,shield] -> shield (priority#3)
+761.1	12000	boss_start	
+769.4	12000	pick	boss [iron_will,shield,attack_speed_up] -> shield (priority#3)
+769.4	12000	pick	boss [iron_will,shield,attack_speed_up] -> shield (priority#3)
+769.4	12000	boss_end	Dragon 8.3s
+779.9	12281	pick	levelup [iron_will,vampire,boss_killer] -> boss_killer (priority#2)
+779.9	12281	pick	levelup [iron_will,vampire,boss_killer] -> boss_killer (priority#2)
+806.9	13000	boss_start	
+816.1	13000	pick	boss [double_attack,vampire,second_wind] -> vampire (priority#5)
+816.1	13000	pick	boss [double_attack,vampire,second_wind] -> vampire (priority#5)
+816.1	13000	boss_end	Wolf 9.2s
+829.2	13352	pick	levelup [vampire,speed_up,attack_speed_up] -> attack_speed_up (priority#4)
+829.2	13352	pick	levelup [vampire,speed_up,attack_speed_up] -> attack_speed_up (priority#4)
+852.8	14000	boss_start	
+861.4	14000	pick	boss [shield,vampire,attack_speed_up] -> shield (priority#3)
+861.4	14000	pick	boss [shield,vampire,attack_speed_up] -> shield (priority#3)
+861.4	14000	boss_end	Dragon 8.6s
+873.5	14326	pick	levelup [second_wind,phoenix,fe|attack_up] -> fe|attack_up (final-evolution)
+873.5	14326	pick	levelup [second_wind,phoenix,fe|attack_up] -> fe|attack_up (final-evolution)
+898.5	15000	boss_start	
+898.5	15000	km	Lv=26 exp=22941 mile=8896 bossMile=4216 bonusMile=3950 enemyMile=730 distMile=0 timeoutKills=0 abil=6 stacks=41 lv9=2 bossKills=14 hp=190/190 nextGate=15000 [attack_up:9,heart_up:9,boss_killer:7,shield:5,attack_speed_up:6,vampire:5]
+901.5	15000	hit	HPZero:CeilingSpike -10 -> 180 near[boss:Majin@2.1]
+920.5	15000	pick	boss [speed_up,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+920.5	15000	pick	boss [speed_up,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+920.5	15000	boss_end	Majin 21.9s
+921.2	15008	pick	levelup [shield,attack_speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+921.2	15008	pick	levelup [shield,attack_speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+956.5	16000	boss_start	
+964.2	16000	pick	boss [attack_speed_up,shield,fe|heart_up] -> fe|heart_up (final-evolution)
+964.2	16000	pick	boss [attack_speed_up,shield,fe|heart_up] -> fe|heart_up (final-evolution)
+964.2	16000	boss_end	Dragon 7.6s
+970.3	16160	pick	levelup [shield,boss_killer,fe|heart_up] -> fe|heart_up (final-evolution)
+970.3	16160	pick	levelup [shield,boss_killer,fe|heart_up] -> fe|heart_up (final-evolution)
+1000.3	17000	boss_start	
+1012.2	17000	pick	boss [attack_speed_up,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+1012.2	17000	pick	boss [attack_speed_up,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+1012.2	17000	boss_end	Centipede 11.9s
+1031.1	17515	pick	levelup [attack_speed_up,phoenix,fe|heart_up] -> fe|heart_up (final-evolution)
+1031.1	17515	pick	levelup [attack_speed_up,phoenix,fe|heart_up] -> fe|heart_up (final-evolution)
+1048.6	18000	boss_start	
+1056.5	18000	pick	boss [boss_killer,second_wind,fe|heart_up] -> fe|heart_up (final-evolution)
+1056.5	18000	pick	boss [boss_killer,second_wind,fe|heart_up] -> fe|heart_up (final-evolution)
+1056.5	18000	boss_end	Dragon 8.0s
+1089.3	18903	pick	levelup [phoenix,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+1089.3	18903	pick	levelup [phoenix,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+1092.8	19000	boss_start	
+1102.8	19000	pick	boss [phoenix,sonic_blade,fe|heart_up] -> fe|heart_up (final-evolution)
+1102.8	19000	pick	boss [phoenix,sonic_blade,fe|heart_up] -> fe|heart_up (final-evolution)
+1102.8	19000	boss_end	Wolf 9.9s
+1115.5	19344	pick	levelup [sonic_blade,speed_up,fe|heart_up] -> fe|heart_up (final-evolution)
+1115.5	19344	pick	levelup [sonic_blade,speed_up,fe|heart_up] -> fe|heart_up (final-evolution)
+1139.9	20000	boss_start	
+1139.9	20000	km	Lv=31 exp=31810 mile=11697 bossMile=6435 bonusMile=4338 enemyMile=924 distMile=0 timeoutKills=0 abil=6 stacks=41 lv9=2 bossKills=19 hp=254/254 nextGate=20000 [attack_up:9,heart_up:9,boss_killer:7,shield:5,attack_speed_up:6,vampire:5]
+1162.2	20000	pick	boss [double_attack,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+1162.2	20000	pick	boss [double_attack,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+1162.2	20000	boss_end	Titan 22.2s
+1162.8	20006	pick	levelup [double_attack,attack_speed_up,fe|heart_up] -> fe|heart_up (final-evolution)
+1162.8	20006	pick	levelup [double_attack,attack_speed_up,fe|heart_up] -> fe|heart_up (final-evolution)
+1199.8	21040	pick	levelup [boss_killer,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+1199.8	21040	pick	levelup [boss_killer,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+1266.4	22904	pick	levelup [vampire,shield,fe|heart_up] -> fe|heart_up (final-evolution)
+1266.4	22904	pick	levelup [vampire,shield,fe|heart_up] -> fe|heart_up (final-evolution)
+1335.0	24805	pick	levelup [iron_will,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1335.0	24805	pick	levelup [iron_will,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1341.9	25000	boss_start	
+1341.9	25000	km	Lv=35 exp=38943 mile=13074 bossMile=7245 bonusMile=4338 enemyMile=1491 distMile=0 timeoutKills=0 abil=6 stacks=41 lv9=2 bossKills=20 hp=200/200 nextGate=25000 [attack_up:9,heart_up:9,boss_killer:7,shield:5,attack_speed_up:6,vampire:5]
+1359.2	25000	pick	boss [phoenix,double_attack,fe|heart_up] -> fe|heart_up (final-evolution)
+1359.2	25000	pick	boss [phoenix,double_attack,fe|heart_up] -> fe|heart_up (final-evolution)
+1359.2	25000	boss_end	Majin 17.3s
+1367.9	25230	pick	levelup [phoenix,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1367.9	25230	pick	levelup [phoenix,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1386.4	25744	pick	levelup [second_wind,iron_will,fe|heart_up] -> fe|heart_up (final-evolution)
+1386.4	25744	pick	levelup [second_wind,iron_will,fe|heart_up] -> fe|heart_up (final-evolution)
+1428.7	26917	hit	HPZero:Enemy:Air_air_black_imp -10 -> 244 near[enemy:Enemy@2.5;enemy:Air_air_black_imp@0.1]
+1458.2	27739	pick	levelup [boss_killer,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+1458.2	27739	pick	levelup [boss_killer,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+1512.4	29254	hit	HPZero:Enemy:Air_air_black_imp -10 -> 190 near[enemy:Air_air_black_imp@0.2;enemy:Air_air_wraith@0.4]
+1513.7	29281	hit	DeathY -20 -> 170 near[]
+1525.5	29594	hit	HPZero:CeilingSpike -10 -> 190 near[]
+1538.2	29944	pick	levelup [attack_speed_up,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+1538.2	29944	pick	levelup [attack_speed_up,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+1540.2	30000	boss_start	
+1540.2	30000	km	Lv=39 exp=47913 mile=14462 bossMile=8111 bonusMile=4368 enemyMile=1983 distMile=0 timeoutKills=0 abil=6 stacks=41 lv9=2 bossKills=21 hp=200/200 nextGate=30000 [attack_up:9,heart_up:9,boss_killer:7,shield:5,attack_speed_up:6,vampire:5]
+1546.2	30000	hit	HPZero:BossCombatPart:Hitbox_Bite -12 -> 188 near[boss:Wolf@2.2;boss:Leviathan@0.9]
+1560.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=11.4 front=6.2 relV=0.0 inv=True tgt=False dy=-2.9 h=0.0 w=0.0 phase=2 hp=1252/2200 broken=False swings=27 drops=20 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1561.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=6.1 front=0.9 relV=0.0 inv=True tgt=False dy=-2.9 h=0.0 w=0.0 phase=2 hp=1252/2200 broken=False swings=27 drops=20 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1562.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=3.9 front=-1.3 relV=0.0 inv=True tgt=False dy=0.5 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=29 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1563.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=3.6 front=-1.6 relV=0.0 inv=True tgt=False dy=-2.9 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=29 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1564.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=3.6 front=-1.6 relV=0.0 inv=True tgt=False dy=-2.9 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=29 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1565.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=3.6 front=-1.6 relV=0.0 inv=True tgt=False dy=-2.9 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=29 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1566.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=3.6 front=-1.6 relV=0.0 inv=True tgt=False dy=-2.9 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=29 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1567.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=3.6 front=-1.6 relV=0.0 inv=True tgt=False dy=-2.9 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=29 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1568.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=3.6 front=-1.6 relV=0.0 inv=True tgt=False dy=-4.4 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=30 drops=22 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1569.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=3.6 front=-1.6 relV=0.0 inv=True tgt=False dy=-4.9 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=31 drops=22 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+1570.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=3.6 front=-1.6 relV=0.0 inv=True tgt=False dy=-4.4 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=32 drops=22 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1571.2	30000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=5.9 front=0.7 relV=14.0 inv=True tgt=False dy=-4.9 h=0.0 w=0.0 phase=2 hp=1094/2200 broken=False swings=33 drops=22 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+1572.2	30000	boss_diag	SkyBoss_Leviathan act=Telegraph pose=Windup gap=7.1 front=1.9 relV=0.0 inv=False tgt=True dy=1.9 h=2.5 w=6.6 phase=2 hp=1094/2200 broken=False swings=34 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1573.3	30000	boss_diag	SkyBoss_Leviathan act=Telegraph pose=Windup gap=3.6 front=-1.6 relV=0.0 inv=True tgt=False dy=-1.1 h=2.5 w=6.6 phase=3 hp=857/2200 broken=False swings=38 drops=25 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+1574.3	30000	boss_diag	SkyBoss_Leviathan act=Telegraph pose=Idle gap=1.4 front=-3.8 relV=10.0 inv=False tgt=True dy=1.9 h=2.5 w=6.6 phase=3 hp=620/2200 broken=False swings=44 drops=28 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1575.3	30000	boss_diag	SkyBoss_Leviathan act=Telegraph pose=Idle gap=1.6 front=-3.6 relV=10.0 inv=False tgt=True dy=1.9 h=2.5 w=6.6 phase=3 hp=462/2200 broken=False swings=47 drops=30 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1576.3	30000	boss_diag	SkyBoss_Leviathan act=Telegraph pose=Idle gap=1.2 front=-4.0 relV=10.0 inv=False tgt=True dy=1.9 h=2.5 w=6.6 phase=3 hp=225/2200 broken=False swings=49 drops=33 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+1579.8	30000	pick	boss [attack_speed_up,speed_up,fe|heart_up] -> fe|heart_up (final-evolution)
+1579.8	30000	pick	boss [attack_speed_up,speed_up,fe|heart_up] -> fe|heart_up (final-evolution)
+1579.8	30000	boss_end	Wolf+Leviathan 39.6s
+1580.5	30006	pick	levelup [iron_will,shield,fe|heart_up] -> fe|heart_up (final-evolution)
+1580.5	30006	pick	levelup [iron_will,shield,fe|heart_up] -> fe|heart_up (final-evolution)
+1626.0	31277	hit	HPZero:CeilingSpike -10 -> 244 near[]
+1633.4	31474	hit	HPZero:CeilingSpike -10 -> 244 near[enemy:Enemy@1.1]
+1663.8	32305	hit	HPZero:Enemy:Enemy -20 -> 180 near[enemy:Enemy@1.6;enemy:Enemy@0.3;enemy:Enemy@1.2]
+1664.0	32305	pick	levelup [shield,phoenix,fe|attack_up] -> fe|attack_up (final-evolution)
+1664.0	32305	pick	levelup [shield,phoenix,fe|attack_up] -> fe|attack_up (final-evolution)
+1668.0	32415	hit	DeathY -20 -> 180 near[]
+1669.8	32453	hit	HPZero:CeilingSpike -10 -> 171 near[enemy:Enemy@1.3]
+1746.4	34576	hit	HPZero:Enemy:Air_air_wraith -10 -> 190 near[enemy:Air_air_ancient_drone@-1.8;enemy:Enemy@1.6;enemy:Air_air_wraith@0.1]
+1747.6	34599	hit	DeathY -20 -> 170 near[]
+1751.6	34699	pick	levelup [iron_will,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+1751.6	34699	pick	levelup [iron_will,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+1762.5	35000	boss_start	
+1762.5	35000	km	Lv=42 exp=55652 mile=16556 bossMile=9785 bonusMile=4368 enemyMile=2403 distMile=0 timeoutKills=0 abil=6 stacks=41 lv9=2 bossKills=23 hp=200/200 nextGate=35000 [attack_up:9,heart_up:9,boss_killer:7,shield:5,attack_speed_up:6,vampire:5]
+1772.2	35000	hit	HPZero:BossCombatPart:Hitbox_Rush -12 -> 188 near[boss:Scorpion@-0.2;boss:Centipede@-2.0;boss:Wolf@-3.3]
+1778.0	35000	pick	boss [vampire,phoenix,fe|heart_up] -> fe|heart_up (final-evolution)
+1778.0	35000	pick	boss [vampire,phoenix,fe|heart_up] -> fe|heart_up (final-evolution)
+1778.0	35000	boss_end	Scorpion+Centipede+Wolf|Scorpion+Wolf 15.5s
+1790.0	35321	pick	levelup [boss_killer,attack_speed_up,fe|heart_up] -> fe|heart_up (final-evolution)
+1790.0	35321	pick	levelup [boss_killer,attack_speed_up,fe|heart_up] -> fe|heart_up (final-evolution)
+1875.7	37692	hit	DeathY -20 -> 180 near[]
+1876.7	37706	pick	levelup [iron_will,boss_killer,fe|attack_up] -> fe|attack_up (final-evolution)
+1876.7	37706	pick	levelup [iron_will,boss_killer,fe|attack_up] -> fe|attack_up (final-evolution)
+1883.0	37880	hit	HPZero:EnemyMelee:DiveHitbox -10 -> 190 near[enemy:Air_air_black_imp@2.3;enemy:Enemy@2.5;enemy:Enemy@1.8;enemy:Enemy@1.0]
+1897.5	38280	hit	HPZero:Enemy:Enemy -20 -> 180 near[enemy:Enemy@0.9]
+1902.2	38406	hit	DeathY -20 -> 166 near[]
+1913.1	38673	hit	DeathY -20 -> 180 near[]
+1917.7	38790	hit	HPZero:CeilingSpike -10 -> 184 near[]
+1923.5	38942	hit	DeathY -20 -> 180 near[]
+1961.8	40000	boss_start	
+1961.8	40000	km	Lv=44 exp=63150 mile=18525 bossMile=11168 bonusMile=4368 enemyMile=2989 distMile=0 timeoutKills=0 abil=6 stacks=41 lv9=2 bossKills=26 hp=200/200 nextGate=40000 [attack_up:9,heart_up:9,boss_killer:7,shield:5,attack_speed_up:6,vampire:5]
+1981.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=4.0 front=1.1 relV=0.0 inv=False tgt=True dy=2.4 h=4.3 w=2.6 phase=1 hp=5096/6050 broken=False swings=49 drops=18 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1982.8	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=7.5 front=4.6 relV=9.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=1 hp=5096/6050 broken=False swings=50 drops=18 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1983.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=5.1 relV=0.0 inv=False tgt=True dy=5.3 h=4.3 w=2.6 phase=1 hp=5096/6050 broken=False swings=50 drops=18 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1984.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=5.1 relV=0.0 inv=False tgt=True dy=5.3 h=4.3 w=2.6 phase=1 hp=5096/6050 broken=False swings=50 drops=18 grounded=True kmh=0 fps=59 assist=Active/前攻撃(ボス)
+1985.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=5.1 relV=0.0 inv=False tgt=True dy=5.3 h=4.3 w=2.6 phase=1 hp=5096/6050 broken=False swings=50 drops=18 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1986.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=5.1 relV=0.0 inv=False tgt=True dy=5.3 h=4.3 w=2.6 phase=1 hp=5096/6050 broken=False swings=50 drops=18 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1987.8	40000	boss_diag	SkyBoss_MechDragon act=CloseIn pose=Move gap=3.1 front=0.2 relV=-9.0 inv=False tgt=True dy=3.3 h=4.3 w=2.6 phase=1 hp=5043/6050 broken=False swings=52 drops=19 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1988.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=5.6 front=2.6 relV=0.0 inv=False tgt=True dy=3.8 h=4.3 w=2.6 phase=1 hp=4990/6050 broken=False swings=55 drops=20 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1989.8	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=3.8 front=0.9 relV=-10.0 inv=False tgt=True dy=5.6 h=4.3 w=2.6 phase=1 hp=4990/6050 broken=False swings=57 drops=20 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+1990.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.5 relV=0.0 inv=False tgt=True dy=6.3 h=4.3 w=2.6 phase=1 hp=4990/6050 broken=False swings=58 drops=20 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+1991.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=5.8 h=4.3 w=2.6 phase=1 hp=4990/6050 broken=False swings=59 drops=20 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+1992.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=3.5 front=0.6 relV=0.0 inv=False tgt=True dy=4.9 h=4.3 w=2.6 phase=1 hp=4884/6050 broken=False swings=61 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1993.8	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=5.9 front=-8.8 relV=9.0 inv=False tgt=True dy=4.3 h=4.3 w=2.6 phase=1 hp=4884/6050 broken=False swings=65 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1994.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=5.9 front=-8.8 relV=0.0 inv=False tgt=True dy=3.5 h=4.3 w=2.6 phase=1 hp=4884/6050 broken=False swings=68 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1995.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=5.9 front=-8.8 relV=0.0 inv=False tgt=True dy=3.9 h=4.3 w=2.6 phase=1 hp=4884/6050 broken=False swings=70 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1996.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=5.9 front=-8.8 relV=0.0 inv=False tgt=True dy=3.4 h=4.3 w=2.6 phase=1 hp=4884/6050 broken=False swings=73 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1997.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=5.9 front=-8.8 relV=0.0 inv=False tgt=True dy=4.3 h=4.3 w=2.6 phase=1 hp=4884/6050 broken=False swings=76 drops=22 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1998.8	40000	boss_diag	SkyBoss_MechDragon act=CloseIn pose=Move gap=3.8 front=0.9 relV=-9.0 inv=False tgt=True dy=2.0 h=4.3 w=2.6 phase=1 hp=4884/6050 broken=False swings=77 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1999.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=4.5 front=1.6 relV=0.0 inv=False tgt=True dy=2.0 h=4.3 w=2.6 phase=1 hp=4725/6050 broken=False swings=80 drops=25 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2000.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=5.9 front=3.0 relV=0.0 inv=False tgt=True dy=1.2 h=4.3 w=2.6 phase=1 hp=4725/6050 broken=False swings=82 drops=25 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2001.8	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=2.5 front=-0.5 relV=0.0 inv=False tgt=True dy=1.6 h=4.3 w=2.6 phase=1 hp=4566/6050 broken=False swings=85 drops=28 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2002.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=True tgt=False dy=1.6 h=4.3 w=2.6 phase=2 hp=4513/6050 broken=False swings=88 drops=29 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+2003.8	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=4.7 front=-7.6 relV=9.0 inv=False tgt=True dy=1.5 h=4.3 w=2.6 phase=2 hp=4460/6050 broken=False swings=90 drops=30 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2004.8	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=7.1 front=-10.0 relV=0.0 inv=False tgt=True dy=2.7 h=4.3 w=2.6 phase=2 hp=4460/6050 broken=False swings=93 drops=30 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2005.8	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=7.4 front=-10.3 relV=0.0 inv=False tgt=True dy=4.1 h=4.3 w=2.6 phase=2 hp=4460/6050 broken=False swings=96 drops=30 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2006.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=6.9 front=4.0 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=4460/6050 broken=False swings=100 drops=30 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2007.8	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=3.5 front=0.6 relV=0.0 inv=False tgt=True dy=3.2 h=4.3 w=2.6 phase=2 hp=4460/6050 broken=False swings=102 drops=30 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2008.8	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=3.3 h=4.3 w=2.6 phase=2 hp=4301/6050 broken=False swings=105 drops=33 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2009.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=3.3 h=4.3 w=2.6 phase=2 hp=4142/6050 broken=False swings=108 drops=36 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2010.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=3.3 h=4.3 w=2.6 phase=2 hp=4036/6050 broken=False swings=111 drops=38 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2011.9	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=5.9 front=-8.8 relV=9.0 inv=False tgt=True dy=3.5 h=4.3 w=2.6 phase=2 hp=3983/6050 broken=False swings=113 drops=39 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2012.9	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Windup gap=13.4 front=-16.3 relV=0.0 inv=False tgt=True dy=1.7 h=4.3 w=2.6 phase=2 hp=3983/6050 broken=False swings=114 drops=39 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2013.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Attack gap=6.5 front=-9.5 relV=0.0 inv=False tgt=True dy=1.1 h=4.3 w=2.6 phase=2 hp=3983/6050 broken=False swings=117 drops=39 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+2014.7	40000	hit	DeathY -20 -> 180 near[boss:MechDragon@8.1]
+2014.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.7 front=-11.6 relV=0.0 inv=False tgt=True dy=1.6 h=4.3 w=2.6 phase=2 hp=3983/6050 broken=False swings=118 drops=39 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2015.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=9.0 front=-11.9 relV=0.0 inv=False tgt=True dy=1.5 h=4.3 w=2.6 phase=2 hp=3983/6050 broken=False swings=118 drops=39 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2016.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=7.7 front=-10.6 relV=0.0 inv=False tgt=True dy=1.5 h=4.3 w=2.6 phase=2 hp=3983/6050 broken=False swings=119 drops=39 grounded=True kmh=0 fps=60 assist=Active/前攻撃(寄る)
+2017.9	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=3.4 front=0.4 relV=-9.0 inv=False tgt=True dy=1.8 h=4.3 w=2.6 phase=2 hp=3983/6050 broken=False swings=123 drops=39 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2018.9	40000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.1 front=0.1 relV=0.0 inv=False tgt=True dy=1.8 h=4.3 w=2.6 phase=2 hp=3792/6050 broken=False swings=125 drops=42 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2019.9	40000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.1 front=0.1 relV=0.0 inv=False tgt=True dy=1.8 h=4.3 w=2.6 phase=2 hp=3585/6050 broken=False swings=128 drops=45 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2020.9	40000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.1 front=0.1 relV=0.0 inv=False tgt=True dy=1.8 h=4.3 w=2.6 phase=2 hp=3378/6050 broken=False swings=131 drops=48 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2021.9	40000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.1 front=0.1 relV=0.0 inv=False tgt=True dy=1.8 h=4.3 w=2.6 phase=2 hp=3171/6050 broken=False swings=134 drops=51 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2022.9	40000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.1 front=0.1 relV=0.0 inv=False tgt=True dy=1.8 h=4.3 w=2.6 phase=2 hp=3065/6050 broken=False swings=136 drops=53 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2023.9	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=5.4 front=-8.3 relV=9.0 inv=False tgt=True dy=2.2 h=4.3 w=2.6 phase=2 hp=3012/6050 broken=False swings=139 drops=54 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2024.9	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=5.9 front=-8.8 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=3012/6050 broken=False swings=142 drops=54 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2025.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=5.9 front=-8.9 relV=0.0 inv=False tgt=True dy=3.5 h=4.3 w=2.6 phase=2 hp=3012/6050 broken=False swings=145 drops=54 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2026.4	40000	hit	DeathY -20 -> 180 near[boss:MechDragon@6.8]
+2026.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=10.7 front=-13.6 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=3012/6050 broken=False swings=145 drops=54 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2027.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=5.9 front=-8.8 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=3012/6050 broken=False swings=147 drops=54 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2028.6	40000	hit	DeathY -20 -> 160 near[boss:MechDragon@6.2]
+2028.9	40000	boss_diag	SkyBoss_MechDragon act=CloseIn pose=Move gap=6.3 front=3.4 relV=-9.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=3012/6050 broken=False swings=148 drops=54 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2029.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=2853/6050 broken=False swings=151 drops=57 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2030.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=5.9 front=2.9 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=2853/6050 broken=False swings=153 drops=57 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2031.8	40000	hit	DeathY -20 -> 144 near[boss:MechDragon@2.5]
+2031.9	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=5.5 front=2.6 relV=0.0 inv=False tgt=True dy=7.0 h=4.3 w=2.6 phase=2 hp=2853/6050 broken=False swings=154 drops=57 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2032.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.4 front=-0.5 relV=0.0 inv=False tgt=True dy=0.2 h=4.3 w=2.6 phase=2 hp=2694/6050 broken=False swings=157 drops=60 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+2033.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.7 front=-0.2 relV=0.0 inv=False tgt=True dy=-1.0 h=4.3 w=2.6 phase=2 hp=2535/6050 broken=False swings=160 drops=63 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2034.9	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=6.2 front=-9.1 relV=9.0 inv=False tgt=True dy=3.8 h=4.3 w=2.6 phase=2 hp=2535/6050 broken=False swings=163 drops=63 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2035.9	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=12.0 front=-14.9 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=2535/6050 broken=False swings=163 drops=63 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2036.9	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=9.9 front=-12.8 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=2535/6050 broken=False swings=163 drops=63 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2037.9	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=6.1 front=3.2 relV=0.0 inv=False tgt=True dy=3.6 h=4.3 w=2.6 phase=2 hp=2535/6050 broken=False swings=165 drops=63 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2038.5	40000	hit	DeathY -20 -> 134 near[boss:MechDragon@5.1]
+2038.9	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=3.6 front=0.7 relV=-10.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=2 hp=2535/6050 broken=False swings=165 drops=63 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2039.9	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=2.4 front=-0.5 relV=0.0 inv=True tgt=False dy=2.9 h=4.3 w=2.6 phase=3 hp=2376/6050 broken=False swings=168 drops=66 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2041.0	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Idle gap=2.4 front=-0.5 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2376/6050 broken=False swings=171 drops=66 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+2042.0	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=5.8 front=-8.7 relV=9.0 inv=False tgt=True dy=3.2 h=4.3 w=2.6 phase=3 hp=2376/6050 broken=False swings=174 drops=66 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2042.6	40000	hit	DeathY -20 -> 119 near[boss:MechDragon@7.1]
+2043.0	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=10.9 front=-13.9 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2376/6050 broken=False swings=174 drops=66 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2044.0	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=6.0 front=-8.9 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2376/6050 broken=False swings=176 drops=66 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2044.7	40000	hit	DeathY -20 -> 99 near[boss:MechDragon@6.2]
+2045.0	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=7.3 front=-10.3 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2376/6050 broken=False swings=177 drops=66 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2046.0	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=5.9 front=-8.8 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2376/6050 broken=False swings=180 drops=66 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2046.9	40000	hit	DeathY -20 -> 79 near[boss:MechDragon@7.0]
+2047.0	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=12.5 front=-15.4 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2376/6050 broken=False swings=181 drops=66 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2048.0	40000	boss_diag	SkyBoss_MechDragon act=CloseIn pose=Move gap=5.2 front=2.3 relV=-9.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2376/6050 broken=False swings=182 drops=66 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2049.0	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=4.6 front=1.7 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2270/6050 broken=False swings=185 drops=68 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2050.0	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=12.3 front=9.4 relV=0.0 inv=False tgt=True dy=5.5 h=4.3 w=2.6 phase=3 hp=2270/6050 broken=False swings=186 drops=68 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2051.0	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=9.9 front=7.0 relV=0.0 inv=False tgt=True dy=6.0 h=4.3 w=2.6 phase=3 hp=2270/6050 broken=False swings=186 drops=68 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2052.0	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=9.7 front=6.8 relV=0.0 inv=False tgt=True dy=6.0 h=4.3 w=2.6 phase=3 hp=2270/6050 broken=False swings=187 drops=68 grounded=True kmh=0 fps=60 assist=Active/前攻撃(寄る)
+2053.1	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=4.2 front=1.2 relV=0.0 inv=False tgt=True dy=8.5 h=4.3 w=2.6 phase=3 hp=2270/6050 broken=False swings=188 drops=68 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2053.1	40000	hit	DeathY -20 -> 62 near[boss:MechDragon@4.2]
+2054.1	40000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=2.3 front=-0.6 relV=0.0 inv=False tgt=True dy=5.4 h=4.3 w=2.6 phase=3 hp=2270/6050 broken=False swings=190 drops=68 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+2055.1	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=5.1 h=4.3 w=2.6 phase=3 hp=2270/6050 broken=False swings=191 drops=68 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+2056.1	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=4.2 h=4.3 w=2.6 phase=3 hp=2270/6050 broken=False swings=193 drops=68 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2057.1	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=6.6 front=-9.5 relV=9.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=3 hp=2164/6050 broken=False swings=194 drops=70 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2058.1	40000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Windup gap=9.1 front=6.2 relV=0.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=3 hp=2164/6050 broken=False swings=194 drops=70 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2058.4	40000	hit	HPZero:BossCombatPart:Hitbox_Laser -24 -> 41 near[boss:MechDragon@9.0]
+2059.1	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Attack gap=6.9 front=3.9 relV=0.0 inv=False tgt=True dy=3.2 h=4.3 w=2.6 phase=3 hp=2164/6050 broken=False swings=197 drops=70 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2060.0	40000	hit	DeathY -20 -> 21 near[boss:MechDragon@7.8]
+2060.1	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Attack gap=14.9 front=12.0 relV=0.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=3 hp=2164/6050 broken=False swings=198 drops=70 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+2061.2	40000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=9.2 front=6.3 relV=0.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=3 hp=2164/6050 broken=False swings=198 drops=70 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2061.7	40000	hit	HPZero:BossCombatPart:Hitbox_Laser -24 -> 0 near[boss:MechDragon@8.9]
+2061.7	40000	dead	HPZero:BossCombatPart:Hitbox_Laser

@@ -1,0 +1,1 @@
+34.0min 40000m 38.2min-real HP 139/200 Lv44 40000m 0km/h assist=Active boss=True grounded=True y=-1.5 groundY=-1.5 pitHere=False pitNear=True near[boss:MechDragon@2.4] abilities[attack_up:9,heart_up:9,boss_killer:7,shield:5,attack_speed_up:6,vampire:5]

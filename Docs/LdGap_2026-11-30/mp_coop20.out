@@ -1,0 +1,5 @@
+== nat4 (local coop) after 1200s
+p1_host: SUMMARY reason=NAT time limit 10 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=573 maxStepE | Exception 2
+p2_join: SUMMARY reason=NAT time limit 10 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=577 maxStepE | Exception 1
+p3_join: SUMMARY reason=NAT time limit 10 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=571 maxStepE | Exception 0
+p4_join: SUMMARY reason=NAT time limit 10 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=575 maxStepE | Exception 0

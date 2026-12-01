@@ -223,6 +223,7 @@ public partial class QaSweep
         bool lastDungeonPartialFinale = lastDungeon && partialAt >= 99999f; // ラスダン 100km の部分試験は最終戦の突破まで
         float lastProgressT = 0f, lastProgressD = 0f, snapAt = 0f, progressAt = 0f, memAt = 0f;
         // 2026-11-30(ラスダンのボス間隔の比較): 5km ごとの成長の控え(km イベント)と、指定の距離で止める(-blStopAt m。ボス戦の外で止める)
+        blTimeoutKill = Arg("-blTimeoutKill", "0") == "1"; blTimeoutKills = 0;
         float blKmNext = 5000f, blStopAt = float.Parse(Arg("-blStopAt", "0"), System.Globalization.CultureInfo.InvariantCulture);
         bool wasBoss = false;
         while (true)
@@ -286,7 +287,16 @@ public partial class QaSweep
                         }
                     }
                 }
-                if (blT - blCurBoss.t0 > bl.bossLimit)
+                // 2026-11-30(長い比較の続行): -blTimeoutKill 1 = 上限を超えたボスは試験が倒して続ける(撃破の報酬は通常どおり。回数は notes に残す)
+                if (blT - blCurBoss.t0 > bl.bossLimit && blTimeoutKill)
+                {
+                    if (!blCurBoss.timedOut) { blCurBoss.timedOut = true; blTimeoutKills++; BlEvent("boss_timeout_kill", $"{blCurBoss.names} @{blCurBoss.dist:F0}m HP残り{blCurBoss.hpLeftFrac:P0}"); }
+                    foreach (var wb in FindObjectsByType<WildBossBase>(FindObjectsSortMode.None)) if (wb != null && !wb.IsDead && !(wb is ReaperSisterBoss)) wb.TakeDamage(Mathf.Max(99999, wb.Hp), wb.CenterWorld);
+                    foreach (var dc in FindObjectsByType<DragonController>(FindObjectsSortMode.None)) if (dc != null && !dc.IsDead) dc.TakeDamage(Mathf.Max(99999, dc.Hp));
+                    foreach (var mj in FindObjectsByType<MajinController>(FindObjectsSortMode.None)) if (mj != null && !mj.IsDead) mj.TakeDamage(Mathf.Max(99999, mj.Hp));
+                    bl.notes = $"{bl.notes.Split('|')[0]}| timeoutKills={blTimeoutKills}";
+                }
+                else if (blT - blCurBoss.t0 > bl.bossLimit)
                 {
                     blCurBoss.seconds = blT - blCurBoss.t0; blCurBoss.timedOut = true;
                     bl.outcome = "boss_timeout"; bl.cause = "検証の時間上限(ボス戦)内に撃破できず"; // ゲームの敗北ではない(ゲームにボス戦の時間制限は無い)
@@ -474,13 +484,14 @@ public partial class QaSweep
     }
 
     // 成長の控え(2026-11-30): レベル / 累計EXP / MILE(内訳)/ 能力の段の合計と数 / ボス撃破 / HP / 次の関門
+    bool blTimeoutKill; int blTimeoutKills;
     string BlGrowth()
     {
         var abil = BlAbilities().Split(',').Where(x => x.Contains(':')).ToList();
         int stacks = abil.Sum(x => int.TryParse(x.Substring(x.LastIndexOf(':') + 1), out int s) ? s : 0);
         var bmG = BossManager.Instance;
         return $"Lv={gm.Level} exp={gm.TotalExpEarned:F0} mile={gm.RunMile} bossMile={gm.RunBossMile} bonusMile={gm.RunBonusMile} enemyMile={gm.RunEnemyMile} distMile={gm.RunDistanceMile}"
-            + $" abil={abil.Count} stacks={stacks} lv9={abil.Count(x => x.EndsWith(":9"))} bossKills={gm.BossKillCount} hp={gm.Lives}/{gm.MaxLives} nextGate={(bmG != null ? bmG.NextBossDistance : 0f):F0} [{string.Join(",", abil)}]";
+            + $" timeoutKills={blTimeoutKills} abil={abil.Count} stacks={stacks} lv9={abil.Count(x => x.EndsWith(":9"))} bossKills={gm.BossKillCount} hp={gm.Lives}/{gm.MaxLives} nextGate={(bmG != null ? bmG.NextBossDistance : 0f):F0} [{string.Join(",", abil)}]";
     }
 
     string BlAbilities()

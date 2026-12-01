@@ -1,0 +1,1044 @@
+t	dist	kind	detail
+0.0	0	start	swordsman_B swordsman last_corridor growth0 seed11 normal engage100
+0.1	0	assist	always on
+20.7	93	hit	HPZero:Obstacle:Rock -10 -> 50 near[obstacle:Obstacle_Rock@-1.4]
+26.2	120	pick	levelup [attack_up,sonic_blade,phoenix] -> attack_up (priority#0)
+26.2	120	pick	levelup [attack_up,sonic_blade,phoenix] -> attack_up (priority#0)
+40.2	210	pick	levelup [double_attack,boss_killer,sonic_blade] -> boss_killer (priority#2)
+40.2	210	pick	levelup [double_attack,boss_killer,sonic_blade] -> boss_killer (priority#2)
+41.2	215	hit	HPZero:Obstacle:Wall -10 -> 50 near[enemy:Enemy@-3.9;obstacle:Obstacle_Wall@1.3]
+54.5	291	hit	HPZero:Obstacle:Rock -10 -> 40 near[obstacle:Obstacle_Rock@1.6]
+71.2	390	pick	levelup [vampire,speed_up,attack_speed_up] -> attack_speed_up (priority#4)
+71.2	390	pick	levelup [vampire,speed_up,attack_speed_up] -> attack_speed_up (priority#4)
+110.3	644	pick	levelup [second_wind,attack_speed_up,speed_up] -> attack_speed_up (priority#4)
+110.3	644	pick	levelup [second_wind,attack_speed_up,speed_up] -> attack_speed_up (priority#4)
+148.9	930	pick	levelup [vampire,sonic_blade,heart_up] -> heart_up (priority#1)
+148.9	930	pick	levelup [vampire,sonic_blade,heart_up] -> heart_up (priority#1)
+158.0	1000	boss_start	
+170.9	1000	pick	boss [speed_up,sonic_blade,attack_speed_up] -> attack_speed_up (priority#4)
+170.9	1000	pick	boss [speed_up,sonic_blade,attack_speed_up] -> attack_speed_up (priority#4)
+170.9	1000	boss_end	Wolf 13.0s
+198.5	1244	pick	levelup [sonic_blade,shield,double_attack] -> shield (priority#3)
+198.5	1244	pick	levelup [sonic_blade,shield,double_attack] -> shield (priority#3)
+232.4	1580	pick	levelup [phoenix,second_wind,boss_killer] -> boss_killer (priority#2)
+232.4	1580	pick	levelup [phoenix,second_wind,boss_killer] -> boss_killer (priority#2)
+267.3	2000	boss_start	
+275.4	2000	hit	HPZero:BossCombatPart:Hitbox_Rush -10 -> 70 near[boss:Centipede@1.1]
+278.4	2000	pick	boss [attack_speed_up,vampire,iron_will] -> attack_speed_up (priority#4)
+278.4	2000	pick	boss [attack_speed_up,vampire,iron_will] -> attack_speed_up (priority#4)
+278.4	2000	boss_end	Centipede 11.1s
+279.1	2004	pick	levelup [speed_up,vampire,phoenix] -> vampire (priority#5)
+279.1	2004	pick	levelup [speed_up,vampire,phoenix] -> vampire (priority#5)
+289.7	2147	pick	levelup [iron_will,second_wind,sonic_blade] -> sonic_blade (priority#6)
+289.7	2147	pick	levelup [iron_will,second_wind,sonic_blade] -> sonic_blade (priority#6)
+299.4	2290	pick	levelup [speed_up,phoenix,attack_up] -> attack_up (priority#0)
+299.4	2290	pick	levelup [speed_up,phoenix,attack_up] -> attack_up (priority#0)
+316.8	2566	hit	DeathY -10 -> 80 near[]
+322.8	2657	hit	DeathY -10 -> 80 near[]
+329.1	2762	hit	HPZero:Enemy:Enemy -10 -> 70 near[enemy:Enemy@3.8;enemy:Enemy@0.5]
+333.9	2849	pick	levelup [phoenix,vampire,boss_killer] -> boss_killer (priority#2)
+333.9	2849	pick	levelup [phoenix,vampire,boss_killer] -> boss_killer (priority#2)
+341.4	3000	boss_start	
+349.1	3000	pick	boss [attack_up,vampire,double_attack] -> attack_up (priority#0)
+349.1	3000	pick	boss [attack_up,vampire,double_attack] -> attack_up (priority#0)
+349.1	3000	boss_end	Dragon 7.7s
+369.7	3482	pick	levelup [phoenix,speed_up,attack_speed_up] -> attack_speed_up (priority#4)
+369.7	3482	pick	levelup [phoenix,speed_up,attack_speed_up] -> attack_speed_up (priority#4)
+388.3	4000	boss_start	
+397.7	4000	pick	boss [heart_up,attack_up,double_attack] -> attack_up (priority#0)
+397.7	4000	pick	boss [heart_up,attack_up,double_attack] -> attack_up (priority#0)
+397.7	4000	boss_end	Centipede 9.5s
+400.2	4059	pick	levelup [heart_up,double_attack,phoenix] -> heart_up (priority#1)
+400.2	4059	pick	levelup [heart_up,double_attack,phoenix] -> heart_up (priority#1)
+410.4	4345	pick	levelup [vampire,double_attack,attack_speed_up] -> attack_speed_up (priority#4)
+410.4	4345	pick	levelup [vampire,double_attack,attack_speed_up] -> attack_speed_up (priority#4)
+432.9	4964	pick	levelup [double_attack,heart_up,iron_will] -> heart_up (priority#1)
+432.9	4964	pick	levelup [double_attack,heart_up,iron_will] -> heart_up (priority#1)
+434.2	5000	boss_start	
+434.2	5000	km	Lv=16 exp=8586 mile=2945 bossMile=788 bonusMile=1741 enemyMile=416 distMile=0 timeoutKills=0 abil=7 stacks=22 lv9=0 bossKills=4 hp=120/120 nextGate=5000 [attack_up:5,heart_up:4,boss_killer:4,shield:1,attack_speed_up:6,vampire:1,sonic_blade:1]
+449.9	5000	hit	HPZero:CaveBoss:Majin:bandLow -20 -> 100 near[boss:Majin@7.0]
+452.4	5000	hit	DeathY -10 -> 90 near[boss:Majin@10.7]
+455.9	5000	pick	boss [iron_will,double_attack,vampire] -> vampire (priority#5)
+455.9	5000	pick	boss [iron_will,double_attack,vampire] -> vampire (priority#5)
+455.9	5000	boss_end	Majin 21.7s
+475.3	5527	pick	levelup [iron_will,speed_up,phoenix] -> phoenix (priority#9)
+475.3	5527	pick	levelup [iron_will,speed_up,phoenix] -> phoenix (priority#9)
+485.4	5796	hit	HPZero:EnemyMelee:SlashHitbox -10 -> 110 near[enemy:Enemy@2.3]
+488.1	5860	hit	DeathY -10 -> 101 near[]
+493.6	6000	boss_start	
+501.6	6000	pick	boss [speed_up,iron_will,sonic_blade] -> sonic_blade (priority#6)
+501.6	6000	pick	boss [speed_up,iron_will,sonic_blade] -> sonic_blade (priority#6)
+501.6	6000	boss_end	Dragon 8.0s
+514.2	6339	pick	levelup [speed_up,sonic_blade,attack_speed_up] -> attack_speed_up (priority#4)
+514.2	6339	pick	levelup [speed_up,sonic_blade,attack_speed_up] -> attack_speed_up (priority#4)
+537.9	7000	boss_start	
+548.1	7000	pick	boss [shield,speed_up,vampire] -> shield (priority#3)
+548.1	7000	pick	boss [shield,speed_up,vampire] -> shield (priority#3)
+548.1	7000	boss_end	Wolf 10.2s
+557.9	7260	pick	levelup [attack_up,vampire,double_attack] -> attack_up (priority#0)
+557.9	7260	pick	levelup [attack_up,vampire,double_attack] -> attack_up (priority#0)
+585.0	8000	boss_start	
+593.1	8000	pick	boss [sonic_blade,double_attack,second_wind] -> sonic_blade (priority#6)
+593.1	8000	pick	boss [sonic_blade,double_attack,second_wind] -> sonic_blade (priority#6)
+593.1	8000	boss_end	Dragon 8.1s
+598.0	8124	pick	levelup [phoenix,vampire,attack_up] -> attack_up (priority#0)
+598.0	8124	pick	levelup [phoenix,vampire,attack_up] -> attack_up (priority#0)
+620.7	8741	hit	HPZero:CeilingSpike -10 -> 110 near[enemy:Enemy@1.1;enemy:Enemy@3.2]
+623.2	8803	hit	HPZero:Enemy:Enemy -10 -> 104 near[enemy:Enemy@-2.5]
+624.4	8826	hit	DeathY -10 -> 94 near[]
+631.3	9000	boss_start	
+640.9	9000	pick	boss [boss_killer,double_attack,speed_up] -> boss_killer (priority#2)
+640.9	9000	pick	boss [boss_killer,double_attack,speed_up] -> boss_killer (priority#2)
+640.9	9000	boss_end	Wolf 9.6s
+643.2	9051	pick	levelup [double_attack,vampire,sonic_blade] -> vampire (priority#5)
+643.2	9051	pick	levelup [double_attack,vampire,sonic_blade] -> vampire (priority#5)
+661.2	9558	pick	levelup [speed_up,boss_killer,vampire] -> boss_killer (priority#2)
+661.2	9558	pick	levelup [speed_up,boss_killer,vampire] -> boss_killer (priority#2)
+677.0	10000	boss_start	
+677.0	10000	km	Lv=22 exp=16238 mile=5210 bossMile=2365 bonusMile=2093 enemyMile=752 distMile=0 timeoutKills=0 abil=8 stacks=33 lv9=0 bossKills=9 hp=130/130 nextGate=10000 [attack_up:7,heart_up:4,boss_killer:6,shield:2,attack_speed_up:7,vampire:3,sonic_blade:3,phoenix:1]
+689.6	10000	hit	HPZero:SkyStrike:Burst -10 -> 120 near[boss:Fenrir@2.4]
+697.1	10000	boss_diag	SkyBoss_Fenrir act=MoveToGap pose=Move gap=-1.5 front=-1.9 relV=18.0 inv=False tgt=True dy=1.9 h=3.4 w=6.6 phase=3 hp=396/2250 broken=False swings=79 drops=42 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+698.1	10000	boss_diag	SkyBoss_Fenrir act=Telegraph pose=Windup gap=-1.4 front=-2.1 relV=0.0 inv=False tgt=True dy=1.9 h=3.4 w=6.6 phase=3 hp=234/2250 broken=False swings=85 drops=45 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+698.5	10000	hit	HPZero:BossCombatPart:Hitbox_Pass -10 -> 120 near[boss:Fenrir@-1.4]
+699.1	10000	boss_diag	SkyBoss_Fenrir act=Strike pose=Attack gap=-1.2 front=-2.2 relV=21.0 inv=False tgt=True dy=-0.1 h=3.4 w=6.6 phase=3 hp=82/2250 broken=False swings=90 drops=48 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+702.0	10000	pick	boss [iron_will,sonic_blade,attack_up] -> attack_up (priority#0)
+702.0	10000	pick	boss [iron_will,sonic_blade,attack_up] -> attack_up (priority#0)
+702.0	10000	boss_end	Fenrir 25.0s
+702.8	10009	pick	levelup [iron_will,boss_killer,vampire] -> boss_killer (priority#2)
+702.8	10009	pick	levelup [iron_will,boss_killer,vampire] -> boss_killer (priority#2)
+738.4	11000	boss_start	
+748.6	11000	pick	boss [attack_up,heart_up,boss_killer] -> attack_up (priority#0)
+748.6	11000	pick	boss [attack_up,heart_up,boss_killer] -> attack_up (priority#0)
+748.6	11000	boss_end	Wolf 10.2s
+749.4	11009	pick	levelup [sonic_blade,vampire,speed_up] -> vampire (priority#5)
+749.4	11009	pick	levelup [sonic_blade,vampire,speed_up] -> vampire (priority#5)
+756.6	11210	pick	levelup [attack_speed_up,iron_will,sonic_blade] -> attack_speed_up (priority#4)
+756.6	11210	pick	levelup [attack_speed_up,iron_will,sonic_blade] -> attack_speed_up (priority#4)
+761.4	11345	pick	levelup [vampire,heart_up,iron_will] -> heart_up (priority#1)
+761.4	11345	pick	levelup [vampire,heart_up,iron_will] -> heart_up (priority#1)
+773.7	11686	hit	DeathY -10 -> 140 near[]
+785.5	12000	boss_start	
+793.2	12000	pick	boss [second_wind,boss_killer,heart_up] -> heart_up (priority#1)
+793.2	12000	pick	boss [second_wind,boss_killer,heart_up] -> heart_up (priority#1)
+793.2	12000	boss_end	Dragon 7.7s
+807.4	12383	pick	levelup [sonic_blade,boss_killer,phoenix] -> boss_killer (priority#2)
+807.4	12383	pick	levelup [sonic_blade,boss_killer,phoenix] -> boss_killer (priority#2)
+829.5	13000	boss_start	
+838.8	13000	pick	boss [iron_will,speed_up,heart_up] -> heart_up (priority#1)
+838.8	13000	pick	boss [iron_will,speed_up,heart_up] -> heart_up (priority#1)
+838.8	13000	boss_end	Centipede 9.3s
+843.6	13123	pick	levelup [vampire,attack_speed_up,speed_up] -> attack_speed_up (priority#4)
+843.6	13123	pick	levelup [vampire,attack_speed_up,speed_up] -> attack_speed_up (priority#4)
+861.7	13612	hit	DeathY -10 -> 160 near[]
+873.3	13923	pick	levelup [second_wind,boss_killer,iron_will] -> boss_killer (priority#2)
+873.3	13923	pick	levelup [second_wind,boss_killer,iron_will] -> boss_killer (priority#2)
+876.1	14000	boss_start	
+884.6	14000	pick	boss [phoenix,shield,iron_will] -> shield (priority#3)
+884.6	14000	pick	boss [phoenix,shield,iron_will] -> shield (priority#3)
+884.6	14000	boss_end	Wolf 8.5s
+890.2	14145	hit	DeathY -10 -> 160 near[]
+891.1	14156	pick	levelup [double_attack,speed_up,vampire] -> vampire (priority#5)
+891.1	14156	pick	levelup [double_attack,speed_up,vampire] -> vampire (priority#5)
+897.9	14345	pick	levelup [double_attack,iron_will,speed_up] -> double_attack (priority#8)
+897.9	14345	pick	levelup [double_attack,iron_will,speed_up] -> double_attack (priority#8)
+904.2	14510	hit	DeathY -10 -> 170 near[]
+913.3	14752	hit	HPZero:EnemyMelee:SlashHitbox -10 -> 170 near[enemy:Enemy@2.3]
+922.7	15000	boss_start	
+922.7	15000	km	Lv=31 exp=31602 mile=8488 bossMile=5074 bonusMile=2293 enemyMile=1121 distMile=0 timeoutKills=0 abil=9 stacks=47 lv9=3 bossKills=14 hp=176/180 nextGate=15000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:5,sonic_blade:3,double_attack:1,phoenix:1]
+938.1	15000	pick	boss [double_attack,vampire,sonic_blade] -> vampire (priority#5)
+938.1	15000	pick	boss [double_attack,vampire,sonic_blade] -> vampire (priority#5)
+938.1	15000	boss_end	Majin 15.5s
+947.5	15250	pick	levelup [speed_up,sonic_blade,phoenix] -> sonic_blade (priority#6)
+947.5	15250	pick	levelup [speed_up,sonic_blade,phoenix] -> sonic_blade (priority#6)
+974.3	16000	boss_start	
+982.3	16000	pick	boss [vampire,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+982.3	16000	pick	boss [vampire,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+982.3	16000	boss_end	Dragon 8.0s
+1002.4	16536	hit	DeathY -20 -> 160 near[]
+1002.9	16537	pick	levelup [heart_up,shield,fe|attack_up] -> fe|attack_up (final-evolution)
+1002.9	16537	pick	levelup [heart_up,shield,fe|attack_up] -> fe|attack_up (final-evolution)
+1019.5	17000	boss_start	
+1028.4	17000	pick	boss [speed_up,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+1028.4	17000	pick	boss [speed_up,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+1028.4	17000	boss_end	Wolf 8.9s
+1050.4	17585	hit	HPZero:CeilingSpike -10 -> 170 near[enemy:Enemy@1.1]
+1056.7	17751	hit	HPZero:Enemy:Enemy -20 -> 160 near[enemy:Enemy@-1.1]
+1065.9	18000	boss_start	
+1075.6	18000	pick	boss [second_wind,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+1075.6	18000	pick	boss [second_wind,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+1075.6	18000	boss_end	Centipede 9.7s
+1076.4	18008	pick	levelup [double_attack,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+1076.4	18008	pick	levelup [double_attack,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+1084.1	18223	pick	levelup [iron_will,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1084.1	18223	pick	levelup [iron_will,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1088.4	18344	pick	levelup [phoenix,shield,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1088.4	18344	pick	levelup [phoenix,shield,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1112.0	19000	boss_start	
+1120.8	19000	pick	boss [phoenix,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1120.8	19000	pick	boss [phoenix,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1120.8	19000	boss_end	Wolf 8.7s
+1127.6	19179	pick	levelup [second_wind,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1127.6	19179	pick	levelup [second_wind,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1147.3	19729	pick	levelup [double_attack,heart_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1147.3	19729	pick	levelup [double_attack,heart_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1157.0	20000	boss_start	
+1157.0	20000	km	Lv=38 exp=45784 mile=11909 bossMile=7102 bonusMile=3412 enemyMile=1395 distMile=0 timeoutKills=0 abil=9 stacks=49 lv9=3 bossKills=19 hp=180/180 nextGate=20000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:6,sonic_blade:4,double_attack:1,phoenix:1]
+1168.6	20000	hit	HPZero:BossCombatPart:Hitbox_Claw -10 -> 170 near[boss:AncientDemon@-0.1]
+1177.0	20000	boss_diag	CaveBoss_AncientDemon act=Wait pose=Attack gap=-2.3 front=1.2 relV=0.0 inv=False tgt=True dy=4.4 h=3.2 w=2.1 phase=2 hp=999/3625 broken=False swings=53 drops=27 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1178.0	20000	boss_diag	CaveBoss_AncientDemon act=Wait pose=Attack gap=-2.3 front=1.2 relV=0.0 inv=False tgt=True dy=2.8 h=3.2 w=2.1 phase=2 hp=999/3625 broken=False swings=54 drops=27 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1179.0	20000	boss_diag	CaveBoss_AncientDemon act=Wait pose=Attack gap=-2.3 front=1.2 relV=0.0 inv=False tgt=True dy=4.4 h=3.2 w=2.1 phase=2 hp=999/3625 broken=False swings=57 drops=27 grounded=True kmh=0 fps=60 assist=Active/下攻撃(降りる)
+1180.0	20000	boss_diag	CaveBoss_AncientDemon act=Telegraph pose=Windup gap=-1.5 front=0.4 relV=0.0 inv=False tgt=True dy=3.2 h=3.2 w=2.1 phase=2 hp=999/3625 broken=False swings=59 drops=27 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+1181.0	20000	boss_diag	CaveBoss_AncientDemon act=Telegraph pose=Windup gap=-1.1 front=0.0 relV=0.0 inv=True tgt=False dy=0.9 h=3.2 w=2.1 phase=3 hp=803/3625 broken=False swings=60 drops=29 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+1182.0	20000	boss_diag	CaveBoss_AncientDemon act=Telegraph pose=Windup gap=2.0 front=0.9 relV=0.0 inv=False tgt=True dy=2.9 h=3.2 w=2.1 phase=3 hp=705/3625 broken=False swings=63 drops=30 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+1182.6	20000	hit	HPZero:BossCombatPart:Hitbox_Claw -10 -> 170 near[boss:AncientDemon@0.5]
+1183.0	20000	boss_diag	CaveBoss_AncientDemon act=Wait pose=Recover gap=0.7 front=-0.4 relV=0.0 inv=False tgt=True dy=0.4 h=3.2 w=2.1 phase=3 hp=287/3625 broken=False swings=68 drops=34 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+1184.0	20000	boss_diag	CaveBoss_AncientDemon act=Wait pose=Attack gap=-1.0 front=-2.1 relV=0.0 inv=False tgt=True dy=3.1 h=3.2 w=2.1 phase=3 hp=78/3625 broken=False swings=73 drops=36 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+1186.7	20000	pick	boss [iron_will,phoenix,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1186.7	20000	pick	boss [iron_will,phoenix,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1186.7	20000	boss_end	AncientDemon 29.7s
+1193.9	20172	pick	levelup [second_wind,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1193.9	20172	pick	levelup [second_wind,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1194.9	20198	hit	DeathY -20 -> 160 near[]
+1200.1	20329	hit	DeathY -20 -> 140 near[]
+1225.1	21000	boss_start	
+1235.4	21000	pick	boss [heart_up,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1235.4	21000	pick	boss [heart_up,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1235.4	21000	boss_end	Wolf 10.3s
+1246.9	21310	hit	HPZero:CeilingSpike -10 -> 170 near[enemy:Enemy@1.1]
+1255.4	21526	pick	levelup [double_attack,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1255.4	21526	pick	levelup [double_attack,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1272.4	22000	boss_start	
+1279.4	22000	pick	boss [iron_will,heart_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1279.4	22000	pick	boss [iron_will,heart_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1279.4	22000	boss_end	Dragon 7.0s
+1299.0	22516	hit	DeathY -20 -> 160 near[]
+1302.3	22591	hit	HPZero:EnemyMelee:SlashHitbox -10 -> 150 near[enemy:Enemy@2.3]
+1307.4	22722	hit	HPZero:Fireball:Fireball -10 -> 170 near[enemy:Enemy@-3.2;enemy:Enemy@-2.9]
+1317.7	23000	boss_start	
+1329.3	23000	pick	boss [speed_up,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1329.3	23000	pick	boss [speed_up,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1329.3	23000	boss_end	Wolf 11.6s
+1330.0	23007	pick	levelup [phoenix,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+1330.0	23007	pick	levelup [phoenix,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+1352.1	23622	hit	DeathY -20 -> 160 near[]
+1366.0	24000	boss_start	
+1369.9	24000	hit	HPZero:BossCombatPart:Hitbox_Rush -10 -> 170 near[boss:Centipede@2.5]
+1375.6	24000	pick	boss [iron_will,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1375.6	24000	pick	boss [iron_will,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1375.6	24000	boss_end	Centipede 9.5s
+1397.0	24583	hit	DeathY -20 -> 160 near[]
+1402.2	24714	pick	levelup [speed_up,second_wind,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1402.2	24714	pick	levelup [speed_up,second_wind,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1412.6	25000	boss_start	
+1412.6	25000	km	Lv=42 exp=55612 mile=17763 bossMile=11229 bonusMile=4757 enemyMile=1777 distMile=0 timeoutKills=0 abil=9 stacks=49 lv9=3 bossKills=24 hp=180/180 nextGate=25000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:6,sonic_blade:4,double_attack:1,phoenix:1]
+1429.0	25000	hit	HPZero:CaveBoss:Majin:bandLow -20 -> 160 near[boss:Majin@7.0]
+1434.7	25000	pick	boss [sonic_blade,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+1434.7	25000	pick	boss [sonic_blade,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+1434.7	25000	boss_end	Majin 22.1s
+1445.2	25280	hit	DeathY -20 -> 156 near[]
+1471.5	26000	boss_start	
+1477.7	26000	hit	HPZero:BossCombatPart:Hitbox_Bite -10 -> 170 near[boss:Centipede@-1.4]
+1481.0	26000	pick	boss [double_attack,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1481.0	26000	pick	boss [double_attack,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1481.0	26000	boss_end	Centipede 9.5s
+1481.7	26007	pick	levelup [iron_will,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1481.7	26007	pick	levelup [iron_will,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1489.4	26221	hit	DeathY -20 -> 160 near[]
+1493.5	26323	hit	DeathY -20 -> 158 near[]
+1494.8	26345	pick	levelup [second_wind,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1494.8	26345	pick	levelup [second_wind,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1508.5	26713	hit	HPZero:Enemy:Enemy -20 -> 160 near[enemy:Enemy@1.4;enemy:Enemy@2.4;enemy:Enemy@0.4;enemy:Enemy@1.9;enemy:Enemy@2.2]
+1519.1	27000	boss_start	
+1529.4	27000	pick	boss [double_attack,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+1529.4	27000	pick	boss [double_attack,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+1529.4	27000	boss_end	Wolf 10.3s
+1565.8	28000	boss_start	
+1575.2	28000	pick	boss [heart_up,phoenix,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1575.2	28000	pick	boss [heart_up,phoenix,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1575.2	28000	boss_end	Centipede 9.4s
+1575.8	28006	pick	levelup [shield,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1575.8	28006	pick	levelup [shield,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1588.0	28344	pick	levelup [phoenix,heart_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1588.0	28344	pick	levelup [phoenix,heart_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1596.9	28591	hit	DeathY -20 -> 160 near[]
+1612.1	29000	boss_start	
+1623.4	29000	pick	boss [double_attack,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+1623.4	29000	pick	boss [double_attack,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+1623.4	29000	boss_end	Wolf 11.4s
+1629.5	29156	pick	levelup [shield,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1629.5	29156	pick	levelup [shield,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1633.1	29257	hit	DeathY -20 -> 160 near[]
+1642.0	29493	pick	levelup [iron_will,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1642.0	29493	pick	levelup [iron_will,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1660.1	30000	boss_start	
+1660.1	30000	km	Lv=48 exp=72455 mile=21033 bossMile=13488 bonusMile=5379 enemyMile=2166 distMile=0 timeoutKills=0 abil=9 stacks=49 lv9=3 bossKills=29 hp=180/180 nextGate=30000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:6,sonic_blade:4,double_attack:1,phoenix:1]
+1664.9	30000	hit	HPZero:BossCombatPart:Hitbox_Bite -12 -> 168 near[boss:Troll@3.8;boss:Centipede@3.7]
+1668.5	30000	hit	HPZero:CaveBoss:Troll:rock -12 -> 168 near[boss:Troll@-3.2;boss:Centipede@3.8]
+1674.0	30000	pick	boss [phoenix,heart_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1674.0	30000	pick	boss [phoenix,heart_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1674.0	30000	boss_end	Troll+Centipede 13.9s
+1674.7	30007	pick	levelup [shield,phoenix,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1674.7	30007	pick	levelup [shield,phoenix,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1710.4	31000	boss_start	
+1722.2	31000	hit	HPZero:BossCombatPart:Hitbox_Club -12 -> 168 near[boss:GoblinRider@-0.5]
+1728.9	31000	pick	boss [shield,heart_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1728.9	31000	pick	boss [shield,heart_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1728.9	31000	boss_end	Centipede+GoblinRider 18.5s
+1729.6	31006	pick	levelup [iron_will,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+1729.6	31006	pick	levelup [iron_will,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+1745.4	31447	hit	HPZero:Enemy:Air_air_wraith -10 -> 170 near[enemy:Air_air_wraith@-0.2]
+1754.9	31701	hit	DeathY -20 -> 160 near[]
+1766.2	32000	boss_start	
+1775.2	32000	hit	HPZero:BossCombatPart:Hitbox_Slam -12 -> 168 near[boss:Cyclops@-1.5]
+1780.4	32000	pick	boss [second_wind,vampire,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1780.4	32000	pick	boss [second_wind,vampire,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1780.4	32000	boss_end	Cyclops|Cyclops+Dragon 14.2s
+1781.1	32006	pick	levelup [second_wind,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1781.1	32006	pick	levelup [second_wind,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1788.7	32217	pick	levelup [vampire,second_wind,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1788.7	32217	pick	levelup [vampire,second_wind,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1816.9	33000	boss_start	
+1827.1	33000	hit	HPZero:BossProjectile:BossProjectile -12 -> 168 near[boss:Jellyfish@0.9]
+1831.5	33000	pick	boss [shield,heart_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1831.5	33000	pick	boss [shield,heart_up,fe|attack_up] -> fe|attack_up (final-evolution)
+1831.5	33000	boss_end	Jellyfish+Wolf 14.6s
+1832.2	33006	pick	levelup [iron_will,sonic_blade,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1832.2	33006	pick	levelup [iron_will,sonic_blade,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+1843.3	33317	pick	levelup [second_wind,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1843.3	33317	pick	levelup [second_wind,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+1867.9	34000	boss_start	
+1887.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=66 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1888.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=66 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1889.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=66 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1890.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=66 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1891.9	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=66 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1892.9	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=0.2 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=67 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1893.9	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=67 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1894.9	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=67 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1895.9	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=67 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1896.9	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=67 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1897.9	34000	boss_diag	CaveBoss_Centipede act=Strike pose=Attack gap=-4.9 front=2.9 relV=11.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=68 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1898.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=68 drops=39 grounded=True kmh=0 fps=59 assist=Active/ジャンプ(回避)
+1899.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=68 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1900.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=68 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1902.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=68 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1903.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=68 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1904.0	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=68 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1905.0	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=69 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1906.0	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=69 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1907.0	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=69 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1908.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=69 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1909.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=69 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1910.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=69 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1911.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=69 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1912.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=69 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1913.0	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=69 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1914.0	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=70 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1915.0	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=70 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1916.0	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=70 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1917.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=70 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1918.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=70 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1919.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=70 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1920.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=70 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1921.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=70 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1922.0	34000	boss_diag	CaveBoss_Centipede act=Strike pose=Attack gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=0.1 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=71 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1923.0	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=71 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1924.0	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=71 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1925.0	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=71 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1926.0	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=71 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1927.0	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=71 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1928.0	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=0.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=72 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1929.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=72 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1930.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=72 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1931.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=72 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1932.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=72 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1933.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=72 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1934.1	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=72 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1935.1	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.2 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=73 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1936.1	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=73 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1937.1	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=73 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1938.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=73 drops=39 grounded=True kmh=0 fps=59 assist=Active/ジャンプ(回避)
+1939.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=73 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1940.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=73 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1941.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=73 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1942.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=73 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1943.1	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=74 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1944.1	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=74 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1945.1	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=74 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1946.1	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=74 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1947.1	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=74 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1948.1	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=74 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1949.1	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=75 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1950.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=75 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1951.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=75 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1952.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=75 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1953.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=75 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1954.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=75 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1955.1	34000	boss_diag	CaveBoss_Centipede act=Strike pose=Attack gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=75 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1956.1	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=76 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1957.1	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=76 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1958.1	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=76 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1959.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=76 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1960.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=76 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1961.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=76 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1962.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=76 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1963.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=76 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1964.1	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=77 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1965.1	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=77 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1966.2	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=77 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1967.2	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=77 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1968.2	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=77 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1969.2	34000	boss_diag	CaveBoss_Centipede act=Strike pose=Attack gap=-4.9 front=2.9 relV=11.0 inv=False tgt=True dy=1.2 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=78 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1970.2	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=78 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1971.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=78 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1972.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=78 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1973.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=78 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1974.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=78 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1975.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=78 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1976.2	34000	boss_diag	CaveBoss_Centipede act=Strike pose=Attack gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=0.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=79 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1977.2	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=79 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1978.2	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=79 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1979.2	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=79 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1980.2	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=79 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1981.2	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=79 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1982.2	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=0.1 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=80 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1983.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=80 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1984.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=80 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1985.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=80 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1986.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=80 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1987.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=80 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1988.2	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=80 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1989.2	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=81 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1990.2	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=81 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1991.2	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=81 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1992.2	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=81 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1993.2	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=81 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1994.2	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Recover gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=-0.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=82 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1995.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=82 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1996.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=82 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1997.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=82 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1998.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=82 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+1999.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=82 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2000.3	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=82 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2001.3	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=83 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2002.3	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=83 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2003.3	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=83 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2004.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=83 drops=39 grounded=True kmh=0 fps=59 assist=Active/ジャンプ(回避)
+2005.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=83 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2006.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=83 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2007.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=83 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2008.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=83 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2009.3	34000	boss_diag	CaveBoss_Centipede act=Strike pose=Attack gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=0.1 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=84 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2010.3	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=84 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2011.3	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=84 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2012.3	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=84 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2013.3	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=84 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2014.3	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=84 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2015.3	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=0.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=85 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2016.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=85 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2017.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=85 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2018.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=85 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2019.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=85 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2020.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=85 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2021.3	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=85 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2022.3	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.2 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=86 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2023.3	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=86 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2024.3	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=86 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2025.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=86 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2026.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=86 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2027.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=86 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2028.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=86 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2029.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=86 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2030.4	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=87 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2031.4	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=87 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2032.4	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=87 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2033.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=87 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2034.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=87 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2035.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=87 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2036.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=87 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2037.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=87 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2038.4	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=87 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2039.4	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=88 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2040.4	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=88 drops=39 grounded=True kmh=0 fps=16 assist=Active/ジャンプ(回避)
+2041.4	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=88 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2042.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=88 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2043.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=88 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2044.5	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=88 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2045.5	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=88 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2046.5	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=88 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2047.5	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=88 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2048.5	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=89 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2049.5	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=89 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2050.5	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=89 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2051.5	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=89 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2052.5	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=89 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2053.5	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Recover gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=-0.1 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=90 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2054.5	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=90 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2055.6	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=90 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2056.6	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=90 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2057.6	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=90 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2058.6	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=90 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2059.6	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=90 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2060.6	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=91 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2061.6	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=91 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2062.6	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=91 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2063.7	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=91 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2064.7	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=91 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2065.7	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=91 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2066.7	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=91 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2067.7	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=91 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2068.7	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=92 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2069.7	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=92 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2070.8	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=92 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2071.8	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=92 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2072.8	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=92 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2073.8	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=92 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2074.8	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=92 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2075.8	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=92 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2076.8	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=92 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2077.8	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=0.9 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=93 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2078.9	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=93 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2079.9	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=93 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2080.9	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=93 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2081.9	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=93 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2082.9	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Recover gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=94 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2083.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=94 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2084.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=94 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2086.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=94 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2087.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=94 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2088.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=94 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2089.0	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=94 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2090.0	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=0.2 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=95 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2091.0	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=95 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2092.0	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=95 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2093.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=95 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2094.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=95 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2095.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=95 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2096.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=95 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2097.1	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=95 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2098.1	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=96 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2099.1	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=96 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2100.1	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=96 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2101.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=96 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2102.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=96 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2103.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=96 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2104.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=96 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2105.2	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=96 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2106.2	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=96 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2107.2	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.1 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=97 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2108.2	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=97 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2109.3	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=97 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2110.3	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=97 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2111.3	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=97 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2112.3	34000	boss_diag	CaveBoss_Centipede act=Strike pose=Attack gap=-4.9 front=2.9 relV=11.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=98 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2113.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=98 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2114.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=98 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2115.3	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=98 drops=39 grounded=True kmh=0 fps=59 assist=Active/ジャンプ(回避)
+2116.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=98 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2117.4	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=98 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2118.4	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=98 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2119.4	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.4 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=99 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2120.4	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=99 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2121.4	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=99 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2122.4	34000	boss_diag	CaveBoss_Centipede act=MoveToGap pose=Move gap=-4.9 front=2.9 relV=6.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=99 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2123.5	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=99 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2124.5	34000	boss_diag	CaveBoss_Centipede act=Strike pose=Attack gap=-4.9 front=2.9 relV=11.0 inv=False tgt=True dy=-0.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=100 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2125.5	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=100 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2126.5	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=100 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2127.5	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=100 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2128.5	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=100 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2129.5	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=100 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2130.5	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=100 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2131.6	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=101 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2132.6	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=101 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2133.6	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=101 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2134.6	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=101 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2135.6	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=101 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2136.6	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=101 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2137.6	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=101 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2138.7	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=101 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2139.7	34000	boss_diag	CaveBoss_Centipede act=Strike pose=Attack gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=101 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2140.7	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=102 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2141.7	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=102 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2142.7	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=102 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2143.7	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=102 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2144.7	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=102 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2145.7	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=102 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2146.8	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=102 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2147.8	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=102 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2148.8	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.7 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=103 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2149.8	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=103 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2150.8	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=103 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2151.8	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=103 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2152.8	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=103 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2153.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=103 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2154.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=103 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2155.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.8 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=103 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2156.9	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=103 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2157.9	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=104 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2158.9	34000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=104 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2159.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=104 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2160.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=104 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2161.9	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=104 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2163.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=104 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2164.0	34000	boss_diag	CaveBoss_Centipede act=Approach pose=Move gap=-4.9 front=2.9 relV=2.6 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=104 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2165.0	34000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Windup gap=-4.9 front=2.9 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=104 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2166.0	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=105 drops=39 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2167.0	34000	boss_diag	CaveBoss_Centipede act=CloseIn pose=Move gap=-4.9 front=2.9 relV=9.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=2 hp=113/1354 broken=False swings=105 drops=39 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2167.9	34000	boss_timeout_kill	Titan+Centipede @34000m HP残り8%
+2170.6	34000	pick	boss [second_wind,shield,fe|attack_up] -> fe|attack_up (final-evolution)
+2170.6	34000	pick	boss [second_wind,shield,fe|attack_up] -> fe|attack_up (final-evolution)
+2170.6	34000	boss_end	Titan+Centipede 302.7s
+2171.3	34006	pick	levelup [shield,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2171.3	34006	pick	levelup [shield,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2183.3	34343	pick	levelup [second_wind,vampire,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2183.3	34343	pick	levelup [second_wind,vampire,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2201.5	34839	hit	DeathY -20 -> 160 near[]
+2207.7	35000	boss_start	
+2207.7	35000	km	Lv=56 exp=99399 mile=27564 bossMile=19739 bonusMile=5439 enemyMile=2386 distMile=0 timeoutKills=1 abil=9 stacks=49 lv9=3 bossKills=39 hp=163/180 nextGate=35000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:6,sonic_blade:4,double_attack:1,phoenix:1]
+2212.5	35000	hit	HPZero:BossCombatPart:Hitbox_Rush -12 -> 158 near[boss:GoblinRider@4.1;boss:Centipede@2.7]
+2215.3	35000	hit	HPZero:BossCombatPart:Hitbox_Club -12 -> 168 near[boss:GoblinRider@-1.9]
+2219.5	35000	pick	boss [phoenix,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2219.5	35000	pick	boss [phoenix,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2219.5	35000	boss_end	GoblinRider+Centipede 11.9s
+2220.3	35008	pick	levelup [speed_up,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+2220.3	35008	pick	levelup [speed_up,second_wind,fe|attack_up] -> fe|attack_up (final-evolution)
+2240.3	35572	hit	HPZero:SkyStrike:Bolt -10 -> 170 near[enemy:Enemy@1.6;enemy:Enemy@1.8]
+2255.9	36000	boss_start	
+2264.0	36000	hit	HPZero:BossCombatPart:Hitbox_Slam -12 -> 168 near[boss:Wolf@-6.2;boss:Troll@-1.1]
+2266.1	36000	hit	HPZero:BossCombatPart:Hitbox_Charge -12 -> 168 near[boss:Wolf@2.9;boss:Troll@-3.1]
+2271.1	36000	pick	boss [second_wind,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2271.1	36000	pick	boss [second_wind,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2271.1	36000	boss_end	Wolf+Troll 15.3s
+2271.8	36007	pick	levelup [sonic_blade,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2271.8	36007	pick	levelup [sonic_blade,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2283.4	36333	hit	HPZero:EnemyMelee:DiveHitbox -10 -> 170 near[enemy:Enemy@-0.3;enemy:Air_air_black_imp@2.0;enemy:Enemy@0.8]
+2292.5	36577	hit	DeathY -20 -> 158 near[enemy:Enemy@-3.2]
+2295.7	36653	hit	HPZero:Enemy:Air_air_black_imp -10 -> 155 near[enemy:Air_air_black_imp@-0.5]
+2296.8	36677	hit	DeathY -20 -> 135 near[]
+2308.9	37000	boss_start	
+2320.6	37000	hit	HPZero:BossCombatPart:Hitbox_Claw -12 -> 168 near[boss:Mole@-0.8]
+2328.9	37000	boss_diag	CaveBoss_Mole act=Wait pose=Idle gap=-1.0 front=-0.1 relV=8.0 inv=True tgt=False dy=-1.7 h=0.0 w=0.0 phase=3 hp=428/1689 broken=False swings=63 drops=37 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2329.9	37000	boss_diag	CaveBoss_Mole act=Wait pose=Idle gap=3.3 front=2.2 relV=0.0 inv=True tgt=False dy=-1.7 h=0.0 w=0.0 phase=3 hp=428/1689 broken=False swings=63 drops=37 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2330.9	37000	boss_diag	CaveBoss_Mole act=Wait pose=Recover gap=2.2 front=1.1 relV=0.0 inv=False tgt=True dy=1.5 h=2.7 w=2.1 phase=3 hp=350/1689 broken=False swings=65 drops=38 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2331.9	37000	boss_diag	CaveBoss_Mole act=Telegraph pose=Windup gap=0.9 front=-0.2 relV=0.0 inv=False tgt=True dy=1.5 h=2.7 w=2.1 phase=3 hp=104/1689 broken=False swings=71 drops=42 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2332.1	37000	hit	HPZero:BossCombatPart:Hitbox_Claw -12 -> 168 near[boss:Mole@0.8]
+2335.1	37000	pick	boss [iron_will,phoenix,fe|attack_up] -> fe|attack_up (final-evolution)
+2335.1	37000	pick	boss [iron_will,phoenix,fe|attack_up] -> fe|attack_up (final-evolution)
+2335.1	37000	boss_end	Centipede+Mole 26.2s
+2335.7	37006	pick	levelup [heart_up,shield,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2335.7	37006	pick	levelup [heart_up,shield,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2346.0	37293	pick	levelup [second_wind,speed_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2346.0	37293	pick	levelup [second_wind,speed_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2359.0	37656	hit	DeathY -20 -> 160 near[]
+2371.8	38000	boss_start	
+2383.7	38000	hit	HPZero:BossCombatPart:Hitbox_Breath -12 -> 168 near[boss:SkySerpent@10.7]
+2391.8	38000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Attack gap=3.5 front=0.3 relV=0.0 inv=True tgt=False dy=3.5 h=0.0 w=0.0 phase=2 hp=2347/3438 broken=False swings=46 drops=22 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2392.8	38000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Attack gap=3.5 front=0.3 relV=0.0 inv=True tgt=False dy=1.4 h=0.0 w=0.0 phase=2 hp=2347/3438 broken=False swings=48 drops=22 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+2392.8	38000	hit	HPZero:SkyStrike:Bolt -12 -> 168 near[boss:SkySerpent@3.5]
+2393.8	38000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Attack gap=3.9 front=0.7 relV=0.0 inv=True tgt=False dy=3.5 h=0.0 w=0.0 phase=2 hp=2347/3438 broken=False swings=48 drops=22 grounded=True kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+2394.8	38000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Attack gap=3.9 front=0.7 relV=0.0 inv=True tgt=False dy=3.5 h=0.0 w=0.0 phase=2 hp=2347/3438 broken=False swings=48 drops=22 grounded=True kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+2395.8	38000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Attack gap=3.9 front=0.7 relV=0.0 inv=True tgt=False dy=1.6 h=0.0 w=0.0 phase=2 hp=2347/3438 broken=False swings=49 drops=22 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2396.9	38000	boss_diag	SkyBoss_SkySerpent act=Telegraph pose=Windup gap=10.0 front=6.8 relV=0.0 inv=False tgt=True dy=4.3 h=3.1 w=6.0 phase=2 hp=2347/3438 broken=False swings=49 drops=22 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2397.9	38000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Attack gap=10.0 front=6.8 relV=0.0 inv=False tgt=True dy=4.3 h=3.1 w=6.0 phase=2 hp=2347/3438 broken=False swings=52 drops=22 grounded=True kmh=0 fps=60 assist=Active/下攻撃(降りる)
+2398.9	38000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Attack gap=10.0 front=6.8 relV=0.0 inv=False tgt=True dy=4.3 h=3.1 w=6.0 phase=2 hp=2347/3438 broken=False swings=52 drops=22 grounded=True kmh=0 fps=60 assist=Active/下攻撃(降りる)
+2399.9	38000	boss_diag	SkyBoss_SkySerpent act=Exhausted pose=Idle gap=2.9 front=-0.2 relV=0.0 inv=False tgt=True dy=-1.1 h=3.1 w=6.0 phase=2 hp=2084/3438 broken=False swings=56 drops=26 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2400.9	38000	boss_diag	SkyBoss_SkySerpent act=Exhausted pose=Idle gap=1.1 front=-2.0 relV=0.0 inv=False tgt=True dy=2.0 h=3.1 w=6.0 phase=2 hp=1640/3438 broken=False swings=63 drops=31 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2401.9	38000	boss_diag	SkyBoss_SkySerpent act=Exhausted pose=Idle gap=-0.1 front=-3.3 relV=0.0 inv=False tgt=True dy=2.0 h=3.1 w=6.0 phase=2 hp=1377/3438 broken=False swings=67 drops=34 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2402.9	38000	boss_diag	SkyBoss_SkySerpent act=Exhausted pose=Windup gap=-1.0 front=-2.2 relV=0.0 inv=True tgt=False dy=2.1 h=3.1 w=6.0 phase=3 hp=1295/3438 broken=False swings=72 drops=35 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+2403.9	38000	boss_diag	SkyBoss_SkySerpent act=MoveToGap pose=Move gap=-1.6 front=-1.6 relV=6.0 inv=False tgt=True dy=2.1 h=3.1 w=6.0 phase=3 hp=1152/3438 broken=False swings=76 drops=37 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2404.9	38000	boss_diag	SkyBoss_SkySerpent act=MoveToGap pose=Move gap=-0.9 front=-2.3 relV=6.0 inv=False tgt=True dy=2.1 h=3.1 w=6.0 phase=3 hp=931/3438 broken=False swings=81 drops=40 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2406.0	38000	boss_diag	SkyBoss_SkySerpent act=Telegraph pose=Windup gap=-1.5 front=-1.6 relV=0.0 inv=False tgt=True dy=2.1 h=3.1 w=6.0 phase=3 hp=723/3438 broken=False swings=85 drops=43 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2407.0	38000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Recover gap=-0.9 front=-2.3 relV=0.0 inv=False tgt=True dy=-0.8 h=3.1 w=6.0 phase=3 hp=422/3438 broken=False swings=93 drops=48 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2408.0	38000	boss_diag	SkyBoss_SkySerpent act=Telegraph pose=Windup gap=-1.5 front=-1.7 relV=0.0 inv=False tgt=True dy=2.1 h=3.1 w=6.0 phase=3 hp=121/3438 broken=False swings=99 drops=53 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2411.3	38000	pick	boss [sonic_blade,shield,fe|attack_up] -> fe|attack_up (final-evolution)
+2411.3	38000	pick	boss [sonic_blade,shield,fe|attack_up] -> fe|attack_up (final-evolution)
+2411.3	38000	boss_end	SkySerpent|Dragon+SkySerpent 39.6s
+2412.0	38006	pick	levelup [shield,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2412.0	38006	pick	levelup [shield,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2447.8	39000	boss_start	
+2453.4	39000	hit	HPZero:BossCombatPart:Hitbox_Bite -12 -> 168 near[boss:Wolf@-2.8;boss:Griffin@2.3]
+2457.1	39000	hit	HPZero:BossCombatPart:Hitbox_Claw -12 -> 168 near[boss:Griffin@-1.9]
+2460.8	39000	pick	boss [second_wind,speed_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2460.8	39000	pick	boss [second_wind,speed_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2460.8	39000	boss_end	Wolf+Griffin 13.0s
+2461.4	39006	pick	levelup [phoenix,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+2461.4	39006	pick	levelup [phoenix,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+2489.3	39787	pick	levelup [speed_up,iron_will,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2489.3	39787	pick	levelup [speed_up,iron_will,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2496.9	40000	boss_start	
+2496.9	40000	km	Lv=63 exp=122933 mile=36744 bossMile=28069 bonusMile=6079 enemyMile=2596 distMile=0 timeoutKills=1 abil=9 stacks=49 lv9=3 bossKills=49 hp=180/180 nextGate=40000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:6,sonic_blade:4,double_attack:1,phoenix:1]
+2505.1	40000	hit	HPZero:BossCombatPart:Hitbox_Bite -12 -> 168 near[boss:Wolf@-3.6;boss:ScorpionKing@-1.5]
+2507.5	40000	hit	HPZero:CeilingSpike -10 -> 170 near[boss:Wolf@9.5;boss:ScorpionKing@-1.6]
+2508.5	40000	hit	HPZero:BossProjectile:BossProjectile -12 -> 161 near[boss:Wolf@9.3;boss:ScorpionKing@3.9]
+2513.2	40000	pick	boss [double_attack,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2513.2	40000	pick	boss [double_attack,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2513.2	40000	boss_end	Wolf+ScorpionKing 16.3s
+2513.9	40009	pick	levelup [double_attack,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+2513.9	40009	pick	levelup [double_attack,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+2550.1	41000	boss_start	
+2554.1	41000	hit	HPZero:BossCombatPart:Hitbox_Rush -12 -> 168 near[boss:Centipede@2.5;boss:SkySerpent@4.0]
+2570.1	41000	boss_diag	SkyBoss_SkySerpent act=Telegraph pose=Windup gap=10.0 front=6.8 relV=0.0 inv=False tgt=True dy=4.3 h=3.1 w=6.0 phase=2 hp=1413/3438 broken=False swings=57 drops=35 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2570.9	41000	hit	HPZero:CaveBoss:SkySerpent:band -24 -> 156 near[boss:SkySerpent@10.0]
+2571.1	41000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Attack gap=10.6 front=7.5 relV=0.0 inv=False tgt=True dy=2.8 h=3.1 w=6.0 phase=2 hp=1413/3438 broken=False swings=60 drops=35 grounded=False kmh=0 fps=60 assist=Active/下攻撃(降りる)
+2572.1	41000	boss_diag	SkyBoss_SkySerpent act=MoveToGap pose=Move gap=10.6 front=7.5 relV=-12.0 inv=False tgt=True dy=4.3 h=3.1 w=6.0 phase=2 hp=1413/3438 broken=False swings=61 drops=35 grounded=True kmh=0 fps=60 assist=Active/下攻撃(降りる)
+2573.1	41000	boss_diag	SkyBoss_SkySerpent act=Exhausted pose=Windup gap=3.4 front=0.2 relV=0.0 inv=True tgt=False dy=-1.0 h=3.1 w=6.0 phase=3 hp=1273/3438 broken=False swings=66 drops=37 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+2574.2	41000	boss_diag	SkyBoss_SkySerpent act=Exhausted pose=Idle gap=0.6 front=-2.5 relV=0.0 inv=True tgt=False dy=2.1 h=0.0 w=0.0 phase=3 hp=1273/3438 broken=False swings=69 drops=37 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+2575.2	41000	boss_diag	SkyBoss_SkySerpent act=Exhausted pose=Idle gap=-5.0 front=1.8 relV=0.0 inv=True tgt=False dy=2.3 h=0.0 w=0.0 phase=3 hp=1273/3438 broken=False swings=69 drops=37 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+2575.7	41000	hit	HPZero:BossCombatPart:Hitbox_Bite -12 -> 153 near[boss:SkySerpent@-2.3]
+2576.2	41000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Recover gap=0.5 front=-2.6 relV=0.0 inv=False tgt=True dy=2.3 h=3.1 w=6.0 phase=3 hp=1040/3438 broken=False swings=75 drops=41 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2577.2	41000	boss_diag	SkyBoss_SkySerpent act=MoveToGap pose=Move gap=0.3 front=-2.9 relV=9.0 inv=False tgt=True dy=1.2 h=3.1 w=6.0 phase=3 hp=820/3438 broken=False swings=80 drops=45 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2578.2	41000	boss_diag	SkyBoss_SkySerpent act=MoveToGap pose=Move gap=-1.1 front=-2.0 relV=9.0 inv=False tgt=True dy=-0.3 h=3.1 w=6.0 phase=3 hp=629/3438 broken=False swings=85 drops=48 grounded=False kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+2579.2	41000	boss_diag	SkyBoss_SkySerpent act=Telegraph pose=Windup gap=-1.1 front=-2.1 relV=0.0 inv=False tgt=True dy=3.9 h=3.1 w=6.0 phase=3 hp=506/3438 broken=False swings=90 drops=50 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+2580.2	41000	boss_diag	SkyBoss_SkySerpent act=Wait pose=Attack gap=-1.2 front=-2.0 relV=0.0 inv=False tgt=True dy=0.1 h=3.1 w=6.0 phase=3 hp=218/3438 broken=False swings=95 drops=55 grounded=False kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+2583.8	41000	pick	boss [second_wind,phoenix,fe|attack_up] -> fe|attack_up (final-evolution)
+2583.8	41000	pick	boss [second_wind,phoenix,fe|attack_up] -> fe|attack_up (final-evolution)
+2583.8	41000	boss_end	Centipede+SkySerpent 33.7s
+2584.5	41006	pick	levelup [heart_up,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2584.5	41006	pick	levelup [heart_up,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2587.7	41097	pick	levelup [vampire,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2587.7	41097	pick	levelup [vampire,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2596.6	41344	pick	levelup [iron_will,phoenix,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2596.6	41344	pick	levelup [iron_will,phoenix,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2619.9	42000	boss_start	
+2625.4	42000	hit	HPZero:CeilingSpike -10 -> 170 near[boss:Wolf@-3.7;boss:Griffin@0.4]
+2629.6	42000	hit	HPZero:BossCombatPart:Hitbox_Claw -12 -> 168 near[boss:Wolf@14.6;boss:Griffin@-1.5]
+2631.2	42000	hit	HPZero:BossCombatPart:Hitbox_Charge -12 -> 168 near[boss:Wolf@0.0]
+2634.2	42000	pick	boss [second_wind,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+2634.2	42000	pick	boss [second_wind,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+2634.2	42000	boss_end	Wolf+Griffin 14.2s
+2634.9	42009	pick	levelup [second_wind,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2634.9	42009	pick	levelup [second_wind,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2670.8	43000	boss_start	
+2674.6	43000	hit	HPZero:BossCombatPart:Hitbox_Rush -12 -> 168 near[boss:Mole@7.7;boss:Centipede@2.6]
+2688.5	43000	hit	HPZero:BossCombatPart:Hitbox_Rush -12 -> 168 near[boss:Mole@-1.2]
+2691.7	43000	pick	boss [iron_will,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2691.7	43000	pick	boss [iron_will,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2691.7	43000	boss_end	Mole+Centipede 21.0s
+2692.4	43006	pick	levelup [shield,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+2692.4	43006	pick	levelup [shield,iron_will,fe|attack_up] -> fe|attack_up (final-evolution)
+2713.6	43584	hit	HPZero:SkyStrike:Bolt -10 -> 170 near[enemy:Enemy@1.5]
+2723.3	43845	pick	levelup [shield,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2723.3	43845	pick	levelup [shield,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2728.8	44000	boss_start	
+2735.7	44000	hit	HPZero:BossCombatPart:Hitbox_Bite -12 -> 168 near[boss:Wolf@-3.2;boss:Demon@-0.9]
+2738.1	44000	hit	HPZero:WildBoss:TrackedHazard -12 -> 168 near[boss:Wolf@3.0;boss:Demon@-1.1]
+2741.1	44000	hit	HPZero:WildBoss:TrackedHazard -12 -> 168 near[boss:Demon@3.8]
+2744.9	44000	pick	boss [sonic_blade,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+2744.9	44000	pick	boss [sonic_blade,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+2744.9	44000	boss_end	Wolf+Demon 16.1s
+2745.6	44009	pick	levelup [phoenix,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2745.6	44009	pick	levelup [phoenix,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2758.1	44345	pick	levelup [iron_will,heart_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2758.1	44345	pick	levelup [iron_will,heart_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2773.7	44782	hit	HPZero:SkyStrike:Bolt -10 -> 170 near[enemy:Enemy@1.6]
+2781.8	45000	boss_start	
+2781.8	45000	km	Lv=72 exp=161555 mile=48111 bossMile=38655 bonusMile=6567 enemyMile=2889 distMile=0 timeoutKills=1 abil=9 stacks=49 lv9=3 bossKills=59 hp=180/180 nextGate=45000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:6,sonic_blade:4,double_attack:1,phoenix:1]
+2796.0	45000	pick	boss [second_wind,vampire,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2796.0	45000	pick	boss [second_wind,vampire,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2796.0	45000	boss_end	Scorpion+GoblinRider 14.2s
+2796.8	45008	pick	levelup [sonic_blade,shield,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2796.8	45008	pick	levelup [sonic_blade,shield,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2808.6	45338	pick	levelup [speed_up,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+2808.6	45338	pick	levelup [speed_up,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+2832.4	46000	boss_start	
+2837.0	46000	hit	HPZero:BossCombatPart:Hitbox_Sweep -12 -> 168 near[boss:Scorpion@6.2;boss:Wolf@-1.8;boss:Centipede@3.1]
+2838.9	46000	hit	HPZero:BossProjectile:BossProjectile -12 -> 168 near[boss:Scorpion@1.5;boss:Wolf@-5.5]
+2841.7	46000	hit	HPZero:BossCombatPart:Hitbox_Charge -12 -> 168 near[boss:Wolf@2.9]
+2844.7	46000	pick	boss [heart_up,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+2844.7	46000	pick	boss [heart_up,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+2844.7	46000	boss_end	Scorpion+Wolf+Centipede 12.3s
+2845.5	46009	pick	levelup [shield,heart_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2845.5	46009	pick	levelup [shield,heart_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2872.1	46755	hit	HPZero:Enemy:Air_air_black_imp -10 -> 170 near[enemy:Air_air_black_imp@0.1]
+2881.3	47000	boss_start	
+2884.9	47000	hit	HPZero:BossCombatPart:Hitbox_Rush -12 -> 165 near[boss:Worm@10.9;boss:Centipede@2.7]
+2886.7	47000	hit	HPZero:BossCombatPart:Hitbox_Sweep -12 -> 168 near[boss:Worm@3.6;boss:Centipede@-0.9]
+2887.8	47000	hit	HPZero:BossCombatPart:Hitbox_Bite -12 -> 168 near[boss:Worm@0.4;boss:Centipede@-3.5]
+2890.6	47000	hit	HPZero:CaveBoss:Worm:floor -12 -> 168 near[boss:Worm@1.5;boss:Centipede@3.3]
+2894.7	47000	hit	HPZero:BossCombatPart:Hitbox_Bite -12 -> 168 near[boss:Worm@0.4]
+2901.3	47000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=-1.1 front=-0.3 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=246/2101 broken=False swings=53 drops=35 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2902.3	47000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=-1.1 front=-0.3 relV=0.0 inv=True tgt=False dy=-3.7 h=0.0 w=0.0 phase=3 hp=246/2101 broken=False swings=54 drops=35 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2903.3	47000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=-1.1 front=-0.3 relV=0.0 inv=True tgt=False dy=-2.9 h=0.0 w=0.0 phase=3 hp=246/2101 broken=False swings=55 drops=35 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+2904.3	47000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=-1.1 front=-0.3 relV=0.0 inv=True tgt=False dy=-3.5 h=0.0 w=0.0 phase=3 hp=246/2101 broken=False swings=56 drops=35 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2905.3	47000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=3.5 front=2.1 relV=0.0 inv=True tgt=False dy=-0.1 h=0.0 w=0.0 phase=3 hp=246/2101 broken=False swings=57 drops=35 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+2908.8	47000	pick	boss [vampire,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2908.8	47000	pick	boss [vampire,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2908.8	47000	boss_end	Worm+Centipede 27.6s
+2909.5	47007	pick	levelup [double_attack,heart_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2909.5	47007	pick	levelup [double_attack,heart_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+2937.5	47791	hit	HPZero:SkyStrike:Bolt -10 -> 170 near[enemy:Enemy@1.8]
+2945.2	48000	boss_start	
+2958.6	48000	hit	HPZero:BossCombatPart:Hitbox_Slam -12 -> 168 near[boss:Troll@-2.1]
+2963.1	48000	pick	boss [heart_up,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+2963.1	48000	pick	boss [heart_up,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+2963.1	48000	boss_end	Troll|Troll+Dragon 17.9s
+2963.8	48006	pick	levelup [shield,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2963.8	48006	pick	levelup [shield,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+2968.1	48127	pick	levelup [heart_up,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+2968.1	48127	pick	levelup [heart_up,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+2999.8	49000	boss_start	
+3008.4	49000	hit	HPZero:BossCombatPart:Hitbox_Club -12 -> 168 near[boss:GoblinRider@-2.1;boss:Wolf@3.9]
+3014.2	49000	pick	boss [heart_up,speed_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3014.2	49000	pick	boss [heart_up,speed_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3014.2	49000	boss_end	GoblinRider+Wolf 14.4s
+3014.8	49006	pick	levelup [phoenix,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3014.8	49006	pick	levelup [phoenix,speed_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3040.0	49709	hit	DeathY -20 -> 160 near[]
+3051.0	50000	boss_start	
+3051.0	50000	km	Lv=79 exp=194645 mile=55623 bossMile=45357 bonusMile=7093 enemyMile=3173 distMile=0 timeoutKills=1 abil=9 stacks=49 lv9=3 bossKills=70 hp=180/180 nextGate=50000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:6,sonic_blade:4,double_attack:1,phoenix:1]
+3068.8	50000	pick	boss [vampire,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3068.8	50000	pick	boss [vampire,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3068.8	50000	boss_end	Jellyfish+Centipede 17.9s
+3069.5	50007	pick	levelup [heart_up,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3069.5	50007	pick	levelup [heart_up,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3075.6	50177	pick	levelup [vampire,second_wind,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3075.6	50177	pick	levelup [vampire,second_wind,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3082.2	50345	pick	levelup [heart_up,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+3082.2	50345	pick	levelup [heart_up,vampire,fe|attack_up] -> fe|attack_up (final-evolution)
+3082.9	50362	pick	levelup [vampire,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3082.9	50362	pick	levelup [vampire,sonic_blade,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3105.7	51000	boss_start	
+3109.5	51000	hit	HPZero:BossCombatPart:Hitbox_Rush -15 -> 165 near[boss:Centipede@2.5;boss:Serpent@7.4]
+3111.9	51000	hit	HPZero:BossCombatPart:Hitbox_Bite -15 -> 165 near[boss:Centipede@-4.0;boss:Serpent@-1.2]
+3113.6	51000	hit	HPZero:BossCombatPart:Hitbox_Sweep -15 -> 165 near[boss:Centipede@-1.0;boss:Serpent@0.4]
+3115.1	51000	hit	HPZero:BossCombatPart:Hitbox_Erupt -15 -> 153 near[boss:Centipede@0.1;boss:Serpent@-0.2]
+3123.0	51000	pick	boss [heart_up,iron_will,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3123.0	51000	pick	boss [heart_up,iron_will,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3123.0	51000	boss_end	Centipede+Serpent 17.4s
+3123.8	51008	pick	levelup [double_attack,heart_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3123.8	51008	pick	levelup [double_attack,heart_up,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3160.3	52000	boss_start	
+3167.6	52000	hit	HPZero:BossCombatPart:Hitbox_Claw -15 -> 165 near[boss:Dragon@-1.4;boss:Mole@-1.2]
+3180.3	52000	boss_diag	CaveBoss_Mole act=MoveToGap pose=Move gap=-1.2 front=0.1 relV=6.0 inv=False tgt=True dy=1.5 h=2.7 w=2.1 phase=3 hp=829/2324 broken=False swings=67 drops=42 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+3181.3	52000	boss_diag	CaveBoss_Mole act=MoveToGap pose=Move gap=-1.1 front=0.0 relV=6.0 inv=False tgt=True dy=1.5 h=2.7 w=2.1 phase=3 hp=774/2324 broken=False swings=73 drops=43 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3182.2	52000	hit	HPZero:BossCombatPart:Hitbox_Rush -15 -> 165 near[boss:Mole@-1.2]
+3182.3	52000	boss_diag	CaveBoss_Mole act=Strike pose=Attack gap=-0.8 front=-0.3 relV=10.0 inv=False tgt=True dy=1.5 h=2.7 w=2.1 phase=3 hp=664/2324 broken=False swings=76 drops=45 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+3183.4	52000	boss_diag	CaveBoss_Mole act=Wait pose=Windup gap=-2.0 front=0.9 relV=0.0 inv=True tgt=False dy=1.5 h=2.7 w=2.1 phase=4 hp=554/2324 broken=False swings=82 drops=47 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3184.4	52000	boss_diag	CaveBoss_Mole act=Telegraph pose=Windup gap=-1.4 front=0.3 relV=0.0 inv=False tgt=True dy=1.5 h=2.7 w=2.1 phase=4 hp=499/2324 broken=False swings=85 drops=48 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3184.4	52000	hit	HPZero:BossCombatPart:Hitbox_Claw -15 -> 155 near[boss:Mole@-1.4]
+3185.4	52000	boss_diag	CaveBoss_Mole act=Wait pose=Idle gap=-0.5 front=-0.6 relV=0.0 inv=True tgt=False dy=-0.5 h=0.0 w=0.0 phase=4 hp=334/2324 broken=False swings=91 drops=51 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3186.4	52000	boss_diag	CaveBoss_Mole act=Wait pose=Idle gap=0.0 front=-1.1 relV=0.0 inv=True tgt=False dy=-1.7 h=0.0 w=0.0 phase=4 hp=334/2324 broken=False swings=91 drops=51 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3187.4	52000	boss_diag	CaveBoss_Mole act=Wait pose=Recover gap=-1.2 front=0.1 relV=0.0 inv=False tgt=True dy=-0.2 h=2.7 w=2.1 phase=4 hp=266/2324 broken=False swings=95 drops=52 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+3188.4	52000	boss_diag	CaveBoss_Mole act=Wait pose=Idle gap=0.0 front=-1.1 relV=0.0 inv=True tgt=False dy=-1.7 h=0.0 w=0.0 phase=4 hp=266/2324 broken=False swings=97 drops=52 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3189.4	52000	boss_diag	CaveBoss_Mole act=Wait pose=Attack gap=-0.3 front=-0.8 relV=0.0 inv=False tgt=True dy=-0.6 h=2.7 w=2.1 phase=4 hp=198/2324 broken=False swings=100 drops=53 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+3190.4	52000	boss_diag	CaveBoss_Mole act=Wait pose=Idle gap=-1.4 front=0.3 relV=0.0 inv=True tgt=False dy=-1.4 h=0.0 w=0.0 phase=4 hp=143/2324 broken=False swings=103 drops=54 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3191.5	52000	boss_diag	CaveBoss_Mole act=Wait pose=Idle gap=1.4 front=0.3 relV=-7.0 inv=True tgt=False dy=-1.7 h=0.0 w=0.0 phase=4 hp=143/2324 broken=False swings=103 drops=54 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3192.5	52000	boss_diag	CaveBoss_Mole act=Wait pose=Attack gap=0.4 front=-0.7 relV=0.0 inv=False tgt=True dy=-0.4 h=2.7 w=2.1 phase=4 hp=75/2324 broken=False swings=106 drops=55 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+3193.5	52000	boss_diag	CaveBoss_Mole act=Wait pose=Attack gap=0.2 front=-0.9 relV=0.0 inv=True tgt=False dy=-1.9 h=0.0 w=0.0 phase=4 hp=75/2324 broken=False swings=107 drops=55 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+3194.5	52000	boss_diag	CaveBoss_Mole act=Wait pose=Attack gap=1.8 front=0.7 relV=8.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=4 hp=7/2324 broken=False swings=109 drops=56 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+3195.5	52000	boss_diag	CaveBoss_Mole act=Wait pose=Attack gap=1.3 front=0.2 relV=-3.9 inv=True tgt=False dy=-1.7 h=0.0 w=0.0 phase=4 hp=7/2324 broken=False swings=109 drops=56 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+3196.5	52000	boss_diag	CaveBoss_Mole act=Wait pose=Attack gap=1.1 front=0.0 relV=0.0 inv=True tgt=False dy=-3.5 h=0.0 w=0.0 phase=4 hp=7/2324 broken=False swings=110 drops=56 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+3199.4	52000	pick	boss [speed_up,heart_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3199.4	52000	pick	boss [speed_up,heart_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3199.4	52000	boss_end	Mole|Dragon+Mole 39.1s
+3200.1	52006	pick	levelup [phoenix,iron_will,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3200.1	52006	pick	levelup [phoenix,iron_will,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3211.5	52326	hit	DeathY -20 -> 160 near[]
+3236.1	53000	boss_start	
+3255.9	53000	pick	boss [speed_up,phoenix,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3255.9	53000	pick	boss [speed_up,phoenix,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3255.9	53000	boss_end	Golem+Wolf 19.8s
+3256.6	53007	pick	levelup [double_attack,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3256.6	53007	pick	levelup [double_attack,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3268.4	53328	pick	levelup [sonic_blade,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3268.4	53328	pick	levelup [sonic_blade,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3292.5	54000	boss_start	
+3297.6	54000	hit	HPZero:BossCombatPart:Hitbox_Dive -15 -> 165 near[boss:Dragon@-1.4;boss:Phoenix@0.0]
+3302.1	54000	hit	HPZero:BossCombatPart:Hitbox_Dive -15 -> 165 near[boss:Phoenix@1.3]
+3306.7	54000	hit	HPZero:BossProjectile:BossProjectile -15 -> 165 near[boss:Phoenix@-2.0]
+3312.5	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=4.3 front=-6.5 relV=0.0 inv=False tgt=True dy=7.1 h=4.0 w=4.1 phase=3 hp=1262/3300 broken=False swings=55 drops=31 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+3313.5	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=4.3 front=-6.5 relV=0.0 inv=False tgt=True dy=8.1 h=4.0 w=4.1 phase=3 hp=1262/3300 broken=False swings=56 drops=31 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3314.5	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=4.3 front=-6.5 relV=0.0 inv=False tgt=True dy=7.6 h=4.0 w=4.1 phase=3 hp=1262/3300 broken=False swings=58 drops=31 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3315.2	54000	hit	HPZero:CaveBoss:Phoenix:pillar -15 -> 153 near[boss:Phoenix@4.3]
+3315.5	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=4.7 front=-6.9 relV=0.0 inv=False tgt=True dy=8.4 h=4.0 w=4.1 phase=3 hp=1262/3300 broken=False swings=58 drops=31 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3316.5	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=4.7 front=-6.9 relV=0.0 inv=False tgt=True dy=4.8 h=4.0 w=4.1 phase=3 hp=1262/3300 broken=False swings=60 drops=31 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3317.5	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=4.7 front=-6.9 relV=0.0 inv=False tgt=True dy=6.7 h=4.0 w=4.1 phase=3 hp=1262/3300 broken=False swings=61 drops=31 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+3318.5	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=4.7 front=-6.9 relV=12.0 inv=False tgt=True dy=6.9 h=4.0 w=4.1 phase=3 hp=1262/3300 broken=False swings=62 drops=31 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+3319.6	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=4.7 front=-6.9 relV=12.0 inv=False tgt=True dy=7.3 h=4.0 w=4.1 phase=3 hp=1262/3300 broken=False swings=63 drops=31 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3320.6	54000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Windup gap=3.2 front=-5.4 relV=0.0 inv=False tgt=True dy=2.3 h=4.0 w=4.1 phase=3 hp=1083/3300 broken=False swings=67 drops=34 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3321.5	54000	hit	HPZero:BossCombatPart:Hitbox_Rush -30 -> 137 near[boss:Phoenix@0.1]
+3321.6	54000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Attack gap=14.5 front=12.3 relV=-24.0 inv=False tgt=True dy=0.7 h=4.0 w=4.1 phase=3 hp=725/3300 broken=False swings=73 drops=38 grounded=False kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+3322.6	54000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Attack gap=-12.9 front=-15.0 relV=-24.0 inv=False tgt=True dy=0.1 h=4.0 w=4.1 phase=3 hp=629/3300 broken=False swings=75 drops=40 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+3323.6	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-14.7 front=12.5 relV=12.0 inv=False tgt=True dy=4.7 h=4.0 w=4.1 phase=3 hp=629/3300 broken=False swings=75 drops=40 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+3324.6	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-1.3 front=-0.9 relV=12.0 inv=False tgt=True dy=4.3 h=4.0 w=4.1 phase=3 hp=629/3300 broken=False swings=76 drops=40 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+3325.6	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-0.6 front=-1.5 relV=12.0 inv=False tgt=True dy=0.3 h=4.0 w=4.1 phase=3 hp=284/3300 broken=False swings=81 drops=44 grounded=False kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+3326.6	54000	boss_diag	SkyBoss_Phoenix act=Exhausted pose=Landing gap=-0.8 front=-1.3 relV=0.0 inv=False tgt=True dy=-0.1 h=4.0 w=4.1 phase=3 hp=22/3300 broken=False swings=85 drops=47 grounded=False kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+3327.6	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Idle gap=-1.5 front=-0.7 relV=0.0 inv=True tgt=False dy=2.5 h=0.0 w=0.0 phase=3 hp=0/3300 broken=False swings=87 drops=48 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3328.7	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Idle gap=-1.5 front=-0.7 relV=0.0 inv=True tgt=False dy=2.5 h=0.0 w=0.0 phase=3 hp=0/3300 broken=False swings=87 drops=48 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3329.7	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-2.1 front=0.0 relV=12.0 inv=False tgt=True dy=2.5 h=4.0 w=4.1 phase=3 hp=1251/3300 broken=False swings=90 drops=49 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+3330.7	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-0.5 front=-1.7 relV=12.0 inv=False tgt=True dy=2.5 h=4.0 w=4.1 phase=3 hp=941/3300 broken=False swings=95 drops=53 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3331.7	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Idle gap=-0.8 front=-1.4 relV=0.0 inv=False tgt=True dy=3.2 h=4.0 w=4.1 phase=3 hp=665/3300 broken=False swings=100 drops=57 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+3332.7	54000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Windup gap=-1.0 front=-1.2 relV=0.0 inv=False tgt=True dy=-1.5 h=4.0 w=4.1 phase=3 hp=355/3300 broken=False swings=105 drops=61 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3332.9	54000	hit	HPZero:BossCombatPart:Hitbox_Rush -15 -> 165 near[boss:Phoenix@-1.5]
+3333.7	54000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Attack gap=-5.5 front=-7.7 relV=-24.0 inv=False tgt=True dy=0.0 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=110 drops=64 grounded=False kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3334.7	54000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Idle gap=-18.0 front=15.8 relV=0.0 inv=False tgt=True dy=4.7 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=111 drops=64 grounded=True kmh=0 fps=59 assist=Active/下攻撃(ボス)
+3335.7	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-4.8 front=2.6 relV=12.0 inv=False tgt=True dy=4.4 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=111 drops=64 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3336.8	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-1.8 front=-0.3 relV=12.0 inv=False tgt=True dy=4.9 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=111 drops=64 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3337.8	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Idle gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=4.9 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=111 drops=64 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3338.8	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-1.8 front=-0.3 relV=8.0 inv=False tgt=True dy=8.6 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=111 drops=64 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3339.8	54000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Windup gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=8.6 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=111 drops=64 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3340.8	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=8.6 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=111 drops=64 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3341.8	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=8.6 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=111 drops=64 grounded=True kmh=0 fps=60 assist=Active/下攻撃(ボス)
+3342.8	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=6.9 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=112 drops=64 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+3343.9	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=7.0 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=113 drops=64 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3344.9	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=7.0 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=114 drops=64 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+3345.9	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=5.5 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=115 drops=64 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3346.9	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=5.6 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=117 drops=64 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3347.9	54000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=-1.8 front=-0.3 relV=0.0 inv=False tgt=True dy=8.6 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=117 drops=64 grounded=True kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3348.9	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-1.8 front=-0.3 relV=12.0 inv=False tgt=True dy=8.6 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=117 drops=64 grounded=True kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+3349.9	54000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-1.8 front=-0.3 relV=12.0 inv=False tgt=True dy=8.6 h=4.0 w=4.1 phase=3 hp=62/3300 broken=False swings=118 drops=64 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+3353.3	54000	pick	boss [speed_up,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3353.3	54000	pick	boss [speed_up,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3353.3	54000	boss_end	Phoenix|Dragon+Phoenix 60.8s
+3354.0	54008	pick	levelup [iron_will,phoenix,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3354.0	54008	pick	levelup [iron_will,phoenix,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3358.6	54136	hit	DeathY -20 -> 160 near[]
+3360.5	54177	hit	DeathY -20 -> 140 near[]
+3379.0	54647	hit	DeathY -20 -> 160 near[]
+3392.2	55000	boss_start	
+3392.2	55000	km	Lv=88 exp=241714 mile=68744 bossMile=54725 bonusMile=10657 enemyMile=3362 distMile=0 timeoutKills=1 abil=9 stacks=49 lv9=3 bossKills=80 hp=178/180 nextGate=55000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:6,sonic_blade:4,double_attack:1,phoenix:1]
+3404.5	55000	hit	HPZero:BossCombatPart:Hitbox_Club -15 -> 165 near[boss:GoblinRider@-4.0;boss:Scorpion@-1.5]
+3409.4	55000	hit	HPZero:BossCombatPart:Hitbox_Club -15 -> 165 near[boss:GoblinRider@-0.9]
+3414.2	55000	pick	boss [sonic_blade,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3414.2	55000	pick	boss [sonic_blade,speed_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3414.2	55000	boss_end	GoblinRider+Scorpion 22.0s
+3414.9	55007	pick	levelup [vampire,iron_will,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3414.9	55007	pick	levelup [vampire,iron_will,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3427.0	55345	pick	levelup [speed_up,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3427.0	55345	pick	levelup [speed_up,shield,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3444.4	55834	hit	DeathY -20 -> 160 near[]
+3450.8	56000	boss_start	
+3457.2	56000	hit	HPZero:SkyStrike:Pillar -15 -> 165 near[boss:Wolf@-2.1;boss:Guardian@-3.0]
+3461.4	56000	hit	HPZero:SkyStrike:Pillar -15 -> 165 near[boss:Wolf@-7.0;boss:Guardian@-2.1]
+3466.9	56000	hit	HPZero:SkyStrike:Pillar -15 -> 165 near[boss:Guardian@1.2]
+3470.4	56000	hit	HPZero:BossCombatPart:Hitbox_LightSword -15 -> 165 near[boss:Guardian@-1.2]
+3470.9	56000	boss_diag	SkyBoss_Guardian act=Wait pose=Recover gap=-1.2 front=-0.4 relV=0.0 inv=False tgt=True dy=2.1 h=3.2 w=3.0 phase=4 hp=149/4800 broken=False swings=85 drops=58 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3474.3	56000	pick	boss [speed_up,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+3474.3	56000	pick	boss [speed_up,sonic_blade,fe|attack_up] -> fe|attack_up (final-evolution)
+3474.3	56000	boss_end	Wolf+Guardian 23.4s
+3474.9	56005	pick	levelup [sonic_blade,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3474.9	56005	pick	levelup [sonic_blade,double_attack,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3487.1	56345	pick	levelup [heart_up,speed_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3487.1	56345	pick	levelup [heart_up,speed_up,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3510.4	56982	hit	HPZero:Obstacle:Rock -20 -> 160 near[obstacle:Obstacle_Rock@0.3]
+3511.3	57000	boss_start	
+3530.5	57000	pick	boss [double_attack,shield,fe|attack_up] -> fe|attack_up (final-evolution)
+3530.5	57000	pick	boss [double_attack,shield,fe|attack_up] -> fe|attack_up (final-evolution)
+3530.5	57000	boss_end	Golem|Golem+Dragon 19.2s
+3531.2	57008	pick	levelup [vampire,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+3531.2	57008	pick	levelup [vampire,double_attack,fe|attack_up] -> fe|attack_up (final-evolution)
+3543.2	57345	pick	levelup [second_wind,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3543.2	57345	pick	levelup [second_wind,vampire,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3555.5	57687	hit	HPZero:Enemy:Enemy -20 -> 160 near[enemy:Enemy@-0.4]
+3567.0	58000	boss_start	
+3571.8	58000	hit	HPZero:CaveBoss:Centipede:rock -15 -> 165 near[boss:Centipede@1.7;boss:CrystalGolem@7.7]
+3578.5	58000	hit	HPZero:BossProjectile:BossProjectile -15 -> 165 near[boss:CrystalGolem@-4.0]
+3580.8	58000	hit	HPZero:BossCombatPart:Hitbox_Punch -15 -> 161 near[boss:CrystalGolem@-0.7]
+3585.6	58000	hit	HPZero:BossCombatPart:Hitbox_Slam -15 -> 165 near[boss:CrystalGolem@-0.7]
+3587.0	58000	boss_diag	CaveBoss_CrystalGolem act=Approach pose=Move gap=-0.8 front=-0.8 relV=-2.0 inv=False tgt=True dy=2.8 h=5.0 w=3.0 phase=4 hp=468/2746 broken=False swings=77 drops=45 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3588.0	58000	boss_diag	CaveBoss_CrystalGolem act=Telegraph pose=Windup gap=-1.6 front=0.0 relV=0.0 inv=False tgt=True dy=2.8 h=5.0 w=3.0 phase=4 hp=219/2746 broken=False swings=82 drops=48 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3591.1	58000	pick	boss [vampire,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3591.1	58000	pick	boss [vampire,double_attack,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3591.1	58000	boss_end	Centipede+CrystalGolem 24.1s
+3591.8	58006	pick	levelup [shield,heart_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3591.8	58006	pick	levelup [shield,heart_up,fe|attack_up] -> fe|attack_up (final-evolution)
+3627.2	59000	boss_start	
+3635.1	59000	hit	HPZero:CaveBoss:Scorpion:pool -15 -> 165 near[boss:Centipede@8.8;boss:Scorpion@4.3]
+3643.9	59000	pick	boss [double_attack,phoenix,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3643.9	59000	pick	boss [double_attack,phoenix,fe|attack_speed_up] -> fe|attack_speed_up (final-evolution)
+3643.9	59000	boss_end	Centipede+Scorpion|Dragon+Centipede+Scorpion 16.7s
+3644.6	59006	pick	levelup [iron_will,second_wind,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3644.6	59006	pick	levelup [iron_will,second_wind,fe|boss_killer] -> fe|boss_killer (final-evolution)
+3668.5	59675	hit	HPZero:EnemyMelee:SlashHitbox -10 -> 170 near[enemy:Enemy@2.3]
+3673.0	59793	hit	DeathY -20 -> 160 near[]
+3680.9	60000	boss_start	
+3680.9	60000	km	Lv=96 exp=285998 mile=79627 bossMile=64958 bonusMile=10919 enemyMile=3750 distMile=0 timeoutKills=1 abil=9 stacks=49 lv9=3 bossKills=91 hp=172/180 nextGate=60000 [attack_up:9,heart_up:7,boss_killer:9,shield:3,attack_speed_up:9,vampire:6,sonic_blade:4,double_attack:1,phoenix:1]
+3700.9	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=6.1 front=-9.0 relV=0.0 inv=False tgt=True dy=2.2 h=4.3 w=2.6 phase=2 hp=4949/6600 broken=False swings=59 drops=26 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3702.0	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=9.9 front=-12.8 relV=0.0 inv=False tgt=True dy=6.0 h=4.3 w=2.6 phase=2 hp=4936/6600 broken=False swings=60 drops=27 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3703.0	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=10.0 front=-12.9 relV=0.0 inv=False tgt=True dy=6.0 h=4.3 w=2.6 phase=2 hp=4936/6600 broken=False swings=60 drops=27 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3704.0	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=4.4 front=1.5 relV=0.0 inv=False tgt=True dy=3.0 h=4.3 w=2.6 phase=2 hp=4923/6600 broken=False swings=66 drops=28 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3705.0	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=3.9 h=4.3 w=2.6 phase=2 hp=4758/6600 broken=False swings=72 drops=31 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3706.0	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=5.1 h=4.3 w=2.6 phase=2 hp=4758/6600 broken=False swings=74 drops=31 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+3707.0	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=-2.1 h=4.3 w=2.6 phase=2 hp=4525/6600 broken=False swings=80 drops=35 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3708.0	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=5.6 front=-8.6 relV=9.0 inv=False tgt=True dy=4.5 h=4.3 w=2.6 phase=2 hp=4457/6600 broken=False swings=84 drops=37 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3709.0	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Windup gap=9.1 front=6.2 relV=0.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=2 hp=4457/6600 broken=False swings=84 drops=37 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3709.6	60000	hit	HPZero:BossCombatPart:Hitbox_Laser -30 -> 150 near[boss:MechDragon@9.0]
+3710.1	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Attack gap=7.6 front=4.6 relV=0.0 inv=False tgt=True dy=3.5 h=4.3 w=2.6 phase=2 hp=4457/6600 broken=False swings=87 drops=37 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+3711.1	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=5.1 relV=0.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=2 hp=4457/6600 broken=False swings=90 drops=37 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3711.4	60000	hit	HPZero:BossCombatPart:Hitbox_Laser -30 -> 120 near[boss:MechDragon@8.8]
+3712.1	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Attack gap=6.9 front=3.9 relV=0.0 inv=False tgt=True dy=3.2 h=4.3 w=2.6 phase=2 hp=4457/6600 broken=False swings=94 drops=37 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3713.1	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.7 front=5.8 relV=0.0 inv=False tgt=True dy=5.8 h=4.3 w=2.6 phase=2 hp=4457/6600 broken=False swings=96 drops=37 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3713.2	60000	hit	HPZero:BossCombatPart:Hitbox_Laser -30 -> 90 near[boss:MechDragon@8.8]
+3714.1	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=4.0 front=1.0 relV=-9.0 inv=False tgt=True dy=2.5 h=4.3 w=2.6 phase=2 hp=4457/6600 broken=False swings=102 drops=37 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3715.1	60000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=3.4 h=4.3 w=2.6 phase=2 hp=4173/6600 broken=False swings=106 drops=42 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3716.1	60000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=3.4 h=4.3 w=2.6 phase=2 hp=3957/6600 broken=False swings=111 drops=45 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3717.1	60000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=3.4 h=4.3 w=2.6 phase=2 hp=3741/6600 broken=False swings=115 drops=48 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3718.2	60000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=3.4 h=4.3 w=2.6 phase=2 hp=3525/6600 broken=False swings=120 drops=51 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3719.2	60000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=0.3 h=4.3 w=2.6 phase=2 hp=3292/6600 broken=False swings=125 drops=56 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3720.2	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=5.5 front=-8.4 relV=9.0 inv=False tgt=True dy=2.1 h=4.3 w=2.6 phase=2 hp=3224/6600 broken=False swings=130 drops=58 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3721.2	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=7.8 front=-10.7 relV=0.0 inv=False tgt=True dy=4.8 h=4.3 w=2.6 phase=2 hp=3211/6600 broken=False swings=131 drops=59 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3722.2	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.8 h=4.3 w=2.6 phase=2 hp=3211/6600 broken=False swings=131 drops=59 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3723.2	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.8 h=4.3 w=2.6 phase=2 hp=3211/6600 broken=False swings=131 drops=59 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3724.2	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.8 h=4.3 w=2.6 phase=2 hp=3211/6600 broken=False swings=131 drops=59 grounded=True kmh=0 fps=59 assist=Active/前攻撃(ボス)
+3725.3	60000	boss_diag	SkyBoss_MechDragon act=CloseIn pose=Move gap=6.0 front=3.1 relV=-9.0 inv=False tgt=True dy=3.8 h=4.3 w=2.6 phase=2 hp=3211/6600 broken=False swings=133 drops=59 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3726.3	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=4.2 front=1.3 relV=0.0 inv=False tgt=True dy=3.4 h=4.3 w=2.6 phase=2 hp=3101/6600 broken=False swings=137 drops=61 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3727.3	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=6.0 front=3.0 relV=0.0 inv=False tgt=True dy=3.5 h=4.3 w=2.6 phase=2 hp=3088/6600 broken=False swings=142 drops=62 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3728.3	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=9.3 front=6.4 relV=9.0 inv=False tgt=True dy=9.1 h=4.3 w=2.6 phase=2 hp=3088/6600 broken=False swings=143 drops=62 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3729.3	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=10.4 front=7.5 relV=0.0 inv=False tgt=True dy=5.6 h=4.3 w=2.6 phase=2 hp=3088/6600 broken=False swings=143 drops=62 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3730.3	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=9.5 front=6.5 relV=0.0 inv=False tgt=True dy=5.6 h=4.3 w=2.6 phase=2 hp=3088/6600 broken=False swings=145 drops=62 grounded=True kmh=0 fps=60 assist=Active/前攻撃(寄る)
+3731.3	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=4.2 front=1.2 relV=0.0 inv=False tgt=True dy=6.9 h=4.3 w=2.6 phase=2 hp=3075/6600 broken=False swings=147 drops=63 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3731.6	60000	hit	DeathY -20 -> 108 near[boss:MechDragon@4.2]
+3732.3	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=3.4 front=0.5 relV=-10.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=2 hp=3075/6600 broken=False swings=150 drops=63 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+3733.4	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=2.0 front=-0.9 relV=0.0 inv=True tgt=False dy=1.4 h=4.3 w=2.6 phase=3 hp=2965/6600 broken=False swings=154 drops=65 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+3734.4	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=4.9 front=-7.8 relV=9.0 inv=False tgt=True dy=1.0 h=4.3 w=2.6 phase=3 hp=2842/6600 broken=False swings=160 drops=68 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3735.4	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=8.8 front=-11.7 relV=0.0 inv=False tgt=True dy=4.7 h=4.3 w=2.6 phase=3 hp=2829/6600 broken=False swings=163 drops=69 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3736.4	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=10.1 front=-13.0 relV=0.0 inv=False tgt=True dy=4.7 h=4.3 w=2.6 phase=3 hp=2829/6600 broken=False swings=163 drops=69 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3737.4	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=8.9 front=-11.8 relV=0.0 inv=False tgt=True dy=4.7 h=4.3 w=2.6 phase=3 hp=2829/6600 broken=False swings=165 drops=69 grounded=True kmh=0 fps=60 assist=Active/前攻撃(寄る)
+3738.4	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=10.0 front=-13.0 relV=0.0 inv=False tgt=True dy=4.7 h=4.3 w=2.6 phase=3 hp=2829/6600 broken=False swings=165 drops=69 grounded=True kmh=0 fps=60 assist=Active/前攻撃(寄る)
+3739.4	60000	boss_diag	SkyBoss_MechDragon act=CloseIn pose=Move gap=4.6 front=1.6 relV=-9.0 inv=False tgt=True dy=3.4 h=4.3 w=2.6 phase=3 hp=2816/6600 broken=False swings=169 drops=70 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3740.5	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.3 front=-0.6 relV=0.0 inv=False tgt=True dy=10.5 h=4.3 w=2.6 phase=3 hp=2761/6600 broken=False swings=170 drops=71 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3740.5	60000	hit	DeathY -20 -> 98 near[boss:MechDragon@2.3]
+3741.5	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=4.3 front=1.4 relV=0.0 inv=False tgt=True dy=3.8 h=4.3 w=2.6 phase=3 hp=2761/6600 broken=False swings=172 drops=71 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3742.5	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=6.3 front=-9.2 relV=9.0 inv=False tgt=True dy=5.1 h=4.3 w=2.6 phase=3 hp=2748/6600 broken=False swings=177 drops=72 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3742.9	60000	hit	DeathY -20 -> 78 near[boss:MechDragon@8.7]
+3743.5	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=12.4 front=-15.3 relV=0.0 inv=False tgt=True dy=4.1 h=4.3 w=2.6 phase=3 hp=2748/6600 broken=False swings=177 drops=72 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3744.5	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=9.9 front=-12.8 relV=0.0 inv=False tgt=True dy=4.1 h=4.3 w=2.6 phase=3 hp=2748/6600 broken=False swings=177 drops=72 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3745.5	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=4.9 front=2.0 relV=0.0 inv=False tgt=True dy=5.9 h=4.3 w=2.6 phase=3 hp=2748/6600 broken=False swings=182 drops=72 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3745.9	60000	hit	DeathY -20 -> 58 near[boss:MechDragon@4.3]
+3746.5	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=2.3 front=-0.6 relV=0.0 inv=False tgt=True dy=4.7 h=4.3 w=2.6 phase=3 hp=2748/6600 broken=False swings=183 drops=72 grounded=False kmh=0 fps=59 assist=Active/ジャンプ(ボスへ)
+3747.6	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.5 relV=0.0 inv=False tgt=True dy=3.7 h=4.3 w=2.6 phase=3 hp=2515/6600 broken=False swings=188 drops=76 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3748.6	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=3.4 h=4.3 w=2.6 phase=3 hp=2337/6600 broken=False swings=192 drops=79 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3749.6	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=5.1 front=-8.0 relV=9.0 inv=False tgt=True dy=1.7 h=4.3 w=2.6 phase=3 hp=2159/6600 broken=False swings=198 drops=83 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3750.6	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Windup gap=6.7 front=-9.6 relV=0.0 inv=False tgt=True dy=0.4 h=4.3 w=2.6 phase=3 hp=2146/6600 broken=False swings=202 drops=84 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3751.6	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Attack gap=6.7 front=-9.6 relV=0.0 inv=False tgt=True dy=-1.2 h=4.3 w=2.6 phase=3 hp=2120/6600 broken=False swings=208 drops=86 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+3752.6	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=6.6 front=-9.6 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2107/6600 broken=False swings=212 drops=87 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3752.7	60000	hit	HPZero:BossCombatPart:Hitbox_Laser -30 -> 47 near[boss:MechDragon@6.6]
+3753.6	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=6.8 front=-9.7 relV=0.0 inv=False tgt=True dy=1.3 h=4.3 w=2.6 phase=3 hp=2094/6600 broken=False swings=218 drops=88 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3754.4	60000	hit	DeathY -20 -> 27 near[boss:MechDragon@8.2]
+3754.6	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Attack gap=14.4 front=-17.3 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2081/6600 broken=False swings=220 drops=89 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+3755.7	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=7.7 front=4.8 relV=-9.0 inv=False tgt=True dy=3.0 h=4.3 w=2.6 phase=3 hp=2081/6600 broken=False swings=222 drops=89 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3756.7	60000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=2.9 front=0.0 relV=0.0 inv=False tgt=True dy=3.0 h=4.3 w=2.6 phase=3 hp=1852/6600 broken=False swings=226 drops=94 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3757.7	60000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Windup gap=2.9 front=0.0 relV=0.0 inv=True tgt=False dy=2.9 h=4.3 w=2.6 phase=4 hp=1780/6600 broken=False swings=228 drops=95 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3758.7	60000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=5.3 front=-8.2 relV=9.0 inv=False tgt=True dy=2.6 h=4.3 w=2.6 phase=4 hp=1712/6600 broken=False swings=234 drops=97 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3759.6	60000	hit	DeathY -20 -> 16 near[boss:MechDragon@7.1]
+3759.7	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=14.1 front=-17.0 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1699/6600 broken=False swings=235 drops=98 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+3760.7	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.3 front=-11.2 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1699/6600 broken=False swings=235 drops=98 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3761.7	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1699/6600 broken=False swings=235 drops=98 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3762.7	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1699/6600 broken=False swings=235 drops=98 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3763.7	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1699/6600 broken=False swings=235 drops=98 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3764.8	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1699/6600 broken=False swings=235 drops=98 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3765.8	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=3.3 front=0.4 relV=0.0 inv=False tgt=True dy=0.6 h=4.3 w=2.6 phase=4 hp=1521/6600 broken=False swings=241 drops=101 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3766.8	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=5.9 front=3.0 relV=0.0 inv=False tgt=True dy=8.2 h=4.3 w=2.6 phase=4 hp=1508/6600 broken=False swings=245 drops=102 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3767.0	60000	hit	DeathY -20 -> 2 near[boss:MechDragon@6.7]
+3767.8	60000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=7.7 front=4.8 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1508/6600 broken=False swings=245 drops=102 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3768.8	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=5.1 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1508/6600 broken=False swings=245 drops=102 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3769.8	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=6.1 front=3.1 relV=0.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=4 hp=1495/6600 broken=False swings=249 drops=103 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3770.3	60000	hit	DeathY -20 -> 0 near[boss:MechDragon@7.7]
+3770.8	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=9.3 front=6.3 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1495/6600 broken=False swings=249 drops=103 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3771.8	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=6.2 front=3.3 relV=0.0 inv=False tgt=True dy=2.8 h=4.3 w=2.6 phase=4 hp=1482/6600 broken=False swings=253 drops=104 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3772.9	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=11.0 front=8.0 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1482/6600 broken=False swings=253 drops=104 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+3773.9	60000	boss_diag	SkyBoss_MechDragon act=CloseIn pose=Move gap=2.6 front=-0.3 relV=-9.0 inv=False tgt=True dy=1.5 h=4.3 w=2.6 phase=4 hp=1372/6600 broken=False swings=257 drops=106 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3774.9	60000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=6.0 front=3.1 relV=0.0 inv=False tgt=True dy=3.1 h=4.3 w=2.6 phase=4 hp=1291/6600 broken=False swings=263 drops=108 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3775.4	60000	hit	DeathY -20 -> 0 near[boss:MechDragon@6.8]
+3775.4	60000	dead	DeathY

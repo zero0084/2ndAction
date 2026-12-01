@@ -1,0 +1,15 @@
+# 試験の大きな記録・動画はこの PC に残す(報告とまとめ・確認の画像だけ入れる)
+*.log
+*.mkv
+*.mp4
+*.png
+!evidence/*.png
+*/save/
+**/save/
+**/saves/
+build*.log
+video/run/
+mem.tsv
+mem_names.txt
+try*/
+solo*/log.txt
