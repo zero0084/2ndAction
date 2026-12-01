@@ -368,7 +368,7 @@ public class CardWeapons : MonoBehaviour
         Vector2 d = new Vector2(facing * Mathf.Cos(a), Mathf.Sin(a));
         const float speed = 22f;
         float life = NewCards.StraightRange / speed * RangeMul(auto);
-        var s = CardShot.Create(id, ShotMotion.Straight, art, pos, d, speed, life, new Vector2(0.7f, 0.22f) * scale, new Vector2(0.75f, 0.4f) * scale, tint, Want(id, coef, auto), new Color(tint.r, tint.g, tint.b, 0.45f));
+        var s = CardShot.Create(id, ShotMotion.Straight, art, pos, d, speed, life, new Vector2(0.7f, 0.22f) * scale, new Vector2(0.75f, 0.4f) * scale, tint, Want(id, coef, auto), Color.Lerp(tint, Color.white, 0.45f) * new Color(1f, 1f, 1f, 0.75f), 0.09f, 0.1f * scale); // 直進弾: 鋭く短い光の筋(主攻撃の斬撃と見分ける)
         s.autoFire = auto; s.isCopy = copy; s.pierceFalloff = Falloff;
         if (tuned) s.pierce = StraightPierce(id);
         else if (Lv(EffectType.HeavyGunPactLevel) > 0 && SiegeFamily(id)) s.pierce = NewCards.SiegePierce(Lv(EffectType.HeavyGunPactLevel));
@@ -380,7 +380,7 @@ public class CardWeapons : MonoBehaviour
     {
         if (CardShot.Live.Count >= NewCards.LiveShotCap) return null;
         float life = NewCards.HomingRange / 15f * RangeMul(auto);
-        var s = CardShot.Create(id, ShotMotion.Homing, art, pos, dir, 15f, life, new Vector2(0.45f, 0.45f), new Vector2(0.5f, 0.5f), tint, Want(id, coef, auto), new Color(tint.r, tint.g, tint.b, 0.4f));
+        var s = CardShot.Create(id, ShotMotion.Homing, art, pos, dir, 15f, life, new Vector2(0.45f, 0.45f), new Vector2(0.5f, 0.5f), tint, Want(id, coef, auto), new Color(tint.r, tint.g, tint.b, 0.55f), 0.3f, 0.2f, Art.Orb); // 追尾魔法: 光球 + 曲がる軌跡を長めに
         s.autoFire = auto; s.isCopy = copy; s.isFollowUp = followUp; s.target = target;
         float turn = 300f; int lv;
         if ((lv = Lv(EffectType.WindReadingLevel)) > 0) turn *= 1f + NewCards.WindReader(lv);
@@ -428,7 +428,7 @@ public class CardWeapons : MonoBehaviour
     // 範囲の一撃: 止まった弾(短い寿命・何体でも)。missOf: 何にも当たらなかった時に RECAST に数える元の弾
     static CardShot Blast(string id, Vector3 at, float radius, float want, Color fx, CardShot missOf = null)
     {
-        if (TakeFx()) OneShotSpriteEffect.CreateTweened(Art.Burst, at, fx, 0.22f, radius * 0.35f, radius * 0.95f, -1f, 0f);
+        if (TakeFx()) OneShotSpriteEffect.CreateTweened(Art.Burst, at, Dim(fx), 0.22f, radius * 0.35f, radius * 0.95f, -1f, 0f);
         if (missOf != null) OnShotMissed(missOf);
         var s = CardShot.Create(id, ShotMotion.Straight, Art.Burst, at, Vector2.right, 0f, 0.12f, Vector2.zero, new Vector2(radius * 1.8f, radius * 1.8f), Color.clear, want);
         s.pierce = 99; s.isFollowUp = true; s.pierceFalloff = 0f;
@@ -554,7 +554,7 @@ public class CardWeapons : MonoBehaviour
         if (best == null) return;
         wardTimer = 0f; BulletsErased++;
         Vector3 at = best.transform.position;
-        if (TakeFx()) OneShotSpriteEffect.CreateTweened(Art.Ring, at, new Color(0.6f, 0.9f, 1f, 0.95f), 0.25f, 0.2f, 1.1f, -1f, 0f);
+        if (TakeFx()) OneShotSpriteEffect.CreateTweened(Art.Ring, at, Dim(new Color(0.6f, 0.9f, 1f, 0.95f)), 0.25f, 0.2f, 1.1f, -1f, 0f);
         Destroy(best.gameObject);
         if (Fe("ward_orbit"))
         {
@@ -892,7 +892,7 @@ public class CardWeapons : MonoBehaviour
             mirrorReady = Time.time + 1f;
             Vector3 from = pc.transform.position + Vector3.up * 0.9f;
             var t = FindTarget(from, NewCards.HomingRange, 0f, null, true);
-            if (TakeFx()) OneShotSpriteEffect.CreateTweened(Art.Ring, from, new Color(0.85f, 0.95f, 1f, 0.95f), 0.2f, 0.4f, 1.2f, -1f, 0f);
+            if (TakeFx()) OneShotSpriteEffect.CreateTweened(Art.Ring, from, Dim(new Color(0.85f, 0.95f, 1f, 0.95f)), 0.2f, 0.4f, 1.2f, -1f, 0f);
             if (t != null)
             {
                 var s = Homing("mirror_shield", from, (CardProcs.CenterOf(t) - from).normalized, NewCards.MirrorPower(lv), t, Art.Orb, new Color(0.85f, 0.95f, 1f), false, false, true);
@@ -952,6 +952,8 @@ public class CardWeapons : MonoBehaviour
         if (fxCount >= 8) return false;
         fxCount++; return true;
     }
+    // 2026-12-02(エステルの確認): 短い間に重なった光は薄くする(着弾が重なって白く飛び、敵が見えなくなっていた)
+    static Color Dim(Color c) { c.a *= 1f / (1f + 0.22f * Mathf.Max(0, fxCount - 1)); return c; }
     public static bool AllowTrail() => CardShot.Live.Count < 16;
 
     // COMBO ECHO(ComboCounterUI.RegisterHit)

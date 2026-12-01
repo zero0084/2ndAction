@@ -129,7 +129,7 @@ public partial class QaSweep
         C2(ult != null && Mathf.Approximately(ult.amplify, 1f), "[A] ULTIMATE FE does not amplify the ULTIMATE level (gauge/consumption unchanged)");
         // 効果の行の訳: 表示(日本語の行を Auto で訳す)= 各言語の型へ値を直接差し込んだ物(差し込み番号の順が違う型で値が入れ替わっていた、2026-12-02)
         string lang0 = Loc.Current; int locBad = 0; var badLines = new List<string>();
-        foreach (var lang in new[] { "en", "de", "ar", "ko", "zh-Hans", "hi" })
+        foreach (var lang in new[] { "ar", "bn", "cs", "de", "en", "es", "fa", "fil", "fr", "hi", "id", "it", "km", "ko", "lo", "ms", "my", "pl", "pt-BR", "ro", "ru", "sw", "ta", "th", "tr", "uk", "vi", "zh-Hans", "zh-Hant" }) // 2026-12-02: 全29言語(エステルの確認)
         {
             Loc.Set(lang, false);
             foreach (var n in NewCards.Cards)

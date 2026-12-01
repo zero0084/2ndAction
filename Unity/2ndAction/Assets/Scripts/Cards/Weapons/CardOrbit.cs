@@ -20,7 +20,8 @@ public class CardOrbit : MonoBehaviour
     float angle, rearmTimer;
     int hidden; // SWORD ARRAY: 撃ち出して戻るまで隠す刃の数
 
-    class Blade { public GameObject go; public Collider2D col; public PlayerAttackInfo info; public SpriteRenderer sr; public Transform vis; public TrailRenderer tr; }
+    class Blade { public GameObject go; public Collider2D col; public PlayerAttackInfo info; public SpriteRenderer sr; public Transform vis; public TrailRenderer tr; public SpriteRenderer outline; }
+    static Color OutlineColor() => new Color(1f, 1f, 1f, 0.42f * Mathf.Clamp01(GameSettings.GlowIntensity + 0.3f));
 
     public static CardOrbit Ensure(string cardId)
     {
@@ -48,7 +49,8 @@ public class CardOrbit : MonoBehaviour
         All.Remove(this);
     }
 
-    public const float VisualMul = 1.3f; // 2026-12-02: 見た目だけ大きく(判定 colliderSize は変えない)
+    public const float VisualMul = 1.56f; // 2026-12-02: 見た目だけ大きく(判定 colliderSize は変えない)。エステルの確認で ×1.2(1.3 → 1.56)
+    const float OutlineMul = 1.14f; // 明るい輪郭: 同じ絵を少し大きく白く後ろへ(背景に溶けないように)
     public int Count => blades.Count;
     public void ClearTrails() { foreach (var b in blades) if (b.tr != null) b.tr.Clear(); }
     public void SetHidden(int n) { hidden = Mathf.Clamp(n, 0, blades.Count); }
@@ -72,6 +74,8 @@ public class CardOrbit : MonoBehaviour
         var sr = vis.AddComponent<SpriteRenderer>();
         sr.sprite = sprite != null ? sprite : KitArt.WhiteSprite();
         sr.color = tint; sr.sortingOrder = RenderOrder.CombatFx;
+        var ol = new GameObject("Outline"); ol.transform.SetParent(vis.transform, false); ol.transform.localScale = Vector3.one * OutlineMul;
+        var osr = ol.AddComponent<SpriteRenderer>(); osr.sprite = sr.sprite; osr.color = OutlineColor(); osr.sortingOrder = RenderOrder.CombatFx - 1;
         var col = go.AddComponent<BoxCollider2D>(); col.isTrigger = true; col.size = colliderSize;
         // 2026-12-02(第2段階): 回る軌跡を短く残す(どこを回っているか分かるように。見た目だけ)
         var tr = go.AddComponent<TrailRenderer>();
@@ -87,7 +91,7 @@ public class CardOrbit : MonoBehaviour
         info.knockbackScale = 0f; info.hitStop = 0f; info.suppressHitStop = true; info.suppressKnockback = true; info.fixedReach = true;
         info.cardHit = (v, d) => { HitsTotal++; CardWeapons.OnOrbitHit(this, v, d); };
         info.victimScale = v => CardWeapons.OrbitVictimMul(this, v);
-        return new Blade { go = go, col = col, info = info, sr = sr, vis = vis.transform, tr = tr };
+        return new Blade { go = go, col = col, info = info, sr = sr, vis = vis.transform, tr = tr, outline = osr };
     }
 
     public void Restyle()
@@ -96,6 +100,7 @@ public class CardOrbit : MonoBehaviour
         {
             if (b.sr == null) continue;
             b.sr.sprite = sprite != null ? sprite : KitArt.WhiteSprite(); b.sr.color = tint;
+            if (b.outline != null) { b.outline.sprite = b.sr.sprite; b.outline.color = OutlineColor(); }
             b.vis.localScale = new Vector3(visualScale.x, visualScale.y, 1f) * VisualMul;
             if (b.col is BoxCollider2D bc) bc.size = colliderSize;
         }

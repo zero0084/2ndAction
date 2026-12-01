@@ -50,7 +50,7 @@ public class CardShot : MonoBehaviour
     readonly HashSet<Component> hitSet = new HashSet<Component>();
     readonly HashSet<Component> touched = new HashSet<Component>();
 
-    public static CardShot Create(string cardId, ShotMotion motion, Sprite sprite, Vector3 pos, Vector2 dir, float speed, float life, Vector2 visualScale, Vector2 colliderSize, Color tint, float want, Color? trail = null)
+    public static CardShot Create(string cardId, ShotMotion motion, Sprite sprite, Vector3 pos, Vector2 dir, float speed, float life, Vector2 visualScale, Vector2 colliderSize, Color tint, float want, Color? trail = null, float trailTime = 0.12f, float trailWidth = -1f, Sprite core = null)
     {
         var go = new GameObject("CardShot_" + cardId);
         PlayerController.TagAttackObject(go, null);
@@ -63,13 +63,18 @@ public class CardShot : MonoBehaviour
         sr.sprite = sprite != null ? sprite : KitArt.WhiteSprite();
         sr.color = tint;
         sr.sortingOrder = RenderOrder.CombatFx;
+        if (core != null) // 2026-12-02(エステルの確認): 追尾魔法の中心に小さな光球を残す(見た目だけ)
+        {
+            var cg = new GameObject("Core"); cg.transform.SetParent(vis.transform, false); cg.transform.localScale = Vector3.one * 0.5f;
+            var csr = cg.AddComponent<SpriteRenderer>(); csr.sprite = core; csr.color = new Color(1f, 1f, 1f, 0.9f); csr.sortingOrder = RenderOrder.CombatFx + 1;
+        }
         var col = go.AddComponent<BoxCollider2D>();
         col.isTrigger = true; col.size = colliderSize;
         if (trail.HasValue && CardWeapons.AllowTrail())
         {
             var tr = go.AddComponent<TrailRenderer>();
-            tr.time = 0.12f; tr.minVertexDistance = 0.04f;
-            tr.startWidth = Mathf.Min(0.2f, colliderSize.y * 0.8f); tr.endWidth = 0.01f;
+            tr.time = trailTime; tr.minVertexDistance = 0.04f;
+            tr.startWidth = trailWidth > 0f ? trailWidth : Mathf.Min(0.2f, colliderSize.y * 0.8f); tr.endWidth = 0.01f;
             tr.sharedMaterial = SharedMaterials.SpritesDefault; tr.sortingOrder = RenderOrder.CombatFx - 1; tr.numCapVertices = 2;
             Color c = trail.Value; var g = new Gradient();
             g.SetKeys(new[] { new GradientColorKey(c, 0f), new GradientColorKey(c, 1f) }, new[] { new GradientAlphaKey(c.a, 0f), new GradientAlphaKey(0f, 1f) });
