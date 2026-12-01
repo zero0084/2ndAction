@@ -103,7 +103,7 @@ public partial class QaSweep
     IEnumerator RtDevice(bool assist)
     {
         if (HighSpeedAssist.Instance != null) HighSpeedAssist.Instance.SetEnabled(assist);
-        yield return RtResumed(60960f);
+        yield return RtResumed(64960f); // 2026-12-02: 21km からの関門は 5km ごと(61km には来ない)→ 実機の再現(61km)と同じ形の 65km の関門で
         PlayerController.DebugSpeedScale = 1.27f;
         yield return new WaitForSeconds(3f);
         L($"   {gm.MaxDistance:F0}m {GameManager.SpeedKmh(pc.CurrentAutoRunSpeed):F0}km/h assist={(HighSpeedAssist.Instance != null ? HighSpeedAssist.Instance.StatusText() : "-")} engaged={HighSpeedAssist.Instance?.Engaged} encounterDirector={(EncounterDirector.Instance != null ? EncounterDirector.Instance.enabled.ToString() : "-")}");

@@ -398,21 +398,22 @@ public static partial class CardProcs
         get { var f = new ContactFilter2D(); f.useTriggers = true; f.useLayerMask = false; return f; }
     }
 
-    public static void CollectTargets(Vector3 at, float radius, List<Component> into)
+    // cardTargets: カードの武器の狙い(JOIN では HOST の敵の写しも狙う。命中は写しから HOST へ申告される)
+    public static void CollectTargets(Vector3 at, float radius, List<Component> into, bool cardTargets = false)
     {
         colBuf.Clear();
         Physics2D.OverlapCircle(at, radius, AnyFilter, colBuf);
-        AddTargets(into);
+        AddTargets(into, cardTargets);
     }
 
     public static void CollectTargets(Vector3 center, Vector2 size, List<Component> into)
     {
         colBuf.Clear();
         Physics2D.OverlapBox(center, size, 0f, AnyFilter, colBuf);
-        AddTargets(into);
+        AddTargets(into, false);
     }
 
-    static void AddTargets(List<Component> into)
+    static void AddTargets(List<Component> into, bool cardTargets)
     {
         foreach (var col in colBuf)
         {
@@ -423,7 +424,7 @@ public static partial class CardProcs
             if (c == null) c = col.GetComponent<WildBossBase>();
             if (c == null) c = col.GetComponent<DragonController>();
             if (c == null) c = col.GetComponent<MajinController>();
-            if (c == null || into.Contains(c) || !ElementSystem.IsAlive(c)) continue;
+            if (c == null || into.Contains(c) || !(cardTargets ? CardWeapons.Targetable(c) : ElementSystem.IsAlive(c))) continue;
             if (c is EnemyController en && en.bonus != null) { into.Add(c); continue; }
             into.Add(c);
         }

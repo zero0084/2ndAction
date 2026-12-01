@@ -1374,7 +1374,7 @@ public partial class EnemyController : MonoBehaviour
         if (info != null) kind = info.kind;
         NetCombat.RequestHit(NetId, Mathf.Max(1, damage), kind, contactPoint);
 
-        if (PlayerController.Instance != null && !PlayerController.Instance.IsGrounded) PlayerController.Instance.NotifyAerialHit();
+        if (PlayerController.Instance != null && !PlayerController.Instance.IsGrounded && (info == null || !info.elementProc)) PlayerController.Instance.NotifyAerialHit(); // 2026-12-02: カードの弾は空中の手動の命中に数えない
         if (ComboCounterUI.Instance != null) ComboCounterUI.Instance.RegisterHit();
         StartCoroutine(NetLocalHitFx(contactPoint, hitStopDuration));
     }

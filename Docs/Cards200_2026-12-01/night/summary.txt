@@ -1,0 +1,21 @@
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+== mapcards: ALL CHECKS PASSED exceptions 0 59s
+== cards200: ALL CHECKS PASSED exceptions 0 1946s
+== cardfix: ALL CHECKS PASSED exceptions 12 1174s
+== cardv3: ALL CHECKS PASSED exceptions 0 1859s
+== fe2: 2 CHECK(S) FAILED exceptions 0 740s
+[FAIL] [character_ultimate] elig=True ready=True cand=True act=True effect=False noSelf=True end=True readyAgain=True second=True same2=True save=True repeat10=True awakened=True exc=0
+[FAIL] Phoenix+LastChance+SecondWind: no multiplier left after the end (PhoenixLevel 5->0, PhoenixCharges 1->0)
+retry | 1 CHECK(S) FAILED | exit 0 | 537s | exceptions in log 0 | mem MB first 507 max 779 last 779 (18 samples)
+== done
+-- host.log
+[C2NET] fired=57 hits=25 dmg=366 live=0 orbits=2 orbitHits=8 join=False defReduced=0 hostJoinReduced=0
+[C2NET] fired=78 hits=41 dmg=567 live=1 orbits=2 orbitHits=17 join=False defReduced=0 hostJoinReduced=0
+[C2NET] fired=101 hits=46 dmg=649 live=1 orbits=2 orbitHits=19 join=False defReduced=0 hostJoinReduced=0
+0
+-- join.log
+[C2NET] fired=0 hits=3 dmg=24 live=0 orbits=1 orbitHits=3 join=True defReduced=0 hostJoinReduced=0
+[C2NET] fired=0 hits=5 dmg=40 live=0 orbits=1 orbitHits=5 join=True defReduced=0 hostJoinReduced=0
+[C2NET] fired=0 hits=7 dmg=56 live=0 orbits=1 orbitHits=7 join=True defReduced=0 hostJoinReduced=0
+19
+== done

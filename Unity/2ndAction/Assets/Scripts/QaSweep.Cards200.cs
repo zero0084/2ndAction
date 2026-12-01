@@ -127,6 +127,24 @@ public partial class QaSweep
         C2(noFe == 0, $"[A] every card has a FINAL EVOLUTION (missing {noFe}: {string.Join(",", all.Where(c => FinalEvolutionTuning.I.For(c.cardId) == null).Select(c => c.cardId).Take(10))})");
         var ult = FinalEvolutionTuning.I.For(FeExtraTable.UltimateId);
         C2(ult != null && Mathf.Approximately(ult.amplify, 1f), "[A] ULTIMATE FE does not amplify the ULTIMATE level (gauge/consumption unchanged)");
+        // 効果の行の訳: 表示(日本語の行を Auto で訳す)= 各言語の型へ値を直接差し込んだ物(差し込み番号の順が違う型で値が入れ替わっていた、2026-12-02)
+        string lang0 = Loc.Current; int locBad = 0; var badLines = new List<string>();
+        foreach (var lang in new[] { "en", "de", "ar", "ko", "zh-Hans", "hi" })
+        {
+            Loc.Set(lang, false);
+            foreach (var n in NewCards.Cards)
+                foreach (int lv in new[] { 1, 9 })
+                {
+                    var args = NewCards.Args(n.type, lv);
+                    string want = Loc.Plain(n.behavior);
+                    for (int i = 0; i < args.Length; i++) want = want.Replace("{" + i + "}", Loc.AutoPlain(args[i]));
+                    want = Loc.Shape(want);
+                    string got = Loc.Auto(NewCards.Describe(n.type, lv));
+                    if (got != want) { locBad++; if (badLines.Count < 6) badLines.Add($"{lang} {n.id} Lv{lv}: '{got}' != '{want}'"); }
+                }
+        }
+        Loc.Set(lang0, false);
+        C2(locBad == 0, $"[A] translated level lines put each value in its own slot ({locBad} wrong) {string.Join(" | ", badLines)}");
         V3Write("cards200_data.tsv", sb);
     }
 

@@ -118,7 +118,8 @@ public static class Loc
     [Serializable] class Table { public List<string> k = new List<string>(); public List<string> v = new List<string>(); }
     static Dictionary<string, string> table, english;
     static readonly HashSet<string> knownKeys = new HashSet<string>();
-    struct Tpl { public Regex re; public string key; }
+    // slots: 捕まえた部品の順番 → 型の差し込み番号(2026-12-02: 「{1}秒ごとに 威力{0}」のように番号が出てくる順と違う型で、値が入れ替わっていた)
+    struct Tpl { public Regex re; public string key; public int[] slots; }
     static List<Tpl> templates;
     static readonly Dictionary<string, string> cache = new Dictionary<string, string>();
     static readonly Regex Jp = new Regex(@"[぀-ヿ㐀-鿿]");
@@ -156,7 +157,9 @@ public static class Loc
         {
             if (!Ph.IsMatch(k)) continue;
             string pat = "^" + Ph.Replace(Regex.Escape(k).Replace(@"\{", "{").Replace(@"\}", "}"), "(.*?)") + "$";
-            try { templates.Add(new Tpl { re = new Regex(pat, RegexOptions.Singleline | RegexOptions.CultureInvariant), key = k }); } catch { }
+            var ms = Ph.Matches(k); var slots = new int[ms.Count];
+            for (int i = 0; i < ms.Count; i++) slots[i] = int.Parse(ms[i].Groups[1].Value);
+            try { templates.Add(new Tpl { re = new Regex(pat, RegexOptions.Singleline | RegexOptions.CultureInvariant), key = k, slots = slots }); } catch { }
         }
         templates.Sort((a, b) => b.key.Length.CompareTo(a.key.Length)); // 長い(具体的な)型を先に
         cache.Clear();
@@ -408,7 +411,7 @@ public static class Loc
                 // 2026-10-14: 差し込みの部分が訳されないまま日本語で残る時は、この型を使わない
                 //  (「0回分」が「{0}分」に当たって「0回 min」と意味の違う文になっていた。訳が無いと分かる方がよい)
                 if (LeftJp(part)) { leftJp = true; break; }
-                r = r.Replace("{" + (g - 1) + "}", part);
+                r = r.Replace("{" + (t.slots != null && g - 1 < t.slots.Length ? t.slots[g - 1] : g - 1) + "}", part);
             }
             if (leftJp) continue;
             return r;

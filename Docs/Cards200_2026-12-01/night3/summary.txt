@@ -1,0 +1,36 @@
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+-- host.log
+[C2NET] fired=59 hits=31 dmg=468 live=0 orbits=2 orbitHits=4 join=False defReduced=0 hostJoinReduced=1
+[C2NET] fired=84 hits=34 dmg=513 live=1 orbits=2 orbitHits=5 join=False defReduced=0 hostJoinReduced=1
+[C2NET] fired=107 hits=43 dmg=655 live=1 orbits=2 orbitHits=10 join=False defReduced=0 hostJoinReduced=1
+-- join.log
+[C2NET] join probe Fireball (TakeDamage -> HOST へ申告) claimMul=0.4
+[C2NET] join probe Fireball (TakeDamage -> HOST へ申告) claimMul=0.4
+[C2NET] fired=87 hits=41 dmg=601 live=0 orbits=1 orbitHits=2 join=True defReduced=0 hostJoinReduced=0
+[NET][PLAYER] Damage claim P2 src=HPZero:Fireball:C2Probe kind=Environment environment fall=False -> HOST
+retry | ALL CHECKS PASSED | exit 0 | 503s | exceptions in log 0 | mem MB first 458 max 783 last 782 (17 samples)
+== done
+== mp 8 players (local coop) after 120s
+p0_host: SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=116 maxStepErr=1.364 maxStep=2.879 backSteps=15/4340 sigA=64:8AF90144 sigB= sigC= ping  | Exception lines 0
+p1_join: SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=117 maxStepErr=0.919 maxStep=2.172 backSteps=9/4553 sigA=64:8AF90144 sigB= sigC= ping a | Exception lines 0
+p2_join: SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=117 maxStepErr=1.209 maxStep=2.145 backSteps=13/4540 sigA=64:8AF90144 sigB= sigC= ping  | Exception lines 0
+p3_join: SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=117 maxStepErr=1.247 maxStep=1.905 backSteps=15/5059 sigA= sigB= sigC= ping avg=68 max= | Exception lines 0
+p4_join: SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=116 maxStepErr=1.243 maxStep=1.758 backSteps=17/4551 sigA=64:8AF90144 sigB= sigC= ping  | Exception lines 0
+p5_join: SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=117 maxStepErr=1.155 maxStep=2.137 backSteps=12/4666 sigA=64:8AF90144 sigB= sigC= ping  | Exception lines 0
+p6_join: SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=116 maxStepErr=1.140 maxStep=1.986 backSteps=16/4638 sigA=64:8AF90144 sigB= sigC= ping  | Exception lines 0
+p7_join: SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=117 maxStepErr=0.813 maxStep=1.537 backSteps=14/5567 sigA= sigB= sigC= ping avg=75 max= | Exception lines 0
+-- memory MB (columns = processes, first is HOST)
+sec,11128,42572,42748,480,40488,34168,32576,36580
+0,1513,1437,1203,1131,1422,1196,561,592
+30,1685,1632,1548,1458,1670,1644,1231,1048
+60,1687,1651,1562,1443,1676,1645,1258,1070
+90,1743,1719,1626,1419,1735,1698,1326,1085
+p0_host.log: [C2NET] fired=95 hits=8 dmg=107 live=1 orbits=1 orbitHits=1 join=False defReduced=0 hostJoinReduced=0
+p1_join.log: [C2NET] fired=47 hits=17 dmg=265 live=0 orbits=1 orbitHits=0 join=True defReduced=0 hostJoinReduced=0
+p2_join.log: [C2NET] fired=42 hits=37 dmg=331 live=0 orbits=1 orbitHits=0 join=True defReduced=0 hostJoinReduced=0
+p3_join.log: [C2NET] fired=3 hits=3 dmg=60 live=0 orbits=1 orbitHits=0 join=True defReduced=0 hostJoinReduced=0
+p4_join.log: [C2NET] fired=92 hits=33 dmg=418 live=0 orbits=0 orbitHits=0 join=True defReduced=0 hostJoinReduced=0
+p5_join.log: [C2NET] fired=0 hits=0 dmg=0 live=0 orbits=1 orbitHits=0 join=True defReduced=0 hostJoinReduced=0
+p6_join.log: [C2NET] fired=14 hits=5 dmg=60 live=0 orbits=0 orbitHits=0 join=True defReduced=0 hostJoinReduced=0
+p7_join.log: [C2NET] fired=4 hits=0 dmg=0 live=0 orbits=0 orbitHits=0 join=True defReduced=0 hostJoinReduced=0
+== done

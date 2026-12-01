@@ -420,6 +420,14 @@ public static class NewCards
     {
         var c = ByType(t);
         if (string.IsNullOrEmpty(c.id)) return "";
+        return Loc.Src(c.behavior, Args(t, lv));
+    }
+
+    // 効果の行の差し込み値(試験: 訳した行が英語の型へ直接差し込んだ物と同じか)
+    public static string[] Args(EffectType t, int lv)
+    {
+        var c = ByType(t);
+        if (string.IsNullOrEmpty(c.id)) return new string[0];
         lv = Mathf.Clamp(lv, 1, 9);
         string[] a;
         switch (c.id)
@@ -476,7 +484,7 @@ public static class NewCards
             case "recast": a = new[] { Pc(Recast(lv)) }; break;
             default: a = new string[0]; break;
         }
-        return Loc.Src(c.behavior, a);
+        return a;
     }
 
     // 訳の ID(2026-12-01 第1段階): 説明 11130〜11179 / 効果の行 11180〜11229 / FE の題 11230〜11279 / FE の説明 11280〜11329

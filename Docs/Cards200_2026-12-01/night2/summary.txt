@@ -1,0 +1,14 @@
+== fe2: ALL CHECKS PASSED exceptions 0
+-- host.log
+[C2NET] fired=41 hits=21 dmg=337 live=0 orbits=2 orbitHits=3 join=False defReduced=0 hostJoinReduced=0
+[C2NET] fired=64 hits=33 dmg=509 live=1 orbits=2 orbitHits=4 join=False defReduced=0 hostJoinReduced=0
+[C2NET] fired=84 hits=39 dmg=594 live=0 orbits=2 orbitHits=7 join=False defReduced=0 hostJoinReduced=0
+[C2NET] fired=103 hits=50 dmg=756 live=0 orbits=2 orbitHits=8 join=False defReduced=0 hostJoinReduced=0
+damage requests 0
+-- join.log
+[C2NET] fired=55 hits=27 dmg=398 live=0 orbits=1 orbitHits=1 join=True defReduced=6 hostJoinReduced=0
+[C2NET] join probe Fireball -> Hit claimMul=0.4
+[C2NET] join probe Fireball -> Hit claimMul=0.4
+[C2NET] fired=68 hits=31 dmg=458 live=0 orbits=1 orbitHits=1 join=True defReduced=8 hostJoinReduced=0
+damage requests 32
+== done

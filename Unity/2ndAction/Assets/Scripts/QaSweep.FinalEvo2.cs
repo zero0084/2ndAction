@@ -34,6 +34,7 @@ public partial class QaSweep
         A("FE.MileMul", FinalEvolution.MileMul); A("FE.DamageTakenMul", FinalEvolution.DamageTakenMul); A("FE.Lifesteal", FinalEvolution.LifestealChanceAdd);
         A("FE.Burn", FinalEvolution.BurnChanceAdd); A("FE.BurnDps", FinalEvolution.BurnDpsMul); A("FE.Lightning", FinalEvolution.LightningChanceAdd);
         A("FE.Chains", FinalEvolution.LightningChainsAdd); A("FE.Phoenix", FinalEvolution.PhoenixTokenReady ? 1 : 0); A("FE.BloodShield", FinalEvolution.BloodShield);
+        A("FE.UltGauge", UltimateArt.FeGaugeMul); A("FE.UltBoss", UltimateArt.FeBossMul);
         A("FE.Zoom", CameraFollow.FinalEvolutionZoom); A("FE.Sonic", SonicMoveFx.ForcedIntensity);
         if (names != null) feSnapNames = names.ToArray();
         return l.ToArray();
@@ -423,6 +424,7 @@ public partial class QaSweep
             foreach (var id in cs.cards) FeReadyNow(id);
             yield return null;
             var baseSnap = FeSnap();
+            int phxUsed0 = gm.PhoenixConsumedCount;
             int exc0 = excCount;
             ElementSystem.ResetCounters(); CardProcs.ResetCounters(); ChallengeSystem.ResetCounters();
             int sp0 = FinalEvolution.SpreadBurns;
@@ -495,6 +497,8 @@ public partial class QaSweep
             yield return new WaitForSeconds(1.5f);
             var after = FeSnap();
             var residue = FeDiff(baseSnap, after);
+            // 走っている間に穴へ落ちて通常の PHOENIX を使った(ゲームの規則どおり Lv が戻る)→ PHOENIX の値は残りとして数えない
+            if (gm.PhoenixConsumedCount > phxUsed0) { L($"[S] {cs.name}: normal PHOENIX used during the run ({gm.PhoenixConsumedCount - phxUsed0}) - Phoenix values excluded"); residue.RemoveAll(r => r.StartsWith("Phoenix")); }
             int objAfter = FeObjects(); int fxAfter = FeFx();
             L($"[S] {cs.name} objects by name: {FeCensusDiff()}");
             int exc = excCount - exc0;

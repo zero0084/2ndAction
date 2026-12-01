@@ -134,7 +134,7 @@ public class CardShot : MonoBehaviour
                 transform.position += (Vector3)(dir * speed + new Vector2(run, 0f)) * dt;
                 break;
             case ShotMotion.Homing:
-                if (target == null || !ElementSystem.IsAlive(target))
+                if (target == null || !CardWeapons.Targetable(target))
                 {
                     if (target != null && retargets > 0) { target = CardWeapons.FindTarget(transform.position, NewCards.HomingRange * 0.6f, dir.x >= 0f ? 1f : -1f, target, true); retargets--; if (target != null) Retargeted++; }
                     else target = null;
@@ -158,7 +158,7 @@ public class CardShot : MonoBehaviour
                     if (arcDur <= 0f) { arcFrom = transform.position; arcDur = Mathf.Max(0.2f, life); }
                     float t = Mathf.Clamp01(age / arcDur);
                     // 2026-12-01: 狙った敵が動いても着地点を追う(撃った時の位置へ落ちて外れない)。降る矢は決めた位置のまま
-                    if (motion == ShotMotion.Arc && target != null && ElementSystem.IsAlive(target)) { Vector3 tc = CardProcs.CenterOf(target); arcTo = Vector3.Lerp(arcTo, tc, Mathf.Clamp01(dt * 8f)); }
+                    if (motion == ShotMotion.Arc && target != null && CardWeapons.Targetable(target)) { Vector3 tc = CardProcs.CenterOf(target); arcTo = Vector3.Lerp(arcTo, tc, Mathf.Clamp01(dt * 8f)); }
                     // 着地点も走行の分だけ前へ流す(敵と同じ座標系。高速でも後ろへ落ちない)
                     arcTo.x += run * dt; arcFrom.x += run * dt;
                     Vector3 p = Vector3.Lerp(arcFrom, arcTo, t);

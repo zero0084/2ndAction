@@ -49,6 +49,21 @@ public class CardWeapons : MonoBehaviour
     static bool Fe(string id) => NewCards.Fe(id);
     static bool JoinSide => NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority;
 
+    // 2026-12-02 狙える敵: 生きている敵 + JOIN では HOST の敵の写し(ElementSystem.IsAlive は写しを除く = 状態異常は HOST/ソロだけ、のまま)
+    public static bool Targetable(Component c)
+    {
+        if (ElementSystem.IsAlive(c)) return true;
+        if (!JoinSide || c == null || !c.gameObject.activeInHierarchy) return false;
+        switch (c)
+        {
+            case EnemyController e: return e.NetReplica && !e.IsDying;
+            case WildBossBase b: return b.NetPuppet && !b.IsDead;
+            case DragonController d: return d.NetPuppet && !d.IsDead;
+            case MajinController m: return m.NetPuppet && !m.IsDead;
+        }
+        return false;
+    }
+
     // ================================================================ ランの状態
     static readonly Dictionary<string, float> timers = new Dictionary<string, float>();   // 自動のカード: 準備の進み(秒)
     static readonly Dictionary<string, float> lastFire = new Dictionary<string, float>(); // 最後に撃った時刻(下限 0.6 秒)
@@ -93,7 +108,7 @@ public class CardWeapons : MonoBehaviour
     // ================================================================ 毎フレーム
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
     // 開発用(マルチの試験): -c2Cards id:lv,id:lv … ランが始まったらこの端末のプレイヤーへカードを足す / 30秒ごとに数を記録([C2NET])
-    static string devCards; static bool devApplied; static float devLogAt;
+    static string devCards; static bool devApplied; static float devLogAt, devProbeAt;
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     static void DevArgs() { var a = QaArgs.All; for (int i = 0; i < a.Length - 1; i++) if (a[i] == "-c2Cards") devCards = a[i + 1]; }
     void DevTick()
@@ -112,6 +127,12 @@ public class CardWeapons : MonoBehaviour
                 if (c != null) gm.ApplyCardEffectsStacked(c, lv);
             }
             Debug.Log($"[C2NET] cards applied {devCards} authority={NetCombat.Authority} multi={NetRunLauncher.IsMultiplayerRun}");
+        }
+        // JOIN の防御カードの確かめ: 20秒ごとに敵の弾の被弾を1回(本当の被弾と同じ入口 → 軽減の倍率が HOST への申告に乗る)
+        if (JoinSide && devApplied && Time.time >= devProbeAt && PlayerController.Instance != null)
+        {
+            devProbeAt = Time.time + 20f;
+            if (devProbeAt > 25f) { PlayerController.Instance.TakeDamage(false, "Fireball:C2Probe", CombatScale.PlayerHit); Debug.Log($"[C2NET] join probe Fireball (TakeDamage -> HOST へ申告) claimMul={CardDefense.ClaimMul("HPZero:Fireball:C2Probe"):0.###}"); }
         }
         if (Time.time >= devLogAt) { devLogAt = Time.time + 30f; Debug.Log($"[C2NET] fired={Fired} hits={HitsBy.Values.Sum()} dmg={DamageBy.Values.Sum()} live={CardShot.Live.Count} orbits={CardOrbit.All.Count} orbitHits={CardOrbit.HitsTotal} join={JoinSide} defReduced={CardDefense.Reduced} hostJoinReduced={CardDefense.JoinClaimsReduced}"); }
     }
@@ -402,7 +423,7 @@ public class CardWeapons : MonoBehaviour
         s.onLand = (shot, at) => Blast(id, at, r, want, new Color(1f, 0.75f, 0.3f, 0.9f), shot.Hits == 0 && !BlastWillHit(at, r) ? shot : null);
     }
 
-    static bool BlastWillHit(Vector3 at, float r) { areaBuf.Clear(); CardProcs.CollectTargets(at, r, areaBuf); return areaBuf.Count > 0; }
+    static bool BlastWillHit(Vector3 at, float r) { areaBuf.Clear(); CardProcs.CollectTargets(at, r, areaBuf, true); return areaBuf.Count > 0; }
 
     // 範囲の一撃: 止まった弾(短い寿命・何体でも)。missOf: 何にも当たらなかった時に RECAST に数える元の弾
     static CardShot Blast(string id, Vector3 at, float radius, float want, Color fx, CardShot missOf = null)
@@ -547,11 +568,11 @@ public class CardWeapons : MonoBehaviour
     public static Component FindTarget(Vector3 from, float range, float facing, Component exclude, bool preferMark)
     {
         areaBuf.Clear();
-        CardProcs.CollectTargets(from, range, areaBuf);
+        CardProcs.CollectTargets(from, range, areaBuf, true);
         Component best = null; float bestScore = float.MaxValue;
         foreach (var c in areaBuf)
         {
-            if (c == null || c == exclude || !ElementSystem.IsAlive(c)) continue;
+            if (c == null || c == exclude || !Targetable(c)) continue;
             Vector3 p = CardProcs.CenterOf(c);
             float dx = p.x - from.x;
             if (facing != 0f && dx * facing < -1.5f) continue; // 後ろの敵は狙わない(少しだけ許す)
@@ -604,7 +625,7 @@ public class CardWeapons : MonoBehaviour
         if (victim == null) return;
         lastCardHitOn[victim] = Time.time;
         if ((lv = Lv(EffectType.SynergyEdgeLevel)) > 0 && !synergyCharged && lastMainHitOn.TryGetValue(victim, out float mt) && Time.time - mt <= NewCards.SynergyWindow) { synergyCharged = true; SynergyCharges++; }
-        if (!convergeSelf && (lv = Lv(EffectType.FocusFireLevel)) > 0 && ElementSystem.IsAlive(victim)) Converge(cardId, victim, lv);
+        if (!convergeSelf && (lv = Lv(EffectType.FocusFireLevel)) > 0 && Targetable(victim)) Converge(cardId, victim, lv);
     }
 
     static void Converge(string cardId, Component victim, int lv)
@@ -761,7 +782,7 @@ public class CardWeapons : MonoBehaviour
         // SYNERGY BLADE: 主攻撃の側から(カードの弾が先に当たっていた)
         if ((lv = Lv(EffectType.SynergyEdgeLevel)) > 0 && !synergyCharged && lastCardHitOn.TryGetValue(victim, out float ct) && now - ct <= NewCards.SynergyWindow) { synergyCharged = true; SynergyCharges++; }
         // SHADOW SPIKE
-        if ((lv = Lv(EffectType.ShadowStakeLevel)) > 0 && now >= spikeReady && ElementSystem.IsAlive(victim) && Instance != null)
+        if ((lv = Lv(EffectType.ShadowStakeLevel)) > 0 && now >= spikeReady && Targetable(victim) && Instance != null)
         {
             spikeReady = now + NewCards.SpikeCooldown(lv);
             Instance.StartCoroutine(Instance.Spike(victim, lv));
@@ -776,7 +797,7 @@ public class CardWeapons : MonoBehaviour
         if (TakeFx()) OneShotSpriteEffect.CreateTweened(Art.Ring, new Vector3(at.x, at.y - 0.6f, 0f), new Color(0.25f, 0.1f, 0.35f, 0.9f), 0.5f, 0.3f, 0.9f, -1f, 0f);
         yield return new WaitForSeconds(0.45f);
         if (!RunLive(out _)) yield break;
-        if (victim != null && ElementSystem.IsAlive(victim)) at = CardProcs.CenterOf(victim);
+        if (victim != null && Targetable(victim)) at = CardProcs.CenterOf(victim);
         bool fe = Fe("shadow_spike");
         float want = CardProcs.ProcBase * NewCards.SpikePower(lv);
         var s = CardShot.Create("shadow_spike", ShotMotion.Fall, Art.Sword, at + new Vector3(0f, 4.5f, 0f), Vector2.down, 0f, 0.16f, new Vector2(1.2f, 0.4f) * (fe ? 1.5f : 1f), new Vector2(0.6f, 1.2f) * (fe ? 1.4f : 1f), new Color(0.3f, 0.12f, 0.45f), want);
@@ -850,7 +871,7 @@ public class CardWeapons : MonoBehaviour
         Prune(lastMainHitOn, k => k == null || now - lastMainHitOn[k] > 5f);
         Prune(lastCardHitOn, k => k == null || now - lastCardHitOn[k] > 5f);
         Prune(convergeReady, k => k == null || now > convergeReady[k] + 5f);
-        var dead = new List<Component>(); foreach (var k in convergeHits.Keys) if (k == null || !ElementSystem.IsAlive(k)) dead.Add(k); foreach (var k in dead) convergeHits.Remove(k);
+        var dead = new List<Component>(); foreach (var k in convergeHits.Keys) if (k == null || !Targetable(k)) dead.Add(k); foreach (var k in dead) convergeHits.Remove(k);
     }
     static void Prune<T>(Dictionary<Component, T> d, System.Func<Component, bool> drop)
     {
