@@ -356,12 +356,11 @@ public partial class QaSweep
     IEnumerator C2Balance()
     {
         float secs = float.Parse(Arg("-c2BalSecs", "10"), IC);
-        var sb = new StringBuilder("card	lv	group	total	baseline	card_part	per_sec	fps_avg	live_max
-");
+        var sb = new StringBuilder("card\tlv\tgroup\ttotal\tbaseline\tcard_part\tper_sec\tfps_avg\tlive_max\n");
         string[] olds = { "sonic_blade", "shockwave", "double_attack", "piercing_blade", "combo_master", "flame_blade", "thunder_strike", "wind_cutter", "attack_up" };
         var news = NewCards.Cards.Where(c => c.category == CardCategory.Attack || c.id == "steel_cage" || c.id == "familiar_pact" || c.id == "ward_orbit" || c.id == "crystal_moon").Select(c => c.id).ToArray();
         float baseline = 0f;
-        yield return C2Damage(new string[0], 9, secs, (d, f, lm) => { baseline = d; sb.AppendLine($"(none)	-	base	{d:0}	{d:0}	0	0	{f:0.0}	{lm}"); });
+        yield return C2Damage(new string[0], 9, secs, (d, f, lm) => { baseline = d; sb.AppendLine($"(none)\t-\tbase\t{d:0}\t{d:0}\t0\t0\t{f:0.0}\t{lm}"); });
         L($"[B] baseline (main attack only, {secs}s): {baseline:0}");
         foreach (var grp in new[] { ("existing", olds), ("new", news) })
             foreach (var id in grp.Item2)
@@ -370,7 +369,7 @@ public partial class QaSweep
                     float got = 0f, fps = 0f; int lm = 0;
                     yield return C2Damage(new[] { id }, lv, secs, (d, f, l) => { got = d; fps = f; lm = l; });
                     float part = got - baseline;
-                    sb.AppendLine($"{id}	{lv}	{grp.Item1}	{got:0}	{baseline:0}	{part:0}	{part / secs:0.0}	{fps:0.0}	{lm}");
+                    sb.AppendLine($"{id}\t{lv}\t{grp.Item1}\t{got:0}\t{baseline:0}\t{part:0}\t{part / secs:0.0}\t{fps:0.0}\t{lm}");
                     L($"[B] {grp.Item1} {id} Lv{lv}: +{part:0} ({part / secs:0.0}/s) fps {fps:0.0} live max {lm}");
                 }
         V3Write("cards200_balance.tsv", sb);
