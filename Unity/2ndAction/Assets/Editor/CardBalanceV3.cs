@@ -148,7 +148,7 @@ public static class CardBalanceV3
         yield return Rec(Card("monster_rush", "敵の出現頻度+10%/Lv。代わりに獲得EXP+15%/Lv", new E(EffectType.EnemySpawnRate, 0.10f), new E(EffectType.ExpGain, 0.15f)), 2);
         yield return Rec(Card("horde", "敵の出現頻度+15%/Lv。代わりに敵撃破・BONUSのMILE+5%/Lv、撃破・BONUSのEXP+5%/Lv", new E(EffectType.EnemySpawnRate, 0.15f), new E(EffectType.MileGainMultiplier, 0.05f), new E(EffectType.KillExpPct, 0.05f)), 2);
         yield return Rec(Card("boss_challenge", "ボスのHPが上がる(1Lvごとに+10%)代わりに、ボスMILEが増える(+40%/Lv)", new E(EffectType.BossHpMultiplier, 0.10f), new E(EffectType.BossMileGainMultiplier, 0.40f)), 2);
-        yield return Rec(Card("boss_rush", "通常のボス関門で、確率(8%/Lv)でボスがもう1体加わる。ボス撃破MILE+50%/Lv。10kmごとの専用ボスとラストダンジョンのボスラッシュには加わらない", new E(EffectType.BossMileGainMultiplier, 0.50f), new E(EffectType.BossRushLevel, 1f)), 2);
+        yield return Rec(Card("boss_rush", "通常のボス関門で、確率(8%/Lv)でボスがもう1体加わる。ボス撃破MILE+50%/Lv。10kmごとの専用ボスと終焉ノ路のボスラッシュには加わらない", new E(EffectType.BossMileGainMultiplier, 0.50f), new E(EffectType.BossRushLevel, 1f)), 2);
         yield return Rec(Card("wanted", "一定距離ごとに賞金首が現れる(Lvで強く・頻繁に)。倒せば賞金のMILE、置き去りにすると賞金なし。敵撃破・BONUSのMILE+35%/Lv", new E(EffectType.MileGainMultiplier, 0.35f), new E(EffectType.WantedLevel, 1f)), 2);
         yield return Rec(Card("hell_mode", "雑魚のHP+12%/Lv、行動速度+4%/Lv、出現頻度+8%/Lv。代わりに敵撃破・BONUSのMILE+50%/Lv、ボス撃破MILE+30%/Lv",
             new E(EffectType.MileGainMultiplier, 0.50f), new E(EffectType.EnemyHpMultiplier, 0.12f), new E(EffectType.EnemyActionPct, 0.04f), new E(EffectType.EnemySpawnRate, 0.08f), new E(EffectType.BossMileGainMultiplier, 0.30f)), 1);

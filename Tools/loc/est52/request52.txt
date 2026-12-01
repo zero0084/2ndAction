@@ -1,0 +1,78 @@
+エステル、ラスダンの正式な名前が決まりました。日本語は「終焉ノ路」(しゅうえんのみち。「ノ」はカタカナで統一)です。各言語の名前を、マップ名としてそろえてほしいです。
+
+【原文(ID・日本語・使う場所)】
+11127	終焉ノ路	(マップの正式名称(旧 LAST CORRIDOR / ラスダン)。マップ選択の名前・解放の知らせ「{0} が解放されました」・ランキングのタブ・プロフィール・ガチャ/カードの分類のタブ(短い枠))
+11128	終焉ノ路の解放	(カードの解放条件の行(ガチャ/カード図鑑)。このマップを解放すると、このマップの分類のカードが出るようになる)
+11129	通常のボス関門で、確率(8%/Lv)でボスがもう1体加わる。ボス撃破MILE+50%/Lv。10kmごとの専用ボスと終焉ノ路のボスラッシュには加わらない	(カード BOSS RUSH の説明(Resources/Cards/boss_rush.asset)。旧文の「ラストダンジョン」をマップ名へ置き換えただけ)
+
+【名前の決まり】
+・意味: 「終焉」= 世界/物語の終わり、「路」= 道。最後のマップで、走り抜ける長い道(古代の回廊が崩れ、奈落を越え、最後の道へ)。
+・ほかのマップ名とそろえる: 荒野街道 = Wasteland Road / 自然洞窟 = Natural Cave / 天空回廊 = Sky Corridor(下の既存の訳を参照)。英語は「〇〇 Road」のように短く印象的に。各言語で同じ意味の名前に。
+・短い枠(ガチャ/カードの分類のタブ。ほかは「荒野」「洞窟」「天空」程度の長さ)にも同じ名前が出ます。ラテン文字なら 18 文字くらいまでに収めたいです。大文字/小文字は、その言語の既存のマップ名と同じ書き方で。
+・旧名(LAST CORRIDOR / ラスダン = LAST DUNGEON)の訳はもう使いません。11128・11129 の中の名前も 11127 と同じ訳にしてください。
+・11129 は、下の「旧文の訳」の「ラストダンジョン」の部分だけを新しい名前へ置き換えてください(ほかは変えない。数字・%・/Lv・MILE はそのまま)。
+
+【既存の訳(参考)】順に: 荒野街道 / 自然洞窟 / 天空回廊 / LAST CORRIDOR / ラスダン / ラストダンジョンの解放
+ar	طريق البراري	الكهف الطبيعي	الممر السماوي	الممر الأخير	الزنزانة الأخيرة	افتح الزنزانة الأخيرة
+bn	বিরান পথ	প্রাকৃতিক গুহা	আকাশ করিডর	শেষ করিডর	শেষ অন্ধকূপ	শেষ অন্ধকূপ আনলক করো
+cs	Cesta pustinou	Přírodní jeskyně	Nebeský koridor	POSLEDNÍ KORIDOR	POSLEDNÍ DUNGEON	Odemkni poslední dungeon
+de	Ödlandstraße	Naturhöhle	Himmelskorridor	LETZTER KORRIDOR	LETZTER DUNGEON	Letzten Dungeon freischalten
+en	Wasteland Road	Natural Cave	Sky Corridor	LAST CORRIDOR	LAST DUNGEON	Unlock the Last Dungeon
+es	Camino del Páramo	Cueva Natural	Corredor Celeste	ÚLTIMO CORREDOR	ÚLTIMA MAZMORRA	Desbloquear la última mazmorra
+fa	جادهٔ بیابان	غار طبیعی	دالان آسمانی	دالان آخر	سیاه‌چال نهایی	سیاه‌چال نهایی را باز کن
+fil	Daan sa Ilang	Likas na Kuweba	Pasilyo sa Langit	HULING PASILYO	HULING DUNGEON	I-unlock ang Huling Dungeon
+fr	Route des landes	Grotte naturelle	Corridor céleste	DERNIER CORRIDOR	DONJON FINAL	Débloquer le dernier donjon
+hi	बंजर मार्ग	प्राकृतिक गुफा	आकाश गलियारा	अंतिम गलियारा	अंतिम कालकोठरी	अंतिम कालकोठरी अनलॉक करो
+id	Jalan Tanah Tandus	Gua Alami	Koridor Langit	KORIDOR TERAKHIR	DUNGEON TERAKHIR	Buka Dungeon Terakhir
+it	Strada Desolata	Caverna Naturale	Corridoio Celeste	ULTIMO CORRIDOIO	DUNGEON FINALE	Sblocca il dungeon finale
+km	ផ្លូវវាលរហោស្ថាន	រូងភ្នំធម្មជាតិ	ច្រករបៀងមេឃ	ច្រករបៀងចុងក្រោយ	ដុនជិនចុងក្រោយ	ដោះសោដុនជិនចុងក្រោយ
+ko	황야 가도	자연 동굴	천공 회랑	최후의 회랑	마지막 던전	마지막 던전 해금
+lo	ເສັ້ນທາງທົ່ງຮ້າງ	ຖ້ຳທຳມະຊາດ	ລະບຽງຟ້າ	ລະບຽງສຸດທ້າຍ	ດັນເຈີ້ນສຸດທ້າຍ	ປົດລັອກດັນເຈີ້ນສຸດທ້າຍ
+ms	Jalan Tanah Gersang	Gua Semula Jadi	Koridor Langit	KORIDOR TERAKHIR	DUNGEON TERAKHIR	Buka Dungeon Terakhir
+my	မြေရိုင်းလမ်းမ	သဘာဝဂူ	ကောင်းကင်စင်္ကြံ	နောက်ဆုံးစင်္ကြံ	နောက်ဆုံးဒန်ဂျင်	နောက်ဆုံးဒန်ဂျင်ကို ဖွင့်ပါ
+pl	Pustynny Trakt	Naturalna Jaskinia	Niebiański Korytarz	OSTATNI KORYTARZ	OSTATNI LOCH	Odblokuj ostatni loch
+pt-BR	Estrada do Ermo	Caverna Natural	Corredor Celeste	ÚLTIMO CORREDOR	MASMORRA FINAL	Desbloquear a Masmorra Final
+ro	Drumul pustiului	Peștera naturală	Coridorul ceresc	ULTIMUL CORIDOR	TEMNIȚA FINALĂ	Deblochează ultimul temniță
+ru	Дорога пустошей	Природная пещера	Небесный коридор	ПОСЛЕДНИЙ КОРИДОР	ПОСЛЕДНИЙ ДАНЖ	Открыть последний данж
+sw	Barabara ya Nyika	Pango la Asili	Ukumbi wa Angani	UKUMBI WA MWISHO	SHIMO LA MWISHO	Fungua Shimo la Mwisho
+ta	பாழ்நிலச் சாலை	இயற்கைக் குகை	வான் நடைபாதை	இறுதி நடைபாதை	இறுதி நிலவறை	இறுதி நிலவறையைத் திற
+th	ถนนแดนรกร้าง	ถ้ำธรรมชาติ	ระเบียงฟ้า	ระเบียงสุดท้าย	ดันเจี้ยนสุดท้าย	ปลดล็อกดันเจี้ยนสุดท้าย
+tr	Çorak Yol	Doğal Mağara	Gök Koridoru	SON KORİDOR	SON ZİNDAN	Son Zindanı aç
+uk	Дорога пусток	Природна печера	Небесний коридор	ОСТАННІЙ КОРИДОР	ОСТАННЄ ПІДЗЕМЕЛЛЯ	Відкрий останнє підземелля
+vi	Đường Hoang Địa	Hang Động Tự Nhiên	Hành Lang Trời	HÀNH LANG CUỐI CÙNG	HẦM NGỤC CUỐI	Mở khóa Hầm ngục cuối
+zh-Hans	荒野街道	天然洞窟	天空回廊	最终回廊	最终地下城	解锁最终地下城
+zh-Hant	荒野街道	天然洞窟	天空迴廊	最終迴廊	最終地下城	解鎖最終地下城
+
+【11129 の旧文の訳(この中の名前だけ置き換え)】
+ar	عند بوابات الزعماء العادية قد ينضم زعيم آخر باحتمال 8%/Lv. MILE هزيمة الزعماء +50%/Lv. لا ينضم إلى الزعماء الخاصين كل 10km ولا إلى سلسلة الزعماء في الزنزانة الأخيرة
+bn	সাধারণ বস গেটে সম্ভাবনায় (8%/Lv) আরও 1টি বস যোগ হয়। বস মারার MILE +50%/Lv। প্রতি 10km-এর বিশেষ বস ও লাস্ট ডানজনের বস রাশে যোগ হয় না
+cs	U běžné brány s bossem se se šancí 8%/Lv přidá další boss. MILE za poražení bossů +50%/Lv. Neplatí pro speciální bosse každých 10km ani pro boss rush v poslední kobce
+de	An normalen Bosstoren kommt mit einer Chance (8%/Lv) ein weiterer Boss dazu. Boss-MILE +50%/Lv. Gilt nicht für die festen Bosse alle 10km und den Boss-Ansturm im letzten Dungeon
+en	At regular boss gates, a chance (8%/Lv) for one more boss to join. Boss MILE +50%/Lv. Doesn't apply to the dedicated bosses every 10km or the Last Dungeon boss rush
+es	En las puertas de jefe normales, probabilidad (8%/Lv) de que se sume otro jefe. MILE de jefe +50%/Lv. No afecta a los jefes fijos de cada 10km ni a la ronda de jefes de la mazmorra final
+fa	در دروازه‌های باس عادی، با احتمال 8%/Lv یک باس دیگر هم می‌آید. MILE شکست باس +50%/Lv. به باس‌های ویژهٔ هر 10km و رگبار باس‌های سیاه‌چال آخر اضافه نمی‌شود
+fil	Sa karaniwang boss gate, may tsansa (8%/Lv) na may sumaling 1 pang boss. Boss-defeat MILE +50%/Lv. Hindi kasama ang espesyal na boss bawat 10km at ang dagsa ng boss sa Huling Dungeon
+fr	Aux portes de boss normales, chance (8%/Lv) qu'un boss de plus se joigne au combat. MILE de boss +50%/Lv. Sans effet sur les boss dédiés tous les 10km ni sur l'enchaînement de boss du donjon final
+hi	सामान्य बॉस पड़ाव पर संभावना (8%/Lv) से 1 और बॉस जुड़ता है। बॉस हराने का MILE +50%/Lv। हर 10km के खास बॉस और अंतिम डंजन के बॉस रश पर लागू नहीं
+id	Di gerbang bos biasa, ada peluang (8%/Lv) 1 bos tambahan ikut. MILE kalahkan bos +50%/Lv. Tidak berlaku untuk bos khusus tiap 10km dan serbuan bos di Dungeon Terakhir
+it	Ai varchi boss normali, probabilità (8%/Lv) che si aggiunga un altro boss. MILE dai boss sconfitti +50%/Lv. Non vale per i boss speciali ogni 10km né per l'assalto di boss del dungeon finale
+km	នៅច្រកបូសធម្មតា មានឱកាស (8%/Lv) បូសម្នាក់ទៀតចូលរួម។ MILE សម្លាប់បូស +50%/Lv។ មិនចូលបូសពិសេសរៀងរាល់ 10km និងការប្រយុទ្ធបូសជាប់ៗនៃគុកចុងក្រោយ
+ko	일반 보스 관문에서 확률(8%/Lv)로 보스가 1마리 더 추가된다. 보스 처치 MILE +50%/Lv. 10km마다 나오는 전용 보스와 라스트 던전의 보스 러시에는 추가되지 않는다
+lo	ຢູ່ດ່ານບອສທົ່ວໄປ ມີໂອກາດ (8%/Lv) ບອສເພີ່ມອີກ 1 ໂຕ MILE ລົ້ມບອສ +50%/Lv ບໍ່ເພີ່ມໃນບອສພິເສດທຸກ 10km ແລະ ບອສລັດຂອງດັນຈອນສຸດທ້າຍ
+ms	Di gerbang bos biasa, ada peluang (8%/Lv) 1 lagi bos turut serta. MILE tewaskan bos +50%/Lv. Tidak berlaku untuk bos khas setiap 10km dan serbuan bos di Dungeon Terakhir
+my	သာမန်ဘော့စ်ဂိတ်တွင် ဖြစ်နိုင်ခြေ (8%/Lv) ဖြင့် ဘော့စ် 1 ကောင် ထပ်ပါလာသည်။ ဘော့စ်နိုင် MILE +50%/Lv။ 10km တိုင်း အထူးဘော့စ် နှင့် နောက်ဆုံးအဆောက်အအုံ၏ ဘော့စ်ဆက်တိုက်တွင် မပါ
+pl	Przy zwykłych bramach z bossem szansa (8%/Lv), że dołączy drugi boss. MILE za pokonanych bossów +50%/Lv. Nie dotyczy specjalnych bossów co 10km ani nawały bossów w ostatnim lochu
+pt-BR	Nos portões de chefe normais, chance (8%/Lv) de entrar mais um chefe. MILE de chefes derrotados +50%/Lv. Não vale para os chefes especiais a cada 10km nem para a onda de chefes da masmorra final
+ro	La porțile obișnuite cu boss, cu o șansă de 8%/Lv apare încă un boss. MILE din boși învinși +50%/Lv. Nu se aplică boșilor speciali de la fiecare 10km și nici boss rush-ului din ultima temniță
+ru	На обычных рубежах с боссом шанс (8%/Lv), что придёт ещё один босс. MILE за победу над боссами +50%/Lv. Не действует на особых боссов каждые 10km и нашествие боссов в последнем подземелье
+sw	Kwenye lango la kawaida la bosi, kuna uwezekano (8%/Lv) bosi mmoja zaidi kujiunga. MILE ya kuua bosi +50%/Lv. Haihusu mabosi maalum wa kila 10km wala msururu wa mabosi wa Shimo la Mwisho
+ta	சாதாரண பாஸ் வாயிலில் வாய்ப்பின்படி (8%/Lv) இன்னொரு பாஸ் சேரும். பாஸ் வீழ்த்தல் MILE +50%/Lv. ஒவ்வொரு 10km சிறப்புப் பாஸிலும் கடைசி நிலவறையின் பாஸ் ரஷ்ஷிலும் சேராது
+th	ที่ด่านบอสปกติ มีโอกาส (8%/Lv) ที่บอสจะเพิ่มมาอีก 1 ตัว MILE จากการกำจัดบอส +50%/Lv ไม่มีผลกับบอสประจำทุก 10km และบอสรัชในดันเจี้ยนสุดท้าย
+tr	Normal boss geçitlerinde 8%/Lv şansla bir boss daha katılır. Boss yenme MILE'ı +50%/Lv. Her 10km'deki özel boss'lara ve son zindanın boss akınına katılmaz
+uk	На звичайних рубежах з босом шанс (8%/Lv), що прийде ще один бос. MILE за перемогу над босами +50%/Lv. Не діє на особливих босів кожні 10km і навалу босів в останньому підземеллі
+vi	Tại cửa ải boss thường, có tỉ lệ (8%/Lv) xuất hiện thêm 1 boss. MILE hạ boss +50%/Lv. Không áp dụng cho boss riêng mỗi 10km và chuỗi boss ở Hầm ngục cuối
+zh-Hans	在普通首领关口，有几率(8%/Lv)多出1个首领。首领击败MILE+50%/Lv。不会加入每10km的专属首领与最终迷宫的首领连战
+zh-Hant	在一般首領關口，有機率(8%/Lv)多出1隻首領。首領擊敗MILE+50%/Lv。不會加入每10km的專屬首領與最終迷宮的首領連戰
+
+【返してほしい形】1つのコードブロックに、タブ区切りで「言語コード<TAB>ID<TAB>訳」。29言語×3行=87行。そのあと、英語の名前を選んだ理由を1〜2行で。
+言語: ar, bn, cs, de, en, es, fa, fil, fr, hi, id, it, km, ko, lo, ms, my, pl, pt-BR, ro, ru, sw, ta, th, tr, uk, vi, zh-Hans, zh-Hant

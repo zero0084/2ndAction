@@ -187,6 +187,8 @@ public partial class QaSweep : MonoBehaviour
             if (a[i] == "-qaLocUi") { mode = "locui"; dir = a[i + 1]; }
             if (a[i] == "-qaMapFinale") { mode = "mapfinale"; dir = a[i + 1]; }
             if (a[i] == "-qaLdGate") { mode = "ldgate"; dir = a[i + 1]; } // 2026-11-30 ラスダンのボス間隔(5km ごと)
+            if (a[i] == "-qaLdReward") { mode = "ldreward"; dir = a[i + 1]; } // 2026-12-01 ラスダンの MILE ×2 / 敵の攻撃 ×1.1
+            if (a[i] == "-qaLdName") { mode = "ldname"; dir = a[i + 1]; } // 2026-12-01 正式名称「終焉ノ路」の表示
             if (a[i] == "-qaFinalBoss") { mode = "finalboss"; dir = a[i + 1]; } // 2026-11-06 通常マップの専用ラスボス
             if (a[i] == "-qaMaxSpeed") { mode = "maxspeed"; dir = a[i + 1]; }
             if (a[i] == "-qaEscape") { mode = "escape"; dir = a[i + 1]; }
@@ -260,7 +262,7 @@ public partial class QaSweep : MonoBehaviour
             if (type == LogType.Exception) { anyException = true; excCount++; if (exceptions.Count < 30) exceptions.Add(c + " | " + tr.Split('\n')[0]); }
         };
         // ホームのお知らせ(解放/デッキ12枚 等)は、それを確かめるテスト以外では自動で閉じる(テスト機の古いデータで毎回出るため)
-        NoticeQueue.QaAutoAcknowledge = !(mode == "deck" || mode == "deckdup" || mode == "deckpreset" || mode == "deckdepart" || mode == "decktap" || mode == "unlock" || mode == "clearunlock" || mode == "tutorial" || mode == "gacha" || mode == "saverecover");
+        NoticeQueue.QaAutoAcknowledge = !(mode == "ldname" || mode == "deck" || mode == "deckdup" || mode == "deckpreset" || mode == "deckdepart" || mode == "decktap" || mode == "unlock" || mode == "clearunlock" || mode == "tutorial" || mode == "gacha" || mode == "saverecover");
         // 2026-10-10: マップ/キャラの解放を確かめるテスト以外は、全部を選べるようにする(保存しない)。未解放で別のマップへ黙って替わっていた
         UnlockRules.QaOverride = !(mode == "unlock" || mode == "clearunlock" || mode == "tutorial" || mode == "records" || mode == "save" || mode == "saveshots");
         if (Arg("-comboLegacy", "0") == "1") { ComboRevision.Legacy = true; L("[qa] ComboRevision.Legacy = true (2026-10-21 のコンボの改修を切った比較)"); }
@@ -429,6 +431,8 @@ public partial class QaSweep : MonoBehaviour
         else if (mode == "locui") yield return LocUiMode();
         else if (mode == "mapfinale") yield return MapFinaleMode();
         else if (mode == "ldgate") yield return LdGateMode();
+        else if (mode == "ldreward") yield return LdRewardMode();
+        else if (mode == "ldname") yield return LdNameMode();
         else if (mode == "finalboss") yield return FinalBossMode();
         else if (mode == "maxspeed") yield return MaxSpeedMode();
         else if (mode == "escape") yield return EscapeMode();

@@ -76,7 +76,7 @@ public static class LocCardCommon
     // 効果の行の名前(数値のカード)/ マップ分類の解放の条件(CardMapUnlock)
     public const string LabelBossExp = "ボス撃破EXP";                  // ID 10554
     public const string UnlockOnMap = "{0}で{1}m到達して帰還";          // ID 10555 {0}=マップ名 {1}=距離(3桁区切り)
-    public const string UnlockLastDungeon = "ラストダンジョンの解放";     // ID 10556
+    public const string UnlockLastDungeon = "終焉ノ路の解放";     // ID 11128(2026-12-01 正式名称。旧 10556「ラストダンジョンの解放」)
 
     public static Card Find(string id)
     {

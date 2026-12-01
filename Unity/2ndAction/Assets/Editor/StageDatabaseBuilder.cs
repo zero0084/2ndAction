@@ -78,7 +78,7 @@ public static class StageDatabaseBuilder
             // ラストダンジョン候補(2026-09-29、仮名)。最初から選べる(100万mの解放条件は付けない)。
             // ルール(カード/速度/敵/ボス/帰還)は他マップと同じで、見た目と構成だけが違う。
             id = "last_corridor",
-            displayName = "LAST CORRIDOR",
+            displayName = "終焉ノ路", // 2026-12-01 正式名称(旧 LAST CORRIDOR)。内部の stageId は last_corridor のまま
             enemyText = "敵: 荒野・洞窟・天空の敵が多数出現",
             featureText = "特徴: 崩落する床・落ちてくる構造物・浮遊する回廊",
             routeText = "ルート: 巨大な古代回廊 → 崩壊 → 奈落 → 最後の道",

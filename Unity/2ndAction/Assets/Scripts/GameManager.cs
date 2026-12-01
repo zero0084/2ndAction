@@ -3558,6 +3558,9 @@ public partial class GameManager : MonoBehaviour
         // 2026-11-06 REVENGE ARMOR の軽減 / BLOOD ARMOR の血の盾(ハート単位で消す。全部消えたら被弾なし)
         if (!IsFallReason(reason)) dmg = MapCardsReduceIncoming(dmg); // 落下は外す(血の盾で消すと足場へ戻らず落ち続けるため。Shield は LastDamageShielded で戻す)
         if (dmg <= 0) { FreezeDiagnostics.LogEvent($"[Damage] BloodShield reason={reason}"); return DamageResult.Ignored; }
+        // 2026-12-01: ラスダンの敵の攻撃 ×enemyAttackMul。ハート単位のカードの処理(HIGH STAKES/HEAVY ARMOR/血の盾など)を終えた最後の量に 1 回だけ掛ける
+        //  (先に掛けると 11 が「ハート2つ分」と数えられ、血の盾が2つ減る等、急に倍になるため)。HP の点数で四捨五入、落下/障害物は対象外
+        dmg = LastDungeonDamage.Apply(dmg, reason);
         // 満タンからの強い一撃(ハート2つ分以上)だけでは倒れない(旧: ハート1つ残す。新: 通常の一撃ぶん=ハート1つ残す)
         if (dmg > CombatScale.PlayerHit && Lives >= maxLives && dmg >= Lives) dmg = Mathf.Max(CombatScale.PlayerHit, Lives - CombatScale.PlayerHit);
         FreezeDiagnostics.LogEvent($"[Damage] Hit reason={reason} amount={dmg} pos=({dmgPos.x:F2},{dmgPos.y:F2}) livesBefore={Lives} timeScale={Time.timeScale:F2}");

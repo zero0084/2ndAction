@@ -191,7 +191,7 @@ public partial class GameManager
     public int SprintGrantRingMile()
     {
         if (IsGameOver) return 0;
-        int add = ShareRingMile(Mathf.Max(0, SprintTuning.I.ringMileReward)); // 2026-10-15: 参加人数で分配(CPU サポートの時)
+        int add = ShareRingMile(Mathf.Max(0, Mathf.RoundToInt(SprintTuning.I.ringMileReward * LastDungeonMileMul))); // 2026-10-15: 参加人数で分配(CPU サポートの時)。2026-12-01: ラスダンは ×runMileMul
         RunRingMile += add;
         SprintRingMileRewards++;
         Debug.Log($"[Sprint] ring reward: +{add} MILE (all deck cards at run Lv{MaxRunCardLevel}; ring MILE total {RunRingMile}, run MILE {RunMile})");

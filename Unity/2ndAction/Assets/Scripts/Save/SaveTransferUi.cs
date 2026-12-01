@@ -261,7 +261,7 @@ public class SaveTransferUi : MonoBehaviour
             y = Row(x, y, c1, c2, "解放したキャラ", CharCount(fs), CharCount(now));
             y = Row(x, y, c1, c2, "最高距離", Meters(fs.bestDistance), Meters(now.bestDistance));
             y = Row(x, y, c1, c2, "累計距離", Meters(fs.lifetime), Meters(now.lifetime));
-            y = Row(x, y, c1, c2, "LAST CORRIDOR", fs.finalDungeon != 0 ? Loc.T("解放済み") : "-", now.finalDungeon != 0 ? Loc.T("解放済み") : "-");
+            y = Row(x, y, c1, c2, "終焉ノ路", fs.finalDungeon != 0 ? Loc.T("解放済み") : "-", now.finalDungeon != 0 ? Loc.T("解放済み") : "-");
             y += 8f;
             var warn = new GUIStyle(UiKit.Label(16f, TextAnchor.UpperLeft, true, new Color(1f, 0.65f, 0.5f))) { wordWrap = true };
             string msg = Loc.T("今の進行(MILE・カード・デッキ・解放・記録)は、このファイルの内容に置き換わります。合算はされません。");

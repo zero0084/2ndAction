@@ -164,6 +164,7 @@ public class StageSelectUI : MonoBehaviour
             for (int i = 0; i < cardSlotRects.Length; i++) if (cardSlotRects[i] != null) slotHome[i] = cardSlotRects[i].anchoredPosition;
         }
         var visible = new System.Collections.Generic.List<int>();
+        bool nameFixed = false;
         for (int i = 0; i < all.Count && i < cardSlotRects.Length; i++)
         {
             bool open = StageDatabase.IsAvailable(all[i]);
@@ -177,6 +178,10 @@ public class StageSelectUI : MonoBehaviour
             visible.Add(i);
             var lockLabel = slot.Find("LockLabel");
             if (lockLabel != null) lockLabel.gameObject.SetActive(false);
+            // 2026-12-01: マップの名前はシーンを作った時の文字ではなく、今のマップのデータ(displayName)から(正式名称「終焉ノ路」への変更が
+            //  シーンを作り直さなくても出るように)。元の文(日本語)を入れ直して、訳は LocTextBinder に任せる(言語を切り替えても正しく訳す)
+            var nameT = slot.Find("Name") != null ? slot.Find("Name").GetComponent<Text>() : null;
+            if (nameT != null && !string.IsNullOrEmpty(all[i].displayName) && nameT.text != Loc.Auto(all[i].displayName)) { nameT.text = all[i].displayName; nameFixed = true; }
             var feat = slot.Find("FeatureText"); // 2026-10-08: 特徴の文は枠の中でスクロール(縮めない)
             if (feat != null)
             {
@@ -192,6 +197,7 @@ public class StageSelectUI : MonoBehaviour
             NewBadge.Set(slot, isNew, new Vector2(0.5f, 1f), new Vector2(0f, -10f));
             if (isNew && markSeenOnRefresh) UnlockRules.MarkStageSeen(all[i].stageId);
         }
+        if (nameFixed) LocTextBinder.ApplyAll();
         layoutPortrait = PortraitRunView.IsPortraitScreen;
         ApplyButtonLayout();
         for (int i = 0; i < cardSlotRects.Length; i++) if (cardSlotRects[i] != null) cardSlotRects[i].localScale = Vector3.one;

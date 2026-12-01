@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: last_corridor
   m_EditorClassIdentifier: Assembly-CSharp::StageDefinition
   stageId: last_corridor
-  displayName: LAST CORRIDOR
+  displayName: "終焉ノ路"
   thumbnail: {fileID: 2800000, guid: 6746e50d7f9dac445b69793c8aaef869, type: 3}
   enemyText: "敵: 荒野・洞窟・天空の敵が多数出現"
   featureText: "\u7279\u5FB4: \u5D29\u843D\u3059\u308B\u5E8A\u30FB\u843D\u3061\u3066\u304F\u308B\u69CB\u9020\u7269\u30FB\u6D6E\u904A\u3059\u308B\u56DE\u5ECA"

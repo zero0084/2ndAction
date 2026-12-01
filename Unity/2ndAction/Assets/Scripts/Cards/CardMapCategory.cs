@@ -39,7 +39,7 @@ public static class CardMapCategories
         CardMapCategory.Wilderness => "荒野",
         CardMapCategory.Cave => "洞窟",
         CardMapCategory.Sky => "天空",
-        CardMapCategory.LastDungeon => "ラスダン",
+        CardMapCategory.LastDungeon => "終焉ノ路", // 2026-12-01 正式名称(旧 ラスダン)
         _ => "",
     };
 

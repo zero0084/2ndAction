@@ -15,7 +15,7 @@ MonoBehaviour:
   cardId: boss_rush
   cardName: BOSS RUSH
   icon: {fileID: 2800000, guid: 6586ca0cc775824428fc971ddb996cfc, type: 3}
-  description: "通常のボス関門で、確率(8%/Lv)でボスがもう1体加わる。ボス撃破MILE+50%/Lv。10kmごとの専用ボスとラストダンジョンのボスラッシュには加わらない"
+  description: "通常のボス関門で、確率(8%/Lv)でボスがもう1体加わる。ボス撃破MILE+50%/Lv。10kmごとの専用ボスと終焉ノ路のボスラッシュには加わらない"
   category: 6
   sortOrder: 159
   recommendPriority: 2

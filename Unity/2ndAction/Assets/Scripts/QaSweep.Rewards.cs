@@ -258,7 +258,7 @@ public partial class QaSweep
         yield return RwGate(1000f, "1km", res);
         yield return RwGate(5000f, "5km", res);
         yield return RwGate(10000f, "10km", res);
-        yield return RwGate(21000f, "21km", res);
+        yield return RwGate(25000f, "25km", res); // 2026-12-01: 21km は 2026-11-03 から関門なし(20〜90km は 5km ごと) → 25km(距離の予算で 2 体以上の関門)
         // 連続撃破: 2体の関門(同時に倒す)でレベルアップが消えない・二重にならない
         foreach (var r in res) Check(r.picks == r.levels + 1, $"{r.what}: one choice per level-up + one boss reward, none lost or doubled (levels {r.levels}, choices {r.picks})");
         yield return EndRun();

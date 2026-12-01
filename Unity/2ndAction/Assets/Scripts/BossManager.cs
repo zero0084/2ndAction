@@ -312,17 +312,6 @@ public partial class BossManager : MonoBehaviour
 
     // 2026-11-03(中盤のテンポ): 通常マップの 20〜90km は 5km ごとの関門だけ(DifficultyTuning)。0〜20km と 90km 以降は今までどおり
     bool TempoSkipsGate(int k) => !IsLastStage && DifficultyTuning.SkipsGate(k, gateIntervalMeters);
-    // 2026-12-01(マスター決定: ラスダンまで来たご褒美): ラスダンの 25〜85km の関門のボスの撃破 MILE を上げる(試作 ×2、LastDungeonBossTuning.midGateMileMul)。
-    //  ボスラッシュ(90km〜)/三姉妹/ONE MORE MILE? の後/1〜20km は今までどおり。出現の時に決める(マルチは HOST の値が全員に配られる)
-    int LastGateMile(int mile)
-    {
-        if (mile <= 0 || !IsLastStage || RushGateK > 0 || (CurrentBossEncounter != null && CurrentBossEncounter.continuous)) return mile;
-        if (Debug.isDebugBuild && DevLastEveryKm) return mile; // 開発用の比較(変更前 = 1km ごと・倍率なし)
-        var ld = LastDungeonBossTuning.I;
-        int k = currentGateK;
-        if (k < ld.midMileFromK || k > ld.midMileToK || (LastDungeonFlow.BeyondActive && k > 100)) return mile;
-        return Mathf.RoundToInt(mile * Mathf.Max(0f, ld.midGateMileMul));
-    }
     // BONUS ZONE(2026-12-01): ラスダンで省いた 1km の地点(21〜89km の 5km の倍数でない所)。通常マップの DifficultyTuning.SkipsGate と同じ使い方
     public static bool LastStageSkipsGateKm(int k) => Instance != null && Instance.IsLastStage && !(LastDungeonFlow.BeyondActive && k > 100) && Instance.LastTempoSkipsGate(k);
     // 2026-11-30(ラスダン中盤のテンポ): ボスの間隔だけ通常マップと同じ形にする(HP/被ダメージ/回復などの DifficultyTuning はラスダンへ当てない)。
@@ -1278,7 +1267,7 @@ public partial class BossManager : MonoBehaviour
         if (BattleTunedStage) boss.ApplyTuning(kind.ToString()); // ボス戦の強化(2026-10-01): 段階/必殺技/崩し
         ApplyRematchTo(boss); // 再戦の強化(2026-10-02)
         boss.slotIndex = index;
-        boss.mileReward = LastGateMile(RunRewards.BossMile(spec.mile, hpScale)); // 2026-10-15: 基本 × 1.5 × 強さ(距離で伸びる HP / 再戦の強化)
+        boss.mileReward = RunRewards.BossMile(spec.mile, hpScale); // 2026-10-15: 基本 × 1.5 × 強さ(距離で伸びる HP / 再戦の強化)
         boss.rewardClassOverride = GateRewardClass(KindKey(kind)); // 2026-10-15 第2弾: EXP は関門の役割(1km/5km/10km)で
         boss.bodyHeight = spec.height;
         boss.startGap = spec.gap + index * 3.5f; // 複数出現時は少しずつ間隔をずらす
@@ -1374,7 +1363,7 @@ public partial class BossManager : MonoBehaviour
         if (BattleTunedStage) boss.ApplyTuning(kind.ToString()); // 自然洞窟ボス強化(2026-10-04): 荒野街道と同じ段階/必殺技/崩し
         ApplyRematchTo(boss); // 再戦の強化(2026-10-02)
         boss.slotIndex = index;
-        boss.mileReward = LastGateMile(RunRewards.BossMile(spec.mile, hpScale)); // 2026-10-15: 基本 × 1.5 × 強さ(距離で伸びる HP / 再戦の強化)
+        boss.mileReward = RunRewards.BossMile(spec.mile, hpScale); // 2026-10-15: 基本 × 1.5 × 強さ(距離で伸びる HP / 再戦の強化)
         boss.rewardClassOverride = GateRewardClass(KindKey(kind)); // 2026-10-15 第2弾: EXP は関門の役割(1km/5km/10km)で
         boss.bodyHeight = spec.height;
         boss.startGap = spec.gap + index * 3.5f;
@@ -1475,7 +1464,7 @@ public partial class BossManager : MonoBehaviour
             dragon.landingAttackEnabled = currentGateK * gateIntervalMeters >= skyDragonLandingFromMeters;
             dragon.landingAttackChance = 0.2f;
             dragon.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(dragonMaxHp * RematchHpScaleOr(SkySmallBossHpScale())));
-            dragon.mileReward = LastGateMile(RunRewards.BossMile(50, RematchHpScaleOr(SkySmallBossHpScale()))); // 2026-10-15: 天空 1km の竜(小ボス。以前は既定の 50 のまま)
+            dragon.mileReward = RunRewards.BossMile(50, RematchHpScaleOr(SkySmallBossHpScale())); // 2026-10-15: 天空 1km の竜(小ボス。以前は既定の 50 のまま)
             dragon.rewardClass = RunRewards.BossClass.Small;
             if (BattleTunedStage)
             {
@@ -1498,7 +1487,7 @@ public partial class BossManager : MonoBehaviour
         {
             majin.gameObject.name = "SkyMajin";
             majin.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(dragonMaxHp * majinHpMultiplier * RematchHpScaleOr(SkySmallBossHpScale())));
-            majin.mileReward = LastGateMile(RunRewards.BossMile(100, RematchHpScaleOr(SkySmallBossHpScale()))); // 2026-10-15: 天空 5km の魔人(以前は既定の 100 のまま)
+            majin.mileReward = RunRewards.BossMile(100, RematchHpScaleOr(SkySmallBossHpScale())); // 2026-10-15: 天空 5km の魔人(以前は既定の 100 のまま)
             if (BattleTunedStage) majin.EnableSkyBattle(BossBattleTuning.I.For("Majin"), CurrentEncounterIsRematch ? currentTier : null, currentTier != null ? BossRematchTuning.I.tiers.IndexOf(currentTier) : -1); // 天空ボス強化(2026-10-05)
         });
     }
@@ -1568,7 +1557,7 @@ public partial class BossManager : MonoBehaviour
         if (BattleTunedStage) boss.ApplyTuning(kind.ToString()); // 天空ボス強化(2026-10-05): 荒野/洞窟と同じ段階/必殺技/崩し
         ApplyRematchTo(boss); // 再戦の強化(2026-10-02)
         boss.slotIndex = index;
-        boss.mileReward = LastGateMile(RunRewards.BossMile(spec.mile, RematchHpScaleOr(1f))); // 2026-10-15
+        boss.mileReward = RunRewards.BossMile(spec.mile, RematchHpScaleOr(1f)); // 2026-10-15
         boss.rewardClassOverride = GateRewardClass(KindKey(kind));
         boss.bodyHeight = spec.height;
         boss.startGap = spec.gap + index * 3.5f;
@@ -1626,7 +1615,7 @@ public partial class BossManager : MonoBehaviour
         dragon.standoffDistance = standoff;
         dragon.chargeAttackEnabled = true;
         dragon.landingAttackEnabled = true;
-        dragon.mileReward = LastGateMile(RunRewards.BossMile(450, RematchHpScaleOr(1f))); // 2026-10-15: 荒野 80km の竜(大ボス)
+        dragon.mileReward = RunRewards.BossMile(450, RematchHpScaleOr(1f)); // 2026-10-15: 荒野 80km の竜(大ボス)
         if (BattleTunedStage) dragon.EnableWastelandBattle(BossBattleTuning.I.For("Dragon"));
         dragon.finalHitSparkSprite = bossHitSparkSprite;
         dragon.bossDeathSmokeSprite = bossDeathSmokeSprite;

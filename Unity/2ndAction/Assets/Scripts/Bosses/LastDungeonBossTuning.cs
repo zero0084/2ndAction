@@ -39,9 +39,12 @@ public class LastDungeonBossTuning : ScriptableObject
     public bool fiveKmGatesAfter = true;
     [Tooltip("この km までは 1km ごと(この km のボスの次から 5km ごと)")]
     public int everyKmUntilK = 20;
-    [Tooltip("2026-12-01: この範囲(km)の関門のボスの撃破 MILE に掛ける(ラスダンまで来たご褒美。試作 ×2)。ボスラッシュ/三姉妹は対象外")]
-    public float midGateMileMul = 2f;
-    public int midMileFromK = 25, midMileToK = 85;
+
+    [Header("ラスダンのランの報酬と敵の強さ(2026-12-01 マスター決定)")]
+    [Tooltip("ラスダンのランで得る MILE すべて(距離/雑魚/強敵/WANTED/ボス/三姉妹/BONUS/宝/カードの固定報酬/疾走のリング、90km 以降と ONE MORE MILE? の後も)に 1 回だけ掛ける。ホームの MILE(ログイン特典/分解など)は対象外")]
+    public float runMileMul = 2f;
+    [Tooltip("敵の攻撃(雑魚/ボス/弾/三姉妹)でプレイヤーが受けるダメージに掛ける(HP の点数で掛けて四捨五入。落下/障害物/天井の針は対象外)。試作 1.1")]
+    public float enemyAttackMul = 1.1f;
 
     [Header("希少な強敵(2026-10-13、メカドラゴン)。ラスダンだけ・通常の抽選より前に低い確率で判定する")]
     [Tooltip("希少な強敵のボス(ラスダンのプールには入れない。ここでだけ選ぶ)")]

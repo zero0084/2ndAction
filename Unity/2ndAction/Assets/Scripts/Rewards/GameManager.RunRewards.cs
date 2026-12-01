@@ -21,7 +21,11 @@ public partial class GameManager
     //    (カードの距離 MILE の倍率は今まで通り全体に掛ける)
     double shareMetersBanked; float shareMetersAt;
     float ShareMeters => (float)(shareMetersBanked + Mathf.Max(0f, MileDistanceForRun - shareMetersAt) / Mathf.Max(1, MileShareCount));
-    public float DistanceMileExact => ShareMeters / 100f * Mathf.Max(0f, 1f + Card.Get(EffectType.DistanceMilePct));
+    public float DistanceMileExact => ShareMeters / 100f * Mathf.Max(0f, 1f + Card.Get(EffectType.DistanceMilePct)) * LastDungeonMileMul;
+    // 2026-12-01(マスター決定: ラスダンまで来たご褒美): ラスダンのランの MILE は、すべての経路(距離/雑魚/ボス/BONUS・WANTED/カードの固定報酬/疾走のリング)で
+    //  分配・カード・GREED・HORIZON などの後に 1 回だけ ×runMileMul。90km 以降・ONE MORE MILE? の後も同じラン。ホームで得る MILE は AddMile の直呼びなので対象外
+    public float LastDungeonMileMul => ActiveRunStageId == BossManager.LastStageId && !ArenaMode.Active && !TutorialMode.Active
+        && !(Debug.isDebugBuild && BossManager.DevLastEveryKm) ? Mathf.Max(0f, LastDungeonBossTuning.I.runMileMul) : 1f;
     // HOST が撃破の知らせで決めた分配の人数(その報酬だけ。0 = この端末の今の人数)
     public static int ShareOverride;
     public int ShareChanges { get; private set; } // 確認用
@@ -83,6 +87,7 @@ public partial class GameManager
         // Card Expansion/Gacha Evolution Ver.1 - Tough/Fast/Elite Enemies, Treasure Hunter, Mob Killer, Executioner, Hell Mode, etc.
         float exact = Share(Mathf.Max(0f, mileBase)) * MileGainMultiplier * FinalEvolution.MileMul; // FINAL EVOLUTION(GREED)
         exact *= (1f + chain) * CardRewards.HorizonMileMul(this); // 2026-11-06 CHAIN BOUNTY / HORIZON
+        exact *= LastDungeonMileMul; // 2026-12-01 ラスダン
         Track(1, Mathf.Max(0f, mileBase), exact);
         RunEnemyMile += TakeWhole(ref mileCarry, exact);
     }
@@ -98,6 +103,7 @@ public partial class GameManager
         float baseAmount = versus ? amount : Share(amount);
         float exact = baseAmount * MileGainMultiplier * FinalEvolution.MileMul * Mathf.Max(0f, 1f + Card.Get(EffectType.TreasureMilePct));
         exact *= CardRewards.HorizonMileMul(this); // 2026-11-06 HORIZON
+        exact *= LastDungeonMileMul; // 2026-12-01 ラスダン
         Track(3, amount, exact);
         int add = TakeWhole(ref mileCarry, exact);
         RunBonusMile += add;
@@ -126,6 +132,7 @@ public partial class GameManager
         float exact = Share(Mathf.Max(0f, mileBase)) * BossMileGainMultiplier * FinalEvolution.MileMul;
         exact *= CardRewards.HorizonMileMul(this); // 2026-11-06 HORIZON
         exact *= dominion; // 2026-11-06 BREAK DOMINION
+        exact *= LastDungeonMileMul; // 2026-12-01 ラスダン
         Track(2, Mathf.Max(0f, mileBase), exact);
         int add = TakeWhole(ref mileCarry, exact);
         RunBossMile += add;
@@ -160,7 +167,7 @@ public partial class GameManager
     {
         if (amount <= 0f || IsGameOver || EscapeFrozen) return 0;
         bool versus = NetRunLauncher.IsMultiplayerRun && NetMatch.Mode != MultiplayerGameMode.Coop;
-        float exact = versus ? amount : Share(amount);
+        float exact = (versus ? amount : Share(amount)) * LastDungeonMileMul; // 2026-12-01 ラスダン
         Track(3, amount, exact);
         int add = TakeWhole(ref mileCarry, exact);
         RunBonusMile += add;

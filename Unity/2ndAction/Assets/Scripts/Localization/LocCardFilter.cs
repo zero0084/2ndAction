@@ -9,7 +9,7 @@ public static class LocCardFilter
     public const string Wilderness = "荒野";
     public const string Cave = "洞窟";
     public const string Sky = "天空";
-    public const string LastDungeon = "ラスダン";
+    public const string LastDungeon = "終焉ノ路"; // 2026-12-01 正式名称(旧 ラスダン)。ID 11127
 
     public const string Element = "属性";                              // ID 10465(絞り込みの見出し / 並び替えの項目)
     public const string Map = "マップ";                                 // ID 10466(並び替えの項目: マップの分類の順)

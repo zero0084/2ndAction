@@ -54,7 +54,7 @@ public class LocTextBinder : MonoBehaviour
                 e = new Entry { source = t.text, applied = null, baseSize = t.fontSize, baseBestFit = t.resizeTextForBestFit, baseMin = t.resizeTextMinSize, baseMax = t.resizeTextMaxSize };
                 entries[id] = e;
             }
-            else if (e.applied != null && t.text != e.applied) e.source = t.text; // コードが書き換えた
+            else if (e.applied != null ? t.text != e.applied : t.text != e.source) e.source = t.text; // コードが書き換えた(2026-12-01: まだ一度も訳を当てていない Text も。訳と元が同じ文字だった Text(例 LAST CORRIDOR)をコードが書き換えても、新しい文が訳されなかった)
             string tr = Loc.Auto(e.source);
             if (tr != e.source || e.applied != null)
             {
