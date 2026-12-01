@@ -352,7 +352,9 @@ public partial class NetMatch : MonoBehaviour
                 r.ReadValueSafe(out int seq); r.ReadValueSafe(out byte kind); r.ReadValueSafe(out int id); r.ReadValueSafe(out bool isFall);
                 r.ReadValueSafe(out float invuln); r.ReadValueSafe(out float slowF); r.ReadValueSafe(out float slowD);
                 r.ReadValueSafe(out FixedString64Bytes src);
-                HostResolveClaim(rec, seq, (ClaimKind)kind, id, isFall, invuln, slowF, slowD, src.ToString());
+                float defMul = 1f;
+                if (r.Position + sizeof(float) <= r.Length) r.ReadValueSafe(out defMul); // 2026-12-02 版 19
+                HostResolveClaim(rec, seq, (ClaimKind)kind, id, isFall, invuln, slowF, slowD, src.ToString(), defMul);
                 break;
             }
             case ReqHeal:
@@ -414,7 +416,7 @@ public partial class NetMatch : MonoBehaviour
         }
     }
 
-    void HostResolveClaim(Rec rec, int seq, ClaimKind kind, int id, bool isFall, float invuln, float slowF, float slowD, string source)
+    void HostResolveClaim(Rec rec, int seq, ClaimKind kind, int id, bool isFall, float invuln, float slowF, float slowD, string source, float defMul = 1f)
     {
         float now = Time.realtimeSinceStartup;
         string reject = null;
@@ -448,16 +450,17 @@ public partial class NetMatch : MonoBehaviour
         // 2026-11-28 依頼③: 死神の攻撃か(JOIN の申告の文字ではなく、HOST の本物の攻撃の持ち主で決める)
         var ce = kind == ClaimKind.EnemyContact ? NetCombat.Find(id) : null;
         bool fromReaper = !isFall && (kind == ClaimKind.Attack ? NetAttackSync.HostIsReaperAttack(id) : ce != null && ce.Reaper != null);
-        ApplyHostDamage(rec, isFall, invuln, source, dmg, fromReaper);
+        ApplyHostDamage(rec, isFall, invuln, source, dmg, fromReaper, defMul);
         StatClaimsAccepted++;
         SendHitResult(rec, seq, true, isFall, sf, sd, source);
     }
 
-    void ApplyHostDamage(Rec rec, bool isFall, float invuln, string source, int amount = CombatScale.PlayerHit, bool fromReaper = false)
+    void ApplyHostDamage(Rec rec, bool isFall, float invuln, string source, int amount = CombatScale.PlayerHit, bool fromReaper = false, float defMul = 1f)
     {
         float now = Time.realtimeSinceStartup;
         int before = rec.Hp;
         if (!isFall) amount = DifficultyTuning.Adjust(amount, source, GameManager.Instance != null ? GameManager.Instance.MaxDistance : 0f); // 2026-11-03: 通常マップの距離の帯の被ダメージ(1人用と同じ)
+        if (!isFall) amount = CardDefense.ApplyHostClaim(amount, defMul, source); // 2026-12-02: JOIN の新しいカードの軽減(範囲は HOST が抑える: 最大 -60% / 代償 +20%)
         if (!isFall) amount = LastDungeonDamage.Apply(amount, source); // 2026-12-01: ラスダンの敵の攻撃(1人用の TryDamagePlayer と同じ。JOIN の被弾はここだけを通る)
         rec.Hp = Mathf.Max(0, rec.Hp - Mathf.Max(1, amount)); // 2026-10-11: 攻撃ごとの量(必殺技の強い一撃を含む)。以前は常にハート1つ分
         rec.HitsTaken++;
@@ -621,17 +624,17 @@ public partial class NetMatch : MonoBehaviour
 
     // JOIN: PlayerController.TakeDamageの既存の事前チェック(無敵/リアクション中/シールド等)を通った
     // 被弾を、ローカルでHPを減らさずにHOSTへ申告する。
-    public static int RouteLocalDamage(bool isFall, float expectedInvuln, string source)
+    public static int RouteLocalDamage(bool isFall, float expectedInvuln, string source, float defMul = 1f)
     {
         ClaimKind kind = ctxSet ? ctxKind : ClaimKind.Environment;
         int id = ctxSet ? ctxId : 0;
         string desc = kind == ClaimKind.Attack ? NetAttackSync.DescribeAttack(id) : kind == ClaimKind.EnemyContact ? $"enemyId={id}" : "environment";
         if (Instance != null) Instance.Log($"Damage claim P{NetCombat.LocalPlayerNumber} src={source} kind={kind} {desc} fall={isFall} -> HOST");
-        return ClaimHit(kind, id, isFall, expectedInvuln, source);
+        return ClaimHit(kind, id, isFall, expectedInvuln, source, 1f, 0f, defMul);
     }
 
     // JOIN: 被弾を申告する(HPはHOSTが確定)。戻り値=申告したか。
-    public static int ClaimHit(ClaimKind kind, int id, bool isFall, float invulnSeconds, string source, float slowFactor = 1f, float slowDuration = 0f)
+    public static int ClaimHit(ClaimKind kind, int id, bool isFall, float invulnSeconds, string source, float slowFactor = 1f, float slowDuration = 0f, float defMul = 1f)
     {
         if (Instance == null || !NetCombat.Replica) return -1;
         int seq = ++Instance.claimSeq;
@@ -641,6 +644,7 @@ public partial class NetMatch : MonoBehaviour
             w.WriteValueSafe(ReqClaim); w.WriteValueSafe(seq); w.WriteValueSafe((byte)kind); w.WriteValueSafe(id); w.WriteValueSafe(isFall);
             w.WriteValueSafe(invulnSeconds); w.WriteValueSafe(slowFactor); w.WriteValueSafe(slowDuration);
             w.WriteValueSafe(new FixedString64Bytes(source ?? ""));
+            w.WriteValueSafe(defMul); // 2026-12-02 版 19: JOIN の新しいカードの被ダメージの倍率(HOST が範囲を抑える)
         });
         return seq;
     }

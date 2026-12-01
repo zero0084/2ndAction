@@ -1,6 +1,6 @@
 #!/bin/bash
 # 2026-12-01 カード200枚化: 開発版 → -qaCards200(A/F/X/E/C)。 bash cards200.sh [dir] [nobuild] [-c2Only ...]
-ROOT=$(cd "$(dirname "$0")/../.." && pwd); D=${1:-$ROOT/Docs/Cards200_2026-12-01/qa}; mkdir -p "$D"
+ROOT=$(cd "$(dirname "$0")/../.." && pwd); D=$(realpath -m "${1:-$ROOT/Docs/Cards200_2026-12-01/qa}"); mkdir -p "$D"
 U="/c/Program Files/Unity/Hub/Editor/6000.6.10f1/Editor/Unity.exe"; P=$ROOT/Unity/2ndAction; EXE=$P/Builds/WindowsDevSandbox/OneMoreMile.exe
 W() { cygpath -w "$1"; }
 if [ "$2" != nobuild ]; then

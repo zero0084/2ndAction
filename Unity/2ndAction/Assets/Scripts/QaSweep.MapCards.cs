@@ -86,14 +86,15 @@ public partial class QaSweep
         int R(int r) => byR.TryGetValue(r, out int n) ? n : 0;
         MC(R(2) == 1 && R(3) == 7 && R(4) == 9 && R(5) == 3, $"[A] rarity of the 20: ★2 {R(2)} / ★3 {R(3)} / ★4 {R(4)} / ★5 {R(5)} (want 1/7/9/3)");
         // 全カードが分類の表にある / マップごとの枚数 / 合計 150
-        var missing = CardDatabase.AllCards.Where(c => !CardMapCategoryTable.Rows.Any(r => r.id == c.cardId)).Select(c => c.cardId).ToList();
+        var missing = CardDatabase.AllCards.Where(c => !CardMapCategoryTable.Rows.Any(r => r.id == c.cardId) && !NewCards.Has(c.cardId)).Select(c => c.cardId).ToList(); // 2026-12-01: 新しい50枚は NewCards の表(Fill が読む)
         MC(missing.Count == 0, $"[A] every card is in CardMapCategoryTable (missing: {string.Join(",", missing)})");
         var counts = CardDatabase.AllCards.GroupBy(c => CardMapCategories.Of(c)).ToDictionary(g => g.Key, g => g.Count());
         int Cnt(CardMapCategory k) => counts.TryGetValue(k, out int n) ? n : 0;
         L($"[A] cards={CardDatabase.AllCards.Count} map categories: {string.Join(" ", counts.OrderBy(k => k.Key).Select(k => $"{k.Key}={k.Value}"))}");
-        MC(CardDatabase.AllCards.Count == 150, $"[A] total cards {CardDatabase.AllCards.Count} == 150");
-        MC(Cnt(CardMapCategory.Common) == 43 && Cnt(CardMapCategory.Wilderness) == 32 && Cnt(CardMapCategory.Cave) == 30 && Cnt(CardMapCategory.Sky) == 30 && Cnt(CardMapCategory.LastDungeon) == 15,
-            $"[A] per map: common {Cnt(CardMapCategory.Common)} (43) / wilderness {Cnt(CardMapCategory.Wilderness)} (32) / cave {Cnt(CardMapCategory.Cave)} (30) / sky {Cnt(CardMapCategory.Sky)} (30) / last dungeon {Cnt(CardMapCategory.LastDungeon)} (15)");
+        MC(CardDatabase.AllCards.Count == 200, $"[A] total cards {CardDatabase.AllCards.Count} == 200"); // 2026-12-01 カード200枚化(150 → 200)
+        // 2026-12-01 カード200枚化: 既存150枚(共通49/荒野30/洞窟27/天空29/終焉ノ路15。11-07 のエステルとの見直しの後)+ 新しい50枚(12/12/13/13)
+        MC(Cnt(CardMapCategory.Common) == 49 && Cnt(CardMapCategory.Wilderness) == 42 && Cnt(CardMapCategory.Cave) == 39 && Cnt(CardMapCategory.Sky) == 42 && Cnt(CardMapCategory.LastDungeon) == 28,
+            $"[A] per map: common {Cnt(CardMapCategory.Common)} (49) / wilderness {Cnt(CardMapCategory.Wilderness)} (42) / cave {Cnt(CardMapCategory.Cave)} (39) / sky {Cnt(CardMapCategory.Sky)} (42) / last dungeon {Cnt(CardMapCategory.LastDungeon)} (28)");
         var deck = DefaultSave.StartingDeck(GameManager.DeckCapacity);
         MC(deck.SequenceEqual(DefaultSave.StarterIds), $"[A] initial deck unchanged: {string.Join(",", deck)}");
         var pend = LocCardMap.PendingList();

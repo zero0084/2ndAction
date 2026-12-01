@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: bloodfrost
   cardName: BLOODFROST
-  icon: {fileID: 2800000, guid: 0175fcb5698d73c4eacfd8aa41b1a0b6, type: 3}
+  icon: {fileID: 2800000, guid: 9ddd0bb5c0e558e4581c250f567bcf8e, type: 3}
   description: "\u524D\u65B9\u306B\u6575\u304C\u3044\u308B\u6642\u3001\u4E00\u5B9A\u306E\u9593\u9694\u3067\u69CD\u3092\u6483\u3061\u3001\u5F53\u305F\u3063\u305F\u6575\u3092\u51B7\u3084\u3057(\u9045\u304F)\u51FA\u8840\u3055\u305B\u308B\u3002\u6575\u30921\u4F53\u8CAB\u304F\u3002\u9593\u9694\u306F2.6\u79D2(Lv9\u30671.8\u79D2)"
   category: 1
   sortOrder: 251

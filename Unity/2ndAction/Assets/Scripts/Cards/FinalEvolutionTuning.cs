@@ -212,9 +212,9 @@ public class FinalEvolutionTuning : ScriptableObject
         // 2026-12-01 カード200枚化: 新しい50枚 + これまで無かった38枚 + ULTIMATE。長さは全カード共通の60秒(UnifiedSeconds)。
         //  増幅 13/9 = そのカードの Lv を Lv13 相当へ(NewCards / MapCardRules は Lv13 まで読む)。カード固有の変化は CardWeapons(FE の間だけ)
         foreach (var c in NewCards.Cards)
-            l.Add(T(c.id, NewModule(c), 60f, NewCards.FeAmplify, c.feTitle, c.feDesc));
+            l.Add(T(c.id, NewModule(c), 10f, NewCards.FeAmplify, c.feTitle, c.feDesc));
         foreach (var r in FeExtraTable.Rows)
-            l.Add(T(r.id, r.module, 60f, r.id == FeExtraTable.UltimateId ? 1f : NewCards.FeAmplify, r.title, r.desc));
+            l.Add(T(r.id, r.module, 10f, r.id == FeExtraTable.UltimateId ? 1f : NewCards.FeAmplify, r.title, r.desc));
         return l;
     }
 

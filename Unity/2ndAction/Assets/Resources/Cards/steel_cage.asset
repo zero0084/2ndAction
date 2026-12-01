@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: steel_cage
   cardName: STEEL CAGE
-  icon: {fileID: 2800000, guid: 69e0bf429b694c94f806b2ba69d499fb, type: 3}
+  icon: {fileID: 2800000, guid: 222e173aa369a5945815afa86f340558, type: 3}
   description: "\u3010\u5951\u7D04\u3011\u5F37\u3044\u56DE\u308B\u52033\u679A\u3002\u4EE3\u308F\u308A\u306B\u6700\u5927HP\u306E\u30CF\u30FC\u30C8\u30921\u3064\u5C01\u5370\u3059\u308B"
   category: 6
   sortOrder: 248

@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 // 2026-12-01 カード200枚化: 新しい50枚の動き(NewCards の数値)。この端末のプレイヤー(ソロ/HOST/JOIN それぞれ自分のカード)だけ。
@@ -35,6 +36,12 @@ public class CardWeapons : MonoBehaviour
         DontDestroyOnLoad(go);
         go.hideFlags = HideFlags.HideInHierarchy;
         Instance = go.AddComponent<CardWeapons>();
+        // 浮動原点の移動(世界ごと -s 動く): 山なり/降る矢が覚えている着地点も同じだけ動かす(軌跡は FloatingOrigin が消す)
+        FloatingOrigin.Shifted += s =>
+        {
+            foreach (var sh in CardShot.Live) if (sh != null) sh.OnOriginShift(s);
+            foreach (var o in CardOrbit.All) if (o != null) o.ClearTrails();
+        };
     }
 
     static GameManager GM => GameManager.Instance;
@@ -84,8 +91,37 @@ public class CardWeapons : MonoBehaviour
     }
 
     // ================================================================ 毎フレーム
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    // 開発用(マルチの試験): -c2Cards id:lv,id:lv … ランが始まったらこの端末のプレイヤーへカードを足す / 30秒ごとに数を記録([C2NET])
+    static string devCards; static bool devApplied; static float devLogAt;
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    static void DevArgs() { var a = QaArgs.All; for (int i = 0; i < a.Length - 1; i++) if (a[i] == "-c2Cards") devCards = a[i + 1]; }
+    void DevTick()
+    {
+        var gm = GM;
+        if (devCards == null || gm == null) return;
+        if (!gm.HasStarted) { devApplied = false; return; }
+        if (!devApplied && gm.HasStarted && Time.timeSinceLevelLoad > 3f)
+        {
+            devApplied = true;
+            foreach (var part in devCards.Split(','))
+            {
+                var kv = part.Split(':');
+                var c = CardDatabase.FindBaseById(kv[0]);
+                int lv = kv.Length > 1 && int.TryParse(kv[1], out int l) ? l : 9;
+                if (c != null) gm.ApplyCardEffectsStacked(c, lv);
+            }
+            Debug.Log($"[C2NET] cards applied {devCards} authority={NetCombat.Authority} multi={NetRunLauncher.IsMultiplayerRun}");
+        }
+        if (Time.time >= devLogAt) { devLogAt = Time.time + 30f; Debug.Log($"[C2NET] fired={Fired} hits={HitsBy.Values.Sum()} dmg={DamageBy.Values.Sum()} live={CardShot.Live.Count} orbits={CardOrbit.All.Count} orbitHits={CardOrbit.HitsTotal} join={JoinSide} defReduced={CardDefense.Reduced} hostJoinReduced={CardDefense.JoinClaimsReduced}"); }
+    }
+#endif
+
     void Update()
     {
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        DevTick();
+#endif
         if (!RunLive(out var pc)) { if (CardOrbit.All.Count > 0 && (GM == null || !GM.HasStarted || GM.IsGameOver)) CardOrbit.ClearAll(); return; }
         float dt = Time.deltaTime;
         if (dt <= 0f) return; // 一時停止/カード選択/ヒットストップ: 待ちも進まない

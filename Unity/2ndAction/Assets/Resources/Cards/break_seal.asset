@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: break_seal
   cardName: BREAK SEAL
-  icon: {fileID: 2800000, guid: 9e40c73c6ac227a42a96271d5cb7c403, type: 3}
+  icon: {fileID: 2800000, guid: a93b3f767eb95494dbba59f8b0cde1e1, type: 3}
   description: "\u5730\u4E0A\u3067\u306E\u4E3B\u653B\u6483\u3067\u3001\u30DC\u30B9\u306EBREAK\u304C\u6E9C\u307E\u308A\u3084\u3059\u304F\u306A\u308B(+10%\u3001Lv9\u3067+30%)\u3002\u7A7A\u4E2D\u306E\u653B\u6483\u30FB\u30AB\u30FC\u30C9\u306E\u8FFD\u52A0\u653B\u6483\u306B\u306F\u52B9\u304B\u306A\u3044"
   category: 1
   sortOrder: 235

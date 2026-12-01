@@ -1,0 +1,284 @@
+11130	Using a main attack launches a small sword straight ahead (1 per attack, at most once every 0.45 seconds). Unlike SONIC BLADE's slash wave, this is a physical sword that benefits from straight-projectile bonuses such as PIERCE TUNING.
+11131	Grounded main attacks build boss BREAK faster (+10%, +30% at Lv9). Does not affect aerial attacks or additional card attacks.
+11132	Automatically fires a straight projectile at regular intervals when enemies are ahead. No main attack required. Interval: 1.6 seconds (1.0 at Lv9).
+11133	Fires 1 straight projectile and 1 homing projectile at regular intervals when enemies are ahead. Interval: 2.0 seconds (1.4 at Lv9).
+11134	Main attack damage +15% (+39% at Lv9) against enemies with 30% HP or less (40% at Lv9).
+11135	Main attack damage +12% (+36% at Lv9) against enemies during the active hit phase of their attacks.
+11136	Fires an arcing shell at regular intervals when enemies are ahead, causing a small explosion on impact. Interval: 2.4 seconds (1.8 at Lv9).
+11137	【Pact】Straight card projectiles, shells and returning blades gain +20% power (+50% at Lv9) and +1 pierce (+2 at Lv9). Their firing intervals are 25% longer.
+11138	Hitting an enemy with a main attack reduces contact and melee damage received from that enemy by 15% (35% at Lv9) for 2 seconds (3 at Lv9).
+11139	Defeating a normal enemy with a main attack slightly pushes away up to 2 nearby normal enemies (4 at Lv9) within 2.0m (3.0m at Lv9), without dealing damage. Does not affect bosses, pushback-immune enemies or event enemies.
+11140	Extends the time before consecutive hits expire by 0.3 seconds (0.9 at Lv9). Does not increase the combo count or multiplier itself. Additional card attack hits do not count toward consecutive hits.
+11141	Straight projectiles and swords from the new cards (FOLLOW BLADE/CRUISE SHOT/CROSSFIRE's straight projectile/BLOODFROST) pierce 1 additional enemy (2 at Lv5, 3 at Lv9). Does not attack on its own.
+11142	Blades orbit you (1 at Lv1–4, 2 at Lv5–9). Each enemy can be hit at most once every 0.5 seconds.
+11143	Damage received from enemy projectiles (bullets and fireballs) -10% (-30% at Lv9). Does not affect contact, melee or obstacle damage.
+11144	【Pact】3 powerful orbiting blades. Seals 1 maximum HP heart in exchange.
+11145	2 orbiting blades. Also destroys 1 nearby destructible enemy projectile every 6 seconds (4 at Lv9), independently of Shield. Does not destroy indestructible projectiles or the Reaper's special projectiles.
+11146	Fires a crystal projectile at regular intervals when enemies are ahead. On hit, it bounces once to another nearby enemy with 70% power. Interval: 1.8 seconds (1.2 at Lv9).
+11147	Fires a spear at regular intervals when enemies are ahead, inflicting chill (slow) and bleed on hit. Pierces 1 enemy. Interval: 2.6 seconds (1.8 at Lv9).
+11148	Ground hit knockback distance -25% (-65% at Lv9). Hit recovery time is also reduced from Lv5 (-20% at Lv9). Damage is unchanged.
+11149	Damage from colliding with walls, obstacles or ceiling spikes -20% (-50% at Lv9). Does not affect enemy attacks or falls.
+11150	【Pact】Maximum HP +1 heart (2 at Lv4, 3 at Lv7) and damage taken -8% (-16% at Lv9). Healing received is reduced by 30% in exchange.
+11151	Grants 1 Shield (up to 3 total). Blocking an enemy projectile with Shield fires a weak reflected projectile at a nearby enemy, at most once every 1 second.
+11152	1 weak crystal orbits you. Blocking with Shield charges the crystal, empowering the next main attack hit and producing a small shockwave. Stores up to 1 charge.
+11153	【Pact】Orbiting blade power +20% (+50% at Lv9). Hit interval against the same enemy is reduced from 0.5 to 0.375 seconds. Orbit radius is reduced by 20% in exchange.
+11154	Using a main attack launches a homing light projectile (1 per attack, at most once every 0.5 seconds).
+11155	Card homing projectile turn rate +25% (+65% at Lv9). Does not attack on its own.
+11156	【Pact】A familiar follows you and fires 2 homing magic projectiles at regular intervals. Interval: 2.4 seconds (1.6 at Lv9). Seals 1 maximum HP heart in exchange.
+11157	Air jumps +1. Using a main attack in midair launches a homing magic projectile, at most once every 0.6 seconds.
+11158	Damage against enemies at least 3.5m away +8% (+24% at Lv9). Especially effective with ranged characters and card projectiles.
+11159	Throws a blade forward at regular intervals when enemies are ahead. It returns to you, hitting once on each leg of its flight. Interval: 2.2 seconds (1.6 at Lv9).
+11160	Rains light arrows around enemies ahead at regular intervals. 3 arrows (4 at Lv5, 5 at Lv9). Interval: 3.0 seconds (2.2 at Lv9).
+11161	Damage received from enemy attacks -25% (-55% at Lv9) while descending during a downward attack.
+11162	Air jumps +1. Reduces the first damage taken in midair after leaving the ground by 30% (60% at Lv9). Resets on landing.
+11163	Card projectile range (straight/homing/shell/returning) +15% (+45% at Lv9). Does not attack on its own.
+11164	Air jumps +1. After landing an aerial hit and then touching down, your next grounded main attack within 2 seconds builds +20% boss BREAK (+50% at Lv9).
+11165	【Pact】Air jumps +1 (+2 at Lv4, +3 at Lv7) and aerial attack range +10% (+30% at Lv9). Seals 1 maximum HP heart in exchange.
+11166	Automatic card firing intervals -8% (-20% at Lv9) and projectile range +10% (+30% at Lv9). Does not attack on its own.
+11167	Automatically fires a homing magic orb at regular intervals when enemies are ahead. No main attack required. Interval: 1.8 seconds (1.2 at Lv9).
+11168	Main attack hits mark enemies for 3 seconds (5 at Lv9). Card homing projectiles prioritize marked enemies, and card projectile damage against them increases by 10% (30% at Lv9).
+11169	【Pact】Straight and homing card projectiles spawn 1 small copy with 40% power (60% at Lv9). Copies cannot spawn further copies, and orbiting blades are not copied. Main attack power -10% in exchange (card projectile power is unaffected).
+11170	2 swords orbit you, launching 1 at a nearby enemy every 3.0 seconds (2.0 at Lv9). Launched swords return after 1 second.
+11171	Main attack hits place a shadow mark on enemies, causing a black sword to fall from above shortly afterward. Once every 1.2 seconds (0.8 at Lv9).
+11172	When additional attacks from 2 different cards hit the same enemy within 1 second, a follow-up attack triggers (at most once every 1.5 seconds per enemy). This follow-up does not count toward the trigger.
+11173	When a main attack and an additional card attack hit the same enemy within 1.5 seconds, the next main attack hit gains +25% damage (+55% at Lv9). Stores up to 1 charge.
+11174	【Pact】Enemy projectile damage -15% (-35% at Lv9), with reduced projectile knockback distance. Enemy contact damage +20% in exchange.
+11175	Hitting enemies 12 times with card projectiles (8 at Lv9) grants 1 armor charge, reducing damage from the next enemy attack by 40% (70% at Lv9). Stores up to 1 charge and cannot recharge for 3 seconds after use.
+11176	When the target of a card homing projectile is defeated before impact, the projectile seeks another enemy (1 time, 2 at Lv5).
+11177	【Pact】Automatic card attack power +15% (+35% at Lv9) and firing intervals -10% (-20% at Lv9). Main attack speed -12% in exchange.
+11178	Card projectiles gain a weakened form of 1 owned element, prioritizing the first elemental card in the deck (25% chance, 55% at Lv9). The selected element is shown by projectile color and in the card details.
+11179	When a card projectile disappears without hitting an enemy, that card's remaining wait until its next shot is reduced by 15% (35% at Lv9). Copies do not count, and the minimum firing interval is unchanged.
+11180	Main attack: small sword, power {0}, once per {1}s
+11181	Grounded main attack BREAK buildup +{0}%
+11182	Straight shot every {1}s, power {0}
+11183	Every {2}s: straight shot power {0} + homing shot power {1}
+11184	Main attack +{0}% vs. enemies with HP ≤{1}%
+11185	Main attack +{0}% vs. attacking enemies
+11186	Shell every {2}s: blast power {0}, radius {1}m
+11187	Straight/shell/returning power +{0}%, pierce +{1}, interval +25%
+11188	Contact/melee damage from enemies hit -{0}% for {1}s
+11189	On kill: push away up to {1} normal enemies within {0}m
+11190	Consecutive hit timeout +{0}s
+11191	Straight card projectile pierce +{0}
+11192	{1} orbiting blade(s), power {0}
+11193	Enemy projectile damage -{0}%
+11194	3 orbiting blades, power {0}; 1 heart sealed
+11195	2 orbiting blades, power {0}; destroy 1 enemy projectile every {1}s
+11196	Crystal every {1}s, power {0}, {2} bounce(s)
+11197	Spear every {1}s, power {0}, chill + bleed
+11198	Ground hit knockback -{0}%, recovery time -{1}%
+11199	Wall/obstacle damage -{0}%
+11200	Damage taken -{0}%, healing received -30%
+11201	Shield +1; reflect blocked projectiles, power {0}
+11202	Orbiting crystal power {0}; Shield block: next main attack +{1}% and shockwave
+11203	Orbiting blade power +{0}%, hit interval -25%, radius -20%
+11204	Main attack: homing shot, power {0}, once per {1}s
+11205	Card homing projectile turn rate +{0}%
+11206	2 homing magic shots every {1}s, power {0}; 1 heart sealed
+11207	Air jumps +1; aerial main attack: homing magic, power {0}
+11208	Damage +{0}% vs. enemies at least 3.5m away
+11209	Returning blade every {1}s, power {0} (out/return)
+11210	{1} light arrows every {2}s, power {0}
+11211	Enemy attack damage -{0}% during downward attack descent
+11212	Air jumps +1; first aerial damage after takeoff -{0}%
+11213	Card projectile range +{0}%
+11214	Air jumps +1; aerial hit then land: next grounded main attack BREAK +{0}%
+11215	Air jumps +{1}, aerial attack range +{0}%; 1 heart sealed
+11216	Automatic card firing interval -{0}%, range +{1}%
+11217	Homing magic orb every {1}s, power {0}
+11218	Main attack marks for {1}s; card projectile damage vs. marked enemies +{0}%
+11219	1 card projectile copy, power {0}%; main attack -10%
+11220	2 orbiting swords, power {0}; homing sword every {2}s, power {1}
+11221	Main attack mark: shadow sword, power {0}, once per {1}s
+11222	Hits from 2 different cards trigger a follow-up, power {0}
+11223	Main attack + card projectile combo: next main attack +{0}%
+11224	Projectile damage -{0}%, contact damage +20%
+11225	{1} card projectile hits grant armor: next damage taken -{0}%
+11226	Homing projectile retargets: {0}
+11227	Automatic card power +{0}%, interval -{1}%, main attack speed -12%
+11228	Card projectile element ({1}): {0}% chance
+11229	Missed projectile: next firing wait -{0}%
+11230	Triple Follow Blade
+11231	Grand Break Seal
+11232	Twin Cruise Shot
+11233	Cross Barrage
+11234	Finishing Seal
+11235	Perfect Intercept
+11236	Full Moon Cannon
+11237	Siege Covenant
+11238	Vanguard Shield
+11239	Horde Breaker
+11240	Enduring Combo
+11241	Honed Pierce
+11242	Quad Blade Ring
+11243	Crystal Bulwark
+11244	Cage of Steel
+11245	Guardian Crystal
+11246	Resonant Crystal
+11247	Bloodice Lance
+11248	Immovable Anchor
+11249	Impact Ward
+11250	Sealed Heart
+11251	Mirror Rampart
+11252	Full Crystal Moon
+11253	Perfect Orbit
+11254	Twin Guiding Lights
+11255	Wind Whisperer
+11256	Familiar Dance
+11257	Celestial Guidance
+11258	Farshot Seal
+11259	Grand Return
+11260	Meteor Shower
+11261	Holy Dive Shield
+11262	Guardian Wings
+11263	Mighty Tailwind
+11264	Landing Shockwave
+11265	Heavenly Pact
+11266	Eternal Casting
+11267	Twin Arcane Lanterns
+11268	Absolute Aim
+11269	Multiple Split
+11270	Thousand Sword Array
+11271	Grand Shadow Spike
+11272	Focal Point
+11273	Resonance Blade
+11274	Perfect Deflection
+11275	Arcane Citadel
+11276	Seal of Return
+11277	Price of Casting
+11278	Rainbow Threads
+11279	Chain Casting
+11280	For 60 seconds, 2 smaller swords join the original small sword on either side (about 1.5x total power), and their power also increases.
+11281	For 60 seconds, grounded main attacks build even more BREAK.
+11282	For 60 seconds, fires 2 projectiles at a time (about 1.5x total power), with shorter firing intervals.
+11283	For 60 seconds, both projectiles become stronger, and the straight projectile pierces 1 enemy.
+11284	For 60 seconds, increases the damage bonus and raises the remaining HP threshold for affected enemies.
+11285	For 60 seconds, increases the damage bonus and grants +10% BREAK buildup against attacking bosses.
+11286	For 60 seconds, increases explosion radius and power.
+11287	For 60 seconds, further increases power and reduces power loss after piercing enemies.
+11288	For 60 seconds, increases damage reduction and its duration.
+11289	For 60 seconds, increases pushback range and the number of enemies affected.
+11290	For 60 seconds, further extends the consecutive hit timeout.
+11291	For 60 seconds, grants an additional +1 pierce.
+11292	For 60 seconds, increases the number of blades to 4 and boosts their power.
+11293	For 60 seconds, increases damage reduction.
+11294	For 60 seconds, increases the number of blades to 5 and boosts their power.
+11295	For 60 seconds, shortens the projectile destruction interval and turns destroyed projectiles into weak homing crystals.
+11296	For 60 seconds, grants +1 bounce.
+11297	For 60 seconds, increases spear power and strengthens chill and bleed effects.
+11298	For 60 seconds, further reduces knockback and speeds up hit recovery.
+11299	For 60 seconds, increases damage reduction.
+11300	For 60 seconds, increases maximum HP and damage reduction. Both return to normal afterward.
+11301	For 60 seconds, increases reflected projectile power and homing ability.
+11302	For 60 seconds, strengthens the crystal and the empowered hit after blocking.
+11303	For 60 seconds, further increases orbiting blade power while retaining the smaller orbit radius.
+11304	For 60 seconds, launches 2 projectiles at a time (about 1.5x total power).
+11305	For 60 seconds, further increases homing projectile turn rate.
+11306	For 60 seconds, fires 3 projectiles at a time.
+11307	For 60 seconds, grants more air jumps and increases homing magic shots to 2.
+11308	For 60 seconds, increases the damage bonus.
+11309	For 60 seconds, increases blade size and strengthens its returning hit.
+11310	For 60 seconds, increases the number of arrows and their coverage.
+11311	For 60 seconds, increases damage reduction and extends it until 0.5 seconds after landing.
+11312	For 60 seconds, grants more air jumps and increases damage reduction.
+11313	For 60 seconds, further increases projectile range.
+11314	For 60 seconds, grants more air jumps and adds a small shockwave to the empowered attack after landing.
+11315	For 60 seconds, increases air jumps and aerial attack range.
+11316	For 60 seconds, further shortens firing intervals. The cap on total interval reduction is unchanged.
+11317	For 60 seconds, fires 2 projectiles at a time (about 1.5x total power).
+11318	For 60 seconds, extends mark duration and increases projectile power against marked enemies.
+11319	For 60 seconds, increases projectile copies to 2. The total number of copies is capped.
+11320	For 60 seconds, increases the number of orbiting swords to 4 and launched swords to 2.
+11321	For 60 seconds, increases sword size and creates a small shockwave around the impact point.
+11322	For 60 seconds, the follow-up attack deals damage in a small area.
+11323	For 60 seconds, increases the damage bonus and also builds boss BREAK.
+11324	For 60 seconds, increases projectile damage reduction.
+11325	For 60 seconds, increases damage reduction provided by armor.
+11326	For 60 seconds, grants +1 retarget.
+11327	For 60 seconds, further increases automatic card attack power.
+11328	For 60 seconds, increases the chance of applying an element.
+11329	For 60 seconds, further reduces the wait until the next shot after a miss.
+11330	Combo Fortune
+11331	Hunter's Fortune
+11332	Royal Reward
+11333	Road Fortune
+11334	Survivor's Fortune
+11335	Combo Mastery
+11336	Hunter's Mastery
+11337	Royal Trial
+11338	Road Mastery
+11339	Survival Mastery
+11340	Perilous Bounty
+11341	Aerial Encirclement
+11342	Crossroads of Fate
+11343	Grand Stakes
+11344	Chain Jackpot
+11345	Iron March
+11346	Trophy Pursuit
+11347	Beyond the Horizon
+11348	Impenetrable Fortress
+11349	Overflowing Protection
+11350	Supreme Retribution
+11351	Feast of Ruin
+11352	Indestructible Heart
+11353	Aerial Frenzy
+11354	Sky Crusher
+11355	Perfect Dive
+11356	Launch Mastery
+11357	Supersonic Blade
+11358	Flame of Revival
+11359	Grand Shield Burst
+11360	Blood Rampart
+11361	Supreme Chaos
+11362	Absolute Focus
+11363	Lord of BREAK
+11364	Infinite Growth
+11365	Final Acceleration
+11366	Gamble of Ruin
+11367	Beyond One More Chance
+11368	ULTIMATE Awakening
+11369	For 60 seconds, MILE earned from consecutive hits exceeds Lv9 (equivalent to Lv13).
+11370	For 60 seconds, MILE earned from defeating normal enemies exceeds Lv9 (equivalent to Lv13).
+11371	For 60 seconds, the boss MILE bonus exceeds Lv9 (equivalent to Lv13).
+11372	For 60 seconds, MILE earned every 1km exceeds Lv9 (equivalent to Lv13).
+11373	For 60 seconds, MILE earned every 30 seconds exceeds Lv9 (equivalent to Lv13).
+11374	For 60 seconds, EXP earned from consecutive hits exceeds Lv9 (equivalent to Lv13; the EXP curve still applies).
+11375	For 60 seconds, EXP earned from defeating normal enemies exceeds Lv9 (equivalent to Lv13; the EXP curve still applies).
+11376	For 60 seconds, the boss EXP bonus exceeds Lv9 (equivalent to Lv13; the EXP curve still applies).
+11377	For 60 seconds, EXP earned every 1km exceeds Lv9 (equivalent to Lv13; the EXP curve still applies).
+11378	For 60 seconds, EXP earned every 30 seconds exceeds Lv9 (equivalent to Lv13; the EXP curve still applies).
+11379	For 60 seconds, both danger and rewards increase beyond Lv9 (equivalent to Lv13).
+11380	For 60 seconds, both attacks from above and rewards intensify beyond Lv9 (equivalent to Lv13).
+11381	For 60 seconds, both danger and rewards at crossroads increase beyond Lv9 (equivalent to Lv13).
+11382	For 60 seconds, both damage taken from bosses and boss rewards increase beyond Lv9 (equivalent to Lv13).
+11383	For 60 seconds, chain rewards increase beyond Lv9 (equivalent to Lv13).
+11384	For 60 seconds, rewards for continuous running increase beyond Lv9 (equivalent to Lv13).
+11385	For 60 seconds, trophy rewards increase beyond Lv9 (equivalent to Lv13).
+11386	For 60 seconds, distance rewards increase beyond Lv9 (equivalent to Lv13).
+11387	For 60 seconds, temporary Shield count and reactivation speed increase beyond Lv9 (the total cap remains 3).
+11388	For 60 seconds, the conversion rate of excess healing into temporary Shield increases beyond Lv9 (the total cap remains 3).
+11389	For 60 seconds, damage reduction duration and the attack bonus after taking a heavy hit increase beyond Lv9.
+11390	For 60 seconds, healing from BREAK increases beyond Lv9 (the interval is unchanged).
+11391	For 60 seconds, healing based on maximum HP and the Shield recovery bonus increase beyond Lv9.
+11392	For 60 seconds, fewer hits without landing are required, and the attack bonus increases.
+11393	For 60 seconds, aerial attack BREAK buildup increases beyond Lv9.
+11394	For 60 seconds, speed and attack bonuses after landing from a dive increase beyond Lv9.
+11395	For 60 seconds, the attack bonus against launched enemies and the slow-fall effect increase beyond Lv9.
+11396	For 60 seconds, attack and BREAK bonuses at 130km/h or above increase beyond Lv9.
+11397	For 60 seconds, revival healing and buffs increase beyond Lv9 (still limited to once per run).
+11398	For 60 seconds, the shockwave when Shield breaks becomes stronger, and its activation interval is shortened.
+11399	For 60 seconds, the conversion rate into blood shields and their maximum count increase beyond Lv9.
+11400	For 60 seconds, bonuses based on elemental variety increase beyond Lv9.
+11401	For 60 seconds, the bonus for using only 1 element increases beyond Lv9.
+11402	For 60 seconds, attack and reward bonuses against enemies in BREAK increase beyond Lv9.
+11403	For 60 seconds, the attack bonus per kill and its cap increase beyond Lv9. Both return to normal afterward.
+11404	For 60 seconds, speed, attack and BREAK bonuses from 80km onward increase beyond Lv9.
+11405	For 60 seconds, both danger and rewards increase beyond Lv9.
+11406	For 60 seconds, buffs after surviving a fatal hit increase beyond Lv9 (still limited to once per run).
+11407	For 60 seconds, the ULTIMATE gauge fills 1.5x as fast, and ULTIMATE damage against bosses +20% (cap, consumption and activation conditions are unchanged).
+11408	Owned element
+11409	Fire element
+11410	Ice element
+11411	Lightning element
+11412	Wind element
+11413	Blood element

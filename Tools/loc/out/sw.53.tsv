@@ -1,0 +1,284 @@
+11130	Unapofanya shambulio kuu, upanga mdogo huruka moja kwa moja mbele (1 kwa kila shambulio, si zaidi ya mara 1 kila sekunde 0.45). Tofauti na wimbi la kukata la SONIC BLADE, huu ni upanga halisi unaonufaika na maboresho ya makombora ya moja kwa moja kama PIERCE TUNING.
+11131	Mashambulio makuu ukiwa ardhini huongeza mkusanyiko wa BREAK wa mabosi (+10%, katika Lv9 +30%). Haiathiri mashambulio ya angani wala mashambulio ya ziada ya kadi.
+11132	Maadui wanapokuwa mbele, hufyatua kombora moja kwa moja kwa vipindi maalumu. Haihitaji shambulio kuu. Muda kati ya mipigo: sekunde 1.6 (katika Lv9 sekunde 1.0).
+11133	Maadui wanapokuwa mbele, hufyatua kombora 1 la moja kwa moja na kombora 1 linalofuatilia shabaha kwa vipindi maalumu. Muda kati ya mipigo: sekunde 2.0 (katika Lv9 sekunde 1.4).
+11134	Uharibifu wa shambulio kuu +15% (katika Lv9 +39%) dhidi ya maadui wenye HP iliyobaki ya 30% au chini (katika Lv9 40% au chini).
+11135	Uharibifu wa shambulio kuu +12% (katika Lv9 +36%) dhidi ya maadui wanaoshambulia, wakati mashambulio yao yanaweza kupiga shabaha.
+11136	Maadui wanapokuwa mbele, hufyatua kombora la mzinga kwa njia ya upinde kwa vipindi maalumu, likisababisha mlipuko mdogo linapogonga. Muda kati ya mipigo: sekunde 2.4 (katika Lv9 sekunde 1.8).
+11137	【Mkataba】Nguvu ya makombora ya moja kwa moja, makombora ya mzinga na vile vinavyorudi vya kadi +20% (katika Lv9 +50%), upenyaji +1 (katika Lv9 +2). Badala yake, muda kati ya mipigo yake huongezeka kwa 25%.
+11138	Kumpiga adui kwa shambulio kuu hupunguza uharibifu unaopokea kutokana na kugusana naye na mashambulio yake ya karibu kwa 15% (katika Lv9 35%) kwa sekunde 2 (katika Lv9 sekunde 3).
+11139	Kumshinda adui wa kawaida kwa shambulio kuu husukuma mbali kidogo hadi maadui 2 wa kawaida walio karibu (katika Lv9 maadui 4) ndani ya radius ya 2.0m (katika Lv9 3.0m), bila kusababisha uharibifu. Haiathiri mabosi, maadui wasioweza kusukumwa wala maadui wa matukio maalumu.
+11140	Muda kabla ya mfululizo wa mapigo kukatika +sekunde 0.3 (katika Lv9 +sekunde 0.9). Haiongezi moja kwa moja idadi au kizidishi cha kombo. Mapigo ya mashambulio ya ziada ya kadi hayahesabiwi katika mfululizo.
+11141	Makombora na panga zinazoruka moja kwa moja za kadi mpya (FOLLOW BLADE/CRUISE SHOT/kombora la moja kwa moja la CROSSFIRE/BLOODFROST) hupenya adui 1 zaidi (katika Lv5 maadui 2, katika Lv9 maadui 3). Haishambulii yenyewe.
+11142	Vile huzunguka karibu nawe (1 katika Lv1–4, 2 katika Lv5–9). Adui yuleyule anaweza kupigwa si zaidi ya mara 1 kila sekunde 0.5.
+11143	Uharibifu unaopokea kutoka kwa makombora ya maadui (risasi na mipira ya moto) -10% (katika Lv9 -30%). Haiathiri uharibifu wa kugusana, mashambulio ya karibu wala vizuizi.
+11144	【Mkataba】Vile 3 vyenye nguvu vinavyozunguka. Badala yake, moyo 1 wa kiwango cha juu cha HP hufungwa.
+11145	Vile 2 vinavyozunguka. Pia huharibu kombora 1 la adui lililo karibu linaloweza kuharibiwa kila sekunde 6 (katika Lv9 sekunde 4), bila kutegemea Shield. Haiharibu makombora yasiyoweza kuharibiwa wala makombora maalumu ya Mvunaji wa Roho.
+11146	Maadui wanapokuwa mbele, hufyatua kombora la fuwele kwa vipindi maalumu. Linapopiga adui, huruka mara 1 kuelekea adui mwingine aliye karibu (nguvu baada ya kuruka 70%). Muda kati ya mipigo: sekunde 1.8 (katika Lv9 sekunde 1.2).
+11147	Maadui wanapokuwa mbele, hufyatua mkuki kwa vipindi maalumu unaowapa maadui waliopigwa athari za baridi (kupunguza kasi) na kuvuja damu. Hupenya adui 1. Muda kati ya mipigo: sekunde 2.6 (katika Lv9 sekunde 1.8).
+11148	Umbali wa kusukumwa nyuma unapopigwa ukiwa ardhini -25% (katika Lv9 -65%). Kuanzia Lv5, muda wa kujitayarisha tena baada ya kupigwa pia hupungua (katika Lv9 -20%). Uharibifu haubadiliki.
+11149	Uharibifu kutokana na kugonga kuta, vizuizi au miiba ya dari -20% (katika Lv9 -50%). Haiathiri mashambulio ya maadui wala uharibifu wa kuanguka.
+11150	【Mkataba】Kiwango cha juu cha HP +moyo 1 (katika Lv4 mioyo 2, katika Lv7 mioyo 3), uharibifu unaopokea -8% (katika Lv9 -16%). Badala yake, kiasi cha uponyaji unaopokea hupungua kwa 30%.
+11151	Hutoa Shield 1 (jumla isiyozidi 3). Unapozuia kombora la adui kwa Shield, hufyatua kombora dhaifu lililoakisiwa kuelekea adui aliye karibu (si zaidi ya mara 1 kila sekunde 1).
+11152	Fuwele 1 dhaifu huzunguka karibu nawe. Unapozuia shambulio kwa Shield, fuwele hung'aa, huimarisha pigo linalofuata la shambulio kuu na kuunda wimbi dogo la mshtuko. Huhifadhi chaji isiyozidi 1.
+11153	【Mkataba】Nguvu ya vile vinavyozunguka +20% (katika Lv9 +50%). Muda kati ya mapigo dhidi ya adui yuleyule hupungua kutoka sekunde 0.5 hadi 0.375. Badala yake, radius ya mzunguko hupungua kwa 20%.
+11154	Unapofanya shambulio kuu, hufyatua kombora la mwanga linalofuatilia adui (1 kwa kila shambulio, si zaidi ya mara 1 kila sekunde 0.5).
+11155	Uwezo wa kugeuka wa makombora ya kadi yanayofuatilia shabaha +25% (katika Lv9 +65%). Haishambulii yenyewe.
+11156	【Mkataba】Kiumbe msaidizi wa kichawi hukufuata na kufyatua makombora 2 ya kichawi yanayofuatilia shabaha kwa vipindi maalumu. Muda kati ya mipigo: sekunde 2.4 (katika Lv9 sekunde 1.6). Badala yake, moyo 1 wa kiwango cha juu cha HP hufungwa.
+11157	Miruko ya angani +1. Unapofanya shambulio kuu ukiwa angani, hufyatua kombora la kichawi linalofuatilia shabaha (si zaidi ya mara 1 kila sekunde 0.6).
+11158	Uharibifu dhidi ya maadui walio umbali wa 3.5m au zaidi +8% (katika Lv9 +24%). Hufaa hasa kwa wahusika wanaoshambulia kutoka mbali na makombora ya kadi.
+11159	Maadui wanapokuwa mbele, hurusha kile mbele kwa vipindi maalumu. Kile humrudia mchezaji na hupiga mara 1 kinapoenda na mara 1 kinaporudi. Muda kati ya mipigo: sekunde 2.2 (katika Lv9 sekunde 1.6).
+11160	Maadui wanapokuwa mbele, hunyesha mishale ya mwanga katika eneo linalowazunguka kwa vipindi maalumu. Mishale 3 (katika Lv5 4, katika Lv9 5). Muda kati ya mipigo: sekunde 3.0 (katika Lv9 sekunde 2.2).
+11161	Uharibifu unaopokea kutokana na mashambulio ya maadui -25% (katika Lv9 -55%) unaposhuka wakati wa shambulio la kuelekea chini.
+11162	Miruko ya angani +1. Uharibifu wa kwanza unaopokea ukiwa angani baada ya kuondoka ardhini hupungua kwa 30% (katika Lv9 60%). Athari huwa tayari tena unapotua.
+11163	Umbali wa kuruka wa makombora ya kadi (ya moja kwa moja/yanayofuatilia shabaha/ya mzinga/yanayorudi) +15% (katika Lv9 +45%). Haishambulii yenyewe.
+11164	Miruko ya angani +1. Baada ya kumpiga adui ukiwa angani na kutua, shambulio kuu linalofuata ukiwa ardhini ndani ya sekunde 2 huongeza mkusanyiko wa BREAK wa bosi kwa 20% (katika Lv9 50%).
+11165	【Mkataba】Miruko ya angani +1 (katika Lv4 +2, katika Lv7 +3), eneo la mashambulio ya angani +10% (katika Lv9 +30%). Badala yake, moyo 1 wa kiwango cha juu cha HP hufungwa.
+11166	Muda kati ya mipigo ya kadi zinazofyatua kiotomatiki -8% (katika Lv9 -20%), umbali wa kuruka wa makombora +10% (katika Lv9 +30%). Haishambulii yenyewe.
+11167	Maadui wanapokuwa mbele, hufyatua tufe la kichawi linalofuatilia shabaha kwa vipindi maalumu. Haihitaji shambulio kuu. Muda kati ya mipigo: sekunde 1.8 (katika Lv9 sekunde 1.2).
+11168	Mapigo ya shambulio kuu huweka alama kwa maadui kwa sekunde 3 (katika Lv9 sekunde 5). Makombora ya kadi yanayofuatilia shabaha huwapa kipaumbele maadui wenye alama, na uharibifu wa makombora ya kadi dhidi yao +10% (katika Lv9 +30%).
+11169	【Mkataba】Makombora ya moja kwa moja na yanayofuatilia shabaha ya kadi huunda nakala ndogo 1 yenye nguvu ya 40% (katika Lv9 60%). Nakala haziundi nakala nyingine, na vile vinavyozunguka havinakiliwi. Badala yake, nguvu ya shambulio kuu -10% (nguvu ya makombora ya kadi haipungui).
+11170	Panga 2 huzunguka karibu nawe. Kila sekunde 3.0 (katika Lv9 sekunde 2.0), upanga 1 hurushwa kuelekea adui aliye karibu. Upanga uliorushwa hurudi baada ya sekunde 1.
+11171	Pigo la shambulio kuu huweka alama ya kivuli kwa adui. Muda mfupi baadaye, upanga mweusi huanguka kutoka juu ya kichwa chake. Mara 1 kila sekunde 1.2 (katika Lv9 sekunde 0.8).
+11172	Mashambulio ya ziada ya kadi 2 tofauti yanapompiga adui yuleyule ndani ya sekunde 1, shambulio 1 la nyongeza huanzishwa (si zaidi ya mara 1 kila sekunde 1.5 kwa kila adui). Shambulio hili halihesabiwi katika masharti ya kuanzisha athari.
+11173	Shambulio kuu na shambulio la ziada la kadi yanapompiga adui yuleyule ndani ya sekunde 1.5, pigo linalofuata la shambulio kuu husababisha uharibifu wa ziada wa +25% (katika Lv9 +55%). Huhifadhi chaji isiyozidi 1.
+11174	【Mkataba】Uharibifu wa makombora ya maadui -15% (katika Lv9 -35%), na umbali wa kusukumwa nyuma na makombora hayo pia hupungua. Badala yake, uharibifu wa kugusana na maadui +20%.
+11175	Baada ya kupiga maadui mara 12 kwa makombora ya kadi (katika Lv9 mara 8), hupata chaji 1 ya deraya inayopunguza uharibifu wa shambulio linalofuata la adui kwa 40% (katika Lv9 70%). Chaji isiyozidi 1; haiwezi kujazwa tena kwa sekunde 3 baada ya kutumiwa.
+11176	Shabaha ya kombora la kadi linalofuatilia shabaha ikishindwa kabla ya kupigwa, kombora hutafuta adui mwingine (mara 1, katika Lv5 mara 2).
+11177	【Mkataba】Nguvu ya kadi zinazofyatua kiotomatiki +15% (katika Lv9 +35%), muda kati ya mipigo -10% (katika Lv9 -20%). Badala yake, kasi ya shambulio kuu -12%.
+11178	Makombora ya kadi hupata athari dhaifu ya elementi 1 uliyonayo (kadi ya elementi iliyo mbele zaidi katika sitaha hupewa kipaumbele; uwezekano 25%, katika Lv9 55%). Elementi iliyochaguliwa huonekana kupitia rangi ya kombora na maelezo ya kadi.
+11179	Kombora la kadi linapotoweka bila kumpiga adui, muda uliobaki wa kusubiri kombora linalofuata la kadi hiyo hupungua kwa 15% (katika Lv9 35%). Nakala hazihesabiwi, na muda wa chini kati ya mipigo haubadiliki.
+11180	Shambulio kuu: upanga mdogo, nguvu {0}, mara 1 kila sekunde {1}
+11181	Mkusanyiko wa BREAK wa shambulio kuu ardhini +{0}%
+11182	Kombora la moja kwa moja kila sekunde {1}, nguvu {0}
+11183	Kila sekunde {2}: kombora la moja kwa moja nguvu {0} + linalofuatilia shabaha nguvu {1}
+11184	Shambulio kuu +{0}% dhidi ya maadui wenye HP ≤{1}%
+11185	Shambulio kuu +{0}% dhidi ya maadui wanaoshambulia
+11186	Kombora la mzinga kila sekunde {2}: nguvu ya mlipuko {0}, radius {1}m
+11187	Nguvu ya makombora ya moja kwa moja/mzinga/yanayorudi +{0}%, upenyaji +{1}, muda kati ya mipigo +25%
+11188	Uharibifu wa kugusana/mashambulio ya karibu kutoka kwa maadui waliopigwa -{0}% kwa sekunde {1}
+11189	Baada ya kumshinda adui: husukuma hadi maadui {1} wa kawaida ndani ya radius ya {0}m
+11190	Muda wa kudumisha mfululizo wa mapigo +sekunde {0}
+11191	Upenyaji wa makombora ya moja kwa moja ya kadi +{0}
+11192	Vile vinavyozunguka: {1}, nguvu {0}
+11193	Uharibifu wa makombora ya maadui -{0}%
+11194	Vile 3 vinavyozunguka, nguvu {0}; moyo 1 umefungwa
+11195	Vile 2 vinavyozunguka, nguvu {0}; huharibu kombora 1 la adui kila sekunde {1}
+11196	Fuwele kila sekunde {1}, nguvu {0}, miruko {2}
+11197	Mkuki kila sekunde {1}, nguvu {0}, baridi + kuvuja damu
+11198	Kusukumwa nyuma ardhini -{0}%, muda wa kujitayarisha tena -{1}%
+11199	Uharibifu wa kuta/vizuizi -{0}%
+11200	Uharibifu unaopokea -{0}%, uponyaji unaopokea -30%
+11201	Shield +1; huakisi makombora yaliyozuiwa, nguvu {0}
+11202	Fuwele inayozunguka, nguvu {0}; kuzuia kwa Shield: shambulio kuu linalofuata +{1}% na wimbi la mshtuko
+11203	Nguvu ya vile vinavyozunguka +{0}%, muda kati ya mapigo -25%, radius -20%
+11204	Shambulio kuu: kombora linalofuatilia shabaha, nguvu {0}, mara 1 kila sekunde {1}
+11205	Uwezo wa kugeuka wa makombora ya kadi yanayofuatilia shabaha +{0}%
+11206	Makombora 2 ya kichawi yanayofuatilia shabaha kila sekunde {1}, nguvu {0}; moyo 1 umefungwa
+11207	Miruko ya angani +1; shambulio kuu angani: uchawi unaofuatilia shabaha, nguvu {0}
+11208	Uharibifu +{0}% dhidi ya maadui walio umbali wa 3.5m au zaidi
+11209	Kile kinachorudi kila sekunde {1}, nguvu {0} (kwenda/kurudi)
+11210	Mishale {1} ya mwanga kila sekunde {2}, nguvu {0}
+11211	Uharibifu wa mashambulio ya maadui -{0}% unaposhuka kwa shambulio la chini
+11212	Miruko ya angani +1; uharibifu wa kwanza angani baada ya kuondoka ardhini -{0}%
+11213	Umbali wa kuruka wa makombora ya kadi +{0}%
+11214	Miruko ya angani +1; pigo angani na kutua → BREAK ya shambulio kuu linalofuata ardhini +{0}%
+11215	Miruko ya angani +{1}, eneo la mashambulio ya angani +{0}%; moyo 1 umefungwa
+11216	Muda kati ya mipigo ya kadi otomatiki -{0}%, umbali wa kuruka +{1}%
+11217	Tufe la kichawi linalofuatilia shabaha kila sekunde {1}, nguvu {0}
+11218	Alama ya shambulio kuu kwa sekunde {1}; uharibifu wa makombora ya kadi dhidi ya wenye alama +{0}%
+11219	Nakala 1 ya kombora la kadi, nguvu {0}%; shambulio kuu -10%
+11220	Panga 2 zinazozunguka, nguvu {0}; upanga unaofuatilia shabaha kila sekunde {2}, nguvu {1}
+11221	Alama ya shambulio kuu → upanga wa kivuli, nguvu {0}, mara 1 kila sekunde {1}
+11222	Mapigo ya makombora ya kadi 2 tofauti → shambulio la nyongeza, nguvu {0}
+11223	Shambulio kuu + kombora la kadi → shambulio kuu linalofuata +{0}%
+11224	Uharibifu wa makombora -{0}%, uharibifu wa kugusana +20%
+11225	Mapigo {1} ya makombora ya kadi hutoa deraya → uharibifu unaofuata unaopokea -{0}%
+11226	Idadi ya mara za kutafuta shabaha mpya kwa makombora yanayofuatilia shabaha: {0}
+11227	Nguvu ya kadi otomatiki +{0}%, muda kati ya mipigo -{1}%, kasi ya shambulio kuu -12%
+11228	Elementi ya makombora ya kadi ({1}): uwezekano {0}%
+11229	Kombora likikosa shabaha → muda wa kusubiri kombora linalofuata -{0}%
+11230	Panga Tatu za Nyongeza
+11231	Muhuri Mkuu wa Kuvunja
+11232	Mfyatuko Maradufu
+11233	Mashambulio ya Msalaba
+11234	Muhuri wa Pigo la Mwisho
+11235	Shambulio Kamilifu la Kuzuia
+11236	Mzinga wa Mwezi Mpevu
+11237	Mkataba wa Kuzingira
+11238	Ngao ya Kikosi cha Mbele
+11239	Mvunja Makundi
+11240	Kombo Isiyokoma
+11241	Upenyaji Ulionolewa
+11242	Pete ya Vile Vinne
+11243	Ukuta wa Fuwele
+11244	Ngome ya Chuma
+11245	Fuwele ya Ulinzi
+11246	Fuwele ya Mwangwi
+11247	Mkuki Mkuu wa Barafu ya Damu
+11248	Nanga Isiyotikisika
+11249	Ulinzi dhidi ya Migongano
+11250	Moyo Uliofungwa
+11251	Ukuta wa Vioo
+11252	Mwezi Mpevu wa Fuwele
+11253	Mzunguko Mwembamba Kamilifu
+11254	Miale Miwili ya Mwongozo
+11255	Msomaji wa Upepo
+11256	Ngoma ya Viumbe vya Kichawi
+11257	Mwongozo wa Mbingu
+11258	Muhuri wa Masafa Marefu
+11259	Marejeo Makuu
+11260	Mvua ya Vimondo
+11261	Ngao Takatifu ya Kushuka
+11262	Mabawa ya Ulinzi
+11263	Upepo Mkubwa wa Msukumo
+11264	Mshtuko wa Kutua
+11265	Mkataba wa Mbingu
+11266	Uchawi wa Milele
+11267	Taa Pacha za Kichawi
+11268	Ulengaji Kamilifu
+11269	Mgawanyiko Mwingi
+11270	Safu ya Panga Elfu
+11271	Msumari Mkuu wa Kivuli
+11272	Sehemu ya Muunganiko
+11273	Upanga wa Mwangwi
+11274	Mkengeuko Kamilifu
+11275	Ngome ya Kichawi
+11276	Muhuri wa Kurudi
+11277	Gharama ya Uchawi
+11278	Nyuzi za Upinde wa Mvua
+11279	Uchawi Mfululizo
+11280	Kwa sekunde 60, panga ndogo 2 huongezwa pande zote mbili za upanga mdogo wa awali (jumla ya nguvu takriban mara 1.5 ya kawaida). Nguvu yake pia huongezeka.
+11281	Kwa sekunde 60, mkusanyiko wa BREAK kutokana na mashambulio makuu ardhini huongezeka zaidi.
+11282	Kwa sekunde 60, hufyatua makombora 2 kwa kila mfyatuko (jumla ya nguvu takriban mara 1.5 ya kawaida). Muda kati ya mipigo pia hupungua.
+11283	Kwa sekunde 60, makombora yote mawili huwa na nguvu zaidi, na kombora la moja kwa moja hupenya adui 1.
+11284	Kwa sekunde 60, bonasi ya uharibifu na kiwango cha juu cha HP iliyobaki cha maadui wanaoathiriwa huongezeka.
+11285	Kwa sekunde 60, bonasi ya uharibifu huongezeka, na mkusanyiko wa BREAK dhidi ya mabosi wanaoshambulia pia hupata +10%.
+11286	Kwa sekunde 60, eneo na nguvu ya mlipuko huongezeka.
+11287	Kwa sekunde 60, nguvu huongezeka zaidi, na upotevu wa nguvu baada ya kupenya maadui hupungua.
+11288	Kwa sekunde 60, kiasi cha kupunguza uharibifu na muda wa athari yake huongezeka.
+11289	Kwa sekunde 60, eneo la kusukuma na idadi ya maadui wanaoweza kusukumwa huongezeka.
+11290	Kwa sekunde 60, muda wa kudumisha mfululizo wa mapigo huongezeka zaidi.
+11291	Kwa sekunde 60, upenyaji wa ziada +1.
+11292	Kwa sekunde 60, idadi ya vile huongezeka hadi 4, na nguvu yake pia huongezeka.
+11293	Kwa sekunde 60, kiasi cha kupunguza uharibifu huongezeka.
+11294	Kwa sekunde 60, idadi ya vile huongezeka hadi 5, na nguvu yake pia huongezeka.
+11295	Kwa sekunde 60, muda kati ya kuharibu makombora hupungua, na makombora yaliyoharibiwa hubadilika kuwa fuwele dhaifu zinazofuatilia shabaha na kuruka kuelekea maadui.
+11296	Kwa sekunde 60, idadi ya miruko +1.
+11297	Kwa sekunde 60, nguvu ya mkuki na athari za baridi na kuvuja damu huongezeka.
+11298	Kwa sekunde 60, umbali wa kusukumwa nyuma hupungua zaidi, na muda wa kujitayarisha tena baada ya kupigwa huwa mfupi zaidi.
+11299	Kwa sekunde 60, kiasi cha kupunguza uharibifu huongezeka.
+11300	Kwa sekunde 60, kiwango cha juu cha HP na kiasi cha kupunguza uharibifu huongezeka (hurudi katika hali ya kawaida muda ukiisha).
+11301	Kwa sekunde 60, nguvu na uwezo wa kufuatilia shabaha wa makombora yaliyoakisiwa huongezeka.
+11302	Kwa sekunde 60, fuwele na pigo lililoimarishwa baada ya kuzuia shambulio huwa na nguvu zaidi.
+11303	Kwa sekunde 60, nguvu ya vile vinavyozunguka huongezeka zaidi (radius ndogo ya mzunguko hubaki vilevile).
+11304	Kwa sekunde 60, hufyatua makombora 2 kwa kila mfyatuko (jumla ya nguvu takriban mara 1.5 ya kawaida).
+11305	Kwa sekunde 60, uwezo wa kugeuka wa makombora yanayofuatilia shabaha huongezeka zaidi.
+11306	Kwa sekunde 60, hufyatua makombora 3 kwa kila mfyatuko.
+11307	Kwa sekunde 60, idadi ya miruko ya angani huongezeka, na makombora ya kichawi yanayofuatilia shabaha huwa 2 kwa kila mfyatuko.
+11308	Kwa sekunde 60, bonasi ya uharibifu huongezeka.
+11309	Kwa sekunde 60, kile huwa kikubwa zaidi, na pigo lake wakati wa kurudi huwa na nguvu zaidi.
+11310	Kwa sekunde 60, idadi ya mishale na eneo la athari zake huongezeka.
+11311	Kwa sekunde 60, kiasi cha kupunguza uharibifu huongezeka, na athari yake hudumu hadi sekunde 0.5 baada ya kutua.
+11312	Kwa sekunde 60, idadi ya miruko ya angani na kiasi cha kupunguza uharibifu huongezeka.
+11313	Kwa sekunde 60, umbali wa kuruka wa makombora huongezeka zaidi.
+11314	Kwa sekunde 60, idadi ya miruko ya angani huongezeka, na pigo lililoimarishwa baada ya kutua pia huunda wimbi dogo la mshtuko.
+11315	Kwa sekunde 60, idadi ya miruko ya angani na eneo la mashambulio ya angani huongezeka.
+11316	Kwa sekunde 60, muda kati ya mipigo hupungua zaidi (kikomo cha jumla cha upunguzaji wa muda hakibadiliki).
+11317	Kwa sekunde 60, hufyatua makombora 2 kwa kila mfyatuko (jumla ya nguvu takriban mara 1.5 ya kawaida).
+11318	Kwa sekunde 60, muda wa kudumu kwa alama na nguvu ya makombora dhidi ya maadui wenye alama huongezeka.
+11319	Kwa sekunde 60, idadi ya nakala za kombora huongezeka hadi 2 (jumla ya nakala ina kikomo).
+11320	Kwa sekunde 60, idadi ya panga zinazozunguka huongezeka hadi 4, na idadi ya panga zinazorushwa kwa wakati mmoja huongezeka hadi 2.
+11321	Kwa sekunde 60, upanga huwa mkubwa zaidi na huunda wimbi dogo la mshtuko karibu na sehemu unapoanguka.
+11322	Kwa sekunde 60, shambulio la nyongeza husababisha uharibifu katika eneo dogo.
+11323	Kwa sekunde 60, bonasi ya uharibifu huongezeka, na shambulio pia huongeza mkusanyiko wa BREAK wa mabosi.
+11324	Kwa sekunde 60, kiasi cha kupunguza uharibifu kutoka kwa makombora huongezeka.
+11325	Kwa sekunde 60, uwezo wa deraya wa kupunguza uharibifu huongezeka.
+11326	Kwa sekunde 60, idadi ya mara za kutafuta shabaha mpya +1.
+11327	Kwa sekunde 60, nguvu ya kadi zinazofyatua kiotomatiki huongezeka zaidi.
+11328	Kwa sekunde 60, uwezekano wa kuongeza athari ya elementi huongezeka.
+11329	Kwa sekunde 60, muda wa kusubiri mfyatuko unaofuata baada ya kombora kukosa shabaha hupungua zaidi.
+11330	Mapato ya Kombo
+11331	Mapato ya Uwindaji
+11332	Tuzo ya Kifalme
+11333	Mapato ya Safari
+11334	Mapato ya Kunusurika
+11335	Ustadi wa Kombo
+11336	Ustadi wa Uwindaji
+11337	Mazoezi na Mfalme
+11338	Ustadi wa Safari
+11339	Ustadi wa Kunusurika
+11340	Tuzo ya Hatari
+11341	Mzingiro wa Angani
+11342	Njia Panda ya Hatima
+11343	Dau Kubwa
+11344	Tuzo Mfululizo
+11345	Msafara wa Chuma
+11346	Uwindaji wa Nyara
+11347	Zaidi ya Upeo wa Macho
+11348	Ngome Isiyotekeka
+11349	Ulinzi Unaofurika
+11350	Kisasi cha Mwisho
+11351	Sherehe ya Kuvunja
+11352	Moyo Usiovunjika
+11353	Vurumai ya Angani
+11354	Mvunja Mbingu
+11355	Mshuko Mkali Kamilifu
+11356	Ustadi wa Kurusha Juu
+11357	Upanga wa Kasi ya Juu ya Sauti
+11358	Mwali wa Ufufuo
+11359	Mlipuko Mkuu wa Ngao
+11360	Ukuta wa Damu
+11361	Machafuko Makuu
+11362	Umakinifu Kamilifu
+11363	Bwana wa BREAK
+11364	Ukuaji Usio na Mwisho
+11365	Ongezeko la Mwisho la Kasi
+11366	Dau la Maangamizi
+11367	Zaidi ya Nafasi Nyingine
+11368	Uamsho wa ULTIMATE
+11369	Kwa sekunde 60, MILE zinazopatikana kutokana na mfululizo wa mapigo huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13).
+11370	Kwa sekunde 60, MILE zinazopatikana kwa kuwashinda maadui wa kawaida huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13).
+11371	Kwa sekunde 60, bonasi ya MILE kutoka kwa mabosi huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13).
+11372	Kwa sekunde 60, MILE zinazopatikana kila 1km huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13).
+11373	Kwa sekunde 60, MILE zinazopatikana kila sekunde 30 huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13).
+11374	Kwa sekunde 60, EXP zinazopatikana kutokana na mfululizo wa mapigo huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13; mkunjo wa EXP bado unatumika).
+11375	Kwa sekunde 60, EXP zinazopatikana kwa kuwashinda maadui wa kawaida huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13; mkunjo wa EXP bado unatumika).
+11376	Kwa sekunde 60, bonasi ya EXP kutoka kwa mabosi huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13; mkunjo wa EXP bado unatumika).
+11377	Kwa sekunde 60, EXP zinazopatikana kila 1km huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13; mkunjo wa EXP bado unatumika).
+11378	Kwa sekunde 60, EXP zinazopatikana kila sekunde 30 huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13; mkunjo wa EXP bado unatumika).
+11379	Kwa sekunde 60, hatari na tuzo zote huongezeka zaidi ya viwango vya Lv9 (sawa na Lv13).
+11380	Kwa sekunde 60, mashambulio kutoka angani na tuzo zote huongezeka zaidi ya viwango vya Lv9 (sawa na Lv13).
+11381	Kwa sekunde 60, hatari na tuzo katika njia panda huongezeka zaidi ya viwango vya Lv9 (sawa na Lv13).
+11382	Kwa sekunde 60, uharibifu unaopokea kutoka kwa mabosi na tuzo za mabosi huongezeka zaidi ya viwango vya Lv9 (sawa na Lv13).
+11383	Kwa sekunde 60, tuzo za mfululizo huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13).
+11384	Kwa sekunde 60, tuzo za kuendelea kukimbia huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13).
+11385	Kwa sekunde 60, tuzo za nyara huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13).
+11386	Kwa sekunde 60, tuzo za umbali uliosafiri huongezeka zaidi ya kiwango cha Lv9 (sawa na Lv13).
+11387	Kwa sekunde 60, idadi ya Shield za muda na kasi ya kuziwasha tena huongezeka zaidi ya viwango vya Lv9 (jumla bado haizidi 3).
+11388	Kwa sekunde 60, sehemu ya uponyaji wa ziada inayobadilishwa kuwa Shield za muda huongezeka zaidi ya kiwango cha Lv9 (jumla bado haizidi 3).
+11389	Kwa sekunde 60, muda wa kupunguza uharibifu na bonasi ya shambulio baada ya kupokea pigo kali huongezeka zaidi ya viwango vya Lv9.
+11390	Kwa sekunde 60, uponyaji unaopatikana kupitia BREAK huongezeka zaidi ya kiwango cha Lv9 (muda kati ya uanzishaji haubadiliki).
+11391	Kwa sekunde 60, uponyaji unaotegemea kiwango cha juu cha HP na bonasi ya kurejesha Shield huongezeka zaidi ya viwango vya Lv9.
+11392	Kwa sekunde 60, idadi ya mapigo yanayohitajika bila kutua hupungua, na bonasi ya shambulio huongezeka.
+11393	Kwa sekunde 60, mkusanyiko wa BREAK kutokana na mashambulio ya angani huongezeka zaidi ya kiwango cha Lv9.
+11394	Kwa sekunde 60, bonasi za kasi na shambulio baada ya kutua kutoka kwenye mshuko mkali huongezeka zaidi ya viwango vya Lv9.
+11395	Kwa sekunde 60, bonasi ya shambulio dhidi ya maadui waliorushwa juu na athari ya kuanguka polepole huongezeka zaidi ya viwango vya Lv9.
+11396	Kwa sekunde 60, bonasi za shambulio na BREAK unapokuwa na kasi ya 130km/h au zaidi huongezeka zaidi ya viwango vya Lv9.
+11397	Kwa sekunde 60, uponyaji na uimarishaji wakati wa kufufuka huongezeka zaidi ya viwango vya Lv9 (bado huanzishwa mara 1 tu kwa kila mbio).
+11398	Kwa sekunde 60, wimbi la mshtuko linalotokea Shield inapovunjika huwa na nguvu zaidi, na muda kati ya uanzishaji wake hupungua.
+11399	Kwa sekunde 60, kiwango cha ubadilishaji kuwa ngao za damu na idadi yake ya juu huongezeka zaidi ya viwango vya Lv9.
+11400	Kwa sekunde 60, bonasi zinazotegemea aina tofauti za elementi huongezeka zaidi ya kiwango cha Lv9.
+11401	Kwa sekunde 60, bonasi ya kutumia aina 1 tu ya elementi huongezeka zaidi ya kiwango cha Lv9.
+11402	Kwa sekunde 60, bonasi za shambulio na tuzo dhidi ya maadui walio katika hali ya BREAK huongezeka zaidi ya viwango vya Lv9.
+11403	Kwa sekunde 60, ongezeko la nguvu ya shambulio kwa kila adui anayeshindwa na kikomo chake huongezeka zaidi ya viwango vya Lv9 (hurudi katika hali ya kawaida muda ukiisha).
+11404	Kwa sekunde 60, bonasi za kasi, shambulio na BREAK kuanzia 80km huongezeka zaidi ya viwango vya Lv9.
+11405	Kwa sekunde 60, hatari na tuzo zote huongezeka zaidi ya viwango vya Lv9.
+11406	Kwa sekunde 60, uimarishaji baada ya kunusurika pigo la kuua huongezeka zaidi ya kiwango cha Lv9 (bado huanzishwa mara 1 tu kwa kila mbio).
+11407	Kwa sekunde 60, kipimo cha ULTIMATE hujaa kwa kasi mara 1.5 ya kawaida, na uharibifu wa ULTIMATE dhidi ya mabosi +20% (kikomo, kiasi kinachotumika na masharti ya uanzishaji havibadiliki).
+11408	Elementi uliyonayo
+11409	Elementi ya Moto
+11410	Elementi ya Barafu
+11411	Elementi ya Umeme
+11412	Elementi ya Upepo
+11413	Elementi ya Damu

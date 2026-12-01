@@ -7,7 +7,7 @@ using UnityEngine;
 //  ・新しいカードの軽減は足してから1回だけ掛け、合計は 60% まで(NewCards.ReduceCap)。1点は必ず通る(丸めで 0 にならない・無敵にならない)。
 //  ・DEFLECT PACT の体当たり +20% は軽減とは別に掛ける(代償)。
 //  ・軽くした時だけ小さな演出(実際に軽くならなかった被弾では出さない)。
-//  マルチ: ソロ/HOST 自身の被弾だけ(JOIN の被弾は HOST が決めるので、JOIN のこのカードは効かない。既知の制限)
+//  マルチ: ソロ/HOST 自身の被弾はここ。JOIN は自分のカードの倍率を被弾の申告に付けて送り(ClaimMul)、HOST が範囲を抑えて掛ける(ApplyHostClaim。2026-12-02 通信の版 19)
 public static class CardDefense
 {
     public static int Reduced, PenaltyApplied; public static long PointsSaved; public static string Last = ""; // 確認用
@@ -25,8 +25,42 @@ public static class CardDefense
     public static int Reduce(int dmg, string reason)
     {
         if (dmg <= 0 || string.IsNullOrEmpty(reason) || IsFall(reason)) return dmg;
+        float mul = MulFor(reason, out float red);
+        if (Mathf.Approximately(mul, 1f)) return dmg;
+        return ApplyMul(dmg, mul, reason, red);
+    }
+
+    // 2026-12-02 マルチ(JOIN): 自分のカードの倍率を被弾の申告に付けて HOST へ送る(HOST は ClampClaimMul で正しい範囲に抑えてから掛ける)
+    public static float ClaimMul(string reason) => string.IsNullOrEmpty(reason) || IsFall(reason) ? 1f : MulFor(reason, out _);
+    public static float ClampClaimMul(float m) => float.IsNaN(m) ? 1f : Mathf.Clamp(m, 1f - NewCards.ReduceCap, NewCards.DeflectContactMul);
+    public static int JoinClaimsReduced; // 確認用(HOST で数える)
+    public static int ApplyHostClaim(int dmg, float claimMul, string reason)
+    {
+        float m = ClampClaimMul(claimMul);
+        if (Mathf.Approximately(m, 1f) || dmg <= 0) return dmg;
+        int r = Mathf.Max(1, Mathf.RoundToInt(dmg * m));
+        if (r != dmg) JoinClaimsReduced++;
+        return r;
+    }
+
+    static int ApplyMul(int dmg, float mul, string reason, float red)
+    {
         var pc = PlayerController.Instance;
-        float red = 0f; int lv;
+        int r = Mathf.Max(1, Mathf.RoundToInt(dmg * mul));
+        if (r < dmg)
+        {
+            Reduced++; PointsSaved += dmg - r;
+            if (pc != null && CardWeapons.TakeFx()) OneShotSpriteEffect.CreateTweened(KitProjectile.Ring != null ? KitProjectile.Ring : KitArt.WhiteSprite(), pc.transform.position + Vector3.up * 0.9f, new Color(0.7f, 0.9f, 1f, 0.8f), 0.18f, 0.6f, 1.3f, -1f, 0f);
+        }
+        Last = $"{reason} {dmg}->{r} (-{red:0.00} x{mul:0.00})";
+        return r;
+    }
+
+    // 新しいカードの倍率(軽減を足して上限 60% → 1 - 軽減。DEFLECT PACT の体当たりの代償を掛ける)。1回きりの物(AEGIS / 装甲)はここで使う
+    static float MulFor(string reason, out float red)
+    {
+        var pc = PlayerController.Instance;
+        red = 0f; int lv;
         bool proj = IsProjectile(reason), contact = IsContact(reason), wall = IsWall(reason), enemy = IsEnemy(reason) || proj || contact;
         if (proj && (lv = Lv(EffectType.ArrowWardLevel)) > 0) red += NewCards.ShotWard(lv) + (Fe("shot_ward") ? 0.1f : 0f);
         if (proj && (lv = Lv(EffectType.DeflectPactLevel)) > 0) red += NewCards.DeflectReduce(lv) + (Fe("deflect_pact") ? 0.1f : 0f);
@@ -42,15 +76,7 @@ public static class CardDefense
         red = Mathf.Clamp(red, 0f, NewCards.ReduceCap);
         float mul = 1f - red;
         if (contact && Lv(EffectType.DeflectPactLevel) > 0) { mul *= NewCards.DeflectContactMul; PenaltyApplied++; }
-        if (Mathf.Approximately(mul, 1f)) return dmg;
-        int r = Mathf.Max(1, Mathf.RoundToInt(dmg * mul));
-        if (r < dmg)
-        {
-            Reduced++; PointsSaved += dmg - r;
-            if (pc != null && CardWeapons.TakeFx()) OneShotSpriteEffect.CreateTweened(KitProjectile.Ring != null ? KitProjectile.Ring : KitArt.WhiteSprite(), pc.transform.position + Vector3.up * 0.9f, new Color(0.7f, 0.9f, 1f, 0.8f), 0.18f, 0.6f, 1.3f, -1f, 0f);
-        }
-        Last = $"{reason} {dmg}->{r} (-{red:0.00} x{mul:0.00})";
-        return r;
+        return mul;
     }
 
     // DIVE WARD の FE(着地の直後 0.5 秒まで)

@@ -1,0 +1,284 @@
+11130	Při hlavním útoku vyletí malý meč přímo vpřed (1 na útok, nejvýše 1 za 0,45 sekundy). Na rozdíl od vlny seku SONIC BLADE jde o skutečný meč, na který působí podpůrné efekty pro přímé střely, například PIERCE TUNING.
+11131	Hlavní útoky na zemi zvyšují přírůstek BREAK u bossů (+10%, na Lv9 +30%). Neplatí pro útoky ve vzduchu ani dodatečné útoky karet.
+11132	Pokud jsou vpředu nepřátelé, automaticky vystřeluje přímé střely v pravidelných intervalech. Hlavní útok není nutný. Interval: 1,6 sekundy (na Lv9 1,0 sekundy).
+11133	Pokud jsou vpředu nepřátelé, v pravidelných intervalech vystřeluje 1 přímou a 1 naváděnou střelu. Interval: 2,0 sekundy (na Lv9 1,4 sekundy).
+11134	Poškození hlavním útokem +15% (na Lv9 +39%) proti nepřátelům s 30% zbývajícího HP nebo méně (na Lv9 40% nebo méně).
+11135	Poškození hlavním útokem +12% (na Lv9 +36%) proti nepřátelům během aktivní zásahové fáze jejich útoku.
+11136	Pokud jsou vpředu nepřátelé, v pravidelných intervalech vystřeluje obloukový projektil, který při dopadu vyvolá malý výbuch. Interval: 2,4 sekundy (na Lv9 1,8 sekundy).
+11137	【Pakt】Síla přímých střel, granátů a vratných čepelí z karet +20% (na Lv9 +50%) a průraznost +1 (na Lv9 +2). Výměnou se jejich interval střelby prodlužuje o 25%.
+11138	Po zásahu nepřítele hlavním útokem se poškození jeho kontaktními útoky a útoky zblízka sníží o 15% (na Lv9 o 35%) na 2 sekundy (na Lv9 3 sekundy).
+11139	Poražení běžného nepřítele hlavním útokem mírně odstrčí až 2 blízké běžné nepřátele (na Lv9 4) v okruhu 2,0m (na Lv9 3,0m), bez poškození. Neplatí pro bosse, nepřátele odolné vůči odstrčení ani nepřátele událostí.
+11140	Čas na pokračování série zásahů +0,3 sekundy (na Lv9 +0,9 sekundy). Samotný počet zásahů ani násobitel komba se nezvyšuje. Zásahy dodatečných útoků karet se do série nepočítají.
+11141	Přímé střely a meče nových karet (FOLLOW BLADE/CRUISE SHOT/přímá střela CROSSFIRE/BLOODFROST) proniknou 1 dalším nepřítelem (na Lv5 2, na Lv9 3). Samostatně neútočí.
+11142	Čepele obíhají kolem tebe (1 na Lv1–4, 2 na Lv5–9). Stejného nepřítele mohou zasáhnout nejvýše 1krát za 0,5 sekundy.
+11143	Poškození nepřátelskými projektily (střely a ohnivé koule) -10% (na Lv9 -30%). Neplatí pro kontaktní útoky, útoky zblízka ani překážky.
+11144	【Pakt】3 silné obíhající čepele. Výměnou se zablokuje 1 srdce maximálního HP.
+11145	2 obíhající čepele. Navíc každých 6 sekund (na Lv9 4 sekundy) zničí 1 blízký zničitelný nepřátelský projektil, nezávisle na Shield. Neničí nezničitelné ani zvláštní projektily Smrtky.
+11146	Pokud jsou vpředu nepřátelé, v pravidelných intervalech vystřeluje krystal. Po zásahu se 1krát odrazí k jinému blízkému nepříteli (po odrazu má 70% síly). Interval: 1,8 sekundy (na Lv9 1,2 sekundy).
+11147	Pokud jsou vpředu nepřátelé, v pravidelných intervalech vystřeluje kopí, které zasažené nepřátele ochladí (zpomalí) a způsobí jim krvácení. Pronikne 1 nepřítelem. Interval: 2,6 sekundy (na Lv9 1,8 sekundy).
+11148	Vzdálenost odhození při zásahu na zemi -25% (na Lv9 -65%). Od Lv5 se zkracuje i doba zotavení po zásahu (na Lv9 -20%). Poškození se nemění.
+11149	Poškození při nárazu do zdí, překážek nebo stropních bodců -20% (na Lv9 -50%). Neplatí pro nepřátelské útoky ani pády.
+11150	【Pakt】Maximální HP +1 srdce (na Lv4 2, na Lv7 3) a utrpěné poškození -8% (na Lv9 -16%). Výměnou se přijaté léčení snižuje o 30%.
+11151	Poskytuje 1 Shield (celkem nejvýše 3). Při zablokování nepřátelského projektilu pomocí Shield vystřelí slabou odraženou střelu na blízkého nepřítele, nejvýše 1krát za sekundu.
+11152	Kolem tebe obíhá 1 slabý krystal. Při blokování pomocí Shield se krystal rozzáří, posílí 1 následující zásah hlavním útokem a vytvoří malou rázovou vlnu. Lze uchovat nejvýše 1 náboj.
+11153	【Pakt】Síla obíhajících čepelí +20% (na Lv9 +50%). Interval zásahů stejného nepřítele se zkracuje (0,5 sekundy → 0,375 sekundy). Výměnou se poloměr oběhu zmenšuje o 20%.
+11154	Při hlavním útoku vyletí světelná střela pronásledující nepřítele (1 na útok, nejvýše 1 za 0,5 sekundy).
+11155	Rychlost zatáčení naváděných střel z karet +25% (na Lv9 +65%). Samostatně neútočí.
+11156	【Pakt】Doprovází tě magický společník, který v pravidelných intervalech vystřeluje 2 naváděné magické střely. Interval: 2,4 sekundy (na Lv9 1,6 sekundy). Výměnou se zablokuje 1 srdce maximálního HP.
+11157	Skoky ve vzduchu +1. Při hlavním útoku ve vzduchu vyletí naváděná magická střela, nejvýše 1krát za 0,6 sekundy.
+11158	Poškození nepřátel vzdálených alespoň 3,5m +8% (na Lv9 +24%). Obzvlášť účinné u postav útočících na dálku a projektilů z karet.
+11159	Pokud jsou vpředu nepřátelé, v pravidelných intervalech vrhá čepel vpřed. Čepel se vrací k hráči a zasahuje 1krát při letu vpřed a 1krát při návratu. Interval: 2,2 sekundy (na Lv9 1,6 sekundy).
+11160	Pokud jsou vpředu nepřátelé, v pravidelných intervalech na jejich okolí sesílá světelné šípy. 3 šípy (na Lv5 4, na Lv9 5). Interval: 3,0 sekundy (na Lv9 2,2 sekundy).
+11161	Poškození nepřátelskými útoky -25% (na Lv9 -55%) během sestupu při útoku dolů.
+11162	Skoky ve vzduchu +1. První poškození utrpěné ve vzduchu po opuštění země se sníží o 30% (na Lv9 o 60%). Účinek se obnoví po přistání.
+11163	Dolet projektilů z karet (přímé/naváděné/granáty/vratné) +15% (na Lv9 +45%). Samostatně neútočí.
+11164	Skoky ve vzduchu +1. Po zásahu ve vzduchu a následném přistání zvýší další hlavní útok na zemi do 2 sekund přírůstek BREAK u bosse o 20% (na Lv9 o 50%).
+11165	【Pakt】Skoky ve vzduchu +1 (na Lv4 +2, na Lv7 +3) a dosah vzdušných útoků +10% (na Lv9 +30%). Výměnou se zablokuje 1 srdce maximálního HP.
+11166	Interval střelby automaticky útočících karet -8% (na Lv9 -20%) a dolet jejich projektilů +10% (na Lv9 +30%). Samostatně neútočí.
+11167	Pokud jsou vpředu nepřátelé, v pravidelných intervalech automaticky vystřeluje naváděnou magickou kouli. Hlavní útok není nutný. Interval: 1,8 sekundy (na Lv9 1,2 sekundy).
+11168	Zásah hlavním útokem označí nepřítele na 3 sekundy (na Lv9 5 sekund). Naváděné střely z karet upřednostňují označené nepřátele a poškození projektily z karet proti nim se zvýší o 10% (na Lv9 o 30%).
+11169	【Pakt】Přímé a naváděné střely z karet vytvářejí 1 malou kopii se 40% síly (na Lv9 60%). Kopie nevytvářejí další kopie a obíhající čepele se nekopírují. Výměnou síla hlavního útoku -10% (síla projektilů z karet se nesnižuje).
+11170	Kolem tebe obíhají 2 meče a každé 3,0 sekundy (na Lv9 2,0 sekundy) se 1 z nich vystřelí na blízkého nepřítele. Vystřelený meč se vrátí za 1 sekundu.
+11171	Zásah hlavním útokem označí nepřítele stínovou značkou. Po krátké prodlevě na něj shora dopadne černý meč. Jednou za 1,2 sekundy (na Lv9 0,8 sekundy).
+11172	Pokud stejného nepřítele během 1 sekundy zasáhnou dodatečné útoky 2 různých karet, spustí se 1 následný útok (nejvýše 1krát za 1,5 sekundy na stejného nepřítele). Tento následný útok se do podmínky aktivace nepočítá.
+11173	Pokud stejného nepřítele během 1,5 sekundy zasáhne hlavní útok i dodatečný útok karty, poškození následujícího zásahu hlavním útokem +25% (na Lv9 +55%). Lze uchovat nejvýše 1 náboj.
+11174	【Pakt】Poškození nepřátelskými projektily -15% (na Lv9 -35%) a kratší vzdálenost odhození jejich zásahy. Výměnou poškození kontaktem s nepřítelem +20%.
+11175	Po 12 zásazích projektily z karet (na Lv9 8) získáš 1 náboj zbroje, který sníží poškození následujícím nepřátelským útokem o 40% (na Lv9 o 70%). Nejvýše 1 náboj; po použití se 3 sekundy nedobíjí.
+11176	Pokud je cíl naváděné střely z karty poražen před zásahem, střela vyhledá jiného nepřítele (1krát, na Lv5 2krát).
+11177	【Pakt】Síla automaticky útočících karet +15% (na Lv9 +35%) a interval střelby -10% (na Lv9 -20%). Výměnou rychlost hlavního útoku -12%.
+11178	Projektily z karet získají oslabený účinek 1 z vlastněných elementů (přednost má první elementární karta v balíčku; šance 25%, na Lv9 55%). Zvolený element poznáš podle barvy projektilu a v podrobnostech karty.
+11179	Pokud projektil z karty zmizí bez zásahu nepřítele, zbývající čekání na další výstřel této karty se zkrátí o 15% (na Lv9 o 35%). Kopie se nepočítají a minimální interval střelby se nemění.
+11180	Hlavní útok: malý meč, síla {0}, 1krát za {1} s
+11181	Přírůstek BREAK hlavním útokem na zemi +{0}%
+11182	Přímá střela každých {1} s, síla {0}
+11183	Každých {2} s: přímá střela, síla {0} + naváděná střela, síla {1}
+11184	Hlavní útok +{0}% proti nepřátelům s HP nejvýše {1}%
+11185	Hlavní útok +{0}% proti útočícím nepřátelům
+11186	Granát každých {2} s: síla výbuchu {0}, poloměr {1}m
+11187	Síla přímých střel/granátů/vratných čepelí +{0}%, průraznost +{1}, interval +25%
+11188	Kontaktní útoky a útoky zblízka zasažených nepřátel: poškození -{0}% na {1} s
+11189	Při zabití odstrčí až {1} běžných nepřátel v okruhu {0}m
+11190	Čas na pokračování série zásahů +{0} s
+11191	Průraznost přímých střel z karet +{0}
+11192	Obíhající čepele: {1}, síla {0}
+11193	Poškození nepřátelskými projektily -{0}%
+11194	3 obíhající čepele, síla {0}; 1 zablokované srdce
+11195	2 obíhající čepele, síla {0}; zničí 1 nepřátelský projektil každých {1} s
+11196	Krystal každých {1} s, síla {0}, počet odrazů {2}
+11197	Kopí každých {1} s, síla {0}, ochlazení + krvácení
+11198	Odhození při zásahu na zemi -{0}%, doba zotavení -{1}%
+11199	Poškození zdmi/překážkami -{0}%
+11200	Utrpěné poškození -{0}%, přijaté léčení -30%
+11201	Shield +1; odráží zablokované projektily, síla {0}
+11202	Obíhající krystal, síla {0}; blok pomocí Shield: další hlavní útok +{1}% a rázová vlna
+11203	Síla obíhajících čepelí +{0}%, interval zásahů -25%, poloměr -20%
+11204	Hlavní útok: naváděná střela, síla {0}, 1krát za {1} s
+11205	Rychlost zatáčení naváděných střel z karet +{0}%
+11206	2 naváděné magické střely každých {1} s, síla {0}; 1 zablokované srdce
+11207	Skoky ve vzduchu +1; hlavní útok ve vzduchu: naváděná magie, síla {0}
+11208	Poškození +{0}% proti nepřátelům vzdáleným alespoň 3,5m
+11209	Vratná čepel každých {1} s, síla {0} (vpřed/zpět)
+11210	Světelné šípy: {1} každých {2} s, síla {0}
+11211	Poškození nepřátelskými útoky -{0}% při sestupu útokem dolů
+11212	Skoky ve vzduchu +1; první poškození ve vzduchu po odrazu -{0}%
+11213	Dolet projektilů z karet +{0}%
+11214	Skoky ve vzduchu +1; zásah ve vzduchu a přistání → BREAK dalšího hlavního útoku na zemi +{0}%
+11215	Skoky ve vzduchu +{1}, dosah vzdušných útoků +{0}%; 1 zablokované srdce
+11216	Interval střelby automatických karet -{0}%, dolet +{1}%
+11217	Naváděná magická koule každých {1} s, síla {0}
+11218	Hlavní útok označí na {1} s; poškození označených nepřátel projektily z karet +{0}%
+11219	1 kopie projektilu z karty, síla {0}%; hlavní útok -10%
+11220	2 obíhající meče, síla {0}; naváděný meč každé {2} s, síla {1}
+11221	Značka hlavního útoku → stínový meč, síla {0}, 1krát za {1} s
+11222	Zásahy projektily 2 různých karet spustí následný útok, síla {0}
+11223	Souhra hlavního útoku a projektilu z karty → další hlavní útok +{0}%
+11224	Poškození projektily -{0}%, kontaktní poškození +20%
+11225	{1} zásahů projektily z karet aktivuje zbroj → další utrpěné poškození -{0}%
+11226	Počet změn cíle naváděné střely: {0}
+11227	Síla automatických karet +{0}%, interval -{1}%, rychlost hlavního útoku -12%
+11228	Element projektilů z karet ({1}): šance {0}%
+11229	Minutí cíle → čekání na další výstřel -{0}%
+11230	Trojitý následný meč
+11231	Velká pečeť zlomu
+11232	Dvojitá palba za běhu
+11233	Křížová palba
+11234	Pečeť dorážky
+11235	Dokonalé zachycení
+11236	Dělo úplňku
+11237	Obléhací pakt
+11238	Štít předvoje
+11239	Rozbíječ davů
+11240	Nekončící kombo
+11241	Vybroušená průraznost
+11242	Čtyřnásobný kruh čepelí
+11243	Krystalová hradba
+11244	Ocelová klec
+11245	Ochranný krystal
+11246	Rezonanční krystal
+11247	Kopí krvavého mrazu
+11248	Nehybná kotva
+11249	Ochrana před nárazy
+11250	Zapečetěné srdce
+11251	Zrcadlová hradba
+11252	Krystalový úplněk
+11253	Dokonalý těsný oběh
+11254	Dvojí vodicí světlo
+11255	Čtenář větru
+11256	Tanec magických společníků
+11257	Nebeské vedení
+11258	Pečeť dalekého dosahu
+11259	Velký návrat
+11260	Meteorický roj
+11261	Posvátný štít sestupu
+11262	Ochranná křídla
+11263	Mocný vítr v zádech
+11264	Ráz při přistání
+11265	Nebeský pakt
+11266	Věčné sesílání
+11267	Dvojice magických luceren
+11268	Absolutní zaměření
+11269	Mnohonásobné štěpení
+11270	Formace tisíce mečů
+11271	Velký stínový bodec
+11272	Bod soustředění
+11273	Čepel rezonance
+11274	Dokonalé odklonění
+11275	Magická citadela
+11276	Pečeť návratu
+11277	Cena sesílání
+11278	Duhová vlákna
+11279	Řetězové sesílání
+11280	Po dobu 60 sekund se po stranách původního malého meče objeví další 2 malé meče (celková síla přibližně 1,5násobná) a zvýší se i jejich síla.
+11281	Po dobu 60 sekund hlavní útoky na zemi ještě více zvyšují přírůstek BREAK.
+11282	Po dobu 60 sekund vystřeluje 2 projektily najednou (celková síla přibližně 1,5násobná) a zkracuje se interval střelby.
+11283	Po dobu 60 sekund jsou oba projektily silnější a přímá střela pronikne 1 nepřítelem.
+11284	Po dobu 60 sekund se zvyšuje bonus k poškození i hranice zbývajícího HP nepřátel, na které účinek působí.
+11285	Po dobu 60 sekund se zvyšuje bonus k poškození a přírůstek BREAK proti útočícím bossům je +10%.
+11286	Po dobu 60 sekund se zvětšuje rozsah výbuchu a zvyšuje jeho síla.
+11287	Po dobu 60 sekund se dále zvyšuje síla a snižuje její úbytek po proniknutí nepřítelem.
+11288	Po dobu 60 sekund se zvyšuje míra snížení poškození a prodlužuje jeho trvání.
+11289	Po dobu 60 sekund se zvětšuje dosah odstrčení a zvyšuje počet odstrčených nepřátel.
+11290	Po dobu 60 sekund se dále prodlužuje čas na pokračování série zásahů.
+11291	Po dobu 60 sekund průraznost o další +1.
+11292	Po dobu 60 sekund se počet čepelí zvýší na 4 a zvýší se i jejich síla.
+11293	Po dobu 60 sekund se zvyšuje míra snížení poškození.
+11294	Po dobu 60 sekund se počet čepelí zvýší na 5 a zvýší se i jejich síla.
+11295	Po dobu 60 sekund se zkracuje interval ničení projektilů a zničené projektily se mění na slabé naváděné krystaly.
+11296	Po dobu 60 sekund počet odrazů +1.
+11297	Po dobu 60 sekund se zvyšuje síla kopí a účinky ochlazení a krvácení.
+11298	Po dobu 60 sekund se dále zkracuje vzdálenost odhození i doba zotavení po zásahu.
+11299	Po dobu 60 sekund se zvyšuje míra snížení poškození.
+11300	Po dobu 60 sekund se zvyšuje maximální HP a míra snížení poškození (poté se vrátí na původní hodnoty).
+11301	Po dobu 60 sekund se zvyšuje síla odražených střel a zlepšuje jejich navádění.
+11302	Po dobu 60 sekund se posiluje krystal i posílený zásah po blokování.
+11303	Po dobu 60 sekund se dále zvyšuje síla obíhajících čepelí (menší poloměr oběhu zůstává).
+11304	Po dobu 60 sekund vystřeluje 2 projektily najednou (celková síla přibližně 1,5násobná).
+11305	Po dobu 60 sekund se dále zvyšuje rychlost zatáčení naváděných střel.
+11306	Po dobu 60 sekund vystřeluje 3 projektily najednou.
+11307	Po dobu 60 sekund se zvyšuje počet skoků ve vzduchu a vystřelují se 2 naváděné magické střely.
+11308	Po dobu 60 sekund se zvyšuje bonus k poškození.
+11309	Po dobu 60 sekund se zvětšuje čepel a její zásah při návratu je silnější.
+11310	Po dobu 60 sekund se zvyšuje počet šípů a zvětšuje jejich oblast působení.
+11311	Po dobu 60 sekund se zvyšuje míra snížení poškození a účinek trvá až 0,5 sekundy po přistání.
+11312	Po dobu 60 sekund se zvyšuje počet skoků ve vzduchu a míra snížení poškození.
+11313	Po dobu 60 sekund se dále prodlužuje dolet projektilů.
+11314	Po dobu 60 sekund se zvyšuje počet skoků ve vzduchu a posílený útok po přistání vytváří i malou rázovou vlnu.
+11315	Po dobu 60 sekund se zvyšuje počet skoků ve vzduchu a zvětšuje dosah vzdušných útoků.
+11316	Po dobu 60 sekund se dále zkracuje interval střelby (limit celkového zkrácení se nemění).
+11317	Po dobu 60 sekund vystřeluje 2 projektily najednou (celková síla přibližně 1,5násobná).
+11318	Po dobu 60 sekund se prodlužuje trvání značky a zvyšuje síla projektilů proti označeným nepřátelům.
+11319	Po dobu 60 sekund se počet kopií projektilu zvýší na 2 (celkový počet kopií je omezen).
+11320	Po dobu 60 sekund se počet obíhajících mečů zvýší na 4 a počet vystřelovaných mečů na 2.
+11321	Po dobu 60 sekund se zvětšuje meč a kolem místa jeho dopadu vzniká malá rázová vlna.
+11322	Po dobu 60 sekund následný útok způsobuje poškození v malé oblasti.
+11323	Po dobu 60 sekund se zvyšuje bonus k poškození a útok také přispívá k přírůstku BREAK u bossů.
+11324	Po dobu 60 sekund se zvyšuje míra snížení poškození projektily.
+11325	Po dobu 60 sekund se zvyšuje míra snížení poškození poskytovaná zbrojí.
+11326	Po dobu 60 sekund počet změn cíle +1.
+11327	Po dobu 60 sekund se dále zvyšuje síla automaticky útočících karet.
+11328	Po dobu 60 sekund se zvyšuje šance na přidání účinku elementu.
+11329	Po dobu 60 sekund se po minutí cíle dále zkracuje čekání na další výstřel.
+11330	Výdělek z komba
+11331	Lovcův výdělek
+11332	Královská odměna
+11333	Výdělek na cestě
+11334	Odměna za přežití
+11335	Mistrovství komba
+11336	Lovecké mistrovství
+11337	Královská zkouška
+11338	Mistrovství cesty
+11339	Mistrovství přežití
+11340	Nebezpečná odměna
+11341	Nebeské obklíčení
+11342	Křižovatka osudu
+11343	Velká sázka
+11344	Řetězová odměna
+11345	Železný pochod
+11346	Lov trofejí
+11347	Za obzorem
+11348	Nedobytná pevnost
+11349	Překypující ochrana
+11350	Nejvyšší odplata
+11351	Hostina zkázy
+11352	Nezničitelné srdce
+11353	Vzdušná smršť
+11354	Drtič nebes
+11355	Dokonalý střemhlavý útok
+11356	Mistrovství vymrštění
+11357	Nadzvuková čepel
+11358	Plamen obrození
+11359	Velký výbuch štítu
+11360	Krvavá hradba
+11361	Nejvyšší chaos
+11362	Absolutní soustředění
+11363	Vládce BREAK
+11364	Nekonečný růst
+11365	Závěrečné zrychlení
+11366	Sázka na zkázu
+11367	Za hranicí další šance
+11368	Probuzení ULTIMATE
+11369	Po dobu 60 sekund se zvyšuje množství MILE získaných za sérii zásahů nad hodnotu Lv9 (odpovídá Lv13).
+11370	Po dobu 60 sekund se zvyšuje množství MILE získaných za poražení běžných nepřátel nad hodnotu Lv9 (odpovídá Lv13).
+11371	Po dobu 60 sekund se zvyšuje bonus k MILE za bosse nad hodnotu Lv9 (odpovídá Lv13).
+11372	Po dobu 60 sekund se zvyšuje množství MILE získaných za každý 1km nad hodnotu Lv9 (odpovídá Lv13).
+11373	Po dobu 60 sekund se zvyšuje množství MILE získaných každých 30 sekund nad hodnotu Lv9 (odpovídá Lv13).
+11374	Po dobu 60 sekund se zvyšuje množství EXP získaných za sérii zásahů nad hodnotu Lv9 (odpovídá Lv13; křivka EXP se nadále uplatňuje).
+11375	Po dobu 60 sekund se zvyšuje množství EXP získaných za poražení běžných nepřátel nad hodnotu Lv9 (odpovídá Lv13; křivka EXP se nadále uplatňuje).
+11376	Po dobu 60 sekund se zvyšuje bonus k EXP za bosse nad hodnotu Lv9 (odpovídá Lv13; křivka EXP se nadále uplatňuje).
+11377	Po dobu 60 sekund se zvyšuje množství EXP získaných za každý 1km nad hodnotu Lv9 (odpovídá Lv13; křivka EXP se nadále uplatňuje).
+11378	Po dobu 60 sekund se zvyšuje množství EXP získaných každých 30 sekund nad hodnotu Lv9 (odpovídá Lv13; křivka EXP se nadále uplatňuje).
+11379	Po dobu 60 sekund se nebezpečí i odměny zvyšují nad hodnoty Lv9 (odpovídá Lv13).
+11380	Po dobu 60 sekund se útoky shora i odměny zvyšují nad hodnoty Lv9 (odpovídá Lv13).
+11381	Po dobu 60 sekund se nebezpečí i odměny na rozcestích zvyšují nad hodnoty Lv9 (odpovídá Lv13).
+11382	Po dobu 60 sekund se poškození způsobené bossy i odměny za bosse zvyšují nad hodnoty Lv9 (odpovídá Lv13).
+11383	Po dobu 60 sekund se řetězové odměny zvyšují nad hodnotu Lv9 (odpovídá Lv13).
+11384	Po dobu 60 sekund se odměny za nepřetržitý běh zvyšují nad hodnotu Lv9 (odpovídá Lv13).
+11385	Po dobu 60 sekund se odměny za trofeje zvyšují nad hodnotu Lv9 (odpovídá Lv13).
+11386	Po dobu 60 sekund se odměny za vzdálenost zvyšují nad hodnotu Lv9 (odpovídá Lv13).
+11387	Po dobu 60 sekund se počet dočasných Shield a rychlost jejich opětovné aktivace zvyšují nad hodnoty Lv9 (celkový limit 3 se nemění).
+11388	Po dobu 60 sekund se poměr přeměny přebytečného léčení na dočasné Shield zvyšuje nad hodnotu Lv9 (celkový limit 3 se nemění).
+11389	Po dobu 60 sekund se trvání snížení poškození a bonus k útoku po utrpění silného zásahu zvyšují nad hodnoty Lv9.
+11390	Po dobu 60 sekund se léčení při BREAK zvyšuje nad hodnotu Lv9 (interval se nemění).
+11391	Po dobu 60 sekund se léčení odvozené od maximálního HP a bonus k obnově Shield zvyšují nad hodnoty Lv9.
+11392	Po dobu 60 sekund se snižuje požadovaný počet zásahů bez přistání a zvyšuje se bonus k útoku.
+11393	Po dobu 60 sekund se přírůstek BREAK při útocích ve vzduchu zvyšuje nad hodnotu Lv9.
+11394	Po dobu 60 sekund se bonusy k rychlosti a útoku po přistání ze střemhlavého útoku zvyšují nad hodnoty Lv9.
+11395	Po dobu 60 sekund se bonus k útoku proti vymrštěným nepřátelům a účinek pomalého pádu zvyšují nad hodnoty Lv9.
+11396	Po dobu 60 sekund se bonusy k útoku a BREAK při rychlosti alespoň 130km/h zvyšují nad hodnoty Lv9.
+11397	Po dobu 60 sekund se léčení a posílení při oživení zvyšují nad hodnoty Lv9 (nadále pouze 1krát za běh).
+11398	Po dobu 60 sekund je rázová vlna při zničení Shield silnější a interval její aktivace kratší.
+11399	Po dobu 60 sekund se poměr přeměny na krvavé štíty a jejich maximální počet zvyšují nad hodnoty Lv9.
+11400	Po dobu 60 sekund se bonusy za rozmanitost elementů zvyšují nad hodnoty Lv9.
+11401	Po dobu 60 sekund se bonus za použití pouze 1 elementu zvyšuje nad hodnotu Lv9.
+11402	Po dobu 60 sekund se bonusy k útoku a odměnám za nepřátele ve stavu BREAK zvyšují nad hodnoty Lv9.
+11403	Po dobu 60 sekund se bonus k útoku za každého poraženého nepřítele a jeho horní limit zvyšují nad hodnoty Lv9 (poté se vrátí na původní hodnoty).
+11404	Po dobu 60 sekund se bonusy k rychlosti, útoku a BREAK od 80km dále zvyšují nad hodnoty Lv9.
+11405	Po dobu 60 sekund se nebezpečí i odměny zvyšují nad hodnoty Lv9.
+11406	Po dobu 60 sekund se posílení po přežití smrtelného zásahu zvyšuje nad hodnotu Lv9 (nadále pouze 1krát za běh).
+11407	Po dobu 60 sekund se ukazatel ULTIMATE plní 1,5krát rychleji a poškození bossů pomocí ULTIMATE je +20% (limit, spotřeba a podmínky aktivace se nemění).
+11408	Vlastněný element
+11409	Element ohně
+11410	Element ledu
+11411	Element blesku
+11412	Element větru
+11413	Element krve

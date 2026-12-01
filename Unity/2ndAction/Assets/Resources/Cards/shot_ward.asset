@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: shot_ward
   cardName: SHOT WARD
-  icon: {fileID: 2800000, guid: 35f86091f20df99448e1f15094223034, type: 3}
+  icon: {fileID: 2800000, guid: caaf37a3a6ae40247bc55499b35b6598, type: 3}
   description: "\u6575\u306E\u98DB\u3073\u9053\u5177(\u5F3E\u30FB\u706B\u7403)\u304B\u3089\u53D7\u3051\u308B\u30C0\u30E1\u30FC\u30B8-10%(Lv9\u3067-30%)\u3002\u4F53\u5F53\u305F\u308A\u30FB\u8FD1\u63A5\u30FB\u969C\u5BB3\u7269\u306B\u306F\u52B9\u304B\u306A\u3044"
   category: 2
   sortOrder: 247

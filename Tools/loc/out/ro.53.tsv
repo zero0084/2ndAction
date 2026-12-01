@@ -1,0 +1,284 @@
+11130	Când execuți un atac principal, o sabie mică zboară în linie dreaptă înainte (1 sabie per atac, cel mult o dată la 0.45 secunde). Spre deosebire de unda tăietoare a SONIC BLADE, aceasta este o sabie fizică și beneficiază de bonusurile pentru proiectilele rectilinii, precum PIERCE TUNING.
+11131	Atacurile principale la sol măresc acumularea BREAK pentru boși (+10%, +30% la Lv9). Nu se aplică atacurilor aeriene sau atacurilor suplimentare ale cărților.
+11132	Când există inamici în față, lansează un proiectil în linie dreaptă la intervale regulate. Nu necesită un atac principal. Interval: 1.6 secunde (1.0 secunde la Lv9).
+11133	Când există inamici în față, lansează 1 proiectil rectiliniu și 1 proiectil ghidat la intervale regulate. Interval: 2.0 secunde (1.4 secunde la Lv9).
+11134	Daunele atacului principal +15% (+39% la Lv9) împotriva inamicilor cu cel mult 30% din HP rămas (40% la Lv9).
+11135	Daunele atacului principal +12% (+36% la Lv9) împotriva inamicilor în timpul fazei active a atacului lor, când acesta poate lovi.
+11136	Când există inamici în față, lansează la intervale regulate un obuz pe o traiectorie arcuită, provocând o mică explozie la impact. Interval: 2.4 secunde (1.8 secunde la Lv9).
+11137	【Pact】Puterea proiectilelor rectilinii, a obuzelor și a lamelor care se întorc, generate de cărți, +20% (+50% la Lv9), străpungere +1 (+2 la Lv9). În schimb, intervalele lor de tragere cresc cu 25%.
+11138	Lovirea unui inamic cu atacul principal reduce cu 15% (35% la Lv9) daunele de contact și ale atacurilor corp la corp primite de la acel inamic timp de 2 secunde (3 secunde la Lv9).
+11139	Învingerea unui inamic obișnuit cu atacul principal împinge ușor până la 2 inamici obișnuiți din apropiere (4 la Lv9), pe o rază de 2.0m (3.0m la Lv9), fără a provoca daune. Nu afectează boșii, inamicii imuni la împingere sau inamicii din evenimente.
+11140	Timpul disponibil înainte de întreruperea seriei de lovituri consecutive +0.3 secunde (+0.9 secunde la Lv9). Nu mărește direct numărul de lovituri sau multiplicatorul combo. Loviturile atacurilor suplimentare ale cărților nu sunt incluse în serie.
+11141	Proiectilele rectilinii și săbiile care zboară drept ale cărților noi (FOLLOW BLADE/CRUISE SHOT/proiectilul rectiliniu al CROSSFIRE/BLOODFROST) străpung încă 1 inamic (2 la Lv5, 3 la Lv9). Nu atacă independent.
+11142	Lame care orbitează în jurul tău (1 la Lv1–4, 2 la Lv5–9). Același inamic poate fi lovit cel mult o dată la 0.5 secunde.
+11143	Daunele primite de la proiectilele inamice (gloanțe și mingi de foc) -10% (-30% la Lv9). Nu se aplică daunelor de contact, atacurilor corp la corp sau obstacolelor.
+11144	【Pact】3 lame orbitale puternice. În schimb, este sigilată 1 inimă din HP maxim.
+11145	2 lame orbitale. În plus, distruge 1 proiectil inamic destructibil din apropiere la fiecare 6 secunde (4 secunde la Lv9), independent de Shield. Nu distruge proiectilele indestructibile sau proiectilele speciale ale Secerătorului.
+11146	Când există inamici în față, lansează un proiectil de cristal la intervale regulate. La impact, ricoșează o dată către alt inamic din apropiere (70% din putere după ricoșeu). Interval: 1.8 secunde (1.2 secunde la Lv9).
+11147	Când există inamici în față, lansează la intervale regulate o suliță care aplică efecte de frig (încetinire) și sângerare inamicilor loviți. Străpunge 1 inamic. Interval: 2.6 secunde (1.8 secunde la Lv9).
+11148	Distanța de respingere la primirea unei lovituri la sol -25% (-65% la Lv9). De la Lv5, scade și timpul de revenire după lovitură (-20% la Lv9). Daunele rămân neschimbate.
+11149	Daunele provocate de ciocnirea cu pereți, obstacole sau țepi din tavan -20% (-50% la Lv9). Nu se aplică atacurilor inamice sau căderilor.
+11150	【Pact】HP maxim +1 inimă (2 la Lv4, 3 la Lv7), daune primite -8% (-16% la Lv9). În schimb, vindecarea primită scade cu 30%.
+11151	Oferă 1 Shield (maximum 3 în total). Când blochezi un proiectil inamic cu Shield, lansează un proiectil reflectat slab către un inamic din apropiere (cel mult o dată la 1 secundă).
+11152	1 cristal slab orbitează în jurul tău. Blocarea cu Shield face cristalul să strălucească, amplifică următoarea lovitură a atacului principal și generează o mică undă de șoc. Poate stoca maximum 1 încărcare.
+11153	【Pact】Puterea lamelor orbitale +20% (+50% la Lv9). Intervalul dintre loviturile asupra aceluiași inamic scade de la 0.5 la 0.375 secunde. În schimb, raza orbitei scade cu 20%.
+11154	Când execuți un atac principal, lansează un proiectil luminos care urmărește inamicii (1 per atac, cel mult o dată la 0.5 secunde).
+11155	Capacitatea de virare a proiectilelor ghidate ale cărților +25% (+65% la Lv9). Nu atacă independent.
+11156	【Pact】Un familiar magic te însoțește și lansează 2 proiectile magice ghidate la intervale regulate. Interval: 2.4 secunde (1.6 secunde la Lv9). În schimb, este sigilată 1 inimă din HP maxim.
+11157	Sărituri în aer +1. Când execuți un atac principal în aer, lansează un proiectil magic ghidat (cel mult o dată la 0.6 secunde).
+11158	Daunele împotriva inamicilor aflați la cel puțin 3.5m distanță +8% (+24% la Lv9). Deosebit de eficient pentru personajele cu atacuri la distanță și proiectilele cărților.
+11159	Când există inamici în față, aruncă o lamă înainte la intervale regulate. Lama se întoarce la jucător și lovește o dată la dus și o dată la întoarcere. Interval: 2.2 secunde (1.6 secunde la Lv9).
+11160	Când există inamici în față, face să plouă cu săgeți luminoase în jurul lor la intervale regulate. 3 săgeți (4 la Lv5, 5 la Lv9). Interval: 3.0 secunde (2.2 secunde la Lv9).
+11161	Daunele primite de la atacurile inamice -25% (-55% la Lv9) în timpul coborârii dintr-un atac în jos.
+11162	Sărituri în aer +1. Reduce cu 30% (60% la Lv9) primele daune primite în aer după desprinderea de sol. Efectul se reactivează la aterizare.
+11163	Distanța de zbor a proiectilelor cărților (rectilinii/ghidate/obuze/cu întoarcere) +15% (+45% la Lv9). Nu atacă independent.
+11164	Sărituri în aer +1. După ce lovești un inamic în aer și aterizezi, următorul atac principal la sol efectuat în maximum 2 secunde mărește acumularea BREAK a bosului cu 20% (50% la Lv9).
+11165	【Pact】Sărituri în aer +1 (+2 la Lv4, +3 la Lv7), raza atacurilor aeriene +10% (+30% la Lv9). În schimb, este sigilată 1 inimă din HP maxim.
+11166	Intervalele de tragere ale cărților cu atac automat -8% (-20% la Lv9), distanța de zbor a proiectilelor +10% (+30% la Lv9). Nu atacă independent.
+11167	Când există inamici în față, lansează automat o sferă magică ghidată la intervale regulate. Nu necesită un atac principal. Interval: 1.8 secunde (1.2 secunde la Lv9).
+11168	Loviturile atacului principal marchează inamicii timp de 3 secunde (5 secunde la Lv9). Proiectilele ghidate ale cărților prioritizează inamicii marcați, iar daunele proiectilelor cărților împotriva acestora cresc cu 10% (30% la Lv9).
+11169	【Pact】Proiectilele rectilinii și ghidate ale cărților generează 1 copie mică având 40% din putere (60% la Lv9). Copiile nu generează alte copii, iar lamele orbitale nu sunt copiate. În schimb, puterea atacului principal -10% (puterea proiectilelor cărților nu scade).
+11170	2 săbii orbitează în jurul tău. La fiecare 3.0 secunde (2.0 secunde la Lv9), 1 sabie este lansată către un inamic din apropiere. Sabia lansată revine după 1 secundă.
+11171	Loviturile atacului principal aplică un semn al umbrei asupra inamicului. După o scurtă întârziere, o sabie neagră cade deasupra lui. O dată la 1.2 secunde (0.8 secunde la Lv9).
+11172	Dacă atacurile suplimentare ale 2 cărți diferite lovesc același inamic în maximum 1 secundă, se declanșează 1 atac de urmărire (cel mult o dată la 1.5 secunde per inamic). Acest atac de urmărire nu este inclus în condiția de declanșare.
+11173	Dacă un atac principal și un atac suplimentar al unei cărți lovesc același inamic în maximum 1.5 secunde, următoarea lovitură a atacului principal provoacă +25% daune (+55% la Lv9). Poate stoca maximum 1 încărcare.
+11174	【Pact】Daunele proiectilelor inamice -15% (-35% la Lv9), iar distanța de respingere cauzată de acestea scade. În schimb, daunele de contact cu inamicii +20%.
+11175	După 12 lovituri cu proiectilele cărților (8 la Lv9), primești 1 încărcare de armură care reduce daunele următorului atac inamic cu 40% (70% la Lv9). Maximum 1 încărcare; nu se poate acumula din nou timp de 3 secunde după utilizare.
+11176	Dacă ținta unui proiectil ghidat al unei cărți este învinsă înainte de impact, proiectilul caută alt inamic (1 dată, de 2 ori la Lv5).
+11177	【Pact】Puterea cărților cu atac automat +15% (+35% la Lv9), intervalele de tragere -10% (-20% la Lv9). În schimb, viteza atacului principal -12%.
+11178	Proiectilele cărților primesc un efect slăbit al unui element deținut (1 element, cu prioritate pentru prima carte elementală din pachet; șansă 25%, 55% la Lv9). Elementul ales este indicat prin culoarea proiectilului și în detaliile cărții.
+11179	Când un proiectil al unei cărți dispare fără a lovi vreun inamic, timpul de așteptare rămas până la următoarea lansare a acelei cărți scade cu 15% (35% la Lv9). Copiile nu sunt luate în calcul, iar intervalul minim de tragere rămâne neschimbat.
+11180	Atac principal: sabie mică, putere {0}, o dată la {1}s
+11181	Acumulare BREAK prin atacul principal la sol +{0}%
+11182	Proiectil rectiliniu la fiecare {1}s, putere {0}
+11183	La fiecare {2}s: proiectil rectiliniu putere {0} + ghidat putere {1}
+11184	Atac principal +{0}% împotriva inamicilor cu HP ≤{1}%
+11185	Atac principal +{0}% împotriva inamicilor care atacă
+11186	Obuz la fiecare {2}s: puterea exploziei {0}, rază {1}m
+11187	Putere rectilinii/obuze/întoarcere +{0}%, străpungere +{1}, interval +25%
+11188	Daune de contact/corp la corp de la inamicii loviți -{0}% timp de {1}s
+11189	La eliminare: împinge până la {1} inamici obișnuiți pe o rază de {0}m
+11190	Timp pentru menținerea seriei de lovituri +{0}s
+11191	Străpungerea proiectilelor rectilinii ale cărților +{0}
+11192	Lame orbitale: {1}, putere {0}
+11193	Daunele proiectilelor inamice -{0}%
+11194	3 lame orbitale, putere {0}; 1 inimă sigilată
+11195	2 lame orbitale, putere {0}; distruge 1 proiectil inamic la fiecare {1}s
+11196	Cristal la fiecare {1}s, putere {0}, ricoșeuri: {2}
+11197	Suliță la fiecare {1}s, putere {0}, frig + sângerare
+11198	Respingere la sol -{0}%, timp de revenire -{1}%
+11199	Daune de la pereți/obstacole -{0}%
+11200	Daune primite -{0}%, vindecare primită -30%
+11201	Shield +1; reflectă proiectilele blocate, putere {0}
+11202	Cristal orbital, putere {0}; blocare cu Shield: următorul atac principal +{1}% și undă de șoc
+11203	Puterea lamelor orbitale +{0}%, interval între lovituri -25%, rază -20%
+11204	Atac principal: proiectil ghidat, putere {0}, o dată la {1}s
+11205	Capacitatea de virare a proiectilelor ghidate ale cărților +{0}%
+11206	2 proiectile magice ghidate la fiecare {1}s, putere {0}; 1 inimă sigilată
+11207	Sărituri în aer +1; atac principal aerian: magie ghidată, putere {0}
+11208	Daune +{0}% împotriva inamicilor aflați la cel puțin 3.5m
+11209	Lamă cu întoarcere la fiecare {1}s, putere {0} (dus/întors)
+11210	{1} săgeți luminoase la fiecare {2}s, putere {0}
+11211	Daunele atacurilor inamice -{0}% în timpul coborârii din atacul în jos
+11212	Sărituri în aer +1; primele daune în aer după desprinderea de sol -{0}%
+11213	Distanța de zbor a proiectilelor cărților +{0}%
+11214	Sărituri în aer +1; lovitură aeriană și aterizare → BREAK al următorului atac principal la sol +{0}%
+11215	Sărituri în aer +{1}, raza atacurilor aeriene +{0}%; 1 inimă sigilată
+11216	Interval de tragere al cărților automate -{0}%, distanță de zbor +{1}%
+11217	Sferă magică ghidată la fiecare {1}s, putere {0}
+11218	Atacul principal marchează timp de {1}s; daunele proiectilelor cărților împotriva celor marcați +{0}%
+11219	1 copie a proiectilului cărții, putere {0}%; atac principal -10%
+11220	2 săbii orbitale, putere {0}; sabie ghidată la fiecare {2}s, putere {1}
+11221	Semnul atacului principal → sabie a umbrei, putere {0}, o dată la {1}s
+11222	Lovituri cu proiectilele a 2 cărți diferite → atac de urmărire, putere {0}
+11223	Atac principal + proiectil al unei cărți → următorul atac principal +{0}%
+11224	Daune de la proiectile -{0}%, daune de contact +20%
+11225	{1} lovituri cu proiectilele cărților conferă armură → următoarele daune primite -{0}%
+11226	Număr de schimbări ale țintei proiectilelor ghidate: {0}
+11227	Puterea cărților automate +{0}%, interval -{1}%, viteza atacului principal -12%
+11228	Elementul proiectilelor cărților ({1}): șansă {0}%
+11229	Proiectil ratat → așteptare până la următoarea lansare -{0}%
+11230	Trei Săbii de Urmărire
+11231	Marele Sigiliu al Sfărâmării
+11232	Salvă Dublă de Croazieră
+11233	Foc Încrucișat
+11234	Sigiliul Loviturii Finale
+11235	Interceptare Perfectă
+11236	Tunul Lunii Pline
+11237	Pactul Asediului
+11238	Scutul Avangardei
+11239	Spărgătorul Hoardelor
+11240	Combo Neîntrerupt
+11241	Străpungere Desăvârșită
+11242	Inelul celor Patru Lame
+11243	Zid de Cristal
+11244	Cușcă de Oțel
+11245	Cristal Protector
+11246	Cristal Resonant
+11247	Marea Suliță de Gheață Sângerie
+11248	Ancoră Neclintită
+11249	Protecție la Impact
+11250	Inimă Sigilată
+11251	Zidul Oglinzilor
+11252	Lună Plină de Cristal
+11253	Orbită Strânsă Perfectă
+11254	Lumini Călăuzitoare Gemene
+11255	Cititorul Vântului
+11256	Dansul Familiarilor
+11257	Călăuzire Cerească
+11258	Sigiliul Distanței
+11259	Marea Întoarcere
+11260	Ploaie de Meteori
+11261	Scutul Sacru al Plonjării
+11262	Aripi Protectoare
+11263	Vânt Favorabil Puternic
+11264	Șocul Aterizării
+11265	Pactul Cerului
+11266	Incantație Eternă
+11267	Felinare Arcane Gemene
+11268	Țintire Absolută
+11269	Divizare Multiplă
+11270	Formația celor O Mie de Săbii
+11271	Marele Țepuș al Umbrei
+11272	Punct de Convergență
+11273	Lama Rezonanței
+11274	Deviere Perfectă
+11275	Cetate Arcană
+11276	Sigiliul Întoarcerii
+11277	Prețul Incantației
+11278	Firele Curcubeului
+11279	Incantații în Lanț
+11280	Timp de 60 de secunde, apar încă 2 săbii mici de o parte și de alta a sabiei mici inițiale (putere totală de aproximativ 1.5 ori mai mare decât cea normală). Puterea săbiilor crește și ea.
+11281	Timp de 60 de secunde, acumularea BREAK prin atacurile principale la sol crește și mai mult.
+11282	Timp de 60 de secunde, lansează câte 2 proiectile (putere totală de aproximativ 1.5 ori valoarea normală), iar intervalul de tragere scade.
+11283	Timp de 60 de secunde, ambele proiectile devin mai puternice, iar proiectilul rectiliniu străpunge 1 inamic.
+11284	Timp de 60 de secunde, cresc bonusul la daune și pragul de HP rămas al inamicilor afectați.
+11285	Timp de 60 de secunde, bonusul la daune crește, iar acumularea BREAK împotriva boșilor care atacă primește și +10%.
+11286	Timp de 60 de secunde, cresc raza și puterea exploziilor.
+11287	Timp de 60 de secunde, puterea crește și mai mult, iar pierderea de putere după străpungerea inamicilor scade.
+11288	Timp de 60 de secunde, cresc reducerea daunelor și durata acesteia.
+11289	Timp de 60 de secunde, cresc raza de împingere și numărul inamicilor afectați.
+11290	Timp de 60 de secunde, se prelungește și mai mult timpul disponibil pentru menținerea seriei de lovituri consecutive.
+11291	Timp de 60 de secunde, străpungere suplimentară +1.
+11292	Timp de 60 de secunde, numărul lamelor crește la 4, iar puterea lor crește și ea.
+11293	Timp de 60 de secunde, crește reducerea daunelor.
+11294	Timp de 60 de secunde, numărul lamelor crește la 5, iar puterea lor crește și ea.
+11295	Timp de 60 de secunde, intervalul de distrugere a proiectilelor scade, iar proiectilele distruse se transformă în cristale ghidate slabe care zboară către inamici.
+11296	Timp de 60 de secunde, număr de ricoșeuri +1.
+11297	Timp de 60 de secunde, cresc puterea suliței și intensitatea efectelor de frig și sângerare.
+11298	Timp de 60 de secunde, distanța de respingere scade și mai mult, iar revenirea după o lovitură este mai rapidă.
+11299	Timp de 60 de secunde, crește reducerea daunelor.
+11300	Timp de 60 de secunde, cresc HP maxim și reducerea daunelor (revin la normal după expirarea efectului).
+11301	Timp de 60 de secunde, cresc puterea și capacitatea de urmărire a proiectilelor reflectate.
+11302	Timp de 60 de secunde, cristalul și lovitura amplificată după blocare devin mai puternice.
+11303	Timp de 60 de secunde, puterea lamelor orbitale crește și mai mult (raza redusă a orbitei se păstrează).
+11304	Timp de 60 de secunde, lansează câte 2 proiectile (putere totală de aproximativ 1.5 ori valoarea normală).
+11305	Timp de 60 de secunde, capacitatea de virare a proiectilelor ghidate crește și mai mult.
+11306	Timp de 60 de secunde, lansează câte 3 proiectile.
+11307	Timp de 60 de secunde, crește numărul săriturilor în aer și sunt lansate câte 2 proiectile magice ghidate.
+11308	Timp de 60 de secunde, crește bonusul la daune.
+11309	Timp de 60 de secunde, lama devine mai mare, iar lovitura sa la întoarcere devine mai puternică.
+11310	Timp de 60 de secunde, cresc numărul săgeților și aria lor de efect.
+11311	Timp de 60 de secunde, crește reducerea daunelor, iar efectul durează până la 0.5 secunde după aterizare.
+11312	Timp de 60 de secunde, cresc numărul săriturilor în aer și reducerea daunelor.
+11313	Timp de 60 de secunde, distanța de zbor a proiectilelor crește și mai mult.
+11314	Timp de 60 de secunde, crește numărul săriturilor în aer, iar lovitura amplificată după aterizare generează și o mică undă de șoc.
+11315	Timp de 60 de secunde, cresc numărul săriturilor în aer și raza atacurilor aeriene.
+11316	Timp de 60 de secunde, intervalele de tragere scad și mai mult (limita reducerii totale a intervalelor rămâne neschimbată).
+11317	Timp de 60 de secunde, lansează câte 2 proiectile (putere totală de aproximativ 1.5 ori valoarea normală).
+11318	Timp de 60 de secunde, cresc durata semnului și puterea proiectilelor împotriva inamicilor marcați.
+11319	Timp de 60 de secunde, numărul copiilor proiectilelor crește la 2 (numărul total de copii este limitat).
+11320	Timp de 60 de secunde, numărul săbiilor orbitale crește la 4, iar numărul săbiilor lansate simultan crește la 2.
+11321	Timp de 60 de secunde, sabia devine mai mare și generează o mică undă de șoc în jurul punctului de impact.
+11322	Timp de 60 de secunde, atacul de urmărire provoacă daune într-o zonă mică.
+11323	Timp de 60 de secunde, bonusul la daune crește, iar atacul contribuie și la acumularea BREAK a boșilor.
+11324	Timp de 60 de secunde, crește reducerea daunelor provocate de proiectile.
+11325	Timp de 60 de secunde, crește reducerea daunelor oferită de armură.
+11326	Timp de 60 de secunde, numărul de schimbări ale țintei +1.
+11327	Timp de 60 de secunde, puterea cărților cu atac automat crește și mai mult.
+11328	Timp de 60 de secunde, crește șansa de aplicare a unui efect elemental.
+11329	Timp de 60 de secunde, timpul de așteptare până la următoarea lansare scade și mai mult atunci când un proiectil ratează ținta.
+11330	Câștigul Combo
+11331	Câștigul Vânătorii
+11332	Recompensă Regală
+11333	Câștigul Drumului
+11334	Câștigul Supraviețuirii
+11335	Măiestria Combo
+11336	Măiestria Vânătorii
+11337	Antrenament cu Regele
+11338	Măiestria Drumului
+11339	Măiestria Supraviețuirii
+11340	Recompensa Pericolului
+11341	Asediu Ceresc
+11342	Răscrucea Destinului
+11343	Marele Par iu
+11344	Recompensă în Lanț
+11345	Marșul de Fier
+11346	Vânătoarea de Trofee
+11347	Dincolo de Orizont
+11348	Fortăreață Inexpugnabilă
+11349	Protecție Debordantă
+11350	Răzbunare Supremă
+11351	Ospățul Distrugerii
+11352	Inimă Indestructibilă
+11353	Frenezie Aeriană
+11354	Sfărâmarea Cerului
+11355	Plonjare Perfectă
+11356	Măiestria Aruncării în Aer
+11357	Lamă Supersonică
+11358	Flacăra Renașterii
+11359	Marea Explozie a Scutului
+11360	Zid de Sânge
+11361	Haos Suprem
+11362	Concentrare Absolută
+11363	Stăpânul BREAK
+11364	Creștere Infinită
+11365	Accelerare Finală
+11366	Pariul Ruinei
+11367	Dincolo de Încă o Șansă
+11368	Trezirea ULTIMATE
+11369	Timp de 60 de secunde, cantitatea de MILE obținută din lovituri consecutive crește peste valoarea Lv9 (echivalentul Lv13).
+11370	Timp de 60 de secunde, cantitatea de MILE obținută prin învingerea inamicilor obișnuiți crește peste valoarea Lv9 (echivalentul Lv13).
+11371	Timp de 60 de secunde, bonusul de MILE al boșilor crește peste valoarea Lv9 (echivalentul Lv13).
+11372	Timp de 60 de secunde, cantitatea de MILE obținută la fiecare 1km crește peste valoarea Lv9 (echivalentul Lv13).
+11373	Timp de 60 de secunde, cantitatea de MILE obținută la fiecare 30 de secunde crește peste valoarea Lv9 (echivalentul Lv13).
+11374	Timp de 60 de secunde, cantitatea de EXP obținută din lovituri consecutive crește peste valoarea Lv9 (echivalentul Lv13; curba EXP se aplică în continuare).
+11375	Timp de 60 de secunde, cantitatea de EXP obținută prin învingerea inamicilor obișnuiți crește peste valoarea Lv9 (echivalentul Lv13; curba EXP se aplică în continuare).
+11376	Timp de 60 de secunde, bonusul de EXP al boșilor crește peste valoarea Lv9 (echivalentul Lv13; curba EXP se aplică în continuare).
+11377	Timp de 60 de secunde, cantitatea de EXP obținută la fiecare 1km crește peste valoarea Lv9 (echivalentul Lv13; curba EXP se aplică în continuare).
+11378	Timp de 60 de secunde, cantitatea de EXP obținută la fiecare 30 de secunde crește peste valoarea Lv9 (echivalentul Lv13; curba EXP se aplică în continuare).
+11379	Timp de 60 de secunde, atât pericolul, cât și recompensele cresc peste valorile Lv9 (echivalentul Lv13).
+11380	Timp de 60 de secunde, atât atacurile din cer, cât și recompensele sunt amplificate peste valorile Lv9 (echivalentul Lv13).
+11381	Timp de 60 de secunde, atât pericolul, cât și recompensele de la răscruci cresc peste valorile Lv9 (echivalentul Lv13).
+11382	Timp de 60 de secunde, atât daunele primite de la boși, cât și recompensele acestora cresc peste valorile Lv9 (echivalentul Lv13).
+11383	Timp de 60 de secunde, recompensele în lanț cresc peste valoarea Lv9 (echivalentul Lv13).
+11384	Timp de 60 de secunde, recompensele pentru alergarea continuă cresc peste valoarea Lv9 (echivalentul Lv13).
+11385	Timp de 60 de secunde, recompensele pentru trofee cresc peste valoarea Lv9 (echivalentul Lv13).
+11386	Timp de 60 de secunde, recompensele pentru distanța parcursă cresc peste valoarea Lv9 (echivalentul Lv13).
+11387	Timp de 60 de secunde, numărul de Shield temporare și viteza lor de reactivare cresc peste valorile Lv9 (limita totală rămâne 3).
+11388	Timp de 60 de secunde, rata de conversie a vindecării excedentare în Shield temporare crește peste valoarea Lv9 (limita totală rămâne 3).
+11389	Timp de 60 de secunde, durata reducerii daunelor și bonusul la atac după primirea unei lovituri puternice cresc peste valorile Lv9.
+11390	Timp de 60 de secunde, vindecarea obținută prin BREAK crește peste valoarea Lv9 (intervalul rămâne neschimbat).
+11391	Timp de 60 de secunde, vindecarea bazată pe HP maxim și bonusul la refacerea Shield cresc peste valorile Lv9.
+11392	Timp de 60 de secunde, scade numărul de lovituri necesare fără aterizare, iar bonusul la atac crește.
+11393	Timp de 60 de secunde, acumularea BREAK prin atacurile aeriene crește peste valoarea Lv9.
+11394	Timp de 60 de secunde, bonusurile la viteză și atac după aterizarea dintr-o plonjare cresc peste valorile Lv9.
+11395	Timp de 60 de secunde, bonusul la atac împotriva inamicilor aruncați în aer și efectul de cădere lentă cresc peste valorile Lv9.
+11396	Timp de 60 de secunde, bonusurile la atac și BREAK la viteze de cel puțin 130km/h cresc peste valorile Lv9.
+11397	Timp de 60 de secunde, vindecarea și amplificările la revenirea la viață cresc peste valorile Lv9 (limita de 1 activare per cursă rămâne neschimbată).
+11398	Timp de 60 de secunde, unda de șoc generată la distrugerea Shield devine mai puternică, iar intervalul său de activare scade.
+11399	Timp de 60 de secunde, rata de conversie în scuturi de sânge și numărul lor maxim cresc peste valorile Lv9.
+11400	Timp de 60 de secunde, bonusurile bazate pe diversitatea elementelor cresc peste valorile Lv9.
+11401	Timp de 60 de secunde, bonusul obținut prin utilizarea unui singur tip de element crește peste valoarea Lv9.
+11402	Timp de 60 de secunde, bonusurile la atac și recompense împotriva inamicilor aflați în starea BREAK cresc peste valorile Lv9.
+11403	Timp de 60 de secunde, bonusul la atac pentru fiecare inamic învins și limita sa maximă cresc peste valorile Lv9 (revin la normal după expirarea efectului).
+11404	Timp de 60 de secunde, bonusurile la viteză, atac și BREAK începând de la 80km cresc peste valorile Lv9.
+11405	Timp de 60 de secunde, atât pericolul, cât și recompensele cresc peste valorile Lv9.
+11406	Timp de 60 de secunde, amplificarea obținută după supraviețuirea unei lovituri fatale crește peste valoarea Lv9 (limita de 1 activare per cursă rămâne neschimbată).
+11407	Timp de 60 de secunde, indicatorul ULTIMATE se umple de 1.5 ori mai repede, iar daunele ULTIMATE împotriva boșilor sunt +20% (limita, consumul și condițiile de activare rămân neschimbate).
+11408	Element deținut
+11409	Element de foc
+11410	Element de gheață
+11411	Element de fulger
+11412	Element de vânt
+11413	Element de sânge

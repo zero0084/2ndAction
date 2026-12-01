@@ -1,0 +1,284 @@
+11130	Lors d'une attaque principale, une petite épée est projetée tout droit vers l'avant (1 par attaque, au maximum une fois toutes les 0.45 secondes). Contrairement à l'onde tranchante de SONIC BLADE, c'est une épée physique qui bénéficie des améliorations de projectiles rectilignes comme PIERCE TUNING.
+11131	Les attaques principales au sol augmentent l'accumulation de BREAK des boss (+10%, +30% au Lv9). Sans effet sur les attaques aériennes et les attaques supplémentaires des cartes.
+11132	Lorsque des ennemis se trouvent devant toi, tire automatiquement un projectile rectiligne à intervalles réguliers. Aucune attaque principale nécessaire. Intervalle : 1.6 seconde (1.0 au Lv9).
+11133	Lorsque des ennemis se trouvent devant toi, tire 1 projectile rectiligne et 1 projectile autoguidé à intervalles réguliers. Intervalle : 2.0 secondes (1.4 au Lv9).
+11134	Dégâts de l'attaque principale +15% (+39% au Lv9) contre les ennemis ayant 30% de HP restants ou moins (40% au Lv9).
+11135	Dégâts de l'attaque principale +12% (+36% au Lv9) contre les ennemis pendant la phase active de leur attaque.
+11136	Lorsque des ennemis se trouvent devant toi, tire à intervalles réguliers un obus en trajectoire arquée, qui provoque une petite explosion à l'impact. Intervalle : 2.4 secondes (1.8 au Lv9).
+11137	【Pacte】Puissance des projectiles rectilignes, obus et lames de retour des cartes +20% (+50% au Lv9), perforation +1 (+2 au Lv9). En contrepartie, leurs intervalles de tir augmentent de 25%.
+11138	Toucher un ennemi avec une attaque principale réduit de 15% (35% au Lv9) les dégâts de contact et de mêlée reçus de cet ennemi pendant 2 secondes (3 au Lv9).
+11139	Vaincre un ennemi ordinaire avec une attaque principale repousse légèrement jusqu'à 2 ennemis ordinaires proches (4 au Lv9) dans un rayon de 2.0m (3.0m au Lv9), sans infliger de dégâts. Sans effet sur les boss, les ennemis immunisés au recul et les ennemis d'événements.
+11140	Délai avant l'interruption des coups consécutifs +0.3 seconde (+0.9 au Lv9). N'augmente pas directement le compteur ni le multiplicateur de combo. Les attaques supplémentaires des cartes ne comptent pas dans les coups consécutifs.
+11141	Les projectiles rectilignes et les épées des nouvelles cartes (FOLLOW BLADE/CRUISE SHOT/projectile rectiligne de CROSSFIRE/BLOODFROST) traversent 1 ennemi supplémentaire (2 au Lv5, 3 au Lv9). N'attaque pas seule.
+11142	Des lames tournent autour de toi (1 du Lv1 au Lv4, 2 du Lv5 au Lv9). Un même ennemi peut être touché au maximum une fois toutes les 0.5 secondes.
+11143	Dégâts reçus des projectiles ennemis (tirs et boules de feu) -10% (-30% au Lv9). Sans effet sur les dégâts de contact, de mêlée ou d'obstacles.
+11144	【Pacte】3 puissantes lames orbitales. En contrepartie, 1 cœur des HP max est scellé.
+11145	2 lames orbitales. Détruit également 1 projectile ennemi destructible à proximité toutes les 6 secondes (4 au Lv9), indépendamment de Shield. Ne détruit ni les projectiles indestructibles ni les projectiles spéciaux de la Faucheuse.
+11146	Lorsque des ennemis se trouvent devant toi, tire un projectile de cristal à intervalles réguliers. À l'impact, il rebondit une fois vers un autre ennemi proche (70% de puissance après le rebond). Intervalle : 1.8 seconde (1.2 au Lv9).
+11147	Lorsque des ennemis se trouvent devant toi, tire à intervalles réguliers une lance qui refroidit (ralentit) et fait saigner les ennemis touchés. Traverse 1 ennemi. Intervalle : 2.6 secondes (1.8 au Lv9).
+11148	Distance de recul lors d'un coup reçu au sol -25% (-65% au Lv9). À partir du Lv5, le temps de récupération après un coup diminue également (-20% au Lv9). Les dégâts restent inchangés.
+11149	Dégâts dus aux collisions avec les murs, obstacles ou pointes au plafond -20% (-50% au Lv9). Sans effet sur les attaques ennemies et les chutes.
+11150	【Pacte】HP max +1 cœur (2 au Lv4, 3 au Lv7) et dégâts subis -8% (-16% au Lv9). En contrepartie, les soins reçus diminuent de 30%.
+11151	Confère 1 Shield (3 au maximum). Bloquer un projectile ennemi avec Shield renvoie un faible projectile vers un ennemi proche, au maximum une fois par seconde.
+11152	1 cristal faible tourne autour de toi. Bloquer avec Shield illumine le cristal, renforce le prochain impact de l'attaque principale et produit une petite onde de choc. Stocke au maximum 1 charge.
+11153	【Pacte】Puissance des lames orbitales +20% (+50% au Lv9). L'intervalle entre les impacts sur un même ennemi passe de 0.5 à 0.375 seconde. En contrepartie, le rayon orbital diminue de 20%.
+11154	Lors d'une attaque principale, lance un projectile lumineux qui poursuit les ennemis (1 par attaque, au maximum une fois toutes les 0.5 secondes).
+11155	Capacité de virage des projectiles autoguidés des cartes +25% (+65% au Lv9). N'attaque pas seule.
+11156	【Pacte】Un familier te suit et tire 2 projectiles magiques autoguidés à intervalles réguliers. Intervalle : 2.4 secondes (1.6 au Lv9). En contrepartie, 1 cœur des HP max est scellé.
+11157	Sauts aériens +1. Une attaque principale en l'air lance un projectile magique autoguidé, au maximum une fois toutes les 0.6 secondes.
+11158	Dégâts contre les ennemis situés à 3.5m ou plus +8% (+24% au Lv9). Particulièrement efficace avec les personnages à distance et les projectiles des cartes.
+11159	Lorsque des ennemis se trouvent devant toi, lance une lame vers l'avant à intervalles réguliers. Elle revient vers le joueur et touche une fois à l'aller et une fois au retour. Intervalle : 2.2 secondes (1.6 au Lv9).
+11160	Lorsque des ennemis se trouvent devant toi, fait pleuvoir des flèches lumineuses autour d'eux à intervalles réguliers. 3 flèches (4 au Lv5, 5 au Lv9). Intervalle : 3.0 secondes (2.2 au Lv9).
+11161	Dégâts reçus des attaques ennemies -25% (-55% au Lv9) pendant la descente d'une attaque vers le bas.
+11162	Sauts aériens +1. Réduit de 30% (60% au Lv9) les premiers dégâts reçus en l'air après avoir quitté le sol. Se réactive à l'atterrissage.
+11163	Portée des projectiles des cartes (rectilignes/autoguidés/obus/de retour) +15% (+45% au Lv9). N'attaque pas seule.
+11164	Sauts aériens +1. Après avoir touché un ennemi en l'air puis atterri, la prochaine attaque principale au sol effectuée dans les 2 secondes augmente l'accumulation de BREAK du boss de 20% (50% au Lv9).
+11165	【Pacte】Sauts aériens +1 (+2 au Lv4, +3 au Lv7) et portée des attaques aériennes +10% (+30% au Lv9). En contrepartie, 1 cœur des HP max est scellé.
+11166	Intervalles de tir des cartes automatiques -8% (-20% au Lv9) et portée de leurs projectiles +10% (+30% au Lv9). N'attaque pas seule.
+11167	Lorsque des ennemis se trouvent devant toi, tire automatiquement un orbe magique autoguidé à intervalles réguliers. Aucune attaque principale nécessaire. Intervalle : 1.8 seconde (1.2 au Lv9).
+11168	Les impacts de l'attaque principale marquent les ennemis pendant 3 secondes (5 au Lv9). Les projectiles autoguidés des cartes ciblent en priorité les ennemis marqués, et les dégâts des projectiles des cartes contre eux augmentent de 10% (30% au Lv9).
+11169	【Pacte】Les projectiles rectilignes et autoguidés des cartes génèrent 1 petite copie à 40% de puissance (60% au Lv9). Les copies ne se dupliquent pas et les lames orbitales ne sont pas copiées. En contrepartie, puissance de l'attaque principale -10% (celle des projectiles des cartes reste inchangée).
+11170	2 épées tournent autour de toi. Toutes les 3.0 secondes (2.0 au Lv9), 1 épée est lancée vers un ennemi proche. L'épée lancée revient après 1 seconde.
+11171	Un impact de l'attaque principale appose une marque d'ombre sur l'ennemi. Peu après, une épée noire tombe sur lui. Une fois toutes les 1.2 secondes (0.8 au Lv9).
+11172	Si les attaques supplémentaires de 2 cartes différentes touchent le même ennemi en 1 seconde, 1 attaque de suivi se déclenche (au maximum une fois toutes les 1.5 secondes par ennemi). Cette attaque de suivi ne compte pas dans la condition de déclenchement.
+11173	Si une attaque principale et une attaque supplémentaire de carte touchent le même ennemi en 1.5 seconde, le prochain impact de l'attaque principale inflige +25% de dégâts (+55% au Lv9). Stocke au maximum 1 charge.
+11174	【Pacte】Dégâts des projectiles ennemis -15% (-35% au Lv9), avec une distance de recul réduite. En contrepartie, dégâts de contact des ennemis +20%.
+11175	Après 12 impacts de projectiles des cartes (8 au Lv9), obtient 1 charge d'armure qui réduit les dégâts de la prochaine attaque ennemie de 40% (70% au Lv9). Maximum 1 charge ; aucune recharge pendant les 3 secondes suivant son utilisation.
+11176	Si la cible d'un projectile autoguidé de carte est vaincue avant l'impact, le projectile recherche un autre ennemi (1 fois, 2 au Lv5).
+11177	【Pacte】Puissance des cartes à tir automatique +15% (+35% au Lv9), intervalles de tir -10% (-20% au Lv9). En contrepartie, vitesse de l'attaque principale -12%.
+11178	Les projectiles des cartes reçoivent une version affaiblie de l'effet de 1 élément possédé (priorité à la première carte élémentaire du deck ; probabilité de 25%, 55% au Lv9). L'élément choisi est indiqué par la couleur du projectile et dans les détails de la carte.
+11179	Lorsqu'un projectile de carte disparaît sans toucher d'ennemi, le temps d'attente restant avant le prochain tir de cette carte diminue de 15% (35% au Lv9). Les copies ne comptent pas et l'intervalle de tir minimal reste inchangé.
+11180	Attaque principale : petite épée, puissance {0}, une fois toutes les {1}s
+11181	Accumulation de BREAK par l'attaque principale au sol +{0}%
+11182	Projectile rectiligne toutes les {1}s, puissance {0}
+11183	Toutes les {2}s : projectile rectiligne puissance {0} + autoguidé puissance {1}
+11184	Attaque principale +{0}% contre les ennemis à {1}% de HP ou moins
+11185	Attaque principale +{0}% contre les ennemis qui attaquent
+11186	Obus toutes les {2}s : explosion puissance {0}, rayon {1}m
+11187	Puissance rectilignes/obus/retour +{0}%, perforation +{1}, intervalle +25%
+11188	Dégâts de contact/mêlée des ennemis touchés -{0}% pendant {1}s
+11189	À l'élimination : repousse jusqu'à {1} ennemis ordinaires dans un rayon de {0}m
+11190	Délai des coups consécutifs +{0}s
+11191	Perforation des projectiles rectilignes des cartes +{0}
+11192	{1} lame(s) orbitale(s), puissance {0}
+11193	Dégâts des projectiles ennemis -{0}%
+11194	3 lames orbitales, puissance {0} ; 1 cœur scellé
+11195	2 lames orbitales, puissance {0} ; détruit 1 projectile ennemi toutes les {1}s
+11196	Cristal toutes les {1}s, puissance {0}, {2} rebond(s)
+11197	Lance toutes les {1}s, puissance {0}, refroidissement + saignement
+11198	Recul au sol -{0}%, temps de récupération -{1}%
+11199	Dégâts des murs/obstacles -{0}%
+11200	Dégâts subis -{0}%, soins reçus -30%
+11201	Shield +1 ; renvoie les projectiles bloqués, puissance {0}
+11202	Cristal orbital, puissance {0} ; blocage avec Shield : prochaine attaque principale +{1}% et onde de choc
+11203	Puissance des lames orbitales +{0}%, intervalle d'impact -25%, rayon -20%
+11204	Attaque principale : projectile autoguidé, puissance {0}, une fois toutes les {1}s
+11205	Capacité de virage des projectiles autoguidés des cartes +{0}%
+11206	2 projectiles magiques autoguidés toutes les {1}s, puissance {0} ; 1 cœur scellé
+11207	Sauts aériens +1 ; attaque principale aérienne : magie autoguidée, puissance {0}
+11208	Dégâts +{0}% contre les ennemis à 3.5m ou plus
+11209	Lame de retour toutes les {1}s, puissance {0} (aller/retour)
+11210	{1} flèche(s) lumineuse(s) toutes les {2}s, puissance {0}
+11211	Dégâts des attaques ennemies -{0}% pendant la descente de l'attaque vers le bas
+11212	Sauts aériens +1 ; premiers dégâts aériens après le décollage -{0}%
+11213	Portée des projectiles des cartes +{0}%
+11214	Sauts aériens +1 ; impact aérien puis atterrissage → BREAK de la prochaine attaque principale au sol +{0}%
+11215	Sauts aériens +{1}, portée des attaques aériennes +{0}% ; 1 cœur scellé
+11216	Intervalle de tir automatique des cartes -{0}%, portée +{1}%
+11217	Orbe magique autoguidé toutes les {1}s, puissance {0}
+11218	Marque de l'attaque principale pendant {1}s ; dégâts des projectiles des cartes contre les ennemis marqués +{0}%
+11219	1 copie de projectile de carte, puissance {0}% ; attaque principale -10%
+11220	2 épées orbitales, puissance {0} ; épée autoguidée toutes les {2}s, puissance {1}
+11221	Marque de l'attaque principale → épée d'ombre, puissance {0}, une fois toutes les {1}s
+11222	Impacts de projectiles de 2 cartes différentes → attaque de suivi, puissance {0}
+11223	Attaque principale + projectile de carte → prochaine attaque principale +{0}%
+11224	Dégâts des projectiles -{0}%, dégâts de contact +20%
+11225	{1} impacts de projectiles des cartes confèrent une armure → prochains dégâts subis -{0}%
+11226	Nombre de reciblages des projectiles autoguidés : {0}
+11227	Puissance des cartes automatiques +{0}%, intervalle -{1}%, vitesse de l'attaque principale -12%
+11228	Élément des projectiles des cartes ({1}) : probabilité {0}%
+11229	Projectile manqué → attente avant le prochain tir -{0}%
+11230	Triple Épée de Suivi
+11231	Grand Sceau de Rupture
+11232	Double Tir de Croisière
+11233	Feu Croisé
+11234	Sceau du Coup Final
+11235	Interception Parfaite
+11236	Canon de Pleine Lune
+11237	Pacte de Siège
+11238	Bouclier d'Avant-garde
+11239	Briseur de Hordes
+11240	Combo Incessant
+11241	Perforation Affûtée
+11242	Quadruple Anneau de Lames
+11243	Rempart de Cristal
+11244	Cage d'Acier
+11245	Cristal Gardien
+11246	Cristal Résonnant
+11247	Grande Lance de Glace Sanglante
+11248	Ancre Inébranlable
+11249	Protection Antichoc
+11250	Cœur Scellé
+11251	Rempart de Miroirs
+11252	Pleine Lune de Cristal
+11253	Orbite Serrée Parfaite
+11254	Lumières Guides Jumelles
+11255	Lecteur du Vent
+11256	Danse des Familiers
+11257	Guide Céleste
+11258	Sceau de Longue Portée
+11259	Grand Retour
+11260	Pluie de Météores
+11261	Bouclier Sacré du Piqué
+11262	Ailes Protectrices
+11263	Puissant Vent Arrière
+11264	Choc d'Atterrissage
+11265	Pacte Céleste
+11266	Incantation Éternelle
+11267	Lanternes Arcanes Jumelles
+11268	Visée Absolue
+11269	Division Multiple
+11270	Formation des Mille Épées
+11271	Grand Pieu d'Ombre
+11272	Point de Convergence
+11273	Lame de Résonance
+11274	Déviation Parfaite
+11275	Citadelle Arcane
+11276	Sceau du Retour
+11277	Prix de l'Incantation
+11278	Fils d'Arc-en-ciel
+11279	Incantations Enchaînées
+11280	Pendant 60 secondes, 2 petites épées s'ajoutent de part et d'autre de la petite épée initiale (puissance totale d'environ 1.5 fois). Leur puissance augmente également.
+11281	Pendant 60 secondes, les attaques principales au sol augmentent encore davantage l'accumulation de BREAK.
+11282	Pendant 60 secondes, tire 2 projectiles à la fois (puissance totale d'environ 1.5 fois) et réduit l'intervalle de tir.
+11283	Pendant 60 secondes, les deux projectiles deviennent plus puissants et le projectile rectiligne traverse 1 ennemi.
+11284	Pendant 60 secondes, le bonus de dégâts augmente et le seuil de HP restants des ennemis concernés s'élève.
+11285	Pendant 60 secondes, le bonus de dégâts augmente et l'accumulation de BREAK contre les boss qui attaquent bénéficie également de +10%.
+11286	Pendant 60 secondes, le rayon et la puissance des explosions augmentent.
+11287	Pendant 60 secondes, la puissance augmente davantage et sa perte après avoir traversé des ennemis diminue.
+11288	Pendant 60 secondes, la réduction des dégâts et sa durée augmentent.
+11289	Pendant 60 secondes, la portée du repoussement et le nombre d'ennemis affectés augmentent.
+11290	Pendant 60 secondes, le délai des coups consécutifs est encore prolongé.
+11291	Pendant 60 secondes, perforation supplémentaire +1.
+11292	Pendant 60 secondes, le nombre de lames passe à 4 et leur puissance augmente.
+11293	Pendant 60 secondes, la réduction des dégâts augmente.
+11294	Pendant 60 secondes, le nombre de lames passe à 5 et leur puissance augmente.
+11295	Pendant 60 secondes, l'intervalle de destruction des projectiles diminue. Les projectiles détruits sont transformés en faibles cristaux autoguidés qui sont propulsés vers les ennemis.
+11296	Pendant 60 secondes, nombre de rebonds +1.
+11297	Pendant 60 secondes, la puissance de la lance et les effets de refroidissement et de saignement augmentent.
+11298	Pendant 60 secondes, la distance de recul diminue davantage et la récupération après un coup est plus rapide.
+11299	Pendant 60 secondes, la réduction des dégâts augmente.
+11300	Pendant 60 secondes, les HP max et la réduction des dégâts augmentent (retour à la normale ensuite).
+11301	Pendant 60 secondes, la puissance et la capacité de guidage des projectiles renvoyés augmentent.
+11302	Pendant 60 secondes, le cristal et le coup renforcé après un blocage deviennent plus puissants.
+11303	Pendant 60 secondes, la puissance des lames orbitales augmente davantage (le rayon orbital réduit est conservé).
+11304	Pendant 60 secondes, lance 2 projectiles à la fois (puissance totale d'environ 1.5 fois).
+11305	Pendant 60 secondes, la capacité de virage des projectiles autoguidés augmente davantage.
+11306	Pendant 60 secondes, tire 3 projectiles à la fois.
+11307	Pendant 60 secondes, le nombre de sauts aériens augmente et 2 projectiles magiques autoguidés sont lancés à la fois.
+11308	Pendant 60 secondes, le bonus de dégâts augmente.
+11309	Pendant 60 secondes, la lame devient plus grande et son impact au retour devient plus puissant.
+11310	Pendant 60 secondes, le nombre de flèches et leur zone d'effet augmentent.
+11311	Pendant 60 secondes, la réduction des dégâts augmente et son effet se prolonge jusqu'à 0.5 seconde après l'atterrissage.
+11312	Pendant 60 secondes, le nombre de sauts aériens et la réduction des dégâts augmentent.
+11313	Pendant 60 secondes, la portée des projectiles augmente davantage.
+11314	Pendant 60 secondes, le nombre de sauts aériens augmente et le coup renforcé après l'atterrissage produit également une petite onde de choc.
+11315	Pendant 60 secondes, le nombre de sauts aériens et la portée des attaques aériennes augmentent.
+11316	Pendant 60 secondes, les intervalles de tir diminuent davantage (la limite de réduction totale reste inchangée).
+11317	Pendant 60 secondes, tire 2 projectiles à la fois (puissance totale d'environ 1.5 fois).
+11318	Pendant 60 secondes, la durée de la marque et la puissance des projectiles contre les ennemis marqués augmentent.
+11319	Pendant 60 secondes, le nombre de copies de projectile passe à 2 (le nombre total de copies est limité).
+11320	Pendant 60 secondes, le nombre d'épées orbitales passe à 4 et celui des épées lancées à 2.
+11321	Pendant 60 secondes, l'épée devient plus grande et produit une petite onde de choc autour du point d'impact.
+11322	Pendant 60 secondes, l'attaque de suivi inflige des dégâts dans une petite zone.
+11323	Pendant 60 secondes, le bonus de dégâts augmente et l'attaque contribue également à l'accumulation de BREAK des boss.
+11324	Pendant 60 secondes, la réduction des dégâts des projectiles augmente.
+11325	Pendant 60 secondes, la réduction des dégâts conférée par l'armure augmente.
+11326	Pendant 60 secondes, nombre de reciblages +1.
+11327	Pendant 60 secondes, la puissance des cartes à tir automatique augmente davantage.
+11328	Pendant 60 secondes, la probabilité d'appliquer un effet élémentaire augmente.
+11329	Pendant 60 secondes, le temps d'attente avant le prochain tir diminue davantage lorsqu'un projectile manque sa cible.
+11330	Gains du Combo
+11331	Gains de la Chasse
+11332	Récompense Royale
+11333	Gains de la Route
+11334	Gains de Survie
+11335	Maîtrise du Combo
+11336	Maîtrise de la Chasse
+11337	Épreuve Royale
+11338	Maîtrise de la Route
+11339	Maîtrise de la Survie
+11340	Prime du Danger
+11341	Encerclement Céleste
+11342	Carrefour du Destin
+11343	Grand Pari
+11344	Prime en Chaîne
+11345	Marche de Fer
+11346	Chasse aux Trophées
+11347	Au-delà de l'Horizon
+11348	Forteresse Imprenable
+11349	Protection Débordante
+11350	Représailles Suprêmes
+11351	Festin de Destruction
+11352	Cœur Indestructible
+11353	Frénésie Aérienne
+11354	Briseur des Cieux
+11355	Piqué Parfait
+11356	Maîtrise de la Projection
+11357	Lame Supersonique
+11358	Flamme du Renouveau
+11359	Grande Explosion du Bouclier
+11360	Rempart de Sang
+11361	Chaos Suprême
+11362	Concentration Absolue
+11363	Seigneur du BREAK
+11364	Croissance Infinie
+11365	Accélération Finale
+11366	Pari de la Ruine
+11367	Au-delà d'une Autre Chance
+11368	Éveil de l'ULTIMATE
+11369	Pendant 60 secondes, les MILE obtenus grâce aux coups consécutifs dépassent la valeur du Lv9 (équivalent au Lv13).
+11370	Pendant 60 secondes, les MILE obtenus en éliminant des ennemis ordinaires dépassent la valeur du Lv9 (équivalent au Lv13).
+11371	Pendant 60 secondes, le bonus de MILE des boss dépasse la valeur du Lv9 (équivalent au Lv13).
+11372	Pendant 60 secondes, les MILE obtenus tous les 1km dépassent la valeur du Lv9 (équivalent au Lv13).
+11373	Pendant 60 secondes, les MILE obtenus toutes les 30 secondes dépassent la valeur du Lv9 (équivalent au Lv13).
+11374	Pendant 60 secondes, les EXP obtenus grâce aux coups consécutifs dépassent la valeur du Lv9 (équivalent au Lv13 ; la courbe d'EXP reste appliquée).
+11375	Pendant 60 secondes, les EXP obtenus en éliminant des ennemis ordinaires dépassent la valeur du Lv9 (équivalent au Lv13 ; la courbe d'EXP reste appliquée).
+11376	Pendant 60 secondes, le bonus d'EXP des boss dépasse la valeur du Lv9 (équivalent au Lv13 ; la courbe d'EXP reste appliquée).
+11377	Pendant 60 secondes, les EXP obtenus tous les 1km dépassent la valeur du Lv9 (équivalent au Lv13 ; la courbe d'EXP reste appliquée).
+11378	Pendant 60 secondes, les EXP obtenus toutes les 30 secondes dépassent la valeur du Lv9 (équivalent au Lv13 ; la courbe d'EXP reste appliquée).
+11379	Pendant 60 secondes, le danger et les récompenses dépassent les valeurs du Lv9 (équivalent au Lv13).
+11380	Pendant 60 secondes, les attaques venant du ciel et les récompenses sont renforcées au-delà du Lv9 (équivalent au Lv13).
+11381	Pendant 60 secondes, le danger et les récompenses aux embranchements dépassent les valeurs du Lv9 (équivalent au Lv13).
+11382	Pendant 60 secondes, les dégâts reçus des boss et leurs récompenses dépassent les valeurs du Lv9 (équivalent au Lv13).
+11383	Pendant 60 secondes, les récompenses en chaîne dépassent la valeur du Lv9 (équivalent au Lv13).
+11384	Pendant 60 secondes, les récompenses de course continue dépassent la valeur du Lv9 (équivalent au Lv13).
+11385	Pendant 60 secondes, les récompenses liées aux trophées dépassent la valeur du Lv9 (équivalent au Lv13).
+11386	Pendant 60 secondes, les récompenses de distance dépassent la valeur du Lv9 (équivalent au Lv13).
+11387	Pendant 60 secondes, le nombre de Shield temporaires et leur vitesse de réactivation dépassent les valeurs du Lv9 (le maximum total reste de 3).
+11388	Pendant 60 secondes, le taux de conversion des soins excédentaires en Shield temporaires dépasse la valeur du Lv9 (le maximum total reste de 3).
+11389	Pendant 60 secondes, la durée de réduction des dégâts et le bonus d'attaque après un coup puissant dépassent les valeurs du Lv9.
+11390	Pendant 60 secondes, les soins obtenus grâce à BREAK dépassent la valeur du Lv9 (l'intervalle reste inchangé).
+11391	Pendant 60 secondes, les soins basés sur les HP max et le bonus de récupération de Shield dépassent les valeurs du Lv9.
+11392	Pendant 60 secondes, le nombre de coups nécessaires sans atterrir diminue et le bonus d'attaque augmente.
+11393	Pendant 60 secondes, l'accumulation de BREAK des attaques aériennes dépasse la valeur du Lv9.
+11394	Pendant 60 secondes, les bonus de vitesse et d'attaque après l'atterrissage d'un piqué dépassent les valeurs du Lv9.
+11395	Pendant 60 secondes, le bonus d'attaque contre les ennemis projetés en l'air et l'effet de chute ralentie dépassent les valeurs du Lv9.
+11396	Pendant 60 secondes, les bonus d'attaque et de BREAK à partir de 130km/h dépassent les valeurs du Lv9.
+11397	Pendant 60 secondes, les soins et les renforcements liés à la réanimation dépassent les valeurs du Lv9 (toujours limité à une fois par partie).
+11398	Pendant 60 secondes, l'onde de choc produite lorsque Shield se brise devient plus puissante et son intervalle de déclenchement diminue.
+11399	Pendant 60 secondes, le taux de conversion en boucliers de sang et leur nombre maximal dépassent les valeurs du Lv9.
+11400	Pendant 60 secondes, les bonus liés à la diversité des éléments dépassent les valeurs du Lv9.
+11401	Pendant 60 secondes, le bonus lié à l'utilisation d'un seul élément dépasse la valeur du Lv9.
+11402	Pendant 60 secondes, les bonus d'attaque et de récompense contre les ennemis en état de BREAK dépassent les valeurs du Lv9.
+11403	Pendant 60 secondes, le bonus d'attaque par ennemi éliminé et sa limite maximale dépassent les valeurs du Lv9 (retour à la normale ensuite).
+11404	Pendant 60 secondes, les bonus de vitesse, d'attaque et de BREAK à partir de 80km dépassent les valeurs du Lv9.
+11405	Pendant 60 secondes, le danger et les récompenses dépassent les valeurs du Lv9.
+11406	Pendant 60 secondes, le renforcement après avoir survécu à un coup mortel dépasse la valeur du Lv9 (toujours limité à une fois par partie).
+11407	Pendant 60 secondes, la jauge d'ULTIMATE se remplit 1.5 fois plus vite et les dégâts d'ULTIMATE contre les boss augmentent de 20% (la limite, la consommation et les conditions d'activation restent inchangées).
+11408	Élément possédé
+11409	Élément de feu
+11410	Élément de glace
+11411	Élément de foudre
+11412	Élément de vent
+11413	Élément de sang

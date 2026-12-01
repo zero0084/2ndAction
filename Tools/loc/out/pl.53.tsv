@@ -1,0 +1,284 @@
+11130	Przy wykonaniu głównego ataku mały miecz leci prosto do przodu (1 na atak, najwyżej raz na 0.45 sekundy). W przeciwieństwie do fali cięcia SONIC BLADE jest to fizyczny miecz, który korzysta ze wzmocnień prostoliniowych pocisków, takich jak PIERCE TUNING.
+11131	Główne ataki na ziemi zwiększają napełnianie BREAK bossów (+10%, na Lv9 +30%). Nie dotyczy ataków w powietrzu ani dodatkowych ataków kart.
+11132	Gdy przed tobą są wrogowie, wystrzeliwuje prostoliniowy pocisk w regularnych odstępach. Nie wymaga głównego ataku. Odstęp: 1.6 sekundy (na Lv9 1.0 sekundy).
+11133	Gdy przed tobą są wrogowie, w regularnych odstępach wystrzeliwuje 1 pocisk prostoliniowy i 1 samonaprowadzający. Odstęp: 2.0 sekundy (na Lv9 1.4 sekundy).
+11134	Obrażenia głównego ataku +15% (na Lv9 +39%) przeciw wrogom mającym 30% pozostałego HP lub mniej (na Lv9 40%).
+11135	Obrażenia głównego ataku +12% (na Lv9 +36%) przeciw wrogom podczas aktywnej fazy ich ataku, w której może on trafić.
+11136	Gdy przed tobą są wrogowie, w regularnych odstępach wystrzeliwuje pocisk artyleryjski lecący po łuku, który wywołuje małą eksplozję przy uderzeniu. Odstęp: 2.4 sekundy (na Lv9 1.8 sekundy).
+11137	【Pakt】Moc prostoliniowych pocisków, pocisków artyleryjskich i powracających ostrzy kart +20% (na Lv9 +50%), przebicie +1 (na Lv9 +2). W zamian odstępy między ich wystrzałami wydłużają się o 25%.
+11138	Trafienie wroga głównym atakiem zmniejsza obrażenia od kontaktu i ataków wręcz tego wroga o 15% (na Lv9 35%) przez 2 sekundy (na Lv9 3 sekundy).
+11139	Pokonanie zwykłego wroga głównym atakiem lekko odpycha do 2 pobliskich zwykłych wrogów (na Lv9 4) w promieniu 2.0m (na Lv9 3.0m), nie zadając obrażeń. Nie działa na bossów, wrogów odpornych na odpychanie ani wrogów wydarzeń.
+11140	Czas na podtrzymanie serii trafień +0.3 sekundy (na Lv9 +0.9 sekundy). Nie zwiększa bezpośrednio liczby ani mnożnika combo. Trafienia dodatkowymi atakami kart nie są wliczane do serii trafień.
+11141	Prostoliniowe pociski i miecze nowych kart (FOLLOW BLADE/CRUISE SHOT/prostoliniowy pocisk CROSSFIRE/BLOODFROST) przebijają 1 dodatkowego wroga (na Lv5 2, na Lv9 3). Nie atakuje samodzielnie.
+11142	Ostrza krążą wokół ciebie (1 na Lv1–4, 2 na Lv5–9). Ten sam wróg może zostać trafiony najwyżej raz na 0.5 sekundy.
+11143	Obrażenia otrzymywane od pocisków wrogów (kul i kul ognia) -10% (na Lv9 -30%). Nie dotyczy obrażeń od kontaktu, ataków wręcz ani przeszkód.
+11144	【Pakt】3 potężne krążące ostrza. W zamian pieczętuje 1 serce maksymalnego HP.
+11145	2 krążące ostrza. Dodatkowo niszczy 1 pobliski pocisk wroga, który można zniszczyć, co 6 sekund (na Lv9 co 4 sekundy), niezależnie od Shield. Nie niszczy niezniszczalnych pocisków ani specjalnych pocisków Żniwiarza.
+11146	Gdy przed tobą są wrogowie, wystrzeliwuje kryształowy pocisk w regularnych odstępach. Po trafieniu odbija się raz w kierunku innego pobliskiego wroga (70% mocy po odbiciu). Odstęp: 1.8 sekundy (na Lv9 1.2 sekundy).
+11147	Gdy przed tobą są wrogowie, w regularnych odstępach wystrzeliwuje włócznię, która nakłada na trafionych wrogów efekt chłodu (spowolnienie) i krwawienia. Przebija 1 wroga. Odstęp: 2.6 sekundy (na Lv9 1.8 sekundy).
+11148	Dystans odrzutu po otrzymaniu ciosu na ziemi -25% (na Lv9 -65%). Od Lv5 skraca się także czas odzyskiwania równowagi po trafieniu (na Lv9 -20%). Obrażenia pozostają bez zmian.
+11149	Obrażenia od zderzeń ze ścianami, przeszkodami lub kolcami na suficie -20% (na Lv9 -50%). Nie dotyczy ataków wrogów ani upadków.
+11150	【Pakt】Maksymalne HP +1 serce (na Lv4 2, na Lv7 3), otrzymywane obrażenia -8% (na Lv9 -16%). W zamian skuteczność otrzymywanego leczenia spada o 30%.
+11151	Zapewnia 1 Shield (łącznie maksymalnie 3). Zablokowanie pocisku wroga za pomocą Shield wystrzeliwuje słaby odbity pocisk w kierunku pobliskiego wroga, najwyżej raz na sekundę.
+11152	1 słaby kryształ krąży wokół ciebie. Blok za pomocą Shield rozświetla kryształ, wzmacnia następne trafienie głównym atakiem i tworzy małą falę uderzeniową. Można zgromadzić maksymalnie 1 ładunek.
+11153	【Pakt】Moc krążących ostrzy +20% (na Lv9 +50%). Odstęp między trafieniami tego samego wroga skraca się z 0.5 do 0.375 sekundy. W zamian promień krążenia zmniejsza się o 20%.
+11154	Przy wykonaniu głównego ataku wystrzeliwuje świetlny pocisk ścigający wrogów (1 na atak, najwyżej raz na 0.5 sekundy).
+11155	Zdolność skręcania samonaprowadzających pocisków kart +25% (na Lv9 +65%). Nie atakuje samodzielnie.
+11156	【Pakt】Magiczny chowaniec podąża za tobą i w regularnych odstępach wystrzeliwuje 2 samonaprowadzające pociski magiczne. Odstęp: 2.4 sekundy (na Lv9 1.6 sekundy). W zamian pieczętuje 1 serce maksymalnego HP.
+11157	Skoki w powietrzu +1. Przy wykonaniu głównego ataku w powietrzu wystrzeliwuje samonaprowadzający pocisk magiczny, najwyżej raz na 0.6 sekundy.
+11158	Obrażenia przeciw wrogom oddalonym o co najmniej 3.5m +8% (na Lv9 +24%). Szczególnie skuteczne w przypadku postaci walczących na dystans i pocisków kart.
+11159	Gdy przed tobą są wrogowie, w regularnych odstępach rzuca ostrze do przodu. Ostrze wraca do gracza i trafia po 1 razie podczas lotu w obie strony. Odstęp: 2.2 sekundy (na Lv9 1.6 sekundy).
+11160	Gdy przed tobą są wrogowie, w regularnych odstępach zsyła deszcz świetlnych strzał w ich okolicy. 3 strzały (na Lv5 4, na Lv9 5). Odstęp: 3.0 sekundy (na Lv9 2.2 sekundy).
+11161	Obrażenia otrzymywane od ataków wrogów -25% (na Lv9 -55%) podczas opadania w trakcie ataku w dół.
+11162	Skoki w powietrzu +1. Pierwsze obrażenia otrzymane w powietrzu po oderwaniu się od ziemi zmniejszają się o 30% (na Lv9 60%). Efekt odnawia się po lądowaniu.
+11163	Zasięg lotu pocisków kart (prostoliniowe/samonaprowadzające/artyleryjskie/powracające) +15% (na Lv9 +45%). Nie atakuje samodzielnie.
+11164	Skoki w powietrzu +1. Po trafieniu wroga w powietrzu i wylądowaniu następny główny atak na ziemi wykonany w ciągu 2 sekund zwiększa napełnianie BREAK bossa o 20% (na Lv9 50%).
+11165	【Pakt】Skoki w powietrzu +1 (na Lv4 +2, na Lv7 +3), zasięg ataków w powietrzu +10% (na Lv9 +30%). W zamian pieczętuje 1 serce maksymalnego HP.
+11166	Odstępy między wystrzałami kart strzelających automatycznie -8% (na Lv9 -20%), zasięg lotu pocisków +10% (na Lv9 +30%). Nie atakuje samodzielnie.
+11167	Gdy przed tobą są wrogowie, automatycznie wystrzeliwuje samonaprowadzającą kulę magiczną w regularnych odstępach. Nie wymaga głównego ataku. Odstęp: 1.8 sekundy (na Lv9 1.2 sekundy).
+11168	Trafienie głównym atakiem oznacza wroga na 3 sekundy (na Lv9 5 sekund). Samonaprowadzające pociski kart priorytetowo wybierają oznaczonych wrogów, a obrażenia pocisków kart przeciw nim wzrastają o 10% (na Lv9 30%).
+11169	【Pakt】Prostoliniowe i samonaprowadzające pociski kart tworzą 1 małą kopię o mocy 40% (na Lv9 60%). Kopie nie tworzą kolejnych kopii, a krążące ostrza nie są kopiowane. W zamian moc głównego ataku -10% (moc pocisków kart pozostaje bez zmian).
+11170	2 miecze krążą wokół ciebie. Co 3.0 sekundy (na Lv9 co 2.0 sekundy) 1 miecz zostaje wystrzelony w kierunku pobliskiego wroga. Wystrzelony miecz wraca po 1 sekundzie.
+11171	Trafienie głównym atakiem nakłada na wroga znak cienia. Po krótkiej chwili spada na niego z góry czarny miecz. Raz na 1.2 sekundy (na Lv9 0.8 sekundy).
+11172	Jeśli dodatkowe ataki 2 różnych kart trafią tego samego wroga w ciągu 1 sekundy, uruchamia się 1 atak uzupełniający (najwyżej raz na 1.5 sekundy na danego wroga). Ten atak uzupełniający nie jest uwzględniany w warunku aktywacji.
+11173	Jeśli główny atak i dodatkowy atak karty trafią tego samego wroga w ciągu 1.5 sekundy, następne trafienie głównym atakiem zadaje +25% obrażeń (na Lv9 +55%). Można zgromadzić maksymalnie 1 ładunek.
+11174	【Pakt】Obrażenia od pocisków wrogów -15% (na Lv9 -35%), a także krótszy dystans odrzutu po trafieniu pociskiem. W zamian obrażenia od kontaktu z wrogami +20%.
+11175	Po 12 trafieniach pociskami kart (na Lv9 8) uzyskujesz 1 ładunek pancerza, który zmniejsza obrażenia od następnego ataku wroga o 40% (na Lv9 70%). Maksymalnie 1 ładunek; nie można go ponownie gromadzić przez 3 sekundy po użyciu.
+11176	Jeśli cel samonaprowadzającego pocisku karty zostanie pokonany przed trafieniem, pocisk wyszukuje innego wroga (1 raz, na Lv5 2 razy).
+11177	【Pakt】Moc kart strzelających automatycznie +15% (na Lv9 +35%), odstępy między wystrzałami -10% (na Lv9 -20%). W zamian szybkość głównego ataku -12%.
+11178	Pociski kart otrzymują osłabiony efekt 1 posiadanego żywiołu (pierwszeństwo ma pierwsza karta żywiołu w talii; szansa 25%, na Lv9 55%). Wybrany żywioł jest widoczny w kolorze pocisku i szczegółach karty.
+11179	Gdy pocisk karty znika bez trafienia wroga, pozostały czas oczekiwania na następny wystrzał tej karty skraca się o 15% (na Lv9 35%). Kopie nie są uwzględniane, a minimalny odstęp między wystrzałami pozostaje bez zmian.
+11180	Główny atak: mały miecz, moc {0}, raz na {1}s
+11181	Napełnianie BREAK głównym atakiem na ziemi +{0}%
+11182	Pocisk prostoliniowy co {1}s, moc {0}
+11183	Co {2}s: pocisk prostoliniowy, moc {0} + samonaprowadzający, moc {1}
+11184	Główny atak +{0}% przeciw wrogom z HP ≤{1}%
+11185	Główny atak +{0}% przeciw atakującym wrogom
+11186	Pocisk artyleryjski co {2}s: moc eksplozji {0}, promień {1}m
+11187	Moc pocisków prostoliniowych/artyleryjskich/powracających +{0}%, przebicie +{1}, odstęp +25%
+11188	Obrażenia od kontaktu/ataków wręcz trafionych wrogów -{0}% przez {1}s
+11189	Po pokonaniu wroga: odpycha do {1} zwykłych wrogów w promieniu {0}m
+11190	Czas na podtrzymanie serii trafień +{0}s
+11191	Przebicie prostoliniowych pocisków kart +{0}
+11192	Krążące ostrza: {1}, moc {0}
+11193	Obrażenia od pocisków wrogów -{0}%
+11194	3 krążące ostrza, moc {0}; 1 zapieczętowane serce
+11195	2 krążące ostrza, moc {0}; niszczy 1 pocisk wroga co {1}s
+11196	Kryształ co {1}s, moc {0}, liczba odbić {2}
+11197	Włócznia co {1}s, moc {0}, chłód + krwawienie
+11198	Odrzut na ziemi -{0}%, czas odzyskiwania równowagi -{1}%
+11199	Obrażenia od ścian/przeszkód -{0}%
+11200	Otrzymywane obrażenia -{0}%, otrzymywane leczenie -30%
+11201	Shield +1; odbija zablokowane pociski, moc {0}
+11202	Krążący kryształ, moc {0}; blok za pomocą Shield: następny główny atak +{1}% i fala uderzeniowa
+11203	Moc krążących ostrzy +{0}%, odstęp między trafieniami -25%, promień -20%
+11204	Główny atak: pocisk samonaprowadzający, moc {0}, raz na {1}s
+11205	Zdolność skręcania samonaprowadzających pocisków kart +{0}%
+11206	2 samonaprowadzające pociski magiczne co {1}s, moc {0}; 1 zapieczętowane serce
+11207	Skoki w powietrzu +1; główny atak w powietrzu: samonaprowadzająca magia, moc {0}
+11208	Obrażenia +{0}% przeciw wrogom oddalonym o co najmniej 3.5m
+11209	Powracające ostrze co {1}s, moc {0} (lot w przód/powrót)
+11210	{1} świetlnych strzał co {2}s, moc {0}
+11211	Obrażenia od ataków wrogów -{0}% podczas opadania w ataku w dół
+11212	Skoki w powietrzu +1; pierwsze obrażenia w powietrzu po wybiciu -{0}%
+11213	Zasięg lotu pocisków kart +{0}%
+11214	Skoki w powietrzu +1; trafienie w powietrzu i lądowanie → BREAK następnego głównego ataku na ziemi +{0}%
+11215	Skoki w powietrzu +{1}, zasięg ataków w powietrzu +{0}%; 1 zapieczętowane serce
+11216	Odstęp między wystrzałami kart automatycznych -{0}%, zasięg lotu +{1}%
+11217	Samonaprowadzająca kula magiczna co {1}s, moc {0}
+11218	Główny atak oznacza na {1}s; obrażenia pocisków kart przeciw oznaczonym wrogom +{0}%
+11219	1 kopia pocisku karty, moc {0}%; główny atak -10%
+11220	2 krążące miecze, moc {0}; samonaprowadzający miecz co {2}s, moc {1}
+11221	Znak głównego ataku → miecz cienia, moc {0}, raz na {1}s
+11222	Trafienia pociskami 2 różnych kart → atak uzupełniający, moc {0}
+11223	Główny atak + pocisk karty → następny główny atak +{0}%
+11224	Obrażenia od pocisków -{0}%, obrażenia od kontaktu +20%
+11225	{1} trafień pociskami kart zapewnia pancerz → następne otrzymane obrażenia -{0}%
+11226	Liczba zmian celu pocisków samonaprowadzających: {0}
+11227	Moc kart automatycznych +{0}%, odstęp -{1}%, szybkość głównego ataku -12%
+11228	Żywioł pocisków kart ({1}): szansa {0}%
+11229	Chybiony pocisk → czas oczekiwania na następny wystrzał -{0}%
+11230	Potrójne Ostrze Uzupełniające
+11231	Wielka Pieczęć Rozbicia
+11232	Podwójna Salwa Marszowa
+11233	Ogień Krzyżowy
+11234	Pieczęć Dobicia
+11235	Doskonałe Przechwycenie
+11236	Działo Pełni Księżyca
+11237	Pakt Oblężenia
+11238	Tarcza Awangardy
+11239	Rozbijacz Hord
+11240	Nieprzerwane Combo
+11241	Naostrzona Przenikliwość
+11242	Pierścień Czterech Ostrzy
+11243	Kryształowy Mur
+11244	Stalowa Klatka
+11245	Kryształ Strażnika
+11246	Kryształ Rezonansu
+11247	Wielka Włócznia Krwawego Lodu
+11248	Niewzruszona Kotwica
+11249	Osłona przed Uderzeniami
+11250	Zapieczętowane Serce
+11251	Lustrzany Bastion
+11252	Kryształowa Pełnia
+11253	Doskonała Ciasna Orbita
+11254	Bliźniacze Światła Przewodnie
+11255	Czytelnik Wiatru
+11256	Taniec Chowańców
+11257	Niebiańskie Przewodnictwo
+11258	Pieczęć Dalekiego Zasięgu
+11259	Wielki Powrót
+11260	Deszcz Meteorów
+11261	Święta Tarcza Pikowania
+11262	Skrzydła Ochrony
+11263	Potężny Wiatr w Plecy
+11264	Fala Lądowania
+11265	Pakt Niebios
+11266	Wieczna Inkantacja
+11267	Bliźniacze Magiczne Latarnie
+11268	Absolutna Celność
+11269	Wielokrotny Podział
+11270	Szyk Tysiąca Mieczy
+11271	Wielki Kolec Cienia
+11272	Punkt Zbieżności
+11273	Ostrze Rezonansu
+11274	Doskonałe Odchylenie
+11275	Magiczna Cytadela
+11276	Pieczęć Powrotu
+11277	Cena Inkantacji
+11278	Tęczowe Nici
+11279	Łańcuch Inkantacji
+11280	Przez 60 sekund po obu stronach pierwotnego małego miecza pojawiają się 2 dodatkowe małe miecze (łączna moc około 1.5 raza większa od podstawowej). Wzrasta także ich moc.
+11281	Przez 60 sekund główne ataki na ziemi jeszcze bardziej zwiększają napełnianie BREAK.
+11282	Przez 60 sekund wystrzeliwuje po 2 pociski (łączna moc około 1.5 raza większa od podstawowej). Odstęp między wystrzałami również się skraca.
+11283	Przez 60 sekund oba pociski stają się silniejsze, a pocisk prostoliniowy przebija 1 wroga.
+11284	Przez 60 sekund wzrasta bonus do obrażeń oraz próg pozostałego HP wrogów objętych efektem.
+11285	Przez 60 sekund wzrasta bonus do obrażeń, a napełnianie BREAK przeciw atakującym bossom otrzymuje dodatkowe +10%.
+11286	Przez 60 sekund zwiększa się obszar i moc eksplozji.
+11287	Przez 60 sekund moc jeszcze bardziej wzrasta, a jej utrata po przebiciu wrogów maleje.
+11288	Przez 60 sekund zwiększa się redukcja obrażeń i wydłuża czas jej działania.
+11289	Przez 60 sekund zwiększa się zasięg odpychania i liczba odpychanych wrogów.
+11290	Przez 60 sekund czas na podtrzymanie serii trafień jeszcze bardziej się wydłuża.
+11291	Przez 60 sekund dodatkowe przebicie +1.
+11292	Przez 60 sekund liczba ostrzy wzrasta do 4, a ich moc również się zwiększa.
+11293	Przez 60 sekund zwiększa się redukcja obrażeń.
+11294	Przez 60 sekund liczba ostrzy wzrasta do 5, a ich moc również się zwiększa.
+11295	Przez 60 sekund skraca się odstęp między niszczeniem pocisków, a zniszczone pociski zamieniają się w słabe samonaprowadzające kryształy i lecą w stronę wrogów.
+11296	Przez 60 sekund liczba odbić +1.
+11297	Przez 60 sekund wzrasta moc włóczni oraz siła efektów chłodu i krwawienia.
+11298	Przez 60 sekund dystans odrzutu jeszcze bardziej się zmniejsza, a odzyskiwanie równowagi po trafieniu jest szybsze.
+11299	Przez 60 sekund zwiększa się redukcja obrażeń.
+11300	Przez 60 sekund wzrastają maksymalne HP i redukcja obrażeń (po upływie czasu wracają do normy).
+11301	Przez 60 sekund zwiększa się moc i skuteczność naprowadzania odbitych pocisków.
+11302	Przez 60 sekund kryształ i wzmocnione trafienie po bloku stają się silniejsze.
+11303	Przez 60 sekund moc krążących ostrzy jeszcze bardziej wzrasta (mniejszy promień krążenia zostaje zachowany).
+11304	Przez 60 sekund wystrzeliwuje po 2 pociski (łączna moc około 1.5 raza większa od podstawowej).
+11305	Przez 60 sekund zdolność skręcania samonaprowadzających pocisków jeszcze bardziej wzrasta.
+11306	Przez 60 sekund wystrzeliwuje po 3 pociski.
+11307	Przez 60 sekund zwiększa się liczba skoków w powietrzu i wystrzeliwane są po 2 samonaprowadzające pociski magiczne.
+11308	Przez 60 sekund wzrasta bonus do obrażeń.
+11309	Przez 60 sekund ostrze staje się większe, a trafienie podczas powrotu jest silniejsze.
+11310	Przez 60 sekund zwiększa się liczba strzał i obszar ich działania.
+11311	Przez 60 sekund zwiększa się redukcja obrażeń, a jej efekt utrzymuje się do 0.5 sekundy po lądowaniu.
+11312	Przez 60 sekund zwiększa się liczba skoków w powietrzu oraz redukcja obrażeń.
+11313	Przez 60 sekund zasięg lotu pocisków jeszcze bardziej wzrasta.
+11314	Przez 60 sekund zwiększa się liczba skoków w powietrzu, a wzmocniony atak po lądowaniu dodatkowo tworzy małą falę uderzeniową.
+11315	Przez 60 sekund zwiększa się liczba skoków w powietrzu oraz zasięg ataków w powietrzu.
+11316	Przez 60 sekund odstępy między wystrzałami jeszcze bardziej się skracają (limit całkowitego skrócenia pozostaje bez zmian).
+11317	Przez 60 sekund wystrzeliwuje po 2 pociski (łączna moc około 1.5 raza większa od podstawowej).
+11318	Przez 60 sekund wydłuża się czas działania znaku i zwiększa moc pocisków przeciw oznaczonym wrogom.
+11319	Przez 60 sekund liczba kopii pocisku wzrasta do 2 (łączna liczba kopii jest ograniczona).
+11320	Przez 60 sekund liczba krążących mieczy wzrasta do 4, a liczba mieczy wystrzeliwanych jednocześnie do 2.
+11321	Przez 60 sekund miecz staje się większy i tworzy małą falę uderzeniową wokół miejsca upadku.
+11322	Przez 60 sekund atak uzupełniający zadaje obrażenia na niewielkim obszarze.
+11323	Przez 60 sekund wzrasta bonus do obrażeń, a atak dodatkowo napełnia BREAK bossów.
+11324	Przez 60 sekund zwiększa się redukcja obrażeń od pocisków.
+11325	Przez 60 sekund zwiększa się redukcja obrażeń zapewniana przez pancerz.
+11326	Przez 60 sekund liczba zmian celu +1.
+11327	Przez 60 sekund moc kart strzelających automatycznie jeszcze bardziej wzrasta.
+11328	Przez 60 sekund zwiększa się szansa na nałożenie efektu żywiołu.
+11329	Przez 60 sekund czas oczekiwania na następny wystrzał po chybieniu jeszcze bardziej się skraca.
+11330	Zysk z Combo
+11331	Zysk z Polowania
+11332	Królewska Nagroda
+11333	Zysk z Podróży
+11334	Zysk z Przetrwania
+11335	Mistrzostwo Combo
+11336	Mistrzostwo Polowania
+11337	Trening z Królem
+11338	Mistrzostwo Drogi
+11339	Mistrzostwo Przetrwania
+11340	Nagroda za Ryzyko
+11341	Niebiańskie Oblężenie
+11342	Rozdroża Przeznaczenia
+11343	Wielka Stawka
+11344	Nagroda Łańcuchowa
+11345	Żelazny Marsz
+11346	Polowanie na Trofea
+11347	Poza Horyzontem
+11348	Niezdobyta Twierdza
+11349	Przepełniona Ochrona
+11350	Ostateczna Zemsta
+11351	Uczta Rozbicia
+11352	Niezniszczalne Serce
+11353	Powietrzny Szał
+11354	Miażdżyciel Niebios
+11355	Doskonałe Pikowanie
+11356	Mistrzostwo Wyrzutu
+11357	Naddźwiękowe Ostrze
+11358	Płomień Odrodzenia
+11359	Wielka Eksplozja Tarczy
+11360	Krwawy Bastion
+11361	Chaos Absolutny
+11362	Pełne Skupienie
+11363	Władca BREAK
+11364	Nieskończony Wzrost
+11365	Ostateczne Przyspieszenie
+11366	Zakład Zagłady
+11367	Poza Kolejną Szansą
+11368	Przebudzenie ULTIMATE
+11369	Przez 60 sekund ilość MILE uzyskiwanych za serię trafień wzrasta ponad wartość Lv9 (odpowiednik Lv13).
+11370	Przez 60 sekund ilość MILE uzyskiwanych za pokonanie zwykłych wrogów wzrasta ponad wartość Lv9 (odpowiednik Lv13).
+11371	Przez 60 sekund bonus do MILE za bossów wzrasta ponad wartość Lv9 (odpowiednik Lv13).
+11372	Przez 60 sekund ilość MILE uzyskiwanych za każdy 1km wzrasta ponad wartość Lv9 (odpowiednik Lv13).
+11373	Przez 60 sekund ilość MILE uzyskiwanych co 30 sekund wzrasta ponad wartość Lv9 (odpowiednik Lv13).
+11374	Przez 60 sekund ilość EXP uzyskiwanych za serię trafień wzrasta ponad wartość Lv9 (odpowiednik Lv13; krzywa EXP nadal obowiązuje).
+11375	Przez 60 sekund ilość EXP uzyskiwanych za pokonanie zwykłych wrogów wzrasta ponad wartość Lv9 (odpowiednik Lv13; krzywa EXP nadal obowiązuje).
+11376	Przez 60 sekund bonus do EXP za bossów wzrasta ponad wartość Lv9 (odpowiednik Lv13; krzywa EXP nadal obowiązuje).
+11377	Przez 60 sekund ilość EXP uzyskiwanych za każdy 1km wzrasta ponad wartość Lv9 (odpowiednik Lv13; krzywa EXP nadal obowiązuje).
+11378	Przez 60 sekund ilość EXP uzyskiwanych co 30 sekund wzrasta ponad wartość Lv9 (odpowiednik Lv13; krzywa EXP nadal obowiązuje).
+11379	Przez 60 sekund zarówno niebezpieczeństwo, jak i nagrody wzrastają ponad wartości Lv9 (odpowiednik Lv13).
+11380	Przez 60 sekund zarówno ataki z góry, jak i nagrody wzrastają ponad wartości Lv9 (odpowiednik Lv13).
+11381	Przez 60 sekund zarówno niebezpieczeństwo, jak i nagrody na rozdrożach wzrastają ponad wartości Lv9 (odpowiednik Lv13).
+11382	Przez 60 sekund zarówno obrażenia otrzymywane od bossów, jak i nagrody za bossów wzrastają ponad wartości Lv9 (odpowiednik Lv13).
+11383	Przez 60 sekund nagrody łańcuchowe wzrastają ponad wartość Lv9 (odpowiednik Lv13).
+11384	Przez 60 sekund nagrody za nieprzerwany bieg wzrastają ponad wartość Lv9 (odpowiednik Lv13).
+11385	Przez 60 sekund nagrody za trofea wzrastają ponad wartość Lv9 (odpowiednik Lv13).
+11386	Przez 60 sekund nagrody za przebyty dystans wzrastają ponad wartość Lv9 (odpowiednik Lv13).
+11387	Przez 60 sekund liczba tymczasowych Shield i szybkość ich ponownej aktywacji wzrastają ponad wartości Lv9 (łączny limit nadal wynosi 3).
+11388	Przez 60 sekund współczynnik zamiany nadmiarowego leczenia na tymczasowe Shield wzrasta ponad wartość Lv9 (łączny limit nadal wynosi 3).
+11389	Przez 60 sekund czas trwania redukcji obrażeń i bonus do ataku po otrzymaniu silnego ciosu wzrastają ponad wartości Lv9.
+11390	Przez 60 sekund leczenie uzyskiwane dzięki BREAK wzrasta ponad wartość Lv9 (odstęp pozostaje bez zmian).
+11391	Przez 60 sekund leczenie oparte na maksymalnym HP oraz bonus do odzyskiwania Shield wzrastają ponad wartości Lv9.
+11392	Przez 60 sekund zmniejsza się wymagana liczba trafień bez lądowania, a bonus do ataku wzrasta.
+11393	Przez 60 sekund napełnianie BREAK atakami w powietrzu wzrasta ponad wartość Lv9.
+11394	Przez 60 sekund bonusy do szybkości i ataku po lądowaniu z pikowania wzrastają ponad wartości Lv9.
+11395	Przez 60 sekund bonus do ataku przeciw wrogom wyrzuconym w powietrze i efekt spowolnionego opadania wzrastają ponad wartości Lv9.
+11396	Przez 60 sekund bonusy do ataku i BREAK przy prędkości 130km/h lub większej wzrastają ponad wartości Lv9.
+11397	Przez 60 sekund leczenie i wzmocnienie przy odrodzeniu wzrastają ponad wartości Lv9 (nadal maksymalnie 1 raz na bieg).
+11398	Przez 60 sekund fala uderzeniowa powstająca przy zniszczeniu Shield staje się silniejsza, a odstęp między jej aktywacjami się skraca.
+11399	Przez 60 sekund współczynnik zamiany na krwawe tarcze i ich maksymalna liczba wzrastają ponad wartości Lv9.
+11400	Przez 60 sekund bonusy oparte na różnorodności żywiołów wzrastają ponad wartości Lv9.
+11401	Przez 60 sekund bonus za używanie tylko 1 rodzaju żywiołu wzrasta ponad wartość Lv9.
+11402	Przez 60 sekund bonusy do ataku i nagród za wrogów w stanie BREAK wzrastają ponad wartości Lv9.
+11403	Przez 60 sekund bonus do ataku za każdego pokonanego wroga i jego górny limit wzrastają ponad wartości Lv9 (po upływie czasu wracają do normy).
+11404	Przez 60 sekund bonusy do szybkości, ataku i BREAK od 80km wzrastają ponad wartości Lv9.
+11405	Przez 60 sekund zarówno niebezpieczeństwo, jak i nagrody wzrastają ponad wartości Lv9.
+11406	Przez 60 sekund wzmocnienie po przetrwaniu śmiertelnego ciosu wzrasta ponad wartość Lv9 (nadal maksymalnie 1 raz na bieg).
+11407	Przez 60 sekund wskaźnik ULTIMATE napełnia się 1.5 raza tak szybko jak zwykle, a obrażenia ULTIMATE przeciw bossom +20% (limit, zużycie i warunki aktywacji pozostają bez zmian).
+11408	Posiadany żywioł
+11409	Żywioł ognia
+11410	Żywioł lodu
+11411	Żywioł błyskawic
+11412	Żywioł wiatru
+11413	Żywioł krwi

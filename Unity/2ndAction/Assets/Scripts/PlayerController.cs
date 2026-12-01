@@ -1958,7 +1958,7 @@ public partial class PlayerController : MonoBehaviour
         if (!GameManager.Instance.NetPrecheckDamage(isFall, reason)) return;
         // 申告の返事を待つ間(通信の往復)に別の攻撃で重ねて申告しない(どのみちHOSTが無敵時間で弾く)。
         if (!isFall && Time.realtimeSinceStartup < netClaimPendingUntil) return;
-        NetMatch.RouteLocalDamage(isFall, ExpectedHitInvulnerability(isFall), reason);
+        NetMatch.RouteLocalDamage(isFall, ExpectedHitInvulnerability(isFall), reason, isFall ? 1f : CardDefense.ClaimMul(reason)); // 2026-12-02: 新しいカードの軽減(HOST が範囲を抑える)
         if (isFall)
         {
             // 落下はその場で復帰させないと落ち続けるため、リアクションは即座に行う(HPはHOSTの確定に従う)。

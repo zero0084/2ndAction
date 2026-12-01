@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: focus_mark
   cardName: FOCUS MARK
-  icon: {fileID: 2800000, guid: d2eac04591d130249bf9624f312b91e4, type: 3}
+  icon: {fileID: 2800000, guid: 5aedc95190d78944080a8cfbdce8fa07, type: 3}
   description: "\u4E3B\u653B\u6483\u3092\u5F53\u3066\u305F\u6575\u306B3\u79D2(Lv9\u30675\u79D2)\u5370\u3092\u4ED8\u3051\u308B\u3002\u30AB\u30FC\u30C9\u306E\u8FFD\u5C3E\u5F3E\u306F\u5370\u306E\u6575\u3092\u5148\u306B\u72D9\u3044\u3001\u5370\u306E\u6575\u3078\u306E\u30AB\u30FC\u30C9\u306E\u5F3E+10%(Lv9\u3067+30%)"
   category: 1
   sortOrder: 272

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: element_weave
   cardName: ELEMENT WEAVE
-  icon: {fileID: 2800000, guid: 19d26f2623d7e4c4c90ccb98228fde35, type: 3}
+  icon: {fileID: 2800000, guid: cc163e75ae5aa5544b1915fcf69f8686, type: 3}
   description: "\u30AB\u30FC\u30C9\u306E\u5F3E\u306B\u3001\u6301\u3063\u3066\u3044\u308B\u5C5E\u60271\u7A2E\u985E\u3092\u5F31\u304F\u4E57\u305B\u308B(\u30C7\u30C3\u30AD\u3067\u524D\u306B\u3042\u308B\u5C5E\u6027\u30AB\u30FC\u30C9\u3092\u512A\u5148\u3002\u78BA\u738725%\u3001Lv9\u306755%)\u3002\u9078\u3070\u308C\u305F\u5C5E\u6027\u306F\u5F3E\u306E\u8272\u3068\u8A73\u7D30\u3067\u5206\u304B\u308B"
   category: 5
   sortOrder: 282

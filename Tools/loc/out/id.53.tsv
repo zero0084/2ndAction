@@ -1,0 +1,284 @@
+11130	Saat melakukan serangan utama, sebuah pedang kecil meluncur lurus ke depan (1 pedang per serangan, maksimal sekali setiap 0.45 detik). Berbeda dengan gelombang tebasan SONIC BLADE, ini adalah pedang fisik yang mendapat manfaat dari penguatan proyektil lurus seperti PIERCE TUNING.
+11131	Serangan utama di darat meningkatkan pengisian BREAK bos (+10%, +30% pada Lv9). Tidak berlaku untuk serangan udara atau serangan tambahan kartu.
+11132	Jika ada musuh di depan, menembakkan proyektil lurus ke depan secara berkala. Tidak memerlukan serangan utama. Interval: 1.6 detik (1.0 detik pada Lv9).
+11133	Jika ada musuh di depan, menembakkan 1 proyektil lurus dan 1 proyektil pelacak secara berkala. Interval: 2.0 detik (1.4 detik pada Lv9).
+11134	Damage serangan utama +15% (+39% pada Lv9) terhadap musuh dengan sisa HP 30% atau kurang (40% pada Lv9).
+11135	Damage serangan utama +12% (+36% pada Lv9) terhadap musuh yang sedang menyerang, selama fase serangannya dapat mengenai sasaran.
+11136	Jika ada musuh di depan, menembakkan peluru meriam dengan lintasan melengkung secara berkala, menghasilkan ledakan kecil saat mengenai sasaran. Interval: 2.4 detik (1.8 detik pada Lv9).
+11137	【Kontrak】Kekuatan proyektil lurus, peluru meriam, dan bilah yang kembali dari kartu +20% (+50% pada Lv9), penetrasi +1 (+2 pada Lv9). Sebagai gantinya, interval penembakannya bertambah 25%.
+11138	Mengenai musuh dengan serangan utama mengurangi damage kontak dan serangan jarak dekat dari musuh tersebut sebesar 15% (35% pada Lv9) selama 2 detik (3 detik pada Lv9).
+11139	Mengalahkan musuh biasa dengan serangan utama sedikit mendorong hingga 2 musuh biasa di sekitar (4 pada Lv9) dalam radius 2.0m (3.0m pada Lv9), tanpa memberikan damage. Tidak berlaku untuk bos, musuh yang kebal terhadap dorongan, atau musuh event.
+11140	Batas waktu untuk mempertahankan hit beruntun +0.3 detik (+0.9 detik pada Lv9). Tidak meningkatkan jumlah atau pengali kombo secara langsung. Hit dari serangan tambahan kartu tidak dihitung sebagai hit beruntun.
+11141	Proyektil lurus dan pedang lurus dari kartu baru (FOLLOW BLADE/CRUISE SHOT/proyektil lurus CROSSFIRE/BLOODFROST) menembus 1 musuh tambahan (2 pada Lv5, 3 pada Lv9). Tidak menyerang sendiri.
+11142	Bilah berputar mengelilingimu (1 pada Lv1–4, 2 pada Lv5–9). Musuh yang sama dapat terkena maksimal sekali setiap 0.5 detik.
+11143	Damage yang diterima dari proyektil musuh (peluru dan bola api) -10% (-30% pada Lv9). Tidak berlaku untuk damage kontak, serangan jarak dekat, atau rintangan.
+11144	【Kontrak】3 bilah berputar yang kuat. Sebagai gantinya, 1 hati dari HP maksimum disegel.
+11145	2 bilah berputar. Selain itu, menghancurkan 1 proyektil musuh yang dapat dihancurkan di sekitar setiap 6 detik (4 detik pada Lv9), terpisah dari Shield. Tidak menghancurkan proyektil yang tidak dapat dihancurkan atau proyektil khusus Malaikat Maut.
+11146	Jika ada musuh di depan, menembakkan proyektil kristal secara berkala. Saat mengenai sasaran, proyektil memantul sekali ke musuh lain di sekitar (kekuatan setelah pantulan 70%). Interval: 1.8 detik (1.2 detik pada Lv9).
+11147	Jika ada musuh di depan, menembakkan tombak secara berkala yang memberikan efek dingin (memperlambat) dan pendarahan pada musuh yang terkena. Menembus 1 musuh. Interval: 2.6 detik (1.8 detik pada Lv9).
+11148	Jarak terpental saat terkena serangan di darat -25% (-65% pada Lv9). Mulai Lv5, waktu pemulihan setelah terkena serangan juga berkurang (-20% pada Lv9). Damage tidak berubah.
+11149	Damage akibat menabrak dinding, rintangan, atau duri di langit-langit -20% (-50% pada Lv9). Tidak berlaku untuk serangan musuh atau jatuh.
+11150	【Kontrak】HP maksimum +1 hati (2 pada Lv4, 3 pada Lv7) dan damage yang diterima -8% (-16% pada Lv9). Sebagai gantinya, pemulihan HP yang diterima berkurang 30%.
+11151	Memberikan 1 Shield (maksimal 3 secara keseluruhan). Saat memblokir proyektil musuh dengan Shield, menembakkan proyektil pantulan yang lemah ke musuh di sekitar (maksimal sekali setiap 1 detik).
+11152	1 kristal lemah berputar mengelilingimu. Saat memblokir dengan Shield, kristal bersinar, memperkuat hit serangan utama berikutnya, dan menghasilkan gelombang kejut kecil. Menyimpan maksimal 1 muatan.
+11153	【Kontrak】Kekuatan bilah berputar +20% (+50% pada Lv9). Interval hit terhadap musuh yang sama berkurang dari 0.5 menjadi 0.375 detik. Sebagai gantinya, radius putaran berkurang 20%.
+11154	Saat melakukan serangan utama, menembakkan proyektil cahaya yang mengejar musuh (1 per serangan, maksimal sekali setiap 0.5 detik).
+11155	Kemampuan berbelok proyektil pelacak kartu +25% (+65% pada Lv9). Tidak menyerang sendiri.
+11156	【Kontrak】Pendamping sihir mengikutimu dan menembakkan 2 proyektil sihir pelacak secara berkala. Interval: 2.4 detik (1.6 detik pada Lv9). Sebagai gantinya, 1 hati dari HP maksimum disegel.
+11157	Lompatan di udara +1. Saat melakukan serangan utama di udara, menembakkan proyektil sihir pelacak (maksimal sekali setiap 0.6 detik).
+11158	Damage terhadap musuh yang berjarak 3.5m atau lebih +8% (+24% pada Lv9). Sangat efektif untuk karakter jarak jauh dan proyektil kartu.
+11159	Jika ada musuh di depan, melemparkan bilah ke depan secara berkala. Bilah kembali ke pemain dan mengenai musuh masing-masing sekali saat pergi dan kembali. Interval: 2.2 detik (1.6 detik pada Lv9).
+11160	Jika ada musuh di depan, menghujani area sekitar mereka dengan panah cahaya secara berkala. 3 panah (4 pada Lv5, 5 pada Lv9). Interval: 3.0 detik (2.2 detik pada Lv9).
+11161	Damage yang diterima dari serangan musuh -25% (-55% pada Lv9) selama meluncur turun dengan serangan ke bawah.
+11162	Lompatan di udara +1. Damage pertama yang diterima di udara setelah meninggalkan tanah berkurang 30% (60% pada Lv9). Efek siap kembali saat mendarat.
+11163	Jarak tempuh proyektil kartu (lurus/pelacak/peluru meriam/kembali) +15% (+45% pada Lv9). Tidak menyerang sendiri.
+11164	Lompatan di udara +1. Setelah mengenai musuh di udara dan mendarat, serangan utama di darat berikutnya dalam 2 detik meningkatkan pengisian BREAK bos sebesar 20% (50% pada Lv9).
+11165	【Kontrak】Lompatan di udara +1 (+2 pada Lv4, +3 pada Lv7) dan jangkauan serangan udara +10% (+30% pada Lv9). Sebagai gantinya, 1 hati dari HP maksimum disegel.
+11166	Interval penembakan kartu otomatis -8% (-20% pada Lv9) dan jarak tempuh proyektil +10% (+30% pada Lv9). Tidak menyerang sendiri.
+11167	Jika ada musuh di depan, menembakkan bola sihir pelacak secara berkala. Tidak memerlukan serangan utama. Interval: 1.8 detik (1.2 detik pada Lv9).
+11168	Hit serangan utama menandai musuh selama 3 detik (5 detik pada Lv9). Proyektil pelacak kartu memprioritaskan musuh bertanda, dan damage proyektil kartu terhadap mereka meningkat 10% (30% pada Lv9).
+11169	【Kontrak】Proyektil lurus dan pelacak dari kartu menghasilkan 1 salinan kecil dengan kekuatan 40% (60% pada Lv9). Salinan tidak menghasilkan salinan lain, dan bilah berputar tidak disalin. Sebagai gantinya, kekuatan serangan utama -10% (kekuatan proyektil kartu tidak berkurang).
+11170	2 pedang berputar mengelilingimu. Setiap 3.0 detik (2.0 detik pada Lv9), 1 pedang diluncurkan ke musuh di sekitar. Pedang yang diluncurkan kembali setelah 1 detik.
+11171	Hit serangan utama memberikan tanda bayangan pada musuh. Sesaat kemudian, pedang hitam jatuh dari atasnya. Sekali setiap 1.2 detik (0.8 detik pada Lv9).
+11172	Jika serangan tambahan dari 2 kartu berbeda mengenai musuh yang sama dalam 1 detik, 1 serangan susulan terpicu (maksimal sekali setiap 1.5 detik per musuh). Serangan susulan ini tidak dihitung dalam syarat pemicu.
+11173	Jika serangan utama dan serangan tambahan kartu mengenai musuh yang sama dalam 1.5 detik, hit serangan utama berikutnya memberikan damage +25% (+55% pada Lv9). Menyimpan maksimal 1 muatan.
+11174	【Kontrak】Damage proyektil musuh -15% (-35% pada Lv9), serta mengurangi jarak terpental akibat proyektil. Sebagai gantinya, damage kontak dengan musuh +20%.
+11175	Setelah 12 hit dengan proyektil kartu (8 pada Lv9), memperoleh 1 muatan zirah yang mengurangi damage serangan musuh berikutnya sebesar 40% (70% pada Lv9). Maksimal 1 muatan; tidak dapat diisi ulang selama 3 detik setelah digunakan.
+11176	Jika target proyektil pelacak kartu dikalahkan sebelum terkena, proyektil mencari musuh lain (1 kali, 2 kali pada Lv5).
+11177	【Kontrak】Kekuatan kartu penembak otomatis +15% (+35% pada Lv9) dan interval penembakan -10% (-20% pada Lv9). Sebagai gantinya, kecepatan serangan utama -12%.
+11178	Proyektil kartu memperoleh efek lemah dari 1 elemen yang dimiliki (memprioritaskan kartu elemen yang berada paling awal dalam dek; peluang 25%, 55% pada Lv9). Elemen terpilih terlihat dari warna proyektil dan detail kartu.
+11179	Jika proyektil kartu menghilang tanpa mengenai musuh, sisa waktu tunggu hingga tembakan berikutnya dari kartu tersebut berkurang 15% (35% pada Lv9). Salinan tidak dihitung dan interval minimum penembakan tidak berubah.
+11180	Serangan utama: pedang kecil, kekuatan {0}, sekali setiap {1} detik
+11181	Pengisian BREAK serangan utama di darat +{0}%
+11182	Proyektil lurus setiap {1} detik, kekuatan {0}
+11183	Setiap {2} detik: proyektil lurus kekuatan {0} + pelacak kekuatan {1}
+11184	Serangan utama +{0}% terhadap musuh dengan HP ≤{1}%
+11185	Serangan utama +{0}% terhadap musuh yang menyerang
+11186	Peluru meriam setiap {2} detik: ledakan kekuatan {0}, radius {1}m
+11187	Kekuatan lurus/meriam/kembali +{0}%, penetrasi +{1}, interval +25%
+11188	Damage kontak/jarak dekat dari musuh yang terkena -{0}% selama {1} detik
+11189	Saat mengalahkan musuh: dorong hingga {1} musuh biasa dalam radius {0}m
+11190	Batas waktu hit beruntun +{0} detik
+11191	Penetrasi proyektil lurus kartu +{0}
+11192	{1} bilah berputar, kekuatan {0}
+11193	Damage proyektil musuh -{0}%
+11194	3 bilah berputar, kekuatan {0}; 1 hati disegel
+11195	2 bilah berputar, kekuatan {0}; hancurkan 1 proyektil musuh setiap {1} detik
+11196	Kristal setiap {1} detik, kekuatan {0}, {2} pantulan
+11197	Tombak setiap {1} detik, kekuatan {0}, dingin + pendarahan
+11198	Jarak terpental di darat -{0}%, waktu pemulihan -{1}%
+11199	Damage dinding/rintangan -{0}%
+11200	Damage diterima -{0}%, pemulihan HP diterima -30%
+11201	Shield +1; pantulkan proyektil yang diblokir, kekuatan {0}
+11202	Kristal berputar, kekuatan {0}; blokir dengan Shield: serangan utama berikutnya +{1}% dan gelombang kejut
+11203	Kekuatan bilah berputar +{0}%, interval hit -25%, radius -20%
+11204	Serangan utama: proyektil pelacak, kekuatan {0}, sekali setiap {1} detik
+11205	Kemampuan berbelok proyektil pelacak kartu +{0}%
+11206	2 proyektil sihir pelacak setiap {1} detik, kekuatan {0}; 1 hati disegel
+11207	Lompatan udara +1; serangan utama di udara: sihir pelacak, kekuatan {0}
+11208	Damage +{0}% terhadap musuh berjarak 3.5m atau lebih
+11209	Bilah kembali setiap {1} detik, kekuatan {0} (pergi/kembali)
+11210	{1} panah cahaya setiap {2} detik, kekuatan {0}
+11211	Damage serangan musuh -{0}% saat meluncur turun dengan serangan ke bawah
+11212	Lompatan udara +1; damage pertama di udara setelah lepas landas -{0}%
+11213	Jarak tempuh proyektil kartu +{0}%
+11214	Lompatan udara +1; hit di udara lalu mendarat → BREAK serangan utama di darat berikutnya +{0}%
+11215	Lompatan udara +{1}, jangkauan serangan udara +{0}%; 1 hati disegel
+11216	Interval penembakan kartu otomatis -{0}%, jarak tempuh +{1}%
+11217	Bola sihir pelacak setiap {1} detik, kekuatan {0}
+11218	Tanda serangan utama selama {1} detik; damage proyektil kartu terhadap musuh bertanda +{0}%
+11219	1 salinan proyektil kartu, kekuatan {0}%; serangan utama -10%
+11220	2 pedang berputar, kekuatan {0}; pedang pelacak setiap {2} detik, kekuatan {1}
+11221	Tanda serangan utama → pedang bayangan, kekuatan {0}, sekali setiap {1} detik
+11222	Hit proyektil dari 2 kartu berbeda → serangan susulan, kekuatan {0}
+11223	Serangan utama + proyektil kartu → serangan utama berikutnya +{0}%
+11224	Damage proyektil -{0}%, damage kontak +20%
+11225	{1} hit proyektil kartu memberikan zirah → damage berikutnya yang diterima -{0}%
+11226	Jumlah pencarian ulang target proyektil pelacak: {0}
+11227	Kekuatan kartu otomatis +{0}%, interval -{1}%, kecepatan serangan utama -12%
+11228	Elemen proyektil kartu ({1}): peluang {0}%
+11229	Proyektil meleset → waktu tunggu tembakan berikutnya -{0}%
+11230	Tiga Pedang Susulan
+11231	Segel Penghancur Agung
+11232	Tembakan Jelajah Ganda
+11233	Tembakan Silang
+11234	Segel Penghabisan
+11235	Intersepsi Sempurna
+11236	Meriam Bulan Purnama
+11237	Kontrak Pengepungan
+11238	Perisai Garda Depan
+11239	Pemecah Gerombolan
+11240	Kombo Tiada Henti
+11241	Penetrasi Terasah
+11242	Cincin Empat Bilah
+11243	Tembok Kristal
+11244	Sangkar Baja
+11245	Kristal Pelindung
+11246	Kristal Resonansi
+11247	Tombak Es Darah
+11248	Jangkar Tak Tergoyahkan
+11249	Pelindung Benturan
+11250	Hati Tersegel
+11251	Benteng Cermin
+11252	Bulan Purnama Kristal
+11253	Orbit Rapat Sempurna
+11254	Cahaya Pemandu Kembar
+11255	Pembaca Angin
+11256	Tarian Pendamping Sihir
+11257	Panduan Langit
+11258	Segel Jarak Jauh
+11259	Kembalinya Bilah Agung
+11260	Hujan Meteor
+11261	Perisai Suci Terjunan
+11262	Sayap Pelindung
+11263	Angin Pendorong Dahsyat
+11264	Gelombang Kejut Pendaratan
+11265	Kontrak Langit
+11266	Mantra Abadi
+11267	Lentera Sihir Kembar
+11268	Bidikan Mutlak
+11269	Pembelahan Berganda
+11270	Formasi Seribu Pedang
+11271	Pasak Bayangan Raksasa
+11272	Titik Konvergensi
+11273	Bilah Resonansi
+11274	Pembelokan Sempurna
+11275	Benteng Sihir
+11276	Segel Kembali
+11277	Harga Mantra
+11278	Benang Tujuh Warna
+11279	Mantra Berantai
+11280	Selama 60 detik, 2 pedang kecil tambahan muncul di kedua sisi pedang kecil awal (kekuatan total sekitar 1.5 kali). Kekuatan pedang juga meningkat.
+11281	Selama 60 detik, pengisian BREAK dari serangan utama di darat semakin meningkat.
+11282	Selama 60 detik, menembakkan 2 proyektil sekaligus (kekuatan total sekitar 1.5 kali). Interval penembakan juga berkurang.
+11283	Selama 60 detik, kedua proyektil menjadi lebih kuat dan proyektil lurus menembus 1 musuh.
+11284	Selama 60 detik, bonus damage dan ambang sisa HP musuh yang terpengaruh meningkat.
+11285	Selama 60 detik, bonus damage meningkat dan pengisian BREAK terhadap bos yang sedang menyerang juga +10%.
+11286	Selama 60 detik, jangkauan dan kekuatan ledakan meningkat.
+11287	Selama 60 detik, kekuatan semakin meningkat dan kehilangan kekuatan setelah menembus musuh berkurang.
+11288	Selama 60 detik, pengurangan damage dan durasinya meningkat.
+11289	Selama 60 detik, jangkauan dorongan dan jumlah musuh yang dapat didorong meningkat.
+11290	Selama 60 detik, batas waktu hit beruntun semakin panjang.
+11291	Selama 60 detik, penetrasi tambahan +1.
+11292	Selama 60 detik, jumlah bilah menjadi 4 dan kekuatannya juga meningkat.
+11293	Selama 60 detik, pengurangan damage meningkat.
+11294	Selama 60 detik, jumlah bilah menjadi 5 dan kekuatannya juga meningkat.
+11295	Selama 60 detik, interval penghancuran proyektil berkurang dan proyektil yang dihancurkan berubah menjadi kristal pelacak lemah yang meluncur ke arah musuh.
+11296	Selama 60 detik, jumlah pantulan +1.
+11297	Selama 60 detik, kekuatan tombak serta efek dingin dan pendarahan meningkat.
+11298	Selama 60 detik, jarak terpental semakin berkurang dan pemulihan setelah terkena serangan menjadi lebih cepat.
+11299	Selama 60 detik, pengurangan damage meningkat.
+11300	Selama 60 detik, HP maksimum dan pengurangan damage meningkat (kembali normal setelah durasi berakhir).
+11301	Selama 60 detik, kekuatan dan kemampuan pelacakan proyektil pantulan meningkat.
+11302	Selama 60 detik, kristal dan hit yang diperkuat setelah memblokir menjadi lebih kuat.
+11303	Selama 60 detik, kekuatan bilah berputar semakin meningkat (radius putaran yang kecil tetap dipertahankan).
+11304	Selama 60 detik, menembakkan 2 proyektil sekaligus (kekuatan total sekitar 1.5 kali).
+11305	Selama 60 detik, kemampuan berbelok proyektil pelacak semakin meningkat.
+11306	Selama 60 detik, menembakkan 3 proyektil sekaligus.
+11307	Selama 60 detik, jumlah lompatan di udara meningkat dan jumlah proyektil sihir pelacak menjadi 2.
+11308	Selama 60 detik, bonus damage meningkat.
+11309	Selama 60 detik, bilah menjadi lebih besar dan hit pada perjalanan kembali menjadi lebih kuat.
+11310	Selama 60 detik, jumlah panah dan jangkauan efeknya meningkat.
+11311	Selama 60 detik, pengurangan damage meningkat dan efeknya bertahan hingga 0.5 detik setelah mendarat.
+11312	Selama 60 detik, jumlah lompatan di udara dan pengurangan damage meningkat.
+11313	Selama 60 detik, jarak tempuh proyektil semakin meningkat.
+11314	Selama 60 detik, jumlah lompatan di udara meningkat dan serangan yang diperkuat setelah mendarat juga menghasilkan gelombang kejut kecil.
+11315	Selama 60 detik, jumlah lompatan di udara dan jangkauan serangan udara meningkat.
+11316	Selama 60 detik, interval penembakan semakin berkurang (batas maksimum pengurangan total interval tidak berubah).
+11317	Selama 60 detik, menembakkan 2 proyektil sekaligus (kekuatan total sekitar 1.5 kali).
+11318	Selama 60 detik, durasi tanda dan kekuatan proyektil terhadap musuh bertanda meningkat.
+11319	Selama 60 detik, jumlah salinan proyektil menjadi 2 (jumlah total salinan tetap dibatasi).
+11320	Selama 60 detik, jumlah pedang berputar menjadi 4 dan jumlah pedang yang diluncurkan menjadi 2.
+11321	Selama 60 detik, pedang menjadi lebih besar dan menghasilkan gelombang kejut kecil di sekitar titik jatuhnya.
+11322	Selama 60 detik, serangan susulan memberikan damage dalam area kecil.
+11323	Selama 60 detik, bonus damage meningkat dan serangan juga mengisi BREAK bos.
+11324	Selama 60 detik, pengurangan damage proyektil meningkat.
+11325	Selama 60 detik, pengurangan damage yang diberikan zirah meningkat.
+11326	Selama 60 detik, jumlah pencarian ulang target +1.
+11327	Selama 60 detik, kekuatan kartu penembak otomatis semakin meningkat.
+11328	Selama 60 detik, peluang penerapan efek elemen meningkat.
+11329	Selama 60 detik, waktu tunggu tembakan berikutnya setelah proyektil meleset semakin berkurang.
+11330	Pendapatan Kombo
+11331	Pendapatan Buruan
+11332	Hadiah Kerajaan
+11333	Pendapatan Perjalanan
+11334	Pendapatan Bertahan Hidup
+11335	Penguasaan Kombo
+11336	Penguasaan Berburu
+11337	Ujian Kerajaan
+11338	Penguasaan Perjalanan
+11339	Penguasaan Bertahan Hidup
+11340	Hadiah Bahaya
+11341	Kepungan Langit
+11342	Persimpangan Takdir
+11343	Taruhan Besar
+11344	Hadiah Berantai
+11345	Barisan Besi
+11346	Perburuan Trofi
+11347	Melampaui Cakrawala
+11348	Benteng Tak Tertembus
+11349	Perlindungan Melimpah
+11350	Pembalasan Tertinggi
+11351	Jamuan Kehancuran
+11352	Hati Tak Terhancurkan
+11353	Amukan Udara
+11354	Penghancur Langit
+11355	Terjunan Sempurna
+11356	Penguasaan Lontaran
+11357	Bilah Supersonik
+11358	Api Kebangkitan
+11359	Ledakan Perisai Dahsyat
+11360	Benteng Darah
+11361	Kekacauan Tertinggi
+11362	Fokus Mutlak
+11363	Penguasa BREAK
+11364	Pertumbuhan Tanpa Batas
+11365	Percepatan Terakhir
+11366	Taruhan Kehancuran
+11367	Melampaui Kesempatan Kedua
+11368	Kebangkitan ULTIMATE
+11369	Selama 60 detik, MILE yang diperoleh dari hit beruntun meningkat melampaui Lv9 (setara Lv13).
+11370	Selama 60 detik, MILE yang diperoleh dari mengalahkan musuh biasa meningkat melampaui Lv9 (setara Lv13).
+11371	Selama 60 detik, bonus MILE dari bos meningkat melampaui Lv9 (setara Lv13).
+11372	Selama 60 detik, MILE yang diperoleh setiap 1km meningkat melampaui Lv9 (setara Lv13).
+11373	Selama 60 detik, MILE yang diperoleh setiap 30 detik meningkat melampaui Lv9 (setara Lv13).
+11374	Selama 60 detik, EXP yang diperoleh dari hit beruntun meningkat melampaui Lv9 (setara Lv13; kurva EXP tetap berlaku).
+11375	Selama 60 detik, EXP yang diperoleh dari mengalahkan musuh biasa meningkat melampaui Lv9 (setara Lv13; kurva EXP tetap berlaku).
+11376	Selama 60 detik, bonus EXP dari bos meningkat melampaui Lv9 (setara Lv13; kurva EXP tetap berlaku).
+11377	Selama 60 detik, EXP yang diperoleh setiap 1km meningkat melampaui Lv9 (setara Lv13; kurva EXP tetap berlaku).
+11378	Selama 60 detik, EXP yang diperoleh setiap 30 detik meningkat melampaui Lv9 (setara Lv13; kurva EXP tetap berlaku).
+11379	Selama 60 detik, bahaya dan hadiah sama-sama meningkat melampaui Lv9 (setara Lv13).
+11380	Selama 60 detik, serangan dari atas dan hadiah sama-sama meningkat melampaui Lv9 (setara Lv13).
+11381	Selama 60 detik, bahaya dan hadiah di persimpangan sama-sama meningkat melampaui Lv9 (setara Lv13).
+11382	Selama 60 detik, damage yang diterima dari bos dan hadiah dari bos sama-sama meningkat melampaui Lv9 (setara Lv13).
+11383	Selama 60 detik, hadiah berantai meningkat melampaui Lv9 (setara Lv13).
+11384	Selama 60 detik, hadiah untuk terus berlari meningkat melampaui Lv9 (setara Lv13).
+11385	Selama 60 detik, hadiah trofi meningkat melampaui Lv9 (setara Lv13).
+11386	Selama 60 detik, hadiah jarak tempuh meningkat melampaui Lv9 (setara Lv13).
+11387	Selama 60 detik, jumlah Shield sementara dan kecepatan aktivasi ulangnya meningkat melampaui Lv9 (jumlah maksimum keseluruhan tetap 3).
+11388	Selama 60 detik, persentase konversi kelebihan pemulihan HP menjadi Shield sementara meningkat melampaui Lv9 (jumlah maksimum keseluruhan tetap 3).
+11389	Selama 60 detik, durasi pengurangan damage dan bonus serangan setelah menerima serangan kuat meningkat melampaui Lv9.
+11390	Selama 60 detik, pemulihan HP dari BREAK meningkat melampaui Lv9 (interval tidak berubah).
+11391	Selama 60 detik, pemulihan berdasarkan HP maksimum dan bonus pemulihan Shield meningkat melampaui Lv9.
+11392	Selama 60 detik, jumlah hit yang diperlukan tanpa mendarat berkurang dan bonus serangan meningkat.
+11393	Selama 60 detik, pengisian BREAK dari serangan udara meningkat melampaui Lv9.
+11394	Selama 60 detik, bonus kecepatan dan serangan setelah mendarat dari terjunan meningkat melampaui Lv9.
+11395	Selama 60 detik, bonus serangan terhadap musuh yang terlontar ke udara dan efek jatuh perlahan meningkat melampaui Lv9.
+11396	Selama 60 detik, bonus serangan dan BREAK pada kecepatan 130km/h atau lebih meningkat melampaui Lv9.
+11397	Selama 60 detik, pemulihan HP dan penguatan saat bangkit kembali meningkat melampaui Lv9 (tetap hanya 1 kali per sesi lari).
+11398	Selama 60 detik, gelombang kejut saat Shield hancur menjadi lebih kuat dan interval aktivasinya berkurang.
+11399	Selama 60 detik, persentase konversi menjadi perisai darah dan jumlah maksimumnya meningkat melampaui Lv9.
+11400	Selama 60 detik, bonus berdasarkan keragaman elemen meningkat melampaui Lv9.
+11401	Selama 60 detik, bonus dari penggunaan 1 jenis elemen meningkat melampaui Lv9.
+11402	Selama 60 detik, bonus serangan dan hadiah terhadap musuh dalam kondisi BREAK meningkat melampaui Lv9.
+11403	Selama 60 detik, bonus serangan per musuh yang dikalahkan dan batas maksimumnya meningkat melampaui Lv9 (kembali normal setelah durasi berakhir).
+11404	Selama 60 detik, bonus kecepatan, serangan, dan BREAK mulai dari 80km meningkat melampaui Lv9.
+11405	Selama 60 detik, bahaya dan hadiah sama-sama meningkat melampaui Lv9.
+11406	Selama 60 detik, penguatan setelah bertahan dari serangan mematikan meningkat melampaui Lv9 (tetap hanya 1 kali per sesi lari).
+11407	Selama 60 detik, pengukur ULTIMATE terisi 1.5 kali lebih cepat dan damage ULTIMATE terhadap bos +20% (batas maksimum, konsumsi, dan syarat aktivasi tidak berubah).
+11408	Elemen yang dimiliki
+11409	Elemen Api
+11410	Elemen Es
+11411	Elemen Petir
+11412	Elemen Angin
+11413	Elemen Darah

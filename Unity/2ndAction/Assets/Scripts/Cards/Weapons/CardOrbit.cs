@@ -20,7 +20,7 @@ public class CardOrbit : MonoBehaviour
     float angle, rearmTimer;
     int hidden; // SWORD ARRAY: 撃ち出して戻るまで隠す刃の数
 
-    class Blade { public GameObject go; public Collider2D col; public PlayerAttackInfo info; public SpriteRenderer sr; public Transform vis; }
+    class Blade { public GameObject go; public Collider2D col; public PlayerAttackInfo info; public SpriteRenderer sr; public Transform vis; public TrailRenderer tr; }
 
     public static CardOrbit Ensure(string cardId)
     {
@@ -48,7 +48,9 @@ public class CardOrbit : MonoBehaviour
         All.Remove(this);
     }
 
+    public const float VisualMul = 1.3f; // 2026-12-02: 見た目だけ大きく(判定 colliderSize は変えない)
     public int Count => blades.Count;
+    public void ClearTrails() { foreach (var b in blades) if (b.tr != null) b.tr.Clear(); }
     public void SetHidden(int n) { hidden = Mathf.Clamp(n, 0, blades.Count); }
     public int Hidden => hidden;
     public Vector3 BladePosition(int i) => i >= 0 && i < blades.Count && blades[i].go != null ? blades[i].go.transform.position : transform.position;
@@ -66,11 +68,18 @@ public class CardOrbit : MonoBehaviour
         PlayerController.TagAttackObject(go, null);
         var vis = new GameObject("Visual");
         vis.transform.SetParent(go.transform, false);
-        vis.transform.localScale = new Vector3(visualScale.x, visualScale.y, 1f);
+        vis.transform.localScale = new Vector3(visualScale.x, visualScale.y, 1f) * VisualMul;
         var sr = vis.AddComponent<SpriteRenderer>();
         sr.sprite = sprite != null ? sprite : KitArt.WhiteSprite();
         sr.color = tint; sr.sortingOrder = RenderOrder.CombatFx;
         var col = go.AddComponent<BoxCollider2D>(); col.isTrigger = true; col.size = colliderSize;
+        // 2026-12-02(第2段階): 回る軌跡を短く残す(どこを回っているか分かるように。見た目だけ)
+        var tr = go.AddComponent<TrailRenderer>();
+        tr.time = 0.16f; tr.minVertexDistance = 0.05f; tr.startWidth = 0.16f; tr.endWidth = 0.01f; tr.numCapVertices = 2;
+        tr.sharedMaterial = SharedMaterials.SpritesDefault; tr.sortingOrder = RenderOrder.CombatFx - 1;
+        var g = new Gradient();
+        g.SetKeys(new[] { new GradientColorKey(tint, 0f), new GradientColorKey(tint, 1f) }, new[] { new GradientAlphaKey(0.55f * Mathf.Clamp01(GameSettings.GlowIntensity + 0.2f), 0f), new GradientAlphaKey(0f, 1f) });
+        tr.colorGradient = g;
         var rb = go.AddComponent<Rigidbody2D>(); rb.bodyType = RigidbodyType2D.Kinematic; rb.gravityScale = 0f;
         go.AddComponent<CardWeaponHit>().cardId = cardId;
         var info = go.AddComponent<PlayerAttackInfo>();
@@ -78,7 +87,7 @@ public class CardOrbit : MonoBehaviour
         info.knockbackScale = 0f; info.hitStop = 0f; info.suppressHitStop = true; info.suppressKnockback = true; info.fixedReach = true;
         info.cardHit = (v, d) => { HitsTotal++; CardWeapons.OnOrbitHit(this, v, d); };
         info.victimScale = v => CardWeapons.OrbitVictimMul(this, v);
-        return new Blade { go = go, col = col, info = info, sr = sr, vis = vis.transform };
+        return new Blade { go = go, col = col, info = info, sr = sr, vis = vis.transform, tr = tr };
     }
 
     public void Restyle()
@@ -87,7 +96,7 @@ public class CardOrbit : MonoBehaviour
         {
             if (b.sr == null) continue;
             b.sr.sprite = sprite != null ? sprite : KitArt.WhiteSprite(); b.sr.color = tint;
-            b.vis.localScale = new Vector3(visualScale.x, visualScale.y, 1f);
+            b.vis.localScale = new Vector3(visualScale.x, visualScale.y, 1f) * VisualMul;
             if (b.col is BoxCollider2D bc) bc.size = colliderSize;
         }
     }
@@ -116,6 +125,7 @@ public class CardOrbit : MonoBehaviour
             b.go.transform.rotation = Quaternion.Euler(0f, 0f, a * Mathf.Rad2Deg + 90f);
             if (spinVisual && b.vis != null) b.vis.Rotate(0f, 0f, 540f * dt);
             if (b.sr != null) b.sr.enabled = show;
+            if (b.tr != null && b.tr.emitting != show) { b.tr.emitting = show; if (!show) b.tr.Clear(); }
             b.info.damageScale = Mathf.Max(0.01f, want / eap);
             if (!show) { b.col.enabled = false; continue; }
             if (rearm)

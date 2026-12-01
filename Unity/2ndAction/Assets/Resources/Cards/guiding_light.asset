@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: guiding_light
   cardName: GUIDING LIGHT
-  icon: {fileID: 2800000, guid: 823c30315e793914890bc325aa665d95, type: 3}
+  icon: {fileID: 2800000, guid: ead8d4b9cf2882c4fabe7a135a739f10, type: 3}
   description: "\u4E3B\u653B\u6483\u3092\u51FA\u3059\u3068\u3001\u6575\u3092\u8FFD\u3044\u304B\u3051\u308B\u5149\u306E\u5F3E\u304C\u98DB\u3076(\u653B\u64831\u56DE\u306B1\u767A\u30010.5\u79D2\u306B1\u56DE\u307E\u3067)"
   category: 1
   sortOrder: 258

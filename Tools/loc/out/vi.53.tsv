@@ -1,0 +1,284 @@
+11130	Khi thực hiện đòn tấn công chính, một thanh kiếm nhỏ bay thẳng về phía trước (1 kiếm mỗi đòn, tối đa 1 lần mỗi 0.45 giây). Khác với sóng chém của SONIC BLADE, đây là kiếm vật lý và được hưởng các hiệu ứng cường hóa đạn bay thẳng như PIERCE TUNING.
+11131	Đòn tấn công chính trên mặt đất tăng lượng tích lũy BREAK của boss (+10%, +30% ở Lv9). Không áp dụng cho đòn tấn công trên không và đòn tấn công bổ sung từ thẻ.
+11132	Khi có kẻ địch phía trước, tự động bắn đạn bay thẳng theo định kỳ. Không cần thực hiện đòn tấn công chính. Khoảng cách giữa các lần bắn: 1.6 giây (1.0 giây ở Lv9).
+11133	Khi có kẻ địch phía trước, bắn 1 viên đạn bay thẳng và 1 viên đạn truy đuổi theo định kỳ. Khoảng cách giữa các lần bắn: 2.0 giây (1.4 giây ở Lv9).
+11134	Sát thương của đòn tấn công chính +15% (+39% ở Lv9) đối với kẻ địch còn không quá 30% HP (40% ở Lv9).
+11135	Sát thương của đòn tấn công chính +12% (+36% ở Lv9) đối với kẻ địch đang trong giai đoạn tấn công có thể đánh trúng mục tiêu.
+11136	Khi có kẻ địch phía trước, bắn đạn pháo theo quỹ đạo vòng cung theo định kỳ, gây vụ nổ nhỏ tại điểm va chạm. Khoảng cách giữa các lần bắn: 2.4 giây (1.8 giây ở Lv9).
+11137	【Khế ước】Uy lực của đạn bay thẳng, đạn pháo và lưỡi đao hồi quy từ thẻ +20% (+50% ở Lv9), xuyên thấu +1 (+2 ở Lv9). Đổi lại, khoảng cách giữa các lần bắn của chúng tăng 25%.
+11138	Khi đòn tấn công chính đánh trúng kẻ địch, sát thương va chạm và cận chiến nhận từ kẻ địch đó giảm 15% (35% ở Lv9) trong 2 giây (3 giây ở Lv9).
+11139	Khi tiêu diệt kẻ địch thường bằng đòn tấn công chính, đẩy nhẹ tối đa 2 kẻ địch thường gần đó (4 ở Lv9) trong bán kính 2.0m (3.0m ở Lv9), không gây sát thương. Không ảnh hưởng đến boss, kẻ địch miễn nhiễm đẩy lùi và kẻ địch sự kiện.
+11140	Thời gian trước khi chuỗi đánh trúng liên tiếp bị gián đoạn +0.3 giây (+0.9 giây ở Lv9). Không trực tiếp tăng số combo hoặc hệ số combo. Các đòn tấn công bổ sung từ thẻ không được tính vào chuỗi đánh trúng liên tiếp.
+11141	Đạn bay thẳng và kiếm bay thẳng của các thẻ mới (FOLLOW BLADE/CRUISE SHOT/đạn bay thẳng của CROSSFIRE/BLOODFROST) xuyên thêm 1 kẻ địch (2 ở Lv5, 3 ở Lv9). Không tự tấn công.
+11142	Tạo các lưỡi đao xoay quanh bạn (1 ở Lv1–4, 2 ở Lv5–9). Có thể đánh trúng cùng một kẻ địch tối đa 1 lần mỗi 0.5 giây.
+11143	Sát thương nhận từ đạn của kẻ địch (đạn và cầu lửa) -10% (-30% ở Lv9). Không áp dụng cho sát thương va chạm, cận chiến và chướng ngại vật.
+11144	【Khế ước】3 lưỡi đao xoay có uy lực cao. Đổi lại, phong ấn 1 trái tim HP tối đa.
+11145	2 lưỡi đao xoay. Ngoài ra, phá hủy 1 viên đạn địch có thể phá hủy ở gần mỗi 6 giây (4 giây ở Lv9), độc lập với Shield. Không thể phá hủy đạn bất khả phá hủy hoặc đạn đặc biệt của Tử thần.
+11146	Khi có kẻ địch phía trước, bắn đạn tinh thể theo định kỳ. Khi đánh trúng, đạn nảy 1 lần sang kẻ địch khác ở gần (uy lực sau khi nảy là 70%). Khoảng cách giữa các lần bắn: 1.8 giây (1.2 giây ở Lv9).
+11147	Khi có kẻ địch phía trước, phóng giáo theo định kỳ, gây hiệu ứng lạnh (làm chậm) và chảy máu lên kẻ địch bị đánh trúng. Xuyên qua 1 kẻ địch. Khoảng cách giữa các lần phóng: 2.6 giây (1.8 giây ở Lv9).
+11148	Khoảng cách bị đẩy lùi khi trúng đòn trên mặt đất -25% (-65% ở Lv9). Từ Lv5, thời gian hồi phục sau khi trúng đòn cũng giảm (-20% ở Lv9). Sát thương không thay đổi.
+11149	Sát thương do va vào tường, chướng ngại vật hoặc gai trên trần -20% (-50% ở Lv9). Không áp dụng cho đòn tấn công của kẻ địch hoặc sát thương do rơi.
+11150	【Khế ước】HP tối đa +1 trái tim (2 ở Lv4, 3 ở Lv7), sát thương nhận vào -8% (-16% ở Lv9). Đổi lại, lượng hồi phục HP nhận được giảm 30%.
+11151	Nhận 1 Shield (tổng cộng tối đa 3). Khi dùng Shield chặn đạn địch, bắn một viên đạn phản xạ có uy lực thấp về phía kẻ địch gần đó (tối đa 1 lần mỗi 1 giây).
+11152	1 tinh thể có uy lực thấp xoay quanh bạn. Khi chặn đòn bằng Shield, tinh thể phát sáng, cường hóa lần đánh trúng tiếp theo của đòn tấn công chính và tạo sóng xung kích nhỏ. Tích trữ tối đa 1 lần.
+11153	【Khế ước】Uy lực của lưỡi đao xoay +20% (+50% ở Lv9). Khoảng cách giữa các lần đánh trúng cùng một kẻ địch giảm từ 0.5 xuống 0.375 giây. Đổi lại, bán kính xoay giảm 20%.
+11154	Khi thực hiện đòn tấn công chính, bắn đạn ánh sáng truy đuổi kẻ địch (1 viên mỗi đòn, tối đa 1 lần mỗi 0.5 giây).
+11155	Khả năng đổi hướng của đạn truy đuổi từ thẻ +25% (+65% ở Lv9). Không tự tấn công.
+11156	【Khế ước】Một linh thú đồng hành đi theo bạn và bắn 2 viên đạn phép truy đuổi theo định kỳ. Khoảng cách giữa các lần bắn: 2.4 giây (1.6 giây ở Lv9). Đổi lại, phong ấn 1 trái tim HP tối đa.
+11157	Số lần nhảy trên không +1. Khi thực hiện đòn tấn công chính trên không, bắn đạn phép truy đuổi (tối đa 1 lần mỗi 0.6 giây).
+11158	Sát thương đối với kẻ địch cách từ 3.5m trở lên +8% (+24% ở Lv9). Đặc biệt hiệu quả với nhân vật tấn công tầm xa và đạn từ thẻ.
+11159	Khi có kẻ địch phía trước, ném lưỡi đao về phía trước theo định kỳ. Lưỡi đao quay về phía người chơi và có thể đánh trúng 1 lần ở mỗi lượt đi và về. Khoảng cách giữa các lần ném: 2.2 giây (1.6 giây ở Lv9).
+11160	Khi có kẻ địch phía trước, trút mưa tên ánh sáng xuống khu vực xung quanh chúng theo định kỳ. 3 mũi tên (4 ở Lv5, 5 ở Lv9). Khoảng cách giữa các lần bắn: 3.0 giây (2.2 giây ở Lv9).
+11161	Sát thương nhận từ đòn tấn công của kẻ địch -25% (-55% ở Lv9) trong lúc lao xuống bằng đòn tấn công hướng xuống.
+11162	Số lần nhảy trên không +1. Sát thương đầu tiên nhận trên không sau khi rời mặt đất giảm 30% (60% ở Lv9). Hiệu ứng được đặt lại khi tiếp đất.
+11163	Tầm bay của đạn từ thẻ (bay thẳng/truy đuổi/đạn pháo/hồi quy) +15% (+45% ở Lv9). Không tự tấn công.
+11164	Số lần nhảy trên không +1. Sau khi đánh trúng kẻ địch trên không và tiếp đất, đòn tấn công chính trên mặt đất tiếp theo trong vòng 2 giây tăng lượng tích lũy BREAK của boss thêm 20% (50% ở Lv9).
+11165	【Khế ước】Số lần nhảy trên không +1 (+2 ở Lv4, +3 ở Lv7), phạm vi tấn công trên không +10% (+30% ở Lv9). Đổi lại, phong ấn 1 trái tim HP tối đa.
+11166	Khoảng cách giữa các lần bắn của thẻ tự động -8% (-20% ở Lv9), tầm bay của đạn +10% (+30% ở Lv9). Không tự tấn công.
+11167	Khi có kẻ địch phía trước, tự động bắn một quả cầu phép truy đuổi theo định kỳ. Không cần thực hiện đòn tấn công chính. Khoảng cách giữa các lần bắn: 1.8 giây (1.2 giây ở Lv9).
+11168	Đòn tấn công chính đánh dấu kẻ địch bị đánh trúng trong 3 giây (5 giây ở Lv9). Đạn truy đuổi từ thẻ ưu tiên kẻ địch có dấu ấn, và sát thương của đạn từ thẻ đối với chúng +10% (+30% ở Lv9).
+11169	【Khế ước】Đạn bay thẳng và đạn truy đuổi từ thẻ tạo 1 bản sao nhỏ có uy lực 40% (60% ở Lv9). Bản sao không tạo thêm bản sao, và lưỡi đao xoay không được sao chép. Đổi lại, uy lực đòn tấn công chính -10% (không giảm uy lực đạn từ thẻ).
+11170	2 thanh kiếm xoay quanh bạn. Mỗi 3.0 giây (2.0 giây ở Lv9), phóng 1 thanh kiếm về phía kẻ địch gần đó. Thanh kiếm đã phóng quay trở lại sau 1 giây.
+11171	Đòn tấn công chính để lại dấu ấn bóng tối trên kẻ địch bị đánh trúng. Sau một khoảng thời gian ngắn, một thanh kiếm đen rơi xuống từ phía trên kẻ địch. 1 lần mỗi 1.2 giây (0.8 giây ở Lv9).
+11172	Khi đòn tấn công bổ sung của 2 thẻ khác nhau đánh trúng cùng một kẻ địch trong vòng 1 giây, kích hoạt 1 đòn đánh nối tiếp (tối đa 1 lần mỗi 1.5 giây đối với mỗi kẻ địch). Đòn đánh nối tiếp này không được tính vào điều kiện kích hoạt.
+11173	Khi đòn tấn công chính và đòn tấn công bổ sung từ thẻ đánh trúng cùng một kẻ địch trong vòng 1.5 giây, lần đánh trúng tiếp theo của đòn tấn công chính gây thêm 25% sát thương (55% ở Lv9). Tích trữ tối đa 1 lần.
+11174	【Khế ước】Sát thương nhận từ đạn địch -15% (-35% ở Lv9), đồng thời giảm khoảng cách bị đẩy lùi khi trúng đạn. Đổi lại, sát thương do va chạm với kẻ địch +20%.
+11175	Sau 12 lần đánh trúng bằng đạn từ thẻ (8 lần ở Lv9), nhận 1 lớp giáp giúp giảm 40% sát thương từ đòn tấn công tiếp theo của kẻ địch (70% ở Lv9). Tích trữ tối đa 1 lớp và không thể tích lũy lại trong 3 giây sau khi sử dụng.
+11176	Nếu mục tiêu của đạn truy đuổi từ thẻ bị tiêu diệt trước khi đạn đánh trúng, đạn sẽ tìm kẻ địch khác (1 lần, 2 lần ở Lv5).
+11177	【Khế ước】Uy lực của thẻ tấn công tự động +15% (+35% ở Lv9), khoảng cách giữa các lần bắn -10% (-20% ở Lv9). Đổi lại, tốc độ tấn công chính -12%.
+11178	Đạn từ thẻ nhận hiệu ứng suy yếu của 1 nguyên tố đang sở hữu (ưu tiên thẻ nguyên tố đứng đầu trong bộ bài; xác suất 25%, 55% ở Lv9). Nguyên tố được chọn hiển thị qua màu đạn và trong chi tiết thẻ.
+11179	Khi đạn từ thẻ biến mất mà không đánh trúng kẻ địch, thời gian chờ còn lại đến lần bắn tiếp theo của thẻ đó giảm 15% (35% ở Lv9). Không tính đạn bản sao, và khoảng cách bắn tối thiểu không thay đổi.
+11180	Tấn công chính: kiếm nhỏ, uy lực {0}, 1 lần mỗi {1} giây
+11181	Tích lũy BREAK từ tấn công chính trên mặt đất +{0}%
+11182	Đạn bay thẳng mỗi {1} giây, uy lực {0}
+11183	Mỗi {2} giây: đạn bay thẳng uy lực {0} + đạn truy đuổi uy lực {1}
+11184	Tấn công chính +{0}% đối với địch có HP không quá {1}%
+11185	Tấn công chính +{0}% đối với địch đang tấn công
+11186	Đạn pháo mỗi {2} giây: uy lực nổ {0}, bán kính {1}m
+11187	Uy lực đạn thẳng/pháo/hồi quy +{0}%, xuyên thấu +{1}, khoảng cách bắn +25%
+11188	Sát thương va chạm/cận chiến từ địch bị đánh trúng -{0}% trong {1} giây
+11189	Khi tiêu diệt địch: đẩy tối đa {1} địch thường trong bán kính {0}m
+11190	Thời gian duy trì chuỗi đánh trúng +{0} giây
+11191	Xuyên thấu của đạn bay thẳng từ thẻ +{0}
+11192	{1} lưỡi đao xoay, uy lực {0}
+11193	Sát thương từ đạn địch -{0}%
+11194	3 lưỡi đao xoay, uy lực {0}; phong ấn 1 trái tim
+11195	2 lưỡi đao xoay, uy lực {0}; phá hủy 1 đạn địch mỗi {1} giây
+11196	Tinh thể mỗi {1} giây, uy lực {0}, nảy {2} lần
+11197	Giáo mỗi {1} giây, uy lực {0}, lạnh + chảy máu
+11198	Đẩy lùi trên mặt đất -{0}%, thời gian hồi phục -{1}%
+11199	Sát thương từ tường/chướng ngại vật -{0}%
+11200	Sát thương nhận vào -{0}%, hồi phục HP nhận được -30%
+11201	Shield +1; phản xạ đạn đã chặn, uy lực {0}
+11202	Tinh thể xoay, uy lực {0}; chặn bằng Shield: tấn công chính tiếp theo +{1}% và sóng xung kích
+11203	Uy lực lưỡi đao xoay +{0}%, khoảng cách giữa các lần đánh trúng -25%, bán kính -20%
+11204	Tấn công chính: đạn truy đuổi, uy lực {0}, 1 lần mỗi {1} giây
+11205	Khả năng đổi hướng của đạn truy đuổi từ thẻ +{0}%
+11206	2 đạn phép truy đuổi mỗi {1} giây, uy lực {0}; phong ấn 1 trái tim
+11207	Nhảy trên không +1; tấn công chính trên không: phép truy đuổi, uy lực {0}
+11208	Sát thương +{0}% đối với địch cách từ 3.5m trở lên
+11209	Lưỡi đao hồi quy mỗi {1} giây, uy lực {0} (đi/về)
+11210	{1} tên ánh sáng mỗi {2} giây, uy lực {0}
+11211	Sát thương từ đòn tấn công của địch -{0}% khi lao xuống bằng đòn tấn công hướng xuống
+11212	Nhảy trên không +1; sát thương đầu tiên trên không sau khi rời đất -{0}%
+11213	Tầm bay của đạn từ thẻ +{0}%
+11214	Nhảy trên không +1; đánh trúng trên không rồi tiếp đất → BREAK của tấn công chính trên mặt đất tiếp theo +{0}%
+11215	Nhảy trên không +{1}, phạm vi tấn công trên không +{0}%; phong ấn 1 trái tim
+11216	Khoảng cách bắn của thẻ tự động -{0}%, tầm bay +{1}%
+11217	Cầu phép truy đuổi mỗi {1} giây, uy lực {0}
+11218	Tấn công chính đánh dấu trong {1} giây; sát thương đạn từ thẻ lên địch có dấu ấn +{0}%
+11219	1 bản sao đạn từ thẻ, uy lực {0}%; tấn công chính -10%
+11220	2 kiếm xoay, uy lực {0}; kiếm truy đuổi mỗi {2} giây, uy lực {1}
+11221	Dấu ấn tấn công chính → kiếm bóng tối, uy lực {0}, 1 lần mỗi {1} giây
+11222	Đạn từ 2 thẻ khác nhau đánh trúng → đòn đánh nối tiếp, uy lực {0}
+11223	Tấn công chính + đạn từ thẻ → tấn công chính tiếp theo +{0}%
+11224	Sát thương từ đạn -{0}%, sát thương va chạm +20%
+11225	Đạn từ thẻ đánh trúng {1} lần tạo giáp → sát thương nhận vào lần tiếp theo -{0}%
+11226	Số lần tìm mục tiêu mới của đạn truy đuổi: {0}
+11227	Uy lực thẻ tự động +{0}%, khoảng cách bắn -{1}%, tốc độ tấn công chính -12%
+11228	Xác suất đạn từ thẻ nhận nguyên tố ({1}): {0}%
+11229	Đạn trượt mục tiêu → thời gian chờ lần bắn tiếp theo -{0}%
+11230	Tam Kiếm Truy Kích
+11231	Đại Ấn Phá Vỡ
+11232	Loạt Đạn Kép
+11233	Hỏa Lực Giao Thoa
+11234	Ấn Kết Liễu
+11235	Đánh Chặn Hoàn Hảo
+11236	Pháo Trăng Tròn
+11237	Khế Ước Công Thành
+11238	Khiên Tiên Phong
+11239	Kẻ Phá Đám Đông
+11240	Combo Vang Mãi
+11241	Xuyên Thấu Tinh Luyện
+11242	Vòng Bốn Lưỡi Đao
+11243	Tường Tinh Thể Chắn Đạn
+11244	Lồng Thép
+11245	Tinh Thể Hộ Vệ
+11246	Tinh Thể Cộng Hưởng
+11247	Đại Thương Huyết Băng
+11248	Mỏ Neo Bất Động
+11249	Bảo Hộ Va Chạm
+11250	Trái Tim Phong Ấn
+11251	Thành Lũy Gương
+11252	Tinh Thể Trăng Tròn
+11253	Cực Hạn Vòng Xoay Hẹp
+11254	Ánh Sáng Dẫn Đường Kép
+11255	Người Đọc Gió
+11256	Vũ Điệu Linh Thú
+11257	Dẫn Lối Thiên Không
+11258	Ấn Thiên Lý
+11259	Đại Hồi Quy
+11260	Mưa Sao Băng
+11261	Thánh Khiên Lao Xuống
+11262	Đôi Cánh Hộ Vệ
+11263	Đại Phong Thuận
+11264	Xung Kích Tiếp Đất
+11265	Khế Ước Thiên Không
+11266	Niệm Phép Vĩnh Hằng
+11267	Đèn Ma Pháp Song Sinh
+11268	Ngắm Bắn Tuyệt Đối
+11269	Phân Tách Đa Tầng
+11270	Thiên Kiếm Trận
+11271	Đại Cọc Bóng Tối
+11272	Điểm Hội Tụ
+11273	Lưỡi Đao Cộng Hưởng
+11274	Chuyển Hướng Hoàn Hảo
+11275	Thành Lũy Ma Đạn
+11276	Ấn Hồi Quy
+11277	Cái Giá Niệm Phép
+11278	Sợi Chỉ Bảy Sắc
+11279	Niệm Phép Liên Hoàn
+11280	Trong 60 giây, thêm 2 thanh kiếm nhỏ ở hai bên thanh kiếm nhỏ ban đầu (tổng uy lực khoảng 1.5 lần bình thường). Uy lực của các thanh kiếm cũng tăng.
+11281	Trong 60 giây, lượng tích lũy BREAK từ đòn tấn công chính trên mặt đất tăng thêm.
+11282	Trong 60 giây, bắn 2 viên đạn mỗi lần (tổng uy lực khoảng 1.5 lần bình thường). Khoảng cách giữa các lần bắn cũng giảm.
+11283	Trong 60 giây, cả hai loại đạn đều mạnh hơn, và đạn bay thẳng xuyên qua 1 kẻ địch.
+11284	Trong 60 giây, mức tăng sát thương và ngưỡng HP còn lại của kẻ địch chịu hiệu ứng đều tăng.
+11285	Trong 60 giây, mức tăng sát thương lớn hơn, đồng thời lượng tích lũy BREAK đối với boss đang tấn công cũng +10%.
+11286	Trong 60 giây, phạm vi và uy lực của vụ nổ tăng.
+11287	Trong 60 giây, uy lực tăng thêm và mức suy giảm uy lực sau khi xuyên qua kẻ địch giảm.
+11288	Trong 60 giây, mức giảm sát thương và thời gian duy trì hiệu ứng tăng.
+11289	Trong 60 giây, phạm vi đẩy và số lượng kẻ địch có thể bị đẩy tăng.
+11290	Trong 60 giây, thời gian duy trì chuỗi đánh trúng liên tiếp kéo dài hơn nữa.
+11291	Trong 60 giây, xuyên thấu tăng thêm +1.
+11292	Trong 60 giây, số lưỡi đao tăng lên 4, đồng thời uy lực cũng tăng.
+11293	Trong 60 giây, mức giảm sát thương tăng.
+11294	Trong 60 giây, số lưỡi đao tăng lên 5, đồng thời uy lực cũng tăng.
+11295	Trong 60 giây, khoảng cách giữa các lần phá hủy đạn giảm, và đạn bị phá hủy biến thành tinh thể truy đuổi có uy lực thấp rồi bay về phía kẻ địch.
+11296	Trong 60 giây, số lần nảy +1.
+11297	Trong 60 giây, uy lực của giáo và hiệu ứng lạnh/chảy máu tăng.
+11298	Trong 60 giây, khoảng cách bị đẩy lùi giảm thêm và tốc độ hồi phục sau khi trúng đòn tăng.
+11299	Trong 60 giây, mức giảm sát thương tăng.
+11300	Trong 60 giây, HP tối đa và mức giảm sát thương tăng (trở về bình thường khi hết thời gian).
+11301	Trong 60 giây, uy lực và khả năng truy đuổi của đạn phản xạ tăng.
+11302	Trong 60 giây, tinh thể và đòn đánh được cường hóa sau khi chặn đều mạnh hơn.
+11303	Trong 60 giây, uy lực của lưỡi đao xoay tăng thêm (giữ nguyên bán kính xoay thu hẹp).
+11304	Trong 60 giây, bắn 2 viên đạn mỗi lần (tổng uy lực khoảng 1.5 lần bình thường).
+11305	Trong 60 giây, khả năng đổi hướng của đạn truy đuổi tăng thêm.
+11306	Trong 60 giây, bắn 3 viên đạn mỗi lần.
+11307	Trong 60 giây, số lần nhảy trên không tăng và số đạn phép truy đuổi tăng lên 2 viên mỗi lần.
+11308	Trong 60 giây, mức tăng sát thương lớn hơn.
+11309	Trong 60 giây, lưỡi đao lớn hơn và đòn đánh trên đường quay về mạnh hơn.
+11310	Trong 60 giây, số lượng mũi tên và phạm vi tác động tăng.
+11311	Trong 60 giây, mức giảm sát thương tăng và hiệu ứng kéo dài đến 0.5 giây sau khi tiếp đất.
+11312	Trong 60 giây, số lần nhảy trên không và mức giảm sát thương tăng.
+11313	Trong 60 giây, tầm bay của đạn tăng thêm.
+11314	Trong 60 giây, số lần nhảy trên không tăng, và đòn đánh được cường hóa sau khi tiếp đất cũng tạo ra một sóng xung kích nhỏ.
+11315	Trong 60 giây, số lần nhảy trên không và phạm vi tấn công trên không tăng.
+11316	Trong 60 giây, khoảng cách giữa các lần bắn giảm thêm (giới hạn tổng mức giảm không thay đổi).
+11317	Trong 60 giây, bắn 2 viên đạn mỗi lần (tổng uy lực khoảng 1.5 lần bình thường).
+11318	Trong 60 giây, thời gian duy trì dấu ấn và uy lực của đạn đối với kẻ địch có dấu ấn tăng.
+11319	Trong 60 giây, số đạn bản sao tăng lên 2 (tổng số bản sao có giới hạn).
+11320	Trong 60 giây, số kiếm xoay tăng lên 4 và số kiếm được phóng mỗi lần tăng lên 2.
+11321	Trong 60 giây, thanh kiếm lớn hơn và tạo ra một sóng xung kích nhỏ xung quanh điểm rơi.
+11322	Trong 60 giây, đòn đánh nối tiếp gây sát thương trong một phạm vi nhỏ.
+11323	Trong 60 giây, mức tăng sát thương lớn hơn và đòn đánh cũng tích lũy BREAK cho boss.
+11324	Trong 60 giây, mức giảm sát thương nhận từ đạn tăng.
+11325	Trong 60 giây, mức giảm sát thương của giáp tăng.
+11326	Trong 60 giây, số lần tìm mục tiêu mới +1.
+11327	Trong 60 giây, uy lực của thẻ tấn công tự động tăng thêm.
+11328	Trong 60 giây, xác suất nhận hiệu ứng nguyên tố tăng.
+11329	Trong 60 giây, khi đạn trượt mục tiêu, thời gian chờ lần bắn tiếp theo được rút ngắn thêm.
+11330	Thu Nhập Combo
+11331	Thu Nhập Săn Địch
+11332	Phần Thưởng Vương Giả
+11333	Thu Nhập Hành Trình
+11334	Thu Nhập Sinh Tồn
+11335	Tu Luyện Combo
+11336	Tu Luyện Săn Địch
+11337	Tu Luyện Cùng Vua
+11338	Tu Luyện Hành Trình
+11339	Tu Luyện Sinh Tồn
+11340	Phần Thưởng Hiểm Nguy
+11341	Vòng Vây Thiên Không
+11342	Ngã Rẽ Định Mệnh
+11343	Canh Bạc Lớn
+11344	Phần Thưởng Liên Hoàn
+11345	Hành Quân Sắt Thép
+11346	Săn Chiến Lợi Phẩm
+11347	Bên Kia Chân Trời
+11348	Pháo Đài Bất Khả Xâm Phạm
+11349	Bảo Hộ Tràn Đầy
+11350	Cực Hạn Báo Thù
+11351	Yến Tiệc Phá Vỡ
+11352	Trái Tim Bất Hoại
+11353	Vũ Điệu Không Chiến
+11354	Phá Vỡ Thiên Không
+11355	Cực Hạn Lao Xuống
+11356	Bậc Thầy Hất Tung
+11357	Lưỡi Đao Siêu Thanh
+11358	Ngọn Lửa Tái Sinh
+11359	Đại Bộc Phá Khiên
+11360	Thành Lũy Huyết
+11361	Hỗn Mang Cực Hạn
+11362	Tập Trung Tuyệt Đối
+11363	Bá Chủ BREAK
+11364	Tăng Trưởng Vô Hạn
+11365	Gia Tốc Cuối Cùng
+11366	Canh Bạc Hủy Diệt
+11367	Vượt Qua Một Cơ Hội Nữa
+11368	Thức Tỉnh ULTIMATE
+11369	Trong 60 giây, lượng MILE nhận được từ chuỗi đánh trúng liên tiếp tăng vượt mức Lv9 (tương đương Lv13).
+11370	Trong 60 giây, lượng MILE nhận được khi tiêu diệt kẻ địch thường tăng vượt mức Lv9 (tương đương Lv13).
+11371	Trong 60 giây, mức tăng MILE nhận được từ boss vượt mức Lv9 (tương đương Lv13).
+11372	Trong 60 giây, lượng MILE nhận được mỗi 1km tăng vượt mức Lv9 (tương đương Lv13).
+11373	Trong 60 giây, lượng MILE nhận được mỗi 30 giây tăng vượt mức Lv9 (tương đương Lv13).
+11374	Trong 60 giây, lượng EXP nhận được từ chuỗi đánh trúng liên tiếp tăng vượt mức Lv9 (tương đương Lv13; vẫn áp dụng đường cong EXP).
+11375	Trong 60 giây, lượng EXP nhận được khi tiêu diệt kẻ địch thường tăng vượt mức Lv9 (tương đương Lv13; vẫn áp dụng đường cong EXP).
+11376	Trong 60 giây, mức tăng EXP nhận được từ boss vượt mức Lv9 (tương đương Lv13; vẫn áp dụng đường cong EXP).
+11377	Trong 60 giây, lượng EXP nhận được mỗi 1km tăng vượt mức Lv9 (tương đương Lv13; vẫn áp dụng đường cong EXP).
+11378	Trong 60 giây, lượng EXP nhận được mỗi 30 giây tăng vượt mức Lv9 (tương đương Lv13; vẫn áp dụng đường cong EXP).
+11379	Trong 60 giây, cả mức độ nguy hiểm và phần thưởng đều tăng vượt mức Lv9 (tương đương Lv13).
+11380	Trong 60 giây, cả các đòn tấn công từ trên trời và phần thưởng đều được tăng cường vượt mức Lv9 (tương đương Lv13).
+11381	Trong 60 giây, cả mức độ nguy hiểm và phần thưởng tại các ngã rẽ đều tăng vượt mức Lv9 (tương đương Lv13).
+11382	Trong 60 giây, cả sát thương nhận từ boss và phần thưởng từ boss đều tăng vượt mức Lv9 (tương đương Lv13).
+11383	Trong 60 giây, phần thưởng liên hoàn tăng vượt mức Lv9 (tương đương Lv13).
+11384	Trong 60 giây, phần thưởng khi chạy liên tục tăng vượt mức Lv9 (tương đương Lv13).
+11385	Trong 60 giây, phần thưởng từ chiến lợi phẩm tăng vượt mức Lv9 (tương đương Lv13).
+11386	Trong 60 giây, phần thưởng theo quãng đường tăng vượt mức Lv9 (tương đương Lv13).
+11387	Trong 60 giây, số lớp Shield tạm thời và tốc độ tái kích hoạt tăng vượt mức Lv9 (giới hạn tổng cộng vẫn là 3 lớp).
+11388	Trong 60 giây, tỷ lệ chuyển lượng hồi phục HP dư thừa thành Shield tạm thời tăng vượt mức Lv9 (giới hạn tổng cộng vẫn là 3 lớp).
+11389	Trong 60 giây, thời gian giảm sát thương và mức tăng tấn công sau khi nhận đòn đánh mạnh tăng vượt mức Lv9.
+11390	Trong 60 giây, lượng hồi phục HP từ BREAK tăng vượt mức Lv9 (khoảng cách giữa các lần kích hoạt không thay đổi).
+11391	Trong 60 giây, lượng hồi phục dựa trên HP tối đa và mức tăng hồi phục Shield vượt mức Lv9.
+11392	Trong 60 giây, số lần đánh trúng cần thiết khi chưa tiếp đất giảm và mức tăng tấn công lớn hơn.
+11393	Trong 60 giây, lượng tích lũy BREAK từ đòn tấn công trên không tăng vượt mức Lv9.
+11394	Trong 60 giây, mức tăng tốc độ và tấn công sau khi tiếp đất bằng đòn lao xuống vượt mức Lv9.
+11395	Trong 60 giây, mức tăng tấn công đối với kẻ địch bị hất tung và hiệu ứng rơi chậm được cường hóa vượt mức Lv9.
+11396	Trong 60 giây, mức tăng tấn công và BREAK khi đạt tốc độ từ 130km/h trở lên vượt mức Lv9.
+11397	Trong 60 giây, lượng hồi phục HP và hiệu ứng cường hóa khi hồi sinh tăng vượt mức Lv9 (vẫn chỉ kích hoạt 1 lần mỗi lượt chạy).
+11398	Trong 60 giây, sóng xung kích khi Shield bị phá vỡ mạnh hơn và khoảng cách giữa các lần kích hoạt cũng giảm.
+11399	Trong 60 giây, tỷ lệ chuyển đổi thành khiên máu và số lượng khiên máu tối đa tăng vượt mức Lv9.
+11400	Trong 60 giây, hiệu ứng cường hóa dựa trên sự đa dạng của các nguyên tố tăng vượt mức Lv9.
+11401	Trong 60 giây, hiệu ứng cường hóa khi chỉ sử dụng 1 loại nguyên tố tăng vượt mức Lv9.
+11402	Trong 60 giây, mức tăng tấn công và phần thưởng đối với kẻ địch trong trạng thái BREAK vượt mức Lv9.
+11403	Trong 60 giây, mức tăng tấn công mỗi khi tiêu diệt kẻ địch và giới hạn tối đa của nó vượt mức Lv9 (trở về bình thường khi hết thời gian).
+11404	Trong 60 giây, mức tăng tốc độ, tấn công và BREAK từ mốc 80km trở đi vượt mức Lv9.
+11405	Trong 60 giây, cả mức độ nguy hiểm và phần thưởng đều tăng vượt mức Lv9.
+11406	Trong 60 giây, hiệu ứng cường hóa sau khi sống sót qua đòn chí tử tăng vượt mức Lv9 (vẫn chỉ kích hoạt 1 lần mỗi lượt chạy).
+11407	Trong 60 giây, thanh ULTIMATE tích lũy nhanh gấp 1.5 lần bình thường, và sát thương ULTIMATE đối với boss +20% (giới hạn tối đa, mức tiêu hao và điều kiện kích hoạt không thay đổi).
+11408	Nguyên tố đang sở hữu
+11409	Nguyên tố lửa
+11410	Nguyên tố băng
+11411	Nguyên tố sét
+11412	Nguyên tố gió
+11413	Nguyên tố máu

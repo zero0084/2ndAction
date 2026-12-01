@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: landing_wings
   cardName: LANDING WINGS
-  icon: {fileID: 2800000, guid: 6d173973220bf244996e4c66c6e18eb2, type: 3}
+  icon: {fileID: 2800000, guid: b7dac9e8303029f44aaab1f7d5cebf96, type: 3}
   description: "\u7A7A\u4E2D\u30B8\u30E3\u30F3\u30D7+1\u3002\u7A7A\u4E2D\u3067\u653B\u6483\u3092\u5F53\u3066\u3066\u304B\u3089\u7740\u5730\u3059\u308B\u3068\u30012\u79D2\u4EE5\u5185\u306E\u6B21\u306E\u5730\u4E0A\u306E\u4E3B\u653B\u6483\u3067\u30DC\u30B9\u306EBREAK\u304C+20%(Lv9\u3067+50%)\u6E9C\u307E\u308B"
   category: 0
   sortOrder: 268

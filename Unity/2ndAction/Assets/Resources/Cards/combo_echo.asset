@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: combo_echo
   cardName: COMBO ECHO
-  icon: {fileID: 2800000, guid: 09d241760c1d6f0419b3b445eca8bd07, type: 3}
+  icon: {fileID: 2800000, guid: 2479b47d2fd514440ad248df8e06d5a3, type: 3}
   description: "\u9023\u7D9A\u30D2\u30C3\u30C8\u304C\u9014\u5207\u308C\u308B\u307E\u3067\u306E\u7336\u4E88+0.3\u79D2(Lv9\u3067+0.9\u79D2)\u3002\u30B3\u30F3\u30DC\u306E\u6570\u3084\u500D\u7387\u305D\u306E\u3082\u306E\u306F\u5897\u3048\u306A\u3044\u3002\u30AB\u30FC\u30C9\u306E\u8FFD\u52A0\u653B\u6483\u306E\u547D\u4E2D\u306F\u9023\u7D9A\u30D2\u30C3\u30C8\u306B\u6570\u3048\u306A\u3044"
   category: 1
   sortOrder: 244

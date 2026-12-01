@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: guard_ring
   cardName: GUARD RING
-  icon: {fileID: 2800000, guid: a79a8adf57643e54eb58d071fc48a023, type: 3}
+  icon: {fileID: 2800000, guid: bf1b681cacaaa70409ad265c2395f635, type: 3}
   description: "\u5468\u308A\u3092\u56DE\u308B\u5203(Lv1\u301C4\u30671\u679A\u3001Lv5\u301C9\u30672\u679A)\u3002\u540C\u3058\u6575\u3078\u306F0.5\u79D2\u306B1\u56DE\u307E\u3067\u5F53\u305F\u308B"
   category: 1
   sortOrder: 246

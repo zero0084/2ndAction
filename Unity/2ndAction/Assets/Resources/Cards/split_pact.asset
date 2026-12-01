@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: split_pact
   cardName: SPLIT PACT
-  icon: {fileID: 2800000, guid: 61f3029283d432643a30f4b983bf74ac, type: 3}
+  icon: {fileID: 2800000, guid: e15ccb22e97c8004ab835ffef8d091f8, type: 3}
   description: "\u3010\u5951\u7D04\u3011\u30AB\u30FC\u30C9\u306E\u76F4\u9032\u5F3E\u30FB\u8FFD\u5C3E\u5F3E\u304C\u3001\u5A01\u529B40%(Lv9\u306760%)\u306E\u5C0F\u3055\u306A\u5206\u8EAB\u30921\u767A\u51FA\u3059(\u5206\u8EAB\u304B\u3089\u306F\u51FA\u306A\u3044\u3002\u56DE\u308B\u5203\u306F\u5206\u8EAB\u3057\u306A\u3044)\u3002\u4EE3\u308F\u308A\u306B\u4E3B\u653B\u6483\u306E\u5A01\u529B-10%(\u30AB\u30FC\u30C9\u306E\u5F3E\u306F\u4E0B\u304C\u3089\u306A\u3044)"
   category: 6
   sortOrder: 273

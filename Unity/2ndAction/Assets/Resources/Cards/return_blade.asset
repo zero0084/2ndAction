@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: return_blade
   cardName: RETURN BLADE
-  icon: {fileID: 2800000, guid: c5f24873c6253f94bb31df87f7e4400b, type: 3}
+  icon: {fileID: 2800000, guid: 8f5a96369569b444187d594128908fb3, type: 3}
   description: "\u524D\u65B9\u306B\u6575\u304C\u3044\u308B\u6642\u3001\u4E00\u5B9A\u306E\u9593\u9694\u3067\u5203\u3092\u524D\u3078\u6295\u3052\u308B\u3002\u5203\u306F\u30D7\u30EC\u30A4\u30E4\u30FC\u306E\u6240\u3078\u623B\u308A\u3001\u884C\u304D\u3068\u5E30\u308A\u30671\u56DE\u305A\u3064\u5F53\u305F\u308B\u3002\u9593\u9694\u306F2.2\u79D2(Lv9\u30671.6\u79D2)"
   category: 1
   sortOrder: 263

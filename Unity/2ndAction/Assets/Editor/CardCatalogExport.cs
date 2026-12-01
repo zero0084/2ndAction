@@ -37,7 +37,7 @@ public static class CardCatalogExport
         var sb = new StringBuilder();
         sb.Append("no\tid\tname\trarity\tcategory\telement\tsortOrder\trecommendPriority\tunlockDistance\tgachaStage\tmaxLv\tdescription\tlv1\tlv9\teffects\t" +
                   "elementEffects\tlv1Element\tlv9Element\tcombos\tfeTitle\tfeDesc\tfeModule\tfeKind\tfeDuration\tfeAmplify\tfeBonuses\tsacrificeLv1\tsacrificeLv9\tbehaviorLevel" +
-                  "\tmapCategory\tmapReason\tmapMeters\tstarter\tnameJa\tenName\tenDesc\tlv1En\tlv9En\n");
+                  "\tmapCategory\tmapReason\tmapMeters\tstarter\tnameJa\tenName\tenDesc\tlv1En\tlv9En\tlv5\tfeEn\n");
         // 2026-11-06: マップ分類 / 初期デッキ / 新カードの日本語名 / 英語の文(資料 Docs/Cards_2026-11-06)
         var starter = new HashSet<string>(DefaultSave.StartingDeck(GameManager.DeckCapacity));
         // 効果の行の英語(表示と同じく Loc.Auto の型で訳す。英語の表へ一時的に切り替える。保存はしない)
@@ -53,7 +53,7 @@ public static class CardCatalogExport
             string eff = string.Join(" ; ", c.effects.Select(e => $"{e.type}:{e.value.ToString(System.Globalization.CultureInfo.InvariantCulture)}:{e.scaling}"));
             string elemEff = string.Join(",", c.effects.Where(e => ElementStats.IsElementEffect(e.type) || IsElementLevel(e.type)).Select(e => e.type.ToString()).Distinct());
             string inCombos = string.Join(",", combos.Where(k => k.abilities != null && k.abilities.Contains(c.cardId)).Select(k => k.displayName));
-            var f = c.cardId == UltimateArt.CardId ? null : fe.For(c.cardId);
+            var f = fe.For(c.cardId); // 2026-12-02: ULTIMATE にも FE
             string feDur = f == null ? "" : f.kind == FinalEvolutionTuning.Kind.Time ? $"{f.durationSeconds:0.#}s" : $"{f.durationMeters:0}m";
             string feB = f == null ? "" : string.Join(",", f.bonuses.Select(b => $"{b.type}:{b.value.ToString(System.Globalization.CultureInfo.InvariantCulture)}"));
             int s1 = 0, s9 = 0;
@@ -68,9 +68,10 @@ public static class CardCatalogExport
               .Append('\t').Append(f != null ? f.kind.ToString() : "").Append('\t').Append(feDur).Append('\t').Append(f != null ? f.amplify.ToString("0.##") : "")
               .Append('\t').Append(feB).Append('\t').Append(s1).Append('\t').Append(s9).Append('\t').Append(behavior ? 1 : 0)
               .Append('\t').Append(CardMapCategories.Of(c)).Append('\t').Append(Clean(CardMapCategoryTable.ReasonOf(c.cardId))).Append('\t').Append(CardMapUnlock.RequiredMeters(c))
-              .Append('\t').Append(starter.Contains(c.cardId) ? 1 : 0).Append('\t').Append(Clean(LocCardCommon.Find(c.cardId).nameJa))
+              .Append('\t').Append(starter.Contains(c.cardId) ? 1 : 0).Append('\t').Append(Clean(NewCards.Has(c.cardId) ? NewCards.Find(c.cardId).nameJa : LocCardCommon.Find(c.cardId).nameJa))
               .Append('\t').Append(Clean(Loc.EnglishOf(c.cardName))).Append('\t').Append(Clean(Loc.EnglishOf(c.description)))
-              .Append('\t').Append(Clean(en1[c.cardId])).Append('\t').Append(Clean(en9[c.cardId])).Append('\n');
+              .Append('\t').Append(Clean(en1[c.cardId])).Append('\t').Append(Clean(en9[c.cardId]))
+              .Append('\t').Append(Clean(CardVariant.AbilityEffectTextAt(c.cardId, 5))).Append('\t').Append(Clean(f != null ? Loc.EnglishOf(f.title) + " / " + Loc.EnglishOf(f.description) : "")).Append('\n'); // 2026-12-02 カード200枚化: Lv5 と FE の英語
         }
         File.WriteAllText(Path.Combine(dir, "cards.tsv"), sb.ToString(), new UTF8Encoding(false));
 

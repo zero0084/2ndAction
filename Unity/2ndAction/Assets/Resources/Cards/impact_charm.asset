@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: impact_charm
   cardName: IMPACT CHARM
-  icon: {fileID: 2800000, guid: 4f225cfab57a64c42bf772a13b1f4e11, type: 3}
+  icon: {fileID: 2800000, guid: 95d7947e97da61444bcc3a3c24c7ab0a, type: 3}
   description: "\u58C1\u30FB\u969C\u5BB3\u7269\u30FB\u5929\u4E95\u306E\u91DD\u306B\u3076\u3064\u304B\u3063\u305F\u6642\u306E\u30C0\u30E1\u30FC\u30B8-20%(Lv9\u3067-50%)\u3002\u6575\u306E\u653B\u6483\u30FB\u843D\u4E0B\u306B\u306F\u52B9\u304B\u306A\u3044"
   category: 2
   sortOrder: 253

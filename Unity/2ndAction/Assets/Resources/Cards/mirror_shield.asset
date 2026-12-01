@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: mirror_shield
   cardName: MIRROR SHIELD
-  icon: {fileID: 2800000, guid: db9994cc2111f2a4d95f1f06e2864b93, type: 3}
+  icon: {fileID: 2800000, guid: f76896e72d832bd4ea546364a17c5917, type: 3}
   description: "Shield\u30921\u3064\u6301\u3066\u308B(\u6700\u59273\u307E\u3067)\u3002Shield\u3067\u6575\u306E\u5F3E\u3092\u9632\u3050\u3068\u3001\u5F31\u3044\u53CD\u5C04\u5F3E\u3067\u8FD1\u304F\u306E\u6575\u3078\u6483\u3061\u8FD4\u3059(1\u79D2\u306B1\u56DE\u307E\u3067)"
   category: 2
   sortOrder: 255

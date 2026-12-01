@@ -1,0 +1,284 @@
+11130	Al ejecutar un ataque principal, una espada pequeña sale disparada en línea recta hacia delante (1 por ataque, como máximo una vez cada 0.45 segundos). A diferencia de la onda cortante de SONIC BLADE, es una espada física que se beneficia de mejoras para proyectiles rectos como PIERCE TUNING.
+11131	Los ataques principales terrestres aumentan la acumulación de BREAK de los jefes (+10%, +30% en Lv9). No afecta a los ataques aéreos ni a los ataques adicionales de cartas.
+11132	Si hay enemigos delante, dispara automáticamente un proyectil en línea recta a intervalos regulares. No requiere un ataque principal. Intervalo: 1.6 segundos (1.0 segundos en Lv9).
+11133	Si hay enemigos delante, dispara 1 proyectil recto y 1 proyectil teledirigido a intervalos regulares. Intervalo: 2.0 segundos (1.4 segundos en Lv9).
+11134	Daño del ataque principal +15% (+39% en Lv9) contra enemigos con un 30% de HP restante o menos (40% en Lv9).
+11135	Daño del ataque principal +12% (+36% en Lv9) contra enemigos que están atacando, durante la fase activa de impacto de su ataque.
+11136	Si hay enemigos delante, dispara a intervalos regulares un proyectil de artillería en trayectoria parabólica que provoca una pequeña explosión al impactar. Intervalo: 2.4 segundos (1.8 segundos en Lv9).
+11137	【Pacto】Potencia de los proyectiles rectos, proyectiles de artillería y hojas de retorno de cartas +20% (+50% en Lv9), penetración +1 (+2 en Lv9). A cambio, sus intervalos de disparo aumentan un 25%.
+11138	Al golpear a un enemigo con un ataque principal, el daño por contacto y cuerpo a cuerpo recibido de ese enemigo se reduce un 15% (35% en Lv9) durante 2 segundos (3 segundos en Lv9).
+11139	Al derrotar a un enemigo común con un ataque principal, empuja ligeramente hasta 2 enemigos comunes cercanos (4 en Lv9) en un radio de 2.0m (3.0m en Lv9), sin causar daño. No afecta a jefes, enemigos inmunes al empuje ni enemigos de eventos.
+11140	Amplía el tiempo para mantener los golpes consecutivos en 0.3 segundos (0.9 segundos en Lv9). No aumenta el contador ni el multiplicador del combo. Los ataques adicionales de cartas no cuentan como golpes consecutivos.
+11141	Los proyectiles rectos y las espadas de las nuevas cartas (FOLLOW BLADE/CRUISE SHOT/proyectil recto de CROSSFIRE/BLOODFROST) atraviesan 1 enemigo adicional (2 en Lv5, 3 en Lv9). No ataca por sí sola.
+11142	Hojas que giran a tu alrededor (1 en Lv1–4, 2 en Lv5–9). Pueden golpear al mismo enemigo como máximo una vez cada 0.5 segundos.
+11143	Daño recibido de proyectiles enemigos (balas y bolas de fuego) -10% (-30% en Lv9). No afecta al daño por contacto, cuerpo a cuerpo ni por obstáculos.
+11144	【Pacto】3 potentes hojas orbitales. A cambio, se sella 1 corazón de los HP máximos.
+11145	2 hojas orbitales. Además, destruye 1 proyectil enemigo cercano que pueda destruirse cada 6 segundos (4 segundos en Lv9), independientemente de Shield. No destruye proyectiles indestructibles ni los proyectiles especiales de la Muerte.
+11146	Si hay enemigos delante, dispara un proyectil de cristal a intervalos regulares. Al impactar, rebota una vez hacia otro enemigo cercano (70% de potencia tras el rebote). Intervalo: 1.8 segundos (1.2 segundos en Lv9).
+11147	Si hay enemigos delante, dispara una lanza a intervalos regulares que enfría (ralentiza) y provoca sangrado a los enemigos alcanzados. Atraviesa 1 enemigo. Intervalo: 2.6 segundos (1.8 segundos en Lv9).
+11148	Distancia de retroceso al recibir un golpe en tierra -25% (-65% en Lv9). Desde Lv5 también se reduce el tiempo de recuperación tras el golpe (-20% en Lv9). El daño no cambia.
+11149	Daño por colisión con paredes, obstáculos o pinchos del techo -20% (-50% en Lv9). No afecta al daño de ataques enemigos ni de caídas.
+11150	【Pacto】HP máximos +1 corazón (2 en Lv4, 3 en Lv7) y daño recibido -8% (-16% en Lv9). A cambio, la curación recibida se reduce un 30%.
+11151	Otorga 1 Shield (hasta 3 en total). Al bloquear un proyectil enemigo con Shield, dispara un proyectil reflejado débil hacia un enemigo cercano, como máximo una vez por segundo.
+11152	1 cristal débil gira a tu alrededor. Al bloquear con Shield, el cristal brilla, potencia el siguiente impacto del ataque principal y genera una pequeña onda de choque. Almacena hasta 1 carga.
+11153	【Pacto】Potencia de las hojas orbitales +20% (+50% en Lv9). El intervalo entre impactos contra el mismo enemigo se reduce de 0.5 a 0.375 segundos. A cambio, el radio de giro se reduce un 20%.
+11154	Al ejecutar un ataque principal, dispara un proyectil de luz que persigue a los enemigos (1 por ataque, como máximo una vez cada 0.5 segundos).
+11155	Capacidad de giro de los proyectiles teledirigidos de cartas +25% (+65% en Lv9). No ataca por sí sola.
+11156	【Pacto】Un familiar te acompaña y dispara 2 proyectiles mágicos teledirigidos a intervalos regulares. Intervalo: 2.4 segundos (1.6 segundos en Lv9). A cambio, se sella 1 corazón de los HP máximos.
+11157	Saltos aéreos +1. Al ejecutar un ataque principal en el aire, dispara un proyectil mágico teledirigido, como máximo una vez cada 0.6 segundos.
+11158	Daño contra enemigos situados a 3.5m o más +8% (+24% en Lv9). Especialmente eficaz con personajes de ataque a distancia y proyectiles de cartas.
+11159	Si hay enemigos delante, lanza una hoja hacia delante a intervalos regulares. La hoja regresa al jugador y golpea una vez en la ida y otra en la vuelta. Intervalo: 2.2 segundos (1.6 segundos en Lv9).
+11160	Si hay enemigos delante, hace caer flechas de luz sobre sus alrededores a intervalos regulares. 3 flechas (4 en Lv5, 5 en Lv9). Intervalo: 3.0 segundos (2.2 segundos en Lv9).
+11161	Daño recibido de ataques enemigos -25% (-55% en Lv9) durante el descenso de un ataque hacia abajo.
+11162	Saltos aéreos +1. Reduce un 30% (60% en Lv9) el primer daño recibido en el aire tras despegar del suelo. Se reactiva al aterrizar.
+11163	Alcance de los proyectiles de cartas (rectos/teledirigidos/artillería/de retorno) +15% (+45% en Lv9). No ataca por sí sola.
+11164	Saltos aéreos +1. Tras golpear en el aire y aterrizar, el siguiente ataque principal terrestre realizado en un plazo de 2 segundos aumenta la acumulación de BREAK del jefe un 20% (50% en Lv9).
+11165	【Pacto】Saltos aéreos +1 (+2 en Lv4, +3 en Lv7) y alcance de los ataques aéreos +10% (+30% en Lv9). A cambio, se sella 1 corazón de los HP máximos.
+11166	Intervalos de disparo de las cartas automáticas -8% (-20% en Lv9) y alcance de sus proyectiles +10% (+30% en Lv9). No ataca por sí sola.
+11167	Si hay enemigos delante, dispara automáticamente un orbe mágico teledirigido a intervalos regulares. No requiere un ataque principal. Intervalo: 1.8 segundos (1.2 segundos en Lv9).
+11168	Los impactos del ataque principal marcan a los enemigos durante 3 segundos (5 segundos en Lv9). Los proyectiles teledirigidos de cartas priorizan a los enemigos marcados, y el daño de los proyectiles de cartas contra ellos aumenta un 10% (30% en Lv9).
+11169	【Pacto】Los proyectiles rectos y teledirigidos de cartas generan 1 copia pequeña con un 40% de potencia (60% en Lv9). Las copias no generan más copias y las hojas orbitales no se duplican. A cambio, potencia del ataque principal -10% (la de los proyectiles de cartas no cambia).
+11170	2 espadas giran a tu alrededor y una sale disparada hacia un enemigo cercano cada 3.0 segundos (2.0 segundos en Lv9). La espada lanzada regresa tras 1 segundo.
+11171	Los impactos del ataque principal colocan una marca de sombra en el enemigo. Poco después, una espada negra cae sobre él desde arriba. Una vez cada 1.2 segundos (0.8 segundos en Lv9).
+11172	Si los ataques adicionales de 2 cartas distintas golpean al mismo enemigo en un plazo de 1 segundo, se activa 1 ataque de seguimiento (como máximo una vez cada 1.5 segundos por enemigo). Este ataque de seguimiento no cuenta para la condición de activación.
+11173	Si un ataque principal y un ataque adicional de carta golpean al mismo enemigo en un plazo de 1.5 segundos, el siguiente impacto del ataque principal inflige +25% de daño (+55% en Lv9). Almacena hasta 1 carga.
+11174	【Pacto】Daño de proyectiles enemigos -15% (-35% en Lv9), además de reducir la distancia de retroceso que provocan. A cambio, daño por contacto con enemigos +20%.
+11175	Tras acertar 12 veces con proyectiles de cartas (8 en Lv9), obtienes 1 carga de armadura que reduce el daño del siguiente ataque enemigo un 40% (70% en Lv9). Máximo 1 carga; no se recarga durante 3 segundos después de usarla.
+11176	Si el objetivo de un proyectil teledirigido de carta es derrotado antes del impacto, el proyectil busca otro enemigo (1 vez, 2 veces en Lv5).
+11177	【Pacto】Potencia de las cartas de disparo automático +15% (+35% en Lv9) e intervalos de disparo -10% (-20% en Lv9). A cambio, velocidad del ataque principal -12%.
+11178	Los proyectiles de cartas pueden adquirir un efecto debilitado de 1 elemento disponible (prioridad para la primera carta elemental del mazo; probabilidad del 25%, 55% en Lv9). El elemento elegido se indica mediante el color del proyectil y en los detalles de la carta.
+11179	Si un proyectil de carta desaparece sin alcanzar a ningún enemigo, el tiempo de espera restante hasta el siguiente disparo de esa carta se reduce un 15% (35% en Lv9). Las copias no cuentan y el intervalo mínimo de disparo no cambia.
+11180	Ataque principal: espada pequeña, potencia {0}, una vez cada {1}s
+11181	Acumulación de BREAK del ataque principal terrestre +{0}%
+11182	Proyectil recto cada {1}s, potencia {0}
+11183	Cada {2}s: proyectil recto potencia {0} + teledirigido potencia {1}
+11184	Ataque principal +{0}% contra enemigos con HP del {1}% o menos
+11185	Ataque principal +{0}% contra enemigos que atacan
+11186	Proyectil de artillería cada {2}s: explosión potencia {0}, radio {1}m
+11187	Potencia rectos/artillería/retorno +{0}%, penetración +{1}, intervalo +25%
+11188	Daño por contacto/cuerpo a cuerpo de enemigos golpeados -{0}% durante {1}s
+11189	Al derrotar: empuja hasta {1} enemigos comunes en un radio de {0}m
+11190	Tiempo para mantener golpes consecutivos +{0}s
+11191	Penetración de proyectiles rectos de cartas +{0}
+11192	Hojas orbitales: {1}, potencia {0}
+11193	Daño de proyectiles enemigos -{0}%
+11194	3 hojas orbitales, potencia {0}; 1 corazón sellado
+11195	2 hojas orbitales, potencia {0}; destruye 1 proyectil enemigo cada {1}s
+11196	Cristal cada {1}s, potencia {0}, rebotes: {2}
+11197	Lanza cada {1}s, potencia {0}, frío + sangrado
+11198	Retroceso en tierra -{0}%, tiempo de recuperación -{1}%
+11199	Daño por paredes/obstáculos -{0}%
+11200	Daño recibido -{0}%, curación recibida -30%
+11201	Shield +1; refleja proyectiles bloqueados, potencia {0}
+11202	Cristal orbital, potencia {0}; bloqueo con Shield: siguiente ataque principal +{1}% y onda de choque
+11203	Potencia de hojas orbitales +{0}%, intervalo de impacto -25%, radio -20%
+11204	Ataque principal: proyectil teledirigido, potencia {0}, una vez cada {1}s
+11205	Capacidad de giro de proyectiles teledirigidos de cartas +{0}%
+11206	2 proyectiles mágicos teledirigidos cada {1}s, potencia {0}; 1 corazón sellado
+11207	Saltos aéreos +1; ataque principal aéreo: magia teledirigida, potencia {0}
+11208	Daño +{0}% contra enemigos a 3.5m o más
+11209	Hoja de retorno cada {1}s, potencia {0} (ida/vuelta)
+11210	{1} flechas de luz cada {2}s, potencia {0}
+11211	Daño de ataques enemigos -{0}% durante el descenso del ataque hacia abajo
+11212	Saltos aéreos +1; primer daño aéreo tras despegar -{0}%
+11213	Alcance de proyectiles de cartas +{0}%
+11214	Saltos aéreos +1; impacto aéreo y aterrizaje → BREAK del siguiente ataque principal terrestre +{0}%
+11215	Saltos aéreos +{1}, alcance de ataques aéreos +{0}%; 1 corazón sellado
+11216	Intervalo de disparo automático de cartas -{0}%, alcance +{1}%
+11217	Orbe mágico teledirigido cada {1}s, potencia {0}
+11218	Ataque principal marca durante {1}s; daño de proyectiles de cartas contra marcados +{0}%
+11219	1 copia de proyectil de carta, potencia {0}%; ataque principal -10%
+11220	2 espadas orbitales, potencia {0}; espada teledirigida cada {2}s, potencia {1}
+11221	Marca del ataque principal → espada de sombra, potencia {0}, una vez cada {1}s
+11222	Impactos de 2 cartas distintas activan un ataque de seguimiento, potencia {0}
+11223	Ataque principal + proyectil de carta → siguiente ataque principal +{0}%
+11224	Daño de proyectiles -{0}%, daño por contacto +20%
+11225	{1} impactos de proyectiles de cartas otorgan armadura → siguiente daño recibido -{0}%
+11226	Nuevas búsquedas de objetivo de proyectiles teledirigidos: {0}
+11227	Potencia de cartas automáticas +{0}%, intervalo -{1}%, velocidad del ataque principal -12%
+11228	Elemento de proyectiles de cartas ({1}): probabilidad {0}%
+11229	Proyectil fallido → espera hasta el siguiente disparo -{0}%
+11230	Triple Espada de Seguimiento
+11231	Gran Sello de Ruptura
+11232	Doble Ráfaga de Crucero
+11233	Fuego Cruzado
+11234	Sello del Remate
+11235	Intercepción Perfecta
+11236	Cañón de Luna Llena
+11237	Pacto de Asedio
+11238	Escudo de Vanguardia
+11239	Rompehordas
+11240	Combo Incesante
+11241	Penetración Afilada
+11242	Anillo Cuádruple de Hojas
+11243	Muralla de Cristal
+11244	Jaula de Acero
+11245	Cristal Guardián
+11246	Cristal Resonante
+11247	Lanza de Hielo Sangriento
+11248	Ancla Inamovible
+11249	Protección contra Impactos
+11250	Corazón Sellado
+11251	Muralla de Espejos
+11252	Luna Llena de Cristal
+11253	Órbita Estrecha Perfecta
+11254	Luces Guía Gemelas
+11255	Lector del Viento
+11256	Danza de Familiares
+11257	Guía Celestial
+11258	Sello de Largo Alcance
+11259	Gran Retorno
+11260	Lluvia de Meteoros
+11261	Escudo Sagrado del Descenso
+11262	Alas Protectoras
+11263	Poderoso Viento de Cola
+11264	Impacto de Aterrizaje
+11265	Pacto Celestial
+11266	Conjuro Eterno
+11267	Faroles Arcanos Gemelos
+11268	Puntería Absoluta
+11269	División Múltiple
+11270	Formación de Mil Espadas
+11271	Gran Estaca de Sombra
+11272	Punto de Convergencia
+11273	Hoja de Resonancia
+11274	Desviación Perfecta
+11275	Ciudadela Arcana
+11276	Sello del Retorno
+11277	Precio del Conjuro
+11278	Hilos del Arcoíris
+11279	Conjuros Encadenados
+11280	Durante 60 segundos, se añaden 2 espadas pequeñas a ambos lados de la espada pequeña original (potencia total de aproximadamente 1.5 veces). También aumenta su potencia.
+11281	Durante 60 segundos, aumenta aún más la acumulación de BREAK de los ataques principales terrestres.
+11282	Durante 60 segundos, dispara 2 proyectiles a la vez (potencia total de aproximadamente 1.5 veces) y reduce el intervalo de disparo.
+11283	Durante 60 segundos, ambos proyectiles son más potentes y el proyectil recto atraviesa 1 enemigo.
+11284	Durante 60 segundos, aumenta la bonificación de daño y el umbral de HP restantes de los enemigos afectados.
+11285	Durante 60 segundos, aumenta la bonificación de daño y la acumulación de BREAK contra jefes que están atacando aumenta un 10%.
+11286	Durante 60 segundos, aumentan el alcance y la potencia de las explosiones.
+11287	Durante 60 segundos, aumenta aún más la potencia y se reduce su pérdida tras atravesar enemigos.
+11288	Durante 60 segundos, aumentan la reducción de daño y su duración.
+11289	Durante 60 segundos, aumentan el alcance del empuje y la cantidad de enemigos afectados.
+11290	Durante 60 segundos, se amplía aún más el tiempo para mantener los golpes consecutivos.
+11291	Durante 60 segundos, penetración +1 adicional.
+11292	Durante 60 segundos, la cantidad de hojas aumenta a 4 y también aumenta su potencia.
+11293	Durante 60 segundos, aumenta la reducción de daño.
+11294	Durante 60 segundos, la cantidad de hojas aumenta a 5 y también aumenta su potencia.
+11295	Durante 60 segundos, se reduce el intervalo de destrucción de proyectiles, y los proyectiles destruidos se convierten en cristales teledirigidos débiles.
+11296	Durante 60 segundos, cantidad de rebotes +1.
+11297	Durante 60 segundos, aumentan la potencia de la lanza y los efectos de frío y sangrado.
+11298	Durante 60 segundos, se reducen aún más la distancia de retroceso y el tiempo de recuperación tras un golpe.
+11299	Durante 60 segundos, aumenta la reducción de daño.
+11300	Durante 60 segundos, aumentan los HP máximos y la reducción de daño (después vuelven a la normalidad).
+11301	Durante 60 segundos, aumentan la potencia y la capacidad de seguimiento de los proyectiles reflejados.
+11302	Durante 60 segundos, se fortalecen el cristal y el golpe potenciado tras bloquear.
+11303	Durante 60 segundos, aumenta aún más la potencia de las hojas orbitales (se mantiene el radio de giro reducido).
+11304	Durante 60 segundos, dispara 2 proyectiles a la vez (potencia total de aproximadamente 1.5 veces).
+11305	Durante 60 segundos, aumenta aún más la capacidad de giro de los proyectiles teledirigidos.
+11306	Durante 60 segundos, dispara 3 proyectiles a la vez.
+11307	Durante 60 segundos, aumenta la cantidad de saltos aéreos y se disparan 2 proyectiles mágicos teledirigidos.
+11308	Durante 60 segundos, aumenta la bonificación de daño.
+11309	Durante 60 segundos, aumenta el tamaño de la hoja y se potencia su impacto de retorno.
+11310	Durante 60 segundos, aumentan la cantidad de flechas y su área de efecto.
+11311	Durante 60 segundos, aumenta la reducción de daño y su efecto dura hasta 0.5 segundos después de aterrizar.
+11312	Durante 60 segundos, aumentan la cantidad de saltos aéreos y la reducción de daño.
+11313	Durante 60 segundos, aumenta aún más el alcance de los proyectiles.
+11314	Durante 60 segundos, aumenta la cantidad de saltos aéreos y el ataque potenciado tras aterrizar también genera una pequeña onda de choque.
+11315	Durante 60 segundos, aumentan la cantidad de saltos aéreos y el alcance de los ataques aéreos.
+11316	Durante 60 segundos, se reducen aún más los intervalos de disparo (el límite de reducción total no cambia).
+11317	Durante 60 segundos, dispara 2 proyectiles a la vez (potencia total de aproximadamente 1.5 veces).
+11318	Durante 60 segundos, aumentan la duración de la marca y la potencia de los proyectiles contra enemigos marcados.
+11319	Durante 60 segundos, la cantidad de copias de proyectiles aumenta a 2 (la cantidad total de copias está limitada).
+11320	Durante 60 segundos, la cantidad de espadas orbitales aumenta a 4 y la de espadas lanzadas a 2.
+11321	Durante 60 segundos, aumenta el tamaño de la espada y se genera una pequeña onda de choque alrededor del punto de impacto.
+11322	Durante 60 segundos, el ataque de seguimiento inflige daño en un área pequeña.
+11323	Durante 60 segundos, aumenta la bonificación de daño y el ataque también acumula BREAK en los jefes.
+11324	Durante 60 segundos, aumenta la reducción del daño de proyectiles.
+11325	Durante 60 segundos, aumenta la reducción de daño que proporciona la armadura.
+11326	Durante 60 segundos, nuevas búsquedas de objetivo +1.
+11327	Durante 60 segundos, aumenta aún más la potencia de las cartas de disparo automático.
+11328	Durante 60 segundos, aumenta la probabilidad de aplicar un efecto elemental.
+11329	Durante 60 segundos, se reduce aún más la espera hasta el siguiente disparo tras fallar.
+11330	Ganancia del Combo
+11331	Ganancia de la Caza
+11332	Recompensa Real
+11333	Ganancia del Camino
+11334	Recompensa del Superviviente
+11335	Dominio del Combo
+11336	Dominio de la Caza
+11337	Prueba Real
+11338	Dominio del Camino
+11339	Dominio de la Supervivencia
+11340	Recompensa del Peligro
+11341	Cerco Celestial
+11342	Encrucijada del Destino
+11343	Gran Apuesta
+11344	Recompensa en Cadena
+11345	Marcha de Hierro
+11346	Caza de Trofeos
+11347	Más Allá del Horizonte
+11348	Fortaleza Inexpugnable
+11349	Protección Desbordante
+11350	Represalia Suprema
+11351	Banquete de Destrucción
+11352	Corazón Indestructible
+11353	Frenesí Aéreo
+11354	Aplastacielos
+11355	Picado Perfecto
+11356	Dominio del Lanzamiento
+11357	Hoja Supersónica
+11358	Llama del Renacer
+11359	Gran Explosión del Escudo
+11360	Muralla de Sangre
+11361	Caos Supremo
+11362	Concentración Absoluta
+11363	Señor del BREAK
+11364	Crecimiento Infinito
+11365	Aceleración Final
+11366	Apuesta de la Perdición
+11367	Más Allá de Otra Oportunidad
+11368	Despertar de ULTIMATE
+11369	Durante 60 segundos, los MILE obtenidos por golpes consecutivos aumentan por encima de Lv9 (equivalente a Lv13).
+11370	Durante 60 segundos, los MILE obtenidos al derrotar enemigos comunes aumentan por encima de Lv9 (equivalente a Lv13).
+11371	Durante 60 segundos, la bonificación de MILE por jefes aumenta por encima de Lv9 (equivalente a Lv13).
+11372	Durante 60 segundos, los MILE obtenidos cada 1km aumentan por encima de Lv9 (equivalente a Lv13).
+11373	Durante 60 segundos, los MILE obtenidos cada 30 segundos aumentan por encima de Lv9 (equivalente a Lv13).
+11374	Durante 60 segundos, los EXP obtenidos por golpes consecutivos aumentan por encima de Lv9 (equivalente a Lv13; se sigue aplicando la curva de EXP).
+11375	Durante 60 segundos, los EXP obtenidos al derrotar enemigos comunes aumentan por encima de Lv9 (equivalente a Lv13; se sigue aplicando la curva de EXP).
+11376	Durante 60 segundos, la bonificación de EXP por jefes aumenta por encima de Lv9 (equivalente a Lv13; se sigue aplicando la curva de EXP).
+11377	Durante 60 segundos, los EXP obtenidos cada 1km aumentan por encima de Lv9 (equivalente a Lv13; se sigue aplicando la curva de EXP).
+11378	Durante 60 segundos, los EXP obtenidos cada 30 segundos aumentan por encima de Lv9 (equivalente a Lv13; se sigue aplicando la curva de EXP).
+11379	Durante 60 segundos, tanto el peligro como las recompensas aumentan por encima de Lv9 (equivalente a Lv13).
+11380	Durante 60 segundos, tanto los ataques desde arriba como las recompensas se intensifican por encima de Lv9 (equivalente a Lv13).
+11381	Durante 60 segundos, tanto el peligro como las recompensas de las bifurcaciones aumentan por encima de Lv9 (equivalente a Lv13).
+11382	Durante 60 segundos, tanto el daño recibido de los jefes como sus recompensas aumentan por encima de Lv9 (equivalente a Lv13).
+11383	Durante 60 segundos, las recompensas en cadena aumentan por encima de Lv9 (equivalente a Lv13).
+11384	Durante 60 segundos, las recompensas por correr sin parar aumentan por encima de Lv9 (equivalente a Lv13).
+11385	Durante 60 segundos, las recompensas por trofeos aumentan por encima de Lv9 (equivalente a Lv13).
+11386	Durante 60 segundos, las recompensas por distancia aumentan por encima de Lv9 (equivalente a Lv13).
+11387	Durante 60 segundos, la cantidad de Shield temporales y su velocidad de reactivación aumentan por encima de Lv9 (el máximo total sigue siendo 3).
+11388	Durante 60 segundos, la tasa de conversión de curación excedente en Shield temporales aumenta por encima de Lv9 (el máximo total sigue siendo 3).
+11389	Durante 60 segundos, la duración de la reducción de daño y la bonificación de ataque tras recibir un golpe fuerte aumentan por encima de Lv9.
+11390	Durante 60 segundos, la curación obtenida mediante BREAK aumenta por encima de Lv9 (el intervalo no cambia).
+11391	Durante 60 segundos, la curación basada en los HP máximos y la bonificación de recuperación de Shield aumentan por encima de Lv9.
+11392	Durante 60 segundos, se reduce la cantidad de golpes necesarios sin aterrizar y aumenta la bonificación de ataque.
+11393	Durante 60 segundos, la acumulación de BREAK de los ataques aéreos aumenta por encima de Lv9.
+11394	Durante 60 segundos, las bonificaciones de velocidad y ataque tras aterrizar de un ataque en picado aumentan por encima de Lv9.
+11395	Durante 60 segundos, la bonificación de ataque contra enemigos lanzados al aire y el efecto de caída lenta aumentan por encima de Lv9.
+11396	Durante 60 segundos, las bonificaciones de ataque y BREAK a partir de 130km/h aumentan por encima de Lv9.
+11397	Durante 60 segundos, la curación y las mejoras al revivir aumentan por encima de Lv9 (sigue limitado a una vez por partida).
+11398	Durante 60 segundos, la onda de choque al romperse Shield es más potente y su intervalo de activación se reduce.
+11399	Durante 60 segundos, la tasa de conversión en escudos de sangre y su cantidad máxima aumentan por encima de Lv9.
+11400	Durante 60 segundos, las bonificaciones basadas en la variedad de elementos aumentan por encima de Lv9.
+11401	Durante 60 segundos, la bonificación por usar un solo elemento aumenta por encima de Lv9.
+11402	Durante 60 segundos, las bonificaciones de ataque y recompensas contra enemigos en estado BREAK aumentan por encima de Lv9.
+11403	Durante 60 segundos, la bonificación de ataque por cada enemigo derrotado y su límite máximo aumentan por encima de Lv9 (después vuelven a la normalidad).
+11404	Durante 60 segundos, las bonificaciones de velocidad, ataque y BREAK a partir de 80km aumentan por encima de Lv9.
+11405	Durante 60 segundos, tanto el peligro como las recompensas aumentan por encima de Lv9.
+11406	Durante 60 segundos, las mejoras tras sobrevivir a un golpe letal aumentan por encima de Lv9 (sigue limitado a una vez por partida).
+11407	Durante 60 segundos, el medidor de ULTIMATE se llena 1.5 veces más rápido y el daño de ULTIMATE contra jefes aumenta un 20% (el límite, el consumo y las condiciones de activación no cambian).
+11408	Elemento disponible
+11409	Elemento de fuego
+11410	Elemento de hielo
+11411	Elemento de rayo
+11412	Elemento de viento
+11413	Elemento de sangre

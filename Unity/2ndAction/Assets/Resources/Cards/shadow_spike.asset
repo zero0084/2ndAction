@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: shadow_spike
   cardName: SHADOW SPIKE
-  icon: {fileID: 2800000, guid: 9c015ddfbe354c442a81f412e91e5bf5, type: 3}
+  icon: {fileID: 2800000, guid: febdbf1244c73a746919cbd1ada95a45, type: 3}
   description: "\u4E3B\u653B\u6483\u3092\u5F53\u3066\u305F\u6575\u306B\u5F71\u306E\u5370\u3092\u4ED8\u3051\u3001\u5C11\u3057\u5F8C\u306B\u982D\u4E0A\u304B\u3089\u9ED2\u3044\u5263\u304C\u843D\u3061\u308B\u30021.2\u79D2(Lv9\u30670.8\u79D2)\u306B1\u56DE"
   category: 1
   sortOrder: 275

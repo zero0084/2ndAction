@@ -196,6 +196,7 @@ public class CardShot : MonoBehaviour
         if (cam != null && Mathf.Abs(transform.position.x - cam.transform.position.x) > 40f) Finish(false);
     }
 
+    public void OnOriginShift(float s) { arcTo.x -= s; arcFrom.x -= s; }
     public bool SweptHit(Collider2D other) { if (!done) OnTriggerEnter2D(other); return done; }
 
     void OnTriggerEnter2D(Collider2D other)

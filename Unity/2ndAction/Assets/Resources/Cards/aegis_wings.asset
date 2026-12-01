@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: aegis_wings
   cardName: AEGIS WINGS
-  icon: {fileID: 2800000, guid: 949f3be64481dd046b3984a729aab09f, type: 3}
+  icon: {fileID: 2800000, guid: 0598bbb4364107a49a22e8149a86791b, type: 3}
   description: "\u7A7A\u4E2D\u30B8\u30E3\u30F3\u30D7+1\u3002\u5730\u9762\u3092\u96E2\u308C\u305F\u5F8C\u3001\u7A7A\u4E2D\u3067\u6700\u521D\u306B\u53D7\u3051\u308B\u30C0\u30E1\u30FC\u30B8-30%(Lv9\u3067-60%)\u3002\u7740\u5730\u3059\u308B\u3068\u6E96\u5099\u3057\u76F4\u3059"
   category: 0
   sortOrder: 266

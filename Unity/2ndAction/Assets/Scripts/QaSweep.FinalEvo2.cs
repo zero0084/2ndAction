@@ -303,9 +303,10 @@ public partial class QaSweep
         // 定義: #100 ULTIMATE 以外の全カードに FE の定義がある / ULTIMATE には無い / 重複が無い
         var all = CardDatabase.AllCards.Where(c => c != null).Select(c => c.cardId).Distinct().ToList();
         var ids = T.entries.Where(e => e != null).Select(e => e.abilityId).ToList();
-        var missing = all.Where(id => id != "character_ultimate" && T.For(id) == null).ToList();
-        Check(missing.Count == 0, $"every card except #100 ULTIMATE has a FINAL EVOLUTION ({all.Count} cards, missing: {string.Join(",", missing)})");
-        Check(T.For("character_ultimate") == null && !FinalEvolution.Supported("character_ultimate"), "#100 ULTIMATE (character_ultimate) is not a FINAL EVOLUTION target");
+        var missing = all.Where(id => T.For(id) == null).ToList();
+        Check(missing.Count == 0, $"every card has a FINAL EVOLUTION ({all.Count} cards, missing: {string.Join(",", missing)})");
+        // 2026-12-02 カード200枚化: ULTIMATE にも FE(増幅しない = ULTIMATE の Lv/ゲージの消費/条件は変えない)
+        Check(T.For("character_ultimate") != null && Mathf.Approximately(T.For("character_ultimate").amplify, 1f), "#100 ULTIMATE has a FINAL EVOLUTION that does not amplify its level");
         Check(ids.Distinct().Count() == ids.Count, "no duplicated FE entries");
         var badDur = T.entries.Where(e => e.kind == FinalEvolutionTuning.Kind.Time ? (e.durationSeconds < 5f || e.durationSeconds > 13f) : (e.durationMeters < 1000f || e.durationMeters > 3000f)).Select(e => e.abilityId).ToList();
         Check(badDur.Count == 0, $"durations within 5-13s / 1,000-3,000m ({string.Join(",", badDur)})");

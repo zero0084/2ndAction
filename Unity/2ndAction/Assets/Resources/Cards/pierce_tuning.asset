@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: pierce_tuning
   cardName: PIERCE TUNING
-  icon: {fileID: 2800000, guid: b91503f9a3584cf4a92fd780fc7cd5b5, type: 3}
+  icon: {fileID: 2800000, guid: e1fb18f0a8e63fd4cbcdf05e5941a4eb, type: 3}
   description: "\u65B0\u3057\u3044\u30AB\u30FC\u30C9\u306E\u76F4\u9032\u5F3E\u30FB\u76F4\u9032\u306E\u5263(FOLLOW BLADE/CRUISE SHOT/CROSSFIRE\u306E\u76F4\u9032\u5F3E/BLOODFROST)\u304C\u6575\u3092\u3055\u3089\u306B1\u4F53(Lv5\u30672\u4F53\u3001Lv9\u30673\u4F53)\u8CAB\u304F\u3002\u5358\u72EC\u3067\u306F\u653B\u6483\u3057\u306A\u3044"
   category: 1
   sortOrder: 245

@@ -1,0 +1,284 @@
+11130	Ana saldırı yaptığında küçük bir kılıç düz bir çizgide ileri uçar (saldırı başına 1 kılıç, en fazla 0.45 saniyede 1 kez). SONIC BLADE'in kesme dalgasından farklı olarak fiziksel bir kılıçtır ve PIERCE TUNING gibi düz atış güçlendirmelerinden yararlanır.
+11131	Yerde yapılan ana saldırılar bossların BREAK birikimini artırır (+10%, Lv9'da +30%). Hava saldırılarına ve kartların ek saldırılarına uygulanmaz.
+11132	Önde düşman varsa düzenli aralıklarla ileriye düz bir mermi ateşler. Ana saldırı gerekmez. Atış aralığı: 1.6 saniye (Lv9'da 1.0 saniye).
+11133	Önde düşman varsa düzenli aralıklarla 1 düz mermi ve 1 güdümlü mermi ateşler. Atış aralığı: 2.0 saniye (Lv9'da 1.4 saniye).
+11134	Kalan HP'si 30% veya daha az olan düşmanlara (Lv9'da 40% veya daha az) karşı ana saldırı hasarı +15% (Lv9'da +39%).
+11135	Saldırmakta olan düşmanlara karşı, saldırılarının isabet edebildiği aktif aşamada ana saldırı hasarı +12% (Lv9'da +36%).
+11136	Önde düşman varsa düzenli aralıklarla kavisli bir yörüngede top mermisi ateşler. Mermi çarptığı yerde küçük bir patlama oluşturur. Atış aralığı: 2.4 saniye (Lv9'da 1.8 saniye).
+11137	【Pakt】Kartların düz mermilerinin, top mermilerinin ve geri dönen bıçaklarının gücü +20% (Lv9'da +50%), delme +1 (Lv9'da +2). Karşılığında bunların atış aralıkları 25% uzar.
+11138	Ana saldırıyla vurduğun düşmandan aldığın temas ve yakın dövüş hasarı 2 saniye boyunca (Lv9'da 3 saniye) 15% azalır (Lv9'da 35%).
+11139	Ana saldırıyla sıradan bir düşmanı yendiğinde 2.0m yarıçapındaki (Lv9'da 3.0m) en fazla 2 sıradan düşmanı (Lv9'da 4) hafifçe iter (hasar vermez). Bossları, itilemeyen düşmanları ve etkinlik düşmanlarını etkilemez.
+11140	Ardışık isabet serisinin sona ermesine kadar geçen süre +0.3 saniye (Lv9'da +0.9 saniye). Kombo sayısını veya çarpanını doğrudan artırmaz. Kartların ek saldırılarının isabetleri seriye dahil edilmez.
+11141	Yeni kartların düz mermileri ve düz uçan kılıçları (FOLLOW BLADE/CRUISE SHOT/CROSSFIRE'ın düz mermisi/BLOODFROST) 1 ek düşmanı deler (Lv5'te 2, Lv9'da 3). Tek başına saldırmaz.
+11142	Etrafında dönen bıçaklar oluşturur (Lv1–4'te 1, Lv5–9'da 2). Aynı düşmana en fazla 0.5 saniyede 1 kez isabet eder.
+11143	Düşman mermilerinden (mermiler ve ateş topları) alınan hasar -10% (Lv9'da -30%). Temas, yakın dövüş ve engel hasarına uygulanmaz.
+11144	【Pakt】3 güçlü dönen bıçak. Karşılığında maksimum HP'nin 1 kalbi mühürlenir.
+11145	2 dönen bıçak. Ayrıca her 6 saniyede (Lv9'da 4 saniye) yakındaki yok edilebilir 1 düşman mermisini yok eder (Shield'dan bağımsızdır). Yok edilemeyen mermileri ve Azrail'in özel mermilerini yok etmez.
+11146	Önde düşman varsa düzenli aralıklarla kristal mermi ateşler. İsabet ettiğinde yakındaki başka bir düşmana 1 kez seker (sekme sonrası güç 70%). Atış aralığı: 1.8 saniye (Lv9'da 1.2 saniye).
+11147	Önde düşman varsa düzenli aralıklarla mızrak ateşler. Vurulan düşmana soğuk (yavaşlatma) ve kanama etkisi uygular. 1 düşmanı deler. Atış aralığı: 2.6 saniye (Lv9'da 1.8 saniye).
+11148	Yerde darbe aldığında geri savrulma mesafesi -25% (Lv9'da -65%). Lv5'ten itibaren darbe sonrası toparlanma süresi de azalır (Lv9'da -20%). Hasar değişmez.
+11149	Duvarlara, engellere ve tavandaki dikenlere çarpmaktan alınan hasar -20% (Lv9'da -50%). Düşman saldırılarına ve düşme hasarına uygulanmaz.
+11150	【Pakt】Maksimum HP +1 kalp (Lv4'te 2, Lv7'de 3), alınan hasar -8% (Lv9'da -16%). Karşılığında alınan iyileştirme miktarı 30% azalır.
+11151	1 Shield kazandırır (toplam en fazla 3). Shield ile düşman mermisi engellendiğinde yakındaki bir düşmana zayıf bir yansıma mermisi ateşler (en fazla 1 saniyede 1 kez).
+11152	Etrafında zayıf 1 kristal döner. Shield ile saldırı engellendiğinde kristal parlar, sonraki ana saldırının 1 isabetini güçlendirir ve küçük bir şok dalgası oluşturur. En fazla 1 yük biriktirilebilir.
+11153	【Pakt】Dönen bıçakların gücü +20% (Lv9'da +50%). Aynı düşmana isabet aralığı 0.5 saniyeden 0.375 saniyeye düşer. Karşılığında dönüş yarıçapı 20% küçülür.
+11154	Ana saldırı yaptığında düşmanı takip eden bir ışık mermisi ateşler (saldırı başına 1 mermi, en fazla 0.5 saniyede 1 kez).
+11155	Kartların güdümlü mermilerinin dönüş kabiliyeti +25% (Lv9'da +65%). Tek başına saldırmaz.
+11156	【Pakt】Büyülü bir yoldaş seni takip eder ve düzenli aralıklarla 2 güdümlü büyü mermisi ateşler. Atış aralığı: 2.4 saniye (Lv9'da 1.6 saniye). Karşılığında maksimum HP'nin 1 kalbi mühürlenir.
+11157	Havada zıplama +1. Havada ana saldırı yaptığında güdümlü büyü mermisi ateşler (en fazla 0.6 saniyede 1 kez).
+11158	3.5m veya daha uzaktaki düşmanlara verilen hasar +8% (Lv9'da +24%). Özellikle menzilli karakterler ve kart mermileriyle etkilidir.
+11159	Önde düşman varsa düzenli aralıklarla ileriye bir bıçak fırlatır. Bıçak oyuncuya geri döner ve gidiş ile dönüşte 1'er kez isabet eder. Atış aralığı: 2.2 saniye (Lv9'da 1.6 saniye).
+11160	Önde düşman varsa düzenli aralıklarla düşmanların bulunduğu bölgeye ışık okları yağdırır. 3 ok (Lv5'te 4, Lv9'da 5). Atış aralığı: 3.0 saniye (Lv9'da 2.2 saniye).
+11161	Aşağı yönlü saldırıyla alçalırken düşman saldırılarından alınan hasar -25% (Lv9'da -55%).
+11162	Havada zıplama +1. Yerden ayrıldıktan sonra havada alınan ilk hasar 30% azalır (Lv9'da 60%). Yere inildiğinde etki yeniden hazır olur.
+11163	Kart mermilerinin uçuş mesafesi (düz/güdümlü/top mermisi/geri dönen) +15% (Lv9'da +45%). Tek başına saldırmaz.
+11164	Havada zıplama +1. Havada saldırı isabet ettirip yere indikten sonra 2 saniye içinde yapılan sonraki yerdeki ana saldırı, bossun BREAK birikimini 20% artırır (Lv9'da 50%).
+11165	【Pakt】Havada zıplama +1 (Lv4'te +2, Lv7'de +3), hava saldırılarının menzili +10% (Lv9'da +30%). Karşılığında maksimum HP'nin 1 kalbi mühürlenir.
+11166	Otomatik ateşleyen kartların atış aralıkları -8% (Lv9'da -20%), mermilerinin uçuş mesafesi +10% (Lv9'da +30%). Tek başına saldırmaz.
+11167	Önde düşman varsa düzenli aralıklarla düşmanı takip eden büyülü bir küre ateşler. Ana saldırı gerekmez. Atış aralığı: 1.8 saniye (Lv9'da 1.2 saniye).
+11168	Ana saldırının isabet ettiği düşmanı 3 saniyeliğine (Lv9'da 5 saniye) işaretler. Kartların güdümlü mermileri işaretli düşmanlara öncelik verir ve kart mermilerinin bu düşmanlara verdiği hasar +10% (Lv9'da +30%) olur.
+11169	【Pakt】Kartların düz ve güdümlü mermileri 40% güce sahip (Lv9'da 60%) 1 küçük kopya oluşturur. Kopyalar yeni kopya oluşturmaz ve dönen bıçaklar kopyalanmaz. Karşılığında ana saldırı gücü -10% (kart mermilerinin gücü azalmaz).
+11170	Etrafında 2 kılıç döner ve her 3.0 saniyede (Lv9'da 2.0 saniye) 1 kılıç yakındaki bir düşmana fırlatılır. Fırlatılan kılıç 1 saniye sonra geri döner.
+11171	Ana saldırının isabet ettiği düşmana gölge işareti bırakır. Kısa süre sonra düşmanın başının üzerine siyah bir kılıç düşer. Her 1.2 saniyede (Lv9'da 0.8 saniye) 1 kez.
+11172	2 farklı kartın ek saldırıları 1 saniye içinde aynı düşmana isabet ederse 1 takip saldırısı tetiklenir (aynı düşman için en fazla 1.5 saniyede 1 kez). Bu takip saldırısı tetikleme koşuluna dahil edilmez.
+11173	Ana saldırı ve bir kartın ek saldırısı 1.5 saniye içinde aynı düşmana isabet ederse sonraki ana saldırının 1 isabeti +25% hasar verir (Lv9'da +55%). En fazla 1 yük biriktirilebilir.
+11174	【Pakt】Düşman mermilerinden alınan hasar -15% (Lv9'da -35%), ayrıca mermi isabetlerinde geri savrulma mesafesi azalır. Karşılığında düşmanla temas hasarı +20%.
+11175	Kart mermileriyle 12 isabet (Lv9'da 8) sonrasında 1 zırh yükü birikir ve sonraki düşman saldırısından alınan hasarı 40% azaltır (Lv9'da 70%). En fazla 1 yük; kullanıldıktan sonra 3 saniye boyunca yeni yük birikmez.
+11176	Bir kartın güdümlü mermisinin hedefi isabetten önce yenilirse mermi başka bir düşman arar (1 kez, Lv5'te 2 kez).
+11177	【Pakt】Otomatik ateşleyen kartların gücü +15% (Lv9'da +35%), atış aralıkları -10% (Lv9'da -20%). Karşılığında ana saldırı hızı -12%.
+11178	Kart mermilerine sahip olduğun 1 elementin zayıflatılmış etkisi eklenir (destede en öndeki element kartı önceliklidir; olasılık 25%, Lv9'da 55%). Seçilen element merminin renginden ve kart ayrıntılarından anlaşılır.
+11179	Kart mermisi hiçbir düşmana isabet etmeden kaybolursa o kartın sonraki atışına kadar kalan bekleme süresi 15% azalır (Lv9'da 35%). Kopyalar sayılmaz ve minimum atış aralığı değişmez.
+11180	Ana saldırı: küçük kılıç, güç {0}, {1} saniyede 1 kez
+11181	Yerdeki ana saldırının BREAK birikimi +{0}%
+11182	Her {1} saniyede düz mermi, güç {0}
+11183	Her {2} saniyede: düz mermi güç {0} + güdümlü mermi güç {1}
+11184	HP'si {1}% veya daha az olan düşmanlara ana saldırı +{0}%
+11185	Saldıran düşmanlara karşı ana saldırı +{0}%
+11186	Her {2} saniyede top mermisi: patlama gücü {0}, yarıçap {1}m
+11187	Düz/top/geri dönen mermi gücü +{0}%, delme +{1}, aralık +25%
+11188	Vurulan düşmanlardan alınan temas/yakın dövüş hasarı {1} saniye boyunca -{0}%
+11189	Düşman yenildiğinde {0}m yarıçapındaki en fazla {1} sıradan düşmanı iter
+11190	Ardışık isabet süresi +{0} saniye
+11191	Kartların düz mermilerinin delme değeri +{0}
+11192	Dönen bıçak: {1}, güç {0}
+11193	Düşman mermilerinden alınan hasar -{0}%
+11194	3 dönen bıçak, güç {0}; 1 kalp mühürlü
+11195	2 dönen bıçak, güç {0}; her {1} saniyede 1 düşman mermisini yok eder
+11196	Her {1} saniyede kristal, güç {0}, {2} sekme
+11197	Her {1} saniyede mızrak, güç {0}, soğuk + kanama
+11198	Yerde geri savrulma -{0}%, toparlanma süresi -{1}%
+11199	Duvar/engel hasarı -{0}%
+11200	Alınan hasar -{0}%, alınan iyileştirme -30%
+11201	Shield +1; engellenen mermileri yansıtır, güç {0}
+11202	Dönen kristal, güç {0}; Shield ile engelleme: sonraki ana saldırı +{1}% ve şok dalgası
+11203	Dönen bıçak gücü +{0}%, isabet aralığı -25%, yarıçap -20%
+11204	Ana saldırı: güdümlü mermi, güç {0}, {1} saniyede 1 kez
+11205	Kartların güdümlü mermilerinin dönüş kabiliyeti +{0}%
+11206	Her {1} saniyede 2 güdümlü büyü mermisi, güç {0}; 1 kalp mühürlü
+11207	Havada zıplama +1; havada ana saldırı: güdümlü büyü, güç {0}
+11208	3.5m veya daha uzaktaki düşmanlara hasar +{0}%
+11209	Her {1} saniyede geri dönen bıçak, güç {0} (gidiş/dönüş)
+11210	Her {2} saniyede {1} ışık oku, güç {0}
+11211	Aşağı yönlü saldırıyla alçalırken düşman saldırısı hasarı -{0}%
+11212	Havada zıplama +1; yerden ayrıldıktan sonraki ilk hava hasarı -{0}%
+11213	Kart mermilerinin uçuş mesafesi +{0}%
+11214	Havada zıplama +1; havada isabet ve iniş → sonraki yerdeki ana saldırının BREAK birikimi +{0}%
+11215	Havada zıplama +{1}, hava saldırısı menzili +{0}%; 1 kalp mühürlü
+11216	Otomatik kartların atış aralığı -{0}%, uçuş mesafesi +{1}%
+11217	Her {1} saniyede güdümlü büyü küresi, güç {0}
+11218	Ana saldırıyla {1} saniyelik işaret; işaretli düşmanlara kart mermisi hasarı +{0}%
+11219	1 kart mermisi kopyası, güç {0}%; ana saldırı -10%
+11220	2 dönen kılıç, güç {0}; her {2} saniyede güdümlü kılıç, güç {1}
+11221	Ana saldırı işareti → gölge kılıcı, güç {0}, {1} saniyede 1 kez
+11222	2 farklı kartın mermileri isabet edince takip saldırısı, güç {0}
+11223	Ana saldırı + kart mermisi → sonraki ana saldırı +{0}%
+11224	Mermi hasarı -{0}%, temas hasarı +20%
+11225	Kart mermileriyle {1} isabet zırh kazandırır → sonraki alınan hasar -{0}%
+11226	Güdümlü mermilerin yeni hedef arama sayısı: {0}
+11227	Otomatik kartların gücü +{0}%, atış aralığı -{1}%, ana saldırı hızı -12%
+11228	Kart mermilerine element ({1}) eklenme olasılığı: {0}%
+11229	Iskalanan mermi → sonraki atışın bekleme süresi -{0}%
+11230	Üçlü Takip Kılıcı
+11231	Büyük Parçalama Mührü
+11232	Çifte Seyir Atışı
+11233	Çapraz Ateş
+11234	Bitirici Darbe Mührü
+11235	Kusursuz Önleme
+11236	Dolunay Topu
+11237	Kuşatma Paktı
+11238	Öncü Kalkanı
+11239	Sürü Yaran
+11240	Bitmeyen Kombo
+11241	Keskinleştirilmiş Delme
+11242	Dört Bıçaklı Halka
+11243	Mermi Geçirmez Kristal Duvar
+11244	Çelik Kafes
+11245	Koruyucu Kristal
+11246	Yankı Kristali
+11247	Büyük Kan Buzu Mızrağı
+11248	Sarsılmaz Çapa
+11249	Darbe Koruması
+11250	Mühürlü Kalp
+11251	Ayna Hisarı
+11252	Dolunay Kristali
+11253	Kusursuz Dar Yörünge
+11254	İkiz Kılavuz Işıklar
+11255	Rüzgârı Okuyan
+11256	Büyülü Yoldaşların Dansı
+11257	Göksel Rehberlik
+11258	Uzak Menzil Mührü
+11259	Büyük Dönüş
+11260	Meteor Yağmuru
+11261	Kutsal Dalış Kalkanı
+11262	Koruyucu Kanatlar
+11263	Güçlü Arka Rüzgâr
+11264	İniş Dalgası
+11265	Gökyüzü Paktı
+11266	Sonsuz Büyü
+11267	İkiz Büyü Fenerleri
+11268	Mutlak Nişan
+11269	Çoklu Bölünme
+11270	Bin Kılıç Düzeni
+11271	Büyük Gölge Kazığı
+11272	Birleşme Noktası
+11273	Yankı Bıçağı
+11274	Kusursuz Saptırma
+11275	Büyü Mermisi Kalesi
+11276	Dönüş Mührü
+11277	Büyünün Bedeli
+11278	Gökkuşağı İplikleri
+11279	Zincirleme Büyü
+11280	60 saniye boyunca asıl küçük kılıcın iki yanına 2 küçük kılıç daha eklenir (toplam güç normalin yaklaşık 1.5 katı). Kılıçların gücü de artar.
+11281	60 saniye boyunca yerdeki ana saldırıların BREAK birikimi daha da artar.
+11282	60 saniye boyunca her atışta 2 mermi ateşler (toplam güç normalin yaklaşık 1.5 katı). Atış aralığı da kısalır.
+11283	60 saniye boyunca her iki mermi türü de güçlenir ve düz mermi 1 düşmanı deler.
+11284	60 saniye boyunca hasar bonusu ve etkiden yararlanılan düşmanların kalan HP eşiği artar.
+11285	60 saniye boyunca hasar bonusu artar ve saldıran bosslara karşı BREAK birikimi de +10% artar.
+11286	60 saniye boyunca patlamanın etki alanı ve gücü artar.
+11287	60 saniye boyunca güç daha da artar ve düşmanları deldikten sonraki güç kaybı azalır.
+11288	60 saniye boyunca hasar azaltma miktarı ve etki süresi artar.
+11289	60 saniye boyunca itme alanı ve itilebilen düşman sayısı artar.
+11290	60 saniye boyunca ardışık isabet serisini sürdürmek için verilen süre daha da uzar.
+11291	60 saniye boyunca ek delme +1.
+11292	60 saniye boyunca bıçak sayısı 4'e çıkar ve güçleri de artar.
+11293	60 saniye boyunca hasar azaltma miktarı artar.
+11294	60 saniye boyunca bıçak sayısı 5'e çıkar ve güçleri de artar.
+11295	60 saniye boyunca mermi yok etme aralığı kısalır ve yok edilen mermiler düşmanlara doğru uçan zayıf güdümlü kristallere dönüşür.
+11296	60 saniye boyunca sekme sayısı +1.
+11297	60 saniye boyunca mızrağın gücü ile soğuk ve kanama etkileri artar.
+11298	60 saniye boyunca geri savrulma mesafesi daha da azalır ve darbe sonrası toparlanma hızlanır.
+11299	60 saniye boyunca hasar azaltma miktarı artar.
+11300	60 saniye boyunca maksimum HP ve hasar azaltma miktarı artar (süre dolduğunda normale döner).
+11301	60 saniye boyunca yansıtılan mermilerin gücü ve hedef takip kabiliyeti artar.
+11302	60 saniye boyunca kristal ve engelleme sonrasındaki güçlendirilmiş darbe daha güçlü olur.
+11303	60 saniye boyunca dönen bıçakların gücü daha da artar (dar dönüş yarıçapı korunur).
+11304	60 saniye boyunca her atışta 2 mermi ateşler (toplam güç normalin yaklaşık 1.5 katı).
+11305	60 saniye boyunca güdümlü mermilerin dönüş kabiliyeti daha da artar.
+11306	60 saniye boyunca her atışta 3 mermi ateşler.
+11307	60 saniye boyunca havada zıplama sayısı artar ve güdümlü büyü mermileri 2'şer adet ateşlenir.
+11308	60 saniye boyunca hasar bonusu artar.
+11309	60 saniye boyunca bıçak büyür ve dönüş yolundaki isabeti daha güçlü olur.
+11310	60 saniye boyunca ok sayısı ve etki alanı artar.
+11311	60 saniye boyunca hasar azaltma miktarı artar ve etkisi yere indikten sonraki 0.5 saniyeye kadar sürer.
+11312	60 saniye boyunca havada zıplama sayısı ve hasar azaltma miktarı artar.
+11313	60 saniye boyunca mermilerin uçuş mesafesi daha da artar.
+11314	60 saniye boyunca havada zıplama sayısı artar ve yere indikten sonraki güçlendirilmiş darbe küçük bir şok dalgası da oluşturur.
+11315	60 saniye boyunca havada zıplama sayısı ve hava saldırılarının menzili artar.
+11316	60 saniye boyunca atış aralıkları daha da kısalır (toplam kısaltma sınırı değişmez).
+11317	60 saniye boyunca her atışta 2 mermi ateşler (toplam güç normalin yaklaşık 1.5 katı).
+11318	60 saniye boyunca işaretin etki süresi ve işaretli düşmanlara karşı mermi gücü artar.
+11319	60 saniye boyunca mermi kopyalarının sayısı 2'ye çıkar (toplam kopya sayısı sınırlıdır).
+11320	60 saniye boyunca dönen kılıç sayısı 4'e, aynı anda fırlatılan kılıç sayısı 2'ye çıkar.
+11321	60 saniye boyunca kılıç büyür ve düştüğü yerin çevresinde küçük bir şok dalgası oluşturur.
+11322	60 saniye boyunca takip saldırısı küçük bir alanda hasar verir.
+11323	60 saniye boyunca hasar bonusu artar ve saldırı bossların BREAK birikimine de katkıda bulunur.
+11324	60 saniye boyunca mermilerden alınan hasarı azaltma miktarı artar.
+11325	60 saniye boyunca zırhın sağladığı hasar azaltma miktarı artar.
+11326	60 saniye boyunca yeni hedef arama sayısı +1.
+11327	60 saniye boyunca otomatik ateşleyen kartların gücü daha da artar.
+11328	60 saniye boyunca element etkisinin eklenme olasılığı artar.
+11329	60 saniye boyunca mermi hedefi ıskaladığında sonraki atışın bekleme süresi daha da azalır.
+11330	Kombo Kazancı
+11331	Av Kazancı
+11332	Kraliyet Ödülü
+11333	Yol Kazancı
+11334	Hayatta Kalma Kazancı
+11335	Kombo Eğitimi
+11336	Av Eğitimi
+11337	Kralla Eğitim
+11338	Yol Eğitimi
+11339	Hayatta Kalma Eğitimi
+11340	Tehlike Ödülü
+11341	Göksel Kuşatma
+11342	Kader Kavşağı
+11343	Büyük Bahis
+11344	Zincirleme Ödül
+11345	Demir Yürüyüş
+11346	Ganimet Avı
+11347	Ufkun Ötesi
+11348	Yıkılmaz Hisar
+11349	Taşan Koruma
+11350	Kusursuz İntikam
+11351	Parçalama Şöleni
+11352	Yıkılmaz Kalp
+11353	Hava Çılgınlığı
+11354	Gökleri Parçalayan
+11355	Kusursuz Dalış
+11356	Havaya Fırlatma Ustalığı
+11357	Sesüstü Bıçak
+11358	Yeniden Doğuş Alevi
+11359	Büyük Kalkan Patlaması
+11360	Kan Hisarı
+11361	Mutlak Kaos
+11362	Mutlak Odaklanma
+11363	BREAK Hükümdarı
+11364	Sonsuz Gelişim
+11365	Son Hızlanma
+11366	Yıkım Bahsi
+11367	Bir Şans Daha Ötesi
+11368	ULTIMATE Uyanışı
+11369	60 saniye boyunca ardışık isabetlerden kazanılan MILE miktarı Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer).
+11370	60 saniye boyunca sıradan düşmanları yenerek kazanılan MILE miktarı Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer).
+11371	60 saniye boyunca bosslardan kazanılan MILE bonusu Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer).
+11372	60 saniye boyunca her 1km'de kazanılan MILE miktarı Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer).
+11373	60 saniye boyunca her 30 saniyede kazanılan MILE miktarı Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer).
+11374	60 saniye boyunca ardışık isabetlerden kazanılan EXP miktarı Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer; EXP eğrisi uygulanmaya devam eder).
+11375	60 saniye boyunca sıradan düşmanları yenerek kazanılan EXP miktarı Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer; EXP eğrisi uygulanmaya devam eder).
+11376	60 saniye boyunca bosslardan kazanılan EXP bonusu Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer; EXP eğrisi uygulanmaya devam eder).
+11377	60 saniye boyunca her 1km'de kazanılan EXP miktarı Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer; EXP eğrisi uygulanmaya devam eder).
+11378	60 saniye boyunca her 30 saniyede kazanılan EXP miktarı Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer; EXP eğrisi uygulanmaya devam eder).
+11379	60 saniye boyunca hem tehlike hem de ödüller Lv9 değerlerinin üzerine çıkar (Lv13'e eşdeğer).
+11380	60 saniye boyunca hem gökten gelen saldırılar hem de ödüller Lv9 değerlerinin üzerine çıkar (Lv13'e eşdeğer).
+11381	60 saniye boyunca yol ayrımlarındaki tehlike ve ödüller Lv9 değerlerinin üzerine çıkar (Lv13'e eşdeğer).
+11382	60 saniye boyunca hem bosslardan alınan hasar hem de boss ödülleri Lv9 değerlerinin üzerine çıkar (Lv13'e eşdeğer).
+11383	60 saniye boyunca zincirleme ödüller Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer).
+11384	60 saniye boyunca kesintisiz koşmanın ödülleri Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer).
+11385	60 saniye boyunca ganimet ödülleri Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer).
+11386	60 saniye boyunca mesafe ödülleri Lv9 değerinin üzerine çıkar (Lv13'e eşdeğer).
+11387	60 saniye boyunca geçici Shield sayısı ve yeniden etkinleşme hızı Lv9 değerlerinin üzerine çıkar (toplam sınır 3 olarak kalır).
+11388	60 saniye boyunca fazla iyileştirmenin geçici Shield'a dönüştürülme oranı Lv9 değerinin üzerine çıkar (toplam sınır 3 olarak kalır).
+11389	60 saniye boyunca ağır darbe aldıktan sonraki hasar azaltma süresi ve saldırı bonusu Lv9 değerlerinin üzerine çıkar.
+11390	60 saniye boyunca BREAK ile kazanılan iyileştirme miktarı Lv9 değerinin üzerine çıkar (etkinleşme aralığı değişmez).
+11391	60 saniye boyunca maksimum HP'ye dayalı iyileştirme ve Shield yenileme bonusları Lv9 değerlerinin üzerine çıkar.
+11392	60 saniye boyunca yere inmeden yapılması gereken isabet sayısı azalır ve saldırı bonusu artar.
+11393	60 saniye boyunca hava saldırılarının BREAK birikimi Lv9 değerinin üzerine çıkar.
+11394	60 saniye boyunca dalış saldırısından sonra yere inildiğinde kazanılan hız ve saldırı bonusları Lv9 değerlerinin üzerine çıkar.
+11395	60 saniye boyunca havaya fırlatılan düşmanlara karşı saldırı bonusu ve yavaş düşme etkisi Lv9 değerlerinin üzerine çıkar.
+11396	60 saniye boyunca 130km/h veya üzerindeki hızlarda kazanılan saldırı ve BREAK bonusları Lv9 değerlerinin üzerine çıkar.
+11397	60 saniye boyunca yeniden canlanma sırasındaki iyileştirme ve güçlendirmeler Lv9 değerlerinin üzerine çıkar (koşu başına 1 kez sınırı değişmez).
+11398	60 saniye boyunca Shield kırıldığında oluşan şok dalgası güçlenir ve etkinleşme aralığı kısalır.
+11399	60 saniye boyunca kan kalkanına dönüştürme oranı ve kan kalkanlarının maksimum sayısı Lv9 değerlerinin üzerine çıkar.
+11400	60 saniye boyunca element çeşitliliğine bağlı güçlendirmeler Lv9 değerlerinin üzerine çıkar.
+11401	60 saniye boyunca yalnızca 1 tür element kullanmaktan kazanılan güçlendirme Lv9 değerinin üzerine çıkar.
+11402	60 saniye boyunca BREAK durumundaki düşmanlara karşı saldırı ve ödül bonusları Lv9 değerlerinin üzerine çıkar.
+11403	60 saniye boyunca yenilen her düşmandan kazanılan saldırı artışı ve üst sınırı Lv9 değerlerinin üzerine çıkar (süre dolduğunda normale döner).
+11404	60 saniye boyunca 80km'den itibaren kazanılan hız, saldırı ve BREAK bonusları Lv9 değerlerinin üzerine çıkar.
+11405	60 saniye boyunca hem tehlike hem de ödüller Lv9 değerlerinin üzerine çıkar.
+11406	60 saniye boyunca ölümcül bir darbeden sağ çıktıktan sonra kazanılan güçlendirme Lv9 değerinin üzerine çıkar (koşu başına 1 kez sınırı değişmez).
+11407	60 saniye boyunca ULTIMATE göstergesi normalin 1.5 katı hızla dolar ve bosslara verilen ULTIMATE hasarı +20% (üst sınır, tüketim ve etkinleştirme koşulları değişmez).
+11408	Sahip Olunan Element
+11409	Ateş Elementi
+11410	Buz Elementi
+11411	Yıldırım Elementi
+11412	Rüzgâr Elementi
+11413	Kan Elementi

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: arcane_armor
   cardName: ARCANE ARMOR
-  icon: {fileID: 2800000, guid: 66cd8437faaa97a47b04ca848f901337, type: 3}
+  icon: {fileID: 2800000, guid: 0f2d200bce83ad74f8c07172641b18e9, type: 3}
   description: "\u30AB\u30FC\u30C9\u306E\u5F3E\u309212\u56DE(Lv9\u30678\u56DE)\u5F53\u3066\u308B\u3068\u88C5\u7532\u304C1\u3064\u305F\u307E\u308A\u3001\u6B21\u306B\u53D7\u3051\u308B\u6575\u306E\u653B\u6483\u306E\u30C0\u30E1\u30FC\u30B8-40%(Lv9\u3067-70%)(\u88C5\u7532\u306F1\u3064\u307E\u3067\u30FB\u4F7F\u3063\u305F\u5F8C3\u79D2\u306F\u8CAF\u307E\u3089\u306A\u3044)"
   category: 2
   sortOrder: 279

@@ -1,0 +1,284 @@
+11130	Bei einem Hauptangriff fliegt ein kleines Schwert gerade nach vorn (1 pro Angriff, höchstens einmal alle 0.45 Sekunden). Anders als die Schnittwelle von SONIC BLADE ist es ein echtes Schwert, das von Verstärkungen für gerade Projektile wie PIERCE TUNING profitiert.
+11131	Hauptangriffe am Boden erhöhen den BREAK-Aufbau bei Bossen (+10%, auf Lv9 +30%). Gilt nicht für Luftangriffe oder zusätzliche Kartenangriffe.
+11132	Befinden sich Gegner voraus, wird in regelmäßigen Abständen ein gerades Projektil nach vorn abgefeuert. Kein Hauptangriff erforderlich. Intervall: 1.6 Sekunden (auf Lv9 1.0 Sekunden).
+11133	Befinden sich Gegner voraus, wird in regelmäßigen Abständen je 1 gerades und 1 zielsuchendes Projektil abgefeuert. Intervall: 2.0 Sekunden (auf Lv9 1.4 Sekunden).
+11134	Schaden des Hauptangriffs +15% (auf Lv9 +39%) gegen Gegner mit höchstens 30% verbleibenden HP (auf Lv9 40%).
+11135	Schaden des Hauptangriffs +12% (auf Lv9 +36%) gegen angreifende Gegner während der aktiven Trefferphase ihres Angriffs.
+11136	Befinden sich Gegner voraus, wird in regelmäßigen Abständen ein Geschoss auf einer Bogenbahn abgefeuert, das beim Aufprall eine kleine Explosion verursacht. Intervall: 2.4 Sekunden (auf Lv9 1.8 Sekunden).
+11137	【Pakt】Stärke gerader Kartenprojektile, Bogengeschosse und zurückkehrender Klingen +20% (auf Lv9 +50%), Durchdringung +1 (auf Lv9 +2). Dafür verlängern sich ihre Schussintervalle um 25%.
+11138	Ein Treffer mit dem Hauptangriff verringert den Kontakt- und Nahkampfschaden dieses Gegners für 2 Sekunden (auf Lv9 3 Sekunden) um 15% (auf Lv9 35%).
+11139	Wird ein gewöhnlicher Gegner mit dem Hauptangriff besiegt, werden bis zu 2 (auf Lv9 4) gewöhnliche Gegner im Umkreis von 2.0m (auf Lv9 3.0m) leicht weggestoßen, ohne Schaden zu erleiden. Gilt nicht für Bosse, rückstoßimmune Gegner oder Eventgegner.
+11140	Zeitfenster für aufeinanderfolgende Treffer +0.3 Sekunden (auf Lv9 +0.9 Sekunden). Combo-Zähler und Multiplikator selbst steigen nicht. Treffer zusätzlicher Kartenangriffe zählen nicht zur Treffserie.
+11141	Gerade Projektile und Schwerter der neuen Karten (FOLLOW BLADE/CRUISE SHOT/gerades Projektil von CROSSFIRE/BLOODFROST) durchdringen 1 weiteren Gegner (auf Lv5 2, auf Lv9 3). Greift nicht selbstständig an.
+11142	Klingen kreisen um dich (1 auf Lv1–4, 2 auf Lv5–9). Derselbe Gegner kann höchstens einmal alle 0.5 Sekunden getroffen werden.
+11143	Schaden durch gegnerische Projektile (Schüsse und Feuerbälle) -10% (auf Lv9 -30%). Gilt nicht für Kontakt-, Nahkampf- oder Hindernisschaden.
+11144	【Pakt】3 starke kreisende Klingen. Dafür wird 1 Herz der maximalen HP versiegelt.
+11145	2 kreisende Klingen. Zerstört zusätzlich alle 6 Sekunden (auf Lv9 4 Sekunden) 1 nahes zerstörbares gegnerisches Projektil, unabhängig von Shield. Unzerstörbare Projektile und Spezialprojektile des Sensenmanns bleiben unberührt.
+11146	Befinden sich Gegner voraus, wird in regelmäßigen Abständen ein Kristallprojektil abgefeuert. Bei einem Treffer springt es einmal zu einem anderen nahen Gegner über (danach 70% Stärke). Intervall: 1.8 Sekunden (auf Lv9 1.2 Sekunden).
+11147	Befinden sich Gegner voraus, wird in regelmäßigen Abständen ein Speer abgefeuert, der getroffene Gegner unterkühlt (verlangsamt) und bluten lässt. Durchdringt 1 Gegner. Intervall: 2.6 Sekunden (auf Lv9 1.8 Sekunden).
+11148	Rückstoßdistanz bei erlittenen Treffern am Boden -25% (auf Lv9 -65%). Ab Lv5 verkürzt sich auch die Erholungszeit nach Treffern (auf Lv9 -20%). Der Schaden bleibt unverändert.
+11149	Schaden durch Kollisionen mit Wänden, Hindernissen oder Deckenstacheln -20% (auf Lv9 -50%). Gilt nicht für gegnerische Angriffe oder Stürze.
+11150	【Pakt】Maximale HP +1 Herz (auf Lv4 2, auf Lv7 3), erlittener Schaden -8% (auf Lv9 -16%). Dafür wird erhaltene Heilung um 30% reduziert.
+11151	Gewährt 1 Shield (insgesamt maximal 3). Wird ein gegnerisches Projektil mit Shield geblockt, wird ein schwaches Reflexionsprojektil auf einen nahen Gegner abgefeuert (höchstens einmal pro Sekunde).
+11152	1 schwacher Kristall kreist um dich. Beim Blocken mit Shield leuchtet er auf, verstärkt den nächsten Treffer des Hauptangriffs und erzeugt eine kleine Schockwelle. Maximal 1 Ladung speicherbar.
+11153	【Pakt】Stärke kreisender Klingen +20% (auf Lv9 +50%). Das Trefferintervall gegen denselben Gegner sinkt von 0.5 auf 0.375 Sekunden. Dafür wird der Umlaufradius um 20% kleiner.
+11154	Bei einem Hauptangriff wird ein zielsuchendes Lichtprojektil abgefeuert (1 pro Angriff, höchstens einmal alle 0.5 Sekunden).
+11155	Wendigkeit zielsuchender Kartenprojektile +25% (auf Lv9 +65%). Greift nicht selbstständig an.
+11156	【Pakt】Ein magischer Begleiter folgt dir und feuert in regelmäßigen Abständen 2 zielsuchende Zauberprojektile ab. Intervall: 2.4 Sekunden (auf Lv9 1.6 Sekunden). Dafür wird 1 Herz der maximalen HP versiegelt.
+11157	Luftsprünge +1. Hauptangriffe in der Luft feuern ein zielsuchendes Zauberprojektil ab (höchstens einmal alle 0.6 Sekunden).
+11158	Schaden gegen mindestens 3.5m entfernte Gegner +8% (auf Lv9 +24%). Besonders wirksam bei Fernkampfcharakteren und Kartenprojektilen.
+11159	Befinden sich Gegner voraus, wird in regelmäßigen Abständen eine Klinge nach vorn geworfen. Sie kehrt zu dir zurück und trifft auf dem Hin- und Rückweg je einmal. Intervall: 2.2 Sekunden (auf Lv9 1.6 Sekunden).
+11160	Befinden sich Gegner voraus, regnen in regelmäßigen Abständen Lichtpfeile auf ihre Umgebung herab. 3 Pfeile (auf Lv5 4, auf Lv9 5). Intervall: 3.0 Sekunden (auf Lv9 2.2 Sekunden).
+11161	Schaden durch gegnerische Angriffe -25% (auf Lv9 -55%) während des Sinkflugs beim Abwärtsangriff.
+11162	Luftsprünge +1. Der erste in der Luft erlittene Schaden nach dem Abheben wird um 30% (auf Lv9 60%) reduziert. Wird bei der Landung erneut bereit.
+11163	Flugreichweite von Kartenprojektilen (gerade/zielsuchend/Bogengeschosse/zurückkehrend) +15% (auf Lv9 +45%). Greift nicht selbstständig an.
+11164	Luftsprünge +1. Nach einem Treffer in der Luft und anschließender Landung erhöht der nächste Hauptangriff am Boden innerhalb von 2 Sekunden den BREAK-Aufbau bei Bossen um 20% (auf Lv9 50%).
+11165	【Pakt】Luftsprünge +1 (auf Lv4 +2, auf Lv7 +3), Reichweite von Luftangriffen +10% (auf Lv9 +30%). Dafür wird 1 Herz der maximalen HP versiegelt.
+11166	Schussintervalle automatisch feuernder Karten -8% (auf Lv9 -20%), Flugreichweite +10% (auf Lv9 +30%). Greift nicht selbstständig an.
+11167	Befinden sich Gegner voraus, wird in regelmäßigen Abständen automatisch eine zielsuchende Zauberkugel abgefeuert. Kein Hauptangriff erforderlich. Intervall: 1.8 Sekunden (auf Lv9 1.2 Sekunden).
+11168	Treffer mit dem Hauptangriff markieren Gegner für 3 Sekunden (auf Lv9 5 Sekunden). Zielsuchende Kartenprojektile bevorzugen markierte Gegner. Kartenprojektile verursachen gegen sie +10% Schaden (auf Lv9 +30%).
+11169	【Pakt】Gerade und zielsuchende Kartenprojektile erzeugen 1 kleine Kopie mit 40% Stärke (auf Lv9 60%). Kopien erzeugen keine weiteren Kopien; kreisende Klingen werden nicht kopiert. Dafür Stärke des Hauptangriffs -10% (Kartenprojektile bleiben unverändert).
+11170	2 Schwerter kreisen um dich. Alle 3.0 Sekunden (auf Lv9 2.0 Sekunden) wird eines auf einen nahen Gegner abgefeuert. Das abgefeuerte Schwert kehrt nach 1 Sekunde zurück.
+11171	Treffer mit dem Hauptangriff versehen Gegner mit einem Schattenmal. Kurz darauf fällt ein schwarzes Schwert von oben herab. Einmal alle 1.2 Sekunden (auf Lv9 0.8 Sekunden).
+11172	Treffen zusätzliche Angriffe von 2 verschiedenen Karten innerhalb von 1 Sekunde denselben Gegner, wird 1 Folgeangriff ausgelöst (höchstens einmal alle 1.5 Sekunden pro Gegner). Dieser Folgeangriff zählt nicht zur Auslösebedingung.
+11173	Treffen ein Hauptangriff und ein zusätzlicher Kartenangriff innerhalb von 1.5 Sekunden denselben Gegner, verursacht der nächste Treffer des Hauptangriffs +25% Schaden (auf Lv9 +55%). Maximal 1 Ladung speicherbar.
+11174	【Pakt】Schaden durch gegnerische Projektile -15% (auf Lv9 -35%), zudem geringere Rückstoßdistanz durch Projektile. Dafür Kontaktschaden durch Gegner +20%.
+11175	Nach 12 Treffern mit Kartenprojektilen (auf Lv9 8) erhältst du 1 Rüstungsladung, die den Schaden des nächsten gegnerischen Angriffs um 40% (auf Lv9 70%) verringert. Maximal 1 Ladung; nach Verbrauch 3 Sekunden lang keine neue Aufladung.
+11176	Wird das Ziel eines zielsuchenden Kartenprojektils vor dem Treffer besiegt, sucht das Projektil einen anderen Gegner (einmal, auf Lv5 zweimal).
+11177	【Pakt】Stärke automatisch feuernder Karten +15% (auf Lv9 +35%), Schussintervalle -10% (auf Lv9 -20%). Dafür Angriffsgeschwindigkeit des Hauptangriffs -12%.
+11178	Kartenprojektile erhalten mit einer Wahrscheinlichkeit von 25% (auf Lv9 55%) einen abgeschwächten Effekt eines vorhandenen Elements. Die erste Elementkarte im Deck hat Vorrang. Das gewählte Element ist an der Projektilfarbe und in den Kartendetails erkennbar.
+11179	Verschwindet ein Kartenprojektil, ohne einen Gegner zu treffen, verkürzt sich die verbleibende Wartezeit bis zum nächsten Schuss dieser Karte um 15% (auf Lv9 35%). Kopien zählen nicht; das Mindestschussintervall bleibt unverändert.
+11180	Hauptangriff: kleines Schwert, Stärke {0}, einmal alle {1}s
+11181	BREAK-Aufbau durch Hauptangriffe am Boden +{0}%
+11182	Gerades Projektil alle {1}s, Stärke {0}
+11183	Alle {2}s: gerades Projektil Stärke {0} + zielsuchendes Projektil Stärke {1}
+11184	Hauptangriff +{0}% gegen Gegner mit höchstens {1}% HP
+11185	Hauptangriff +{0}% gegen angreifende Gegner
+11186	Bogengeschoss alle {2}s: Explosion Stärke {0}, Radius {1}m
+11187	Gerade/Bogengeschosse/Rückkehrer: Stärke +{0}%, Durchdringung +{1}, Intervall +25%
+11188	Kontakt-/Nahkampfschaden getroffener Gegner für {1}s -{0}%
+11189	Bei Besiegen: bis zu {1} gewöhnliche Gegner im Radius {0}m wegstoßen
+11190	Zeitfenster für Treffserien +{0}s
+11191	Durchdringung gerader Kartenprojektile +{0}
+11192	{1} kreisende Klinge(n), Stärke {0}
+11193	Schaden durch gegnerische Projektile -{0}%
+11194	3 kreisende Klingen, Stärke {0}; 1 Herz versiegelt
+11195	2 kreisende Klingen, Stärke {0}; zerstört alle {1}s 1 gegnerisches Projektil
+11196	Kristall alle {1}s, Stärke {0}, springt {2}-mal über
+11197	Speer alle {1}s, Stärke {0}, Unterkühlung + Blutung
+11198	Rückstoß am Boden -{0}%, Erholungszeit -{1}%
+11199	Schaden durch Wände/Hindernisse -{0}%
+11200	Erlittener Schaden -{0}%, erhaltene Heilung -30%
+11201	Shield +1; reflektiert geblockte Projektile, Stärke {0}
+11202	Kreisender Kristall, Stärke {0}; Shield-Block: nächster Hauptangriff +{1}% und Schockwelle
+11203	Klingenstärke +{0}%, Trefferintervall -25%, Umlaufradius -20%
+11204	Hauptangriff: zielsuchendes Projektil, Stärke {0}, einmal alle {1}s
+11205	Wendigkeit zielsuchender Kartenprojektile +{0}%
+11206	2 zielsuchende Zauberprojektile alle {1}s, Stärke {0}; 1 Herz versiegelt
+11207	Luftsprünge +1; Hauptangriff in der Luft: zielsuchender Zauber, Stärke {0}
+11208	Schaden +{0}% gegen mindestens 3.5m entfernte Gegner
+11209	Zurückkehrende Klinge alle {1}s, Stärke {0} (Hin-/Rückweg)
+11210	{1} Lichtpfeile alle {2}s, Stärke {0}
+11211	Gegnerischer Angriffsschaden -{0}% beim Sinken im Abwärtsangriff
+11212	Luftsprünge +1; erster Lufttreffer nach dem Abheben: Schaden -{0}%
+11213	Flugreichweite von Kartenprojektilen +{0}%
+11214	Luftsprünge +1; Lufttreffer und Landung → nächster Hauptangriff am Boden: BREAK +{0}%
+11215	Luftsprünge +{1}, Luftangriffsreichweite +{0}%; 1 Herz versiegelt
+11216	Schussintervall automatischer Karten -{0}%, Flugreichweite +{1}%
+11217	Zielsuchende Zauberkugel alle {1}s, Stärke {0}
+11218	Hauptangriff markiert für {1}s; Kartenprojektilschaden gegen markierte Gegner +{0}%
+11219	1 Kartenprojektilkopie, Stärke {0}%; Hauptangriff -10%
+11220	2 kreisende Schwerter, Stärke {0}; zielsuchendes Schwert alle {2}s, Stärke {1}
+11221	Hauptangriffsmarkierung → Schattenschwert, Stärke {0}, einmal alle {1}s
+11222	Treffer von 2 verschiedenen Karten lösen Folgeangriff aus, Stärke {0}
+11223	Hauptangriff + Kartenprojektil → nächster Hauptangriff +{0}%
+11224	Projektilschaden -{0}%, Kontaktschaden +20%
+11225	{1} Treffer mit Kartenprojektilen gewähren Rüstung → nächster erlittener Schaden -{0}%
+11226	Neue Zielsuche zielsuchender Projektile: {0}-mal
+11227	Stärke automatischer Karten +{0}%, Intervall -{1}%, Hauptangriffstempo -12%
+11228	Element der Kartenprojektile ({1}): Chance {0}%
+11229	Fehlschuss → Wartezeit bis zum nächsten Schuss -{0}%
+11230	Dreifaches Folgeschwert
+11231	Großes Bruchsiegel
+11232	Doppelte Dauerfeuer-Salve
+11233	Kreuzfeuer
+11234	Siegel des Gnadenstoßes
+11235	Perfektes Abfangen
+11236	Vollmondkanone
+11237	Belagerungspakt
+11238	Schild der Vorhut
+11239	Hordenbrecher
+11240	Endlose Treffserie
+11241	Geschärfte Durchdringung
+11242	Vierfacher Klingenring
+11243	Kristallwall
+11244	Stahlkäfig
+11245	Wächterkristall
+11246	Resonanzkristall
+11247	Bluteislanze
+11248	Unbeweglicher Anker
+11249	Aufprallschutz
+11250	Versiegeltes Herz
+11251	Spiegelwall
+11252	Kristallvollmond
+11253	Perfekte enge Umlaufbahn
+11254	Zwillingsleitlichter
+11255	Windleser
+11256	Tanz der Gefährten
+11257	Himmlische Führung
+11258	Siegel der Ferne
+11259	Große Rückkehr
+11260	Meteorschauer
+11261	Heiliger Sturzschild
+11262	Schützende Flügel
+11263	Mächtiger Rückenwind
+11264	Landungsschockwelle
+11265	Himmelspakt
+11266	Ewiges Zaubern
+11267	Zwillingszauberlaternen
+11268	Absolute Zielerfassung
+11269	Mehrfachspaltung
+11270	Tausendschwertformation
+11271	Großer Schattenpfahl
+11272	Konvergenzpunkt
+11273	Resonanzklinge
+11274	Perfekte Ablenkung
+11275	Arkanzitadelle
+11276	Siegel der Rückkehr
+11277	Preis der Magie
+11278	Regenbogenfäden
+11279	Zauberkette
+11280	60 Sekunden lang erscheinen 2 zusätzliche kleine Schwerter neben dem ursprünglichen kleinen Schwert (Gesamtstärke etwa 1.5-fach). Auch ihre Stärke steigt.
+11281	60 Sekunden lang steigt der BREAK-Aufbau durch Hauptangriffe am Boden noch weiter.
+11282	60 Sekunden lang werden jeweils 2 Projektile abgefeuert (Gesamtstärke etwa 1.5-fach). Auch das Schussintervall verkürzt sich.
+11283	60 Sekunden lang werden beide Projektile stärker, und das gerade Projektil durchdringt 1 Gegner.
+11284	60 Sekunden lang steigen der Schadensbonus und die Grenze der verbleibenden HP, bis zu der Gegner betroffen sind.
+11285	60 Sekunden lang steigt der Schadensbonus. Der BREAK-Aufbau gegen angreifende Bosse erhöht sich zusätzlich um 10%.
+11286	60 Sekunden lang steigen Explosionsradius und Explosionsstärke.
+11287	60 Sekunden lang steigt die Stärke weiter, und der Stärkeverlust nach dem Durchdringen von Gegnern nimmt ab.
+11288	60 Sekunden lang steigen die Schadensreduktion und ihre Dauer.
+11289	60 Sekunden lang steigen die Reichweite des Wegstoßens und die Anzahl betroffener Gegner.
+11290	60 Sekunden lang verlängert sich das Zeitfenster für Treffserien weiter.
+11291	60 Sekunden lang Durchdringung zusätzlich +1.
+11292	60 Sekunden lang steigt die Anzahl der Klingen auf 4, und ihre Stärke nimmt zu.
+11293	60 Sekunden lang steigt die Schadensreduktion.
+11294	60 Sekunden lang steigt die Anzahl der Klingen auf 5, und ihre Stärke nimmt zu.
+11295	60 Sekunden lang verkürzt sich das Intervall der Projektilzerstörung. Zerstörte Projektile werden zu schwachen zielsuchenden Kristallen.
+11296	60 Sekunden lang Anzahl der Kristallsprünge +1.
+11297	60 Sekunden lang steigen die Speerstärke sowie die Wirkung von Unterkühlung und Blutung.
+11298	60 Sekunden lang verkürzen sich die Rückstoßdistanz und die Erholungszeit nach Treffern weiter.
+11299	60 Sekunden lang steigt die Schadensreduktion.
+11300	60 Sekunden lang steigen die maximalen HP und die Schadensreduktion (danach wieder normal).
+11301	60 Sekunden lang steigen die Stärke und Wendigkeit reflektierter Projektile.
+11302	60 Sekunden lang werden der Kristall und der verstärkte Treffer nach dem Blocken stärker.
+11303	60 Sekunden lang steigt die Stärke kreisender Klingen weiter (der kleinere Umlaufradius bleibt bestehen).
+11304	60 Sekunden lang werden jeweils 2 Projektile abgefeuert (Gesamtstärke etwa 1.5-fach).
+11305	60 Sekunden lang steigt die Wendigkeit zielsuchender Projektile weiter.
+11306	60 Sekunden lang werden jeweils 3 Projektile abgefeuert.
+11307	60 Sekunden lang steigt die Anzahl der Luftsprünge, und es werden 2 zielsuchende Zauberprojektile abgefeuert.
+11308	60 Sekunden lang steigt der Schadensbonus.
+11309	60 Sekunden lang wird die Klinge größer und verursacht auf dem Rückweg stärkere Treffer.
+11310	60 Sekunden lang steigen die Anzahl der Pfeile und ihr Wirkungsbereich.
+11311	60 Sekunden lang steigt die Schadensreduktion und hält bis 0.5 Sekunden nach der Landung an.
+11312	60 Sekunden lang steigen die Anzahl der Luftsprünge und die Schadensreduktion.
+11313	60 Sekunden lang steigt die Flugreichweite weiter.
+11314	60 Sekunden lang steigt die Anzahl der Luftsprünge. Der verstärkte Angriff nach der Landung erzeugt zusätzlich eine kleine Schockwelle.
+11315	60 Sekunden lang steigen die Anzahl der Luftsprünge und die Reichweite von Luftangriffen.
+11316	60 Sekunden lang verkürzen sich die Schussintervalle weiter (die Obergrenze der gesamten Intervallverkürzung bleibt unverändert).
+11317	60 Sekunden lang werden jeweils 2 Projektile abgefeuert (Gesamtstärke etwa 1.5-fach).
+11318	60 Sekunden lang steigen die Markierungsdauer und die Projektilstärke gegen markierte Gegner.
+11319	60 Sekunden lang steigt die Anzahl der Projektilkopien auf 2 (die Gesamtzahl der Kopien ist begrenzt).
+11320	60 Sekunden lang steigt die Anzahl kreisender Schwerter auf 4 und die Anzahl abgefeuerter Schwerter auf 2.
+11321	60 Sekunden lang wird das Schwert größer und erzeugt eine kleine Schockwelle um den Aufprallpunkt.
+11322	60 Sekunden lang verursacht der Folgeangriff Schaden in einem kleinen Bereich.
+11323	60 Sekunden lang steigt der Schadensbonus, und der Angriff erhöht zusätzlich den BREAK-Aufbau bei Bossen.
+11324	60 Sekunden lang steigt die Schadensreduktion gegen Projektile.
+11325	60 Sekunden lang steigt die Schadensreduktion durch die Rüstung.
+11326	60 Sekunden lang Anzahl neuer Zielsuchen +1.
+11327	60 Sekunden lang steigt die Stärke automatisch feuernder Karten weiter.
+11328	60 Sekunden lang steigt die Wahrscheinlichkeit, einen Elementeffekt hinzuzufügen.
+11329	60 Sekunden lang verkürzt sich die Wartezeit bis zum nächsten Schuss nach einem Fehlschuss weiter.
+11330	Combo-Ertrag
+11331	Jagdertrag
+11332	Königliche Belohnung
+11333	Wegertrag
+11334	Überlebenslohn
+11335	Combo-Meisterschaft
+11336	Jagdmeisterschaft
+11337	Königliche Prüfung
+11338	Meisterschaft des Weges
+11339	Überlebensmeisterschaft
+11340	Gefährliches Kopfgeld
+11341	Himmlische Belagerung
+11342	Kreuzweg des Schicksals
+11343	Großer Einsatz
+11344	Kettenprämie
+11345	Eiserner Marsch
+11346	Trophäenjagd
+11347	Jenseits des Horizonts
+11348	Uneinnehmbare Festung
+11349	Überfließender Schutz
+11350	Höchste Vergeltung
+11351	Festmahl der Zerstörung
+11352	Unzerstörbares Herz
+11353	Luftwirbel
+11354	Himmelsbrecher
+11355	Perfekter Sturzangriff
+11356	Meister des Hochschleuderns
+11357	Überschallklinge
+11358	Flamme der Wiederkehr
+11359	Große Schildexplosion
+11360	Blutwall
+11361	Vollendetes Chaos
+11362	Absolute Konzentration
+11363	Herrscher des BREAK
+11364	Unendliches Wachstum
+11365	Letzte Beschleunigung
+11366	Wette des Verderbens
+11367	Jenseits der nächsten Chance
+11368	Erwachen des ULTIMATE
+11369	60 Sekunden lang steigt die Menge an MILE für aufeinanderfolgende Treffer über den Wert von Lv9 hinaus (entspricht Lv13).
+11370	60 Sekunden lang steigt die Menge an MILE für besiegte gewöhnliche Gegner über den Wert von Lv9 hinaus (entspricht Lv13).
+11371	60 Sekunden lang steigt der MILE-Bonus für Bosse über den Wert von Lv9 hinaus (entspricht Lv13).
+11372	60 Sekunden lang steigt die Menge an MILE pro 1km über den Wert von Lv9 hinaus (entspricht Lv13).
+11373	60 Sekunden lang steigt die Menge an MILE pro 30 Sekunden über den Wert von Lv9 hinaus (entspricht Lv13).
+11374	60 Sekunden lang steigt die Menge an EXP für aufeinanderfolgende Treffer über den Wert von Lv9 hinaus (entspricht Lv13; die EXP-Kurve gilt weiterhin).
+11375	60 Sekunden lang steigt die Menge an EXP für besiegte gewöhnliche Gegner über den Wert von Lv9 hinaus (entspricht Lv13; die EXP-Kurve gilt weiterhin).
+11376	60 Sekunden lang steigt der EXP-Bonus für Bosse über den Wert von Lv9 hinaus (entspricht Lv13; die EXP-Kurve gilt weiterhin).
+11377	60 Sekunden lang steigt die Menge an EXP pro 1km über den Wert von Lv9 hinaus (entspricht Lv13; die EXP-Kurve gilt weiterhin).
+11378	60 Sekunden lang steigt die Menge an EXP pro 30 Sekunden über den Wert von Lv9 hinaus (entspricht Lv13; die EXP-Kurve gilt weiterhin).
+11379	60 Sekunden lang steigen Gefahr und Belohnungen über die Werte von Lv9 hinaus (entspricht Lv13).
+11380	60 Sekunden lang werden Angriffe von oben und Belohnungen über die Werte von Lv9 hinaus verstärkt (entspricht Lv13).
+11381	60 Sekunden lang steigen Gefahr und Belohnungen an Weggabelungen über die Werte von Lv9 hinaus (entspricht Lv13).
+11382	60 Sekunden lang steigen der durch Bosse erlittene Schaden und die Bossbelohnungen über die Werte von Lv9 hinaus (entspricht Lv13).
+11383	60 Sekunden lang steigen die Kettenbelohnungen über den Wert von Lv9 hinaus (entspricht Lv13).
+11384	60 Sekunden lang steigen die Belohnungen für ununterbrochenes Laufen über den Wert von Lv9 hinaus (entspricht Lv13).
+11385	60 Sekunden lang steigen die Trophäenbelohnungen über den Wert von Lv9 hinaus (entspricht Lv13).
+11386	60 Sekunden lang steigen die Distanzbelohnungen über den Wert von Lv9 hinaus (entspricht Lv13).
+11387	60 Sekunden lang steigen Anzahl und Reaktivierungsgeschwindigkeit temporärer Shield über die Werte von Lv9 hinaus (insgesamt weiterhin maximal 3).
+11388	60 Sekunden lang steigt die Umwandlungsrate überschüssiger Heilung in temporäre Shield über den Wert von Lv9 hinaus (insgesamt weiterhin maximal 3).
+11389	60 Sekunden lang steigen die Dauer der Schadensreduktion und der Angriffsbonus nach einem schweren erlittenen Treffer über die Werte von Lv9 hinaus.
+11390	60 Sekunden lang steigt die Heilung durch BREAK über den Wert von Lv9 hinaus (das Intervall bleibt unverändert).
+11391	60 Sekunden lang steigen die von den maximalen HP abhängige Heilung und der Bonus zur Shield-Wiederherstellung über die Werte von Lv9 hinaus.
+11392	60 Sekunden lang sinkt die erforderliche Anzahl an Treffern ohne Landung, und der Angriffsbonus steigt.
+11393	60 Sekunden lang steigt der BREAK-Aufbau durch Luftangriffe über den Wert von Lv9 hinaus.
+11394	60 Sekunden lang steigen die Geschwindigkeits- und Angriffsboni nach der Landung eines Sturzangriffs über die Werte von Lv9 hinaus.
+11395	60 Sekunden lang steigen der Angriffsbonus gegen hochgeschleuderte Gegner und die Wirkung des verlangsamten Fallens über die Werte von Lv9 hinaus.
+11396	60 Sekunden lang steigen die Angriffs- und BREAK-Boni ab 130km/h über die Werte von Lv9 hinaus.
+11397	60 Sekunden lang steigen die Heilung und Verstärkung bei der Wiederbelebung über die Werte von Lv9 hinaus (weiterhin nur einmal pro Lauf).
+11398	60 Sekunden lang wird die Schockwelle beim Zerbrechen von Shield stärker, und ihr Auslöseintervall verkürzt sich.
+11399	60 Sekunden lang steigen die Umwandlungsrate in Blutschilde und deren maximale Anzahl über die Werte von Lv9 hinaus.
+11400	60 Sekunden lang steigen die Boni durch die Vielfalt der Elemente über die Werte von Lv9 hinaus.
+11401	60 Sekunden lang steigt der Bonus bei Verwendung nur eines Elements über den Wert von Lv9 hinaus.
+11402	60 Sekunden lang steigen die Angriffs- und Belohnungsboni gegen Gegner im BREAK-Zustand über die Werte von Lv9 hinaus.
+11403	60 Sekunden lang steigen der Angriffsbonus pro besiegtem Gegner und dessen Obergrenze über die Werte von Lv9 hinaus (danach wieder normal).
+11404	60 Sekunden lang steigen die Geschwindigkeits-, Angriffs- und BREAK-Boni ab 80km über die Werte von Lv9 hinaus.
+11405	60 Sekunden lang steigen Gefahr und Belohnungen über die Werte von Lv9 hinaus.
+11406	60 Sekunden lang steigt die Verstärkung nach dem Überleben eines tödlichen Treffers über den Wert von Lv9 hinaus (weiterhin nur einmal pro Lauf).
+11407	60 Sekunden lang füllt sich die ULTIMATE-Anzeige 1.5-mal so schnell, und der ULTIMATE-Schaden gegen Bosse steigt um 20% (Obergrenze, Verbrauch und Aktivierungsbedingungen bleiben unverändert).
+11408	Vorhandenes Element
+11409	Feuerelement
+11410	Eiselement
+11411	Blitzelement
+11412	Windelement
+11413	Blutelement

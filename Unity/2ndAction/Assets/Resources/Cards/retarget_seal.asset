@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: retarget_seal
   cardName: RETARGET SEAL
-  icon: {fileID: 2800000, guid: f96f2f2ade5d678499fdeea8098422fd, type: 3}
+  icon: {fileID: 2800000, guid: 68d5e48a253bfa8488a23fdc2bdfff15, type: 3}
   description: "\u30AB\u30FC\u30C9\u306E\u8FFD\u5C3E\u5F3E\u306E\u72D9\u3063\u305F\u6575\u304C\u5148\u306B\u5012\u308C\u305F\u6642\u3001\u5225\u306E\u6575\u3092\u63A2\u3057\u76F4\u3059(1\u56DE\u3001Lv5\u30672\u56DE)"
   category: 1
   sortOrder: 280

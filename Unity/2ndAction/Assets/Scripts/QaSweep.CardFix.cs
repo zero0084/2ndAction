@@ -13,6 +13,8 @@ using UnityEngine;
 // テストの前に今のセーブを控え、最後に戻す。
 public partial class QaSweep
 {
+    // 2026-12-02: ATTACK UP の Lv9 の値(2026-10-11 からの高い Lv の伸び BalanceTuning を含む。以前の試験は 5%×9 の直線のままだった)
+    static float CfAtk9 => 1f + CardRules.SoftAttack(BalanceTuning.AttackUpHighLevel ? 0.05f * BalanceTuning.AttackUpLevelFactor(9) : 0.05f * 9);
     const BindingFlags AnyInst = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance;
 
     IEnumerator CardFixMode()
@@ -79,7 +81,7 @@ public partial class QaSweep
         float atk0 = pc.CardAttackFactor;
         SetSlots(("v2|attack_up|9|1|attack_up*9", 9), ("v2|attack_up|9|2|attack_up*9", 9), ("v2|attack_up|9|3|attack_up*9", 9));
         float a1 = pc.CardAttackFactor;
-        Check(Mathf.Abs(a1 - (atk0 + per * 9)) < 0.001f, $"A1: three fused ATTACK UP x9 in the character slots give Lv9 only ({atk0} -> {a1}, expected +{per * 9})");
+        Check(Mathf.Abs(a1 - (atk0 + CfAtk9 - 1f)) < 0.001f, $"A1: three fused ATTACK UP x9 in the character slots give Lv9 only ({atk0} -> {a1}, expected +{CfAtk9 - 1f:0.###})");
         Check(gm.GetCurrentRunStack("attack_up") == 9 && !gm.CanStillPick(atkCard), $"A1: ATTACK UP is Lv{gm.GetCurrentRunStack("attack_up")} and no longer offered");
         int disc1 = gm.CardCapDiscardedStacks;
         Check(disc1 == 18, $"A1: 18 stacks were not applied ({disc1})");
@@ -91,7 +93,7 @@ public partial class QaSweep
         ResetRunCardsForTest();
         float spd0 = pc.runSpeed;
         SetSlots(("attack_up", 9), ("v2|attack_up|9|3|attack_up*5/speed_up*4", 9));
-        Check(Mathf.Abs(pc.CardAttackFactor - (atk0 + per * 9)) < 0.001f, $"A2: plain Lv9 + fused (attack x5, speed x4): attack stays at Lv9 ({pc.CardAttackFactor:F3})");
+        Check(Mathf.Abs(pc.CardAttackFactor - (atk0 + CfAtk9 - 1f)) < 0.001f, $"A2: plain Lv9 + fused (attack x5, speed x4): attack stays at Lv9 ({pc.CardAttackFactor:F3})");
         Check(gm.GetAbilityRunStack("speed_up") == 4 && pc.runSpeed > spd0 * 1.1f, $"A2: the other ability in the fused card still applies (speed Lv{gm.GetAbilityRunStack("speed_up")}, runSpeed {spd0:0.00}->{pc.runSpeed:0.00})");
         // SPEED UP は残り5まで取れる → 6回目からは効かない
         int picked = 0; float sBefore = pc.runSpeed;
@@ -103,7 +105,7 @@ public partial class QaSweep
         // A3: 同じ素のIDを2枠(Lv9+Lv9)。合計で9
         ResetRunCardsForTest();
         SetSlots(("attack_up", 9), ("attack_up", 9));
-        Check(Mathf.Abs(pc.CardAttackFactor - (atk0 + per * 9)) < 0.001f && gm.GetCurrentRunStack("attack_up") == 9, $"A3: the same card in two slots (Lv9+Lv9) gives Lv9 ({pc.CardAttackFactor:F3})");
+        Check(Mathf.Abs(pc.CardAttackFactor - (atk0 + CfAtk9 - 1f)) < 0.001f && gm.GetCurrentRunStack("attack_up") == 9, $"A3: the same card in two slots (Lv9+Lv9) gives Lv9 ({pc.CardAttackFactor:F3})");
 
         // A4: 旧形式の複合ID("a+b")も能力に分解して数える
         var ab = GameManager.AbilitiesOf("attack_up+speed_up");

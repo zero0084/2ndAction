@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: sealed_armor
   cardName: SEALED ARMOR
-  icon: {fileID: 2800000, guid: c85d5af49e8c78a46bb58d4d39a70d4a, type: 3}
+  icon: {fileID: 2800000, guid: 34ca46eaed5a1ef4abe02391cf9627f6, type: 3}
   description: "\u3010\u5951\u7D04\u3011\u6700\u5927HP+\u30CF\u30FC\u30C81\u3064(Lv4\u30672\u3064\u3001Lv7\u30673\u3064)\u30FB\u53D7\u3051\u308B\u30C0\u30E1\u30FC\u30B8-8%(Lv9\u3067-16%)\u3002\u4EE3\u308F\u308A\u306B\u53D7\u3051\u308B\u56DE\u5FA9\u304C30%\u5C11\u306A\u304F\u306A\u308B"
   category: 6
   sortOrder: 254

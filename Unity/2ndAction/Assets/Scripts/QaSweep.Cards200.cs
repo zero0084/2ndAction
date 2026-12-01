@@ -78,6 +78,7 @@ public partial class QaSweep
             if (only.Contains('X')) yield return C2Defense();
             if (only.Contains('E')) yield return C2FinalEvo();
             if (only.Contains('C')) yield return C2Combos();
+            if (only.Contains('B')) yield return C2Balance();
             V3Write("cards200_func.tsv", c2Func);
             yield return V3End();
         }
@@ -348,6 +349,64 @@ public partial class QaSweep
         }
         V3Reset();
         yield return null;
+    }
+
+    // ---------------------------------------------------------------- B バランス(同じ敵4体・同じ時間で、敵が実際に失った HP の合計。カードなしとの差 = そのカードの分)
+    //  既存の追加攻撃のカード(SONIC BLADE / SHOCKWAVE / DOUBLE ATTACK / PIERCING BLADE / CHAIN LIGHTNING+THUNDER / AERIAL 等)と並べる。主攻撃は同じ間隔で出し続ける
+    IEnumerator C2Balance()
+    {
+        float secs = float.Parse(Arg("-c2BalSecs", "10"), IC);
+        var sb = new StringBuilder("card	lv	group	total	baseline	card_part	per_sec	fps_avg	live_max
+");
+        string[] olds = { "sonic_blade", "shockwave", "double_attack", "piercing_blade", "combo_master", "flame_blade", "thunder_strike", "wind_cutter", "attack_up" };
+        var news = NewCards.Cards.Where(c => c.category == CardCategory.Attack || c.id == "steel_cage" || c.id == "familiar_pact" || c.id == "ward_orbit" || c.id == "crystal_moon").Select(c => c.id).ToArray();
+        float baseline = 0f;
+        yield return C2Damage(new string[0], 9, secs, (d, f, lm) => { baseline = d; sb.AppendLine($"(none)	-	base	{d:0}	{d:0}	0	0	{f:0.0}	{lm}"); });
+        L($"[B] baseline (main attack only, {secs}s): {baseline:0}");
+        foreach (var grp in new[] { ("existing", olds), ("new", news) })
+            foreach (var id in grp.Item2)
+                foreach (int lv in new[] { 1, 9 })
+                {
+                    float got = 0f, fps = 0f; int lm = 0;
+                    yield return C2Damage(new[] { id }, lv, secs, (d, f, l) => { got = d; fps = f; lm = l; });
+                    float part = got - baseline;
+                    sb.AppendLine($"{id}	{lv}	{grp.Item1}	{got:0}	{baseline:0}	{part:0}	{part / secs:0.0}	{fps:0.0}	{lm}");
+                    L($"[B] {grp.Item1} {id} Lv{lv}: +{part:0} ({part / secs:0.0}/s) fps {fps:0.0} live max {lm}");
+                }
+        V3Write("cards200_balance.tsv", sb);
+    }
+
+    IEnumerator C2Damage(string[] cards, int lv, float secs, System.Action<float, float, int> result)
+    {
+        foreach (var e in FindObjectsByType<EnemyController>(FindObjectsSortMode.None)) Destroy(e.gameObject);
+        yield return null;
+        V3Reset(); CardWeapons.ResetRun(); CardWeapons.ResetCounters();
+        foreach (var id in cards) V3Apply(id, lv);
+        McLives(gm.maxLives);
+        const int Hp = 10000000;
+        var targets = new List<EnemyController>();
+        for (int i = 0; i < 4; i++) { var en = HaSpawn(1.6f + i * 1.0f); if (en != null) { HaEnemyHp.SetValue(en, Hp); targets.Add(en); } }
+        var slots = targets.Select(t => t.transform.position.x - pc.transform.position.x).ToList();
+        pc.autoRunEnabled = false;
+        float t0 = Time.time, lastFlick = 0f, lost = 0f; int frames = 0, liveMax = 0; float dtSum = 0f;
+        while (Time.time - t0 < secs)
+        {
+            yield return null;
+            frames++; dtSum += Time.unscaledDeltaTime; liveMax = Mathf.Max(liveMax, CardShot.Live.Count);
+            McLives(gm.maxLives);
+            for (int i = 0; i < targets.Count; i++)
+            {
+                var t = targets[i];
+                if (t == null || t.IsDying || (bool)HaEnemyLaunched.GetValue(t)) continue;
+                float want = pc.transform.position.x + slots[i];
+                var tmg = TerrainManager.Instance;
+                if (Mathf.Abs(t.transform.position.x - want) > 0.5f && tmg != null && tmg.GetHeightAt(want).HasValue) t.transform.position = new Vector3(want, t.transform.position.y, t.transform.position.z);
+            }
+            if (Time.time - lastFlick > 0.18f) { lastFlick = Time.time; StartCoroutine(Flick(PlayerController.FlickDirection.Forward)); }
+        }
+        pc.autoRunEnabled = true;
+        foreach (var t in targets) if (t != null) lost += Hp - (int)HaEnemyHp.GetValue(t);
+        result(lost, frames / Mathf.Max(0.01f, dtSum), liveMax);
     }
 
     // ---------------------------------------------------------------- C 組み合わせ

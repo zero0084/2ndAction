@@ -22,7 +22,7 @@ public partial class QaSweep
         TutorialProgress.MarkOffered();
         GachaStage.DevAllCardsOpen = true; UnlockRules.DevUnlockAll = true;
         string res = $"{Screen.width}x{Screen.height}";
-        Check(CardDatabase.AllCards.Count(c => !CardVariant.IsVariantKey(c.cardId)) == 150, $"150 cards ({CardDatabase.AllCards.Count})");
+        Check(CardDatabase.AllCards.Count(c => !CardVariant.IsVariantKey(c.cardId)) == 200, $"200 cards ({CardDatabase.AllCards.Count})"); // 2026-12-01 カード200枚化
 
         // ---- ガチャ
         foreach (var id in new[] { "last_bastion", "sonic_edge", "elemental_chaos", "one_more_chance", "air_combo", "launch_master", "final_drive" }) // 2026-11-06 夜: 絵を差し替えた3枚を追加

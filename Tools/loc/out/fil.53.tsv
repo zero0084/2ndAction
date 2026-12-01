@@ -1,0 +1,284 @@
+11130	Kapag gumamit ng pangunahing atake, may maliit na espadang lilipad nang diretso pasulong (1 bawat atake, hindi hihigit sa isang beses kada 0.45 segundo). Hindi ito alon ng hiwa ng SONIC BLADE kundi isang aktuwal na espada na nakikinabang sa mga bonus para sa tuwid na projectile gaya ng PIERCE TUNING.
+11131	Mas mabilis mapuno ang BREAK ng boss sa mga pangunahing atake sa lupa (+10%, +30% sa Lv9). Hindi ito gumagana sa mga atake sa ere o karagdagang atake ng card.
+11132	Kapag may kalaban sa unahan, nagpapaputok ng tuwid na projectile sa regular na pagitan. Hindi kailangan ang pangunahing atake. Pagitan: 1.6 segundo (1.0 segundo sa Lv9).
+11133	Kapag may kalaban sa unahan, nagpapaputok ng 1 tuwid at 1 homing projectile sa regular na pagitan. Pagitan: 2.0 segundo (1.4 segundo sa Lv9).
+11134	Damage ng pangunahing atake +15% (+39% sa Lv9) laban sa mga kalabang may natitirang HP na 30% o mas mababa (40% sa Lv9).
+11135	Damage ng pangunahing atake +12% (+36% sa Lv9) laban sa umaatakeng kalaban habang aktibo ang hit detection ng atake nito.
+11136	Kapag may kalaban sa unahan, nagpapaputok ng bala ng kanyon na may pakurbang landas sa regular na pagitan. Lumilikha ito ng maliit na pagsabog sa pagtama. Pagitan: 2.4 segundo (1.8 segundo sa Lv9).
+11137	【Kontrata】Power ng mga tuwid na projectile, bala ng kanyon at bumabalik na talim ng card +20% (+50% sa Lv9), penetration +1 (+2 sa Lv9). Kapalit nito, humahaba nang 25% ang pagitan ng pagpapaputok ng mga ito.
+11138	Kapag tinamaan ng pangunahing atake ang isang kalaban, nababawasan nang 15% (35% sa Lv9) ang contact at melee damage na matatanggap mula rito sa loob ng 2 segundo (3 segundo sa Lv9).
+11139	Kapag natalo ang isang karaniwang kalaban gamit ang pangunahing atake, bahagyang itinutulak palayo ang hanggang 2 kalapit na karaniwang kalaban (4 sa Lv9) sa loob ng 2.0m (3.0m sa Lv9), nang walang damage. Hindi gumagana sa mga boss, kalabang hindi natutulak at mga kalaban sa event.
+11140	Dagdag na oras bago maputol ang magkakasunod na tama: +0.3 segundo (+0.9 segundo sa Lv9). Hindi direktang tumataas ang bilang o multiplier ng combo. Hindi kasama sa magkakasunod na tama ang mga karagdagang atake ng card.
+11141	Ang mga tuwid na projectile at espada ng mga bagong card (FOLLOW BLADE/CRUISE SHOT/tuwid na projectile ng CROSSFIRE/BLOODFROST) ay tumatagos sa 1 karagdagang kalaban (2 sa Lv5, 3 sa Lv9). Hindi umaatake nang mag-isa.
+11142	May mga talim na umiikot sa paligid mo (1 sa Lv1–4, 2 sa Lv5–9). Maaaring tamaan ang parehong kalaban nang hindi hihigit sa isang beses kada 0.5 segundo.
+11143	Damage mula sa mga projectile ng kalaban (mga bala at bolang apoy) -10% (-30% sa Lv9). Hindi saklaw ang contact damage, melee damage o damage mula sa mga hadlang.
+11144	【Kontrata】3 malalakas na umiikot na talim. Kapalit nito, sinasarhan ang 1 puso mula sa maximum HP.
+11145	2 umiikot na talim. Sinisira rin ang 1 kalapit na nasisirang projectile ng kalaban kada 6 segundo (4 segundo sa Lv9), hiwalay sa Shield. Hindi sinisira ang mga projectile na hindi maaaring sirain o ang mga espesyal na projectile ng Reaper.
+11146	Kapag may kalaban sa unahan, nagpapaputok ng kristal na projectile sa regular na pagitan. Sa pagtama, tumatalbog ito nang isang beses patungo sa ibang kalapit na kalaban (70% power pagkatapos tumalbog). Pagitan: 1.8 segundo (1.2 segundo sa Lv9).
+11147	Kapag may kalaban sa unahan, nagpapaputok ng sibat sa regular na pagitan na nagpapalamig (nagpapabagal) at nagpapadugo sa tinamaang kalaban. Tumatagos sa 1 kalaban. Pagitan: 2.6 segundo (1.8 segundo sa Lv9).
+11148	Distansya ng knockback kapag tinamaan sa lupa -25% (-65% sa Lv9). Simula Lv5, umiikli rin ang oras ng pagbangon mula sa tama (-20% sa Lv9). Hindi nagbabago ang damage.
+11149	Damage mula sa pagbangga sa pader, hadlang o mga tinik sa kisame -20% (-50% sa Lv9). Hindi saklaw ang mga atake ng kalaban o pagkahulog.
+11150	【Kontrata】Maximum HP +1 puso (2 sa Lv4, 3 sa Lv7) at natatanggap na damage -8% (-16% sa Lv9). Kapalit nito, nababawasan nang 30% ang natatanggap na healing.
+11151	Nagbibigay ng 1 Shield (hanggang 3 sa kabuuan). Kapag naharang ng Shield ang projectile ng kalaban, nagpapaputok ng mahinang reflected projectile sa kalapit na kalaban (hindi hihigit sa isang beses kada 1 segundo).
+11152	May 1 mahinang kristal na umiikot sa paligid mo. Kapag humarang gamit ang Shield, nagliliwanag ang kristal, pinapalakas ang susunod na tama ng pangunahing atake at lumilikha ng maliit na shockwave. Hanggang 1 charge lamang ang naiimbak.
+11153	【Kontrata】Power ng mga umiikot na talim +20% (+50% sa Lv9). Umiikli ang pagitan ng mga tama sa parehong kalaban mula 0.5 hanggang 0.375 segundo. Kapalit nito, lumiliit nang 20% ang radius ng pag-ikot.
+11154	Kapag gumamit ng pangunahing atake, nagpapaputok ng projectile ng liwanag na sumusunod sa kalaban (1 bawat atake, hindi hihigit sa isang beses kada 0.5 segundo).
+11155	Kakayahang lumiko ng mga homing projectile ng card +25% (+65% sa Lv9). Hindi umaatake nang mag-isa.
+11156	【Kontrata】May mahiwagang kasamang sumusunod sa iyo at nagpapaputok ng 2 homing magic projectile sa regular na pagitan. Pagitan: 2.4 segundo (1.6 segundo sa Lv9). Kapalit nito, sinasarhan ang 1 puso mula sa maximum HP.
+11157	Talon sa ere +1. Kapag gumamit ng pangunahing atake sa ere, nagpapaputok ng homing magic projectile (hindi hihigit sa isang beses kada 0.6 segundo).
+11158	Damage laban sa mga kalabang 3.5m o higit pa ang layo +8% (+24% sa Lv9). Partikular na epektibo para sa mga ranged character at projectile ng card.
+11159	Kapag may kalaban sa unahan, naghahagis ng talim pasulong sa regular na pagitan. Bumab 돌아 ang talim sa manlalaro at tumatama nang isang beses sa pagpunta at isang beses sa pagbalik. Pagitan: 2.2 segundo (1.6 segundo sa Lv9).
+11160	Kapag may kalaban sa unahan, nagpapaulan ng mga palaso ng liwanag sa paligid ng mga ito sa regular na pagitan. 3 palaso (4 sa Lv5, 5 sa Lv9). Pagitan: 3.0 segundo (2.2 segundo sa Lv9).
+11161	Damage mula sa atake ng kalaban -25% (-55% sa Lv9) habang bumababa sa pababang atake.
+11162	Talon sa ere +1. Nababawasan nang 30% (60% sa Lv9) ang unang damage na matatanggap sa ere matapos umalis sa lupa. Muling nagiging handa sa paglapag.
+11163	Range ng mga projectile ng card (tuwid/homing/bala ng kanyon/bumabalik) +15% (+45% sa Lv9). Hindi umaatake nang mag-isa.
+11164	Talon sa ere +1. Matapos tumama sa ere at lumapag, ang susunod na pangunahing atake sa lupa sa loob ng 2 segundo ay magdaragdag ng 20% (50% sa Lv9) sa pagpuno ng BREAK ng boss.
+11165	【Kontrata】Talon sa ere +1 (+2 sa Lv4, +3 sa Lv7) at range ng atake sa ere +10% (+30% sa Lv9). Kapalit nito, sinasarhan ang 1 puso mula sa maximum HP.
+11166	Pagitan ng pagpapaputok ng mga awtomatikong umaatakeng card -8% (-20% sa Lv9) at range ng mga projectile +10% (+30% sa Lv9). Hindi umaatake nang mag-isa.
+11167	Kapag may kalaban sa unahan, awtomatikong nagpapaputok ng homing magic orb sa regular na pagitan. Hindi kailangan ang pangunahing atake. Pagitan: 1.8 segundo (1.2 segundo sa Lv9).
+11168	Minamarkahan ng pangunahing atake ang tinamaang kalaban sa loob ng 3 segundo (5 segundo sa Lv9). Inuuna ng mga homing projectile ng card ang minarkahang kalaban, at tumataas nang 10% (30% sa Lv9) ang damage ng mga projectile ng card laban dito.
+11169	【Kontrata】Lumilikha ang mga tuwid at homing projectile ng card ng 1 maliit na kopya na may 40% power (60% sa Lv9). Hindi gumagawa ng karagdagang kopya ang mga kopya, at hindi nakokopya ang mga umiikot na talim. Kapalit nito, power ng pangunahing atake -10% (hindi nababawasan ang power ng projectile ng card).
+11170	May 2 espadang umiikot sa paligid mo. Kada 3.0 segundo (2.0 segundo sa Lv9), inilulunsad ang 1 espada patungo sa kalapit na kalaban. Bumabalik ang inilunsad na espada pagkalipas ng 1 segundo.
+11171	Minamarkahan ng anino ang kalabang tinamaan ng pangunahing atake. Pagkaraan ng maikling sandali, may itim na espadang babagsak mula sa itaas nito. Isang beses kada 1.2 segundo (0.8 segundo sa Lv9).
+11172	Kapag tinamaan ang parehong kalaban ng mga karagdagang atake mula sa 2 magkaibang card sa loob ng 1 segundo, maglulunsad ng 1 follow-up attack (hindi hihigit sa isang beses kada 1.5 segundo para sa bawat kalaban). Hindi kasama ang follow-up attack na ito sa kondisyon ng pag-activate.
+11173	Kapag tinamaan ang parehong kalaban ng pangunahing atake at karagdagang atake ng card sa loob ng 1.5 segundo, ang susunod na tama ng pangunahing atake ay may +25% damage (+55% sa Lv9). Hanggang 1 charge lamang ang naiimbak.
+11174	【Kontrata】Damage mula sa projectile ng kalaban -15% (-35% sa Lv9), at umiikli rin ang distansya ng knockback mula sa mga ito. Kapalit nito, contact damage mula sa kalaban +20%.
+11175	Kapag nakatama nang 12 beses gamit ang mga projectile ng card (8 sa Lv9), makakakuha ng 1 armor charge na magbabawas nang 40% (70% sa Lv9) sa damage ng susunod na atake ng kalaban. Hanggang 1 charge lamang; hindi muling naiipon sa loob ng 3 segundo pagkatapos gamitin.
+11176	Kapag natalo ang target ng homing projectile ng card bago ito tamaan, maghahanap ang projectile ng ibang kalaban (1 beses, 2 beses sa Lv5).
+11177	【Kontrata】Power ng mga awtomatikong umaatakeng card +15% (+35% sa Lv9) at pagitan ng pagpapaputok -10% (-20% sa Lv9). Kapalit nito, bilis ng pangunahing atake -12%.
+11178	Maaaring magkaroon ang mga projectile ng card ng mahinang epekto ng 1 elementong mayroon ka (inuuna ang unang elemental card sa deck; 25% chance, 55% sa Lv9). Makikita ang napiling elemento sa kulay ng projectile at detalye ng card.
+11179	Kapag naglaho ang projectile ng card nang walang tinamaang kalaban, umiikli nang 15% (35% sa Lv9) ang natitirang paghihintay bago ang susunod na putok ng card na iyon. Hindi kasama ang mga kopya, at hindi nagbabago ang minimum na pagitan ng pagpapaputok.
+11180	Pangunahing atake: maliit na espada, power {0}, isang beses kada {1}s
+11181	Pagpuno ng BREAK sa pangunahing atake sa lupa +{0}%
+11182	Tuwid na projectile kada {1}s, power {0}
+11183	Kada {2}s: tuwid na projectile power {0} + homing projectile power {1}
+11184	Pangunahing atake +{0}% laban sa kalabang may HP na {1}% o mas mababa
+11185	Pangunahing atake laban sa umaatakeng kalaban +{0}%
+11186	Bala ng kanyon kada {2}s: power ng pagsabog {0}, radius {1}m
+11187	Power ng tuwid/kanyon/bumabalik +{0}%, penetration +{1}, pagitan +25%
+11188	Contact/melee damage mula sa tinamaang kalaban -{0}% sa loob ng {1}s
+11189	Sa pagtal o: itinutulak ang hanggang {1} karaniwang kalaban sa radius na {0}m
+11190	Palugit para sa magkakasunod na tama +{0}s
+11191	Penetration ng tuwid na projectile ng card +{0}
+11192	{1} umiikot na talim, power {0}
+11193	Damage ng projectile ng kalaban -{0}%
+11194	3 umiikot na talim, power {0}; 1 pusong nakasara
+11195	2 umiikot na talim, power {0}; sumisira ng 1 projectile ng kalaban kada {1}s
+11196	Kristal kada {1}s, power {0}, {2} talbog
+11197	Sibat kada {1}s, power {0}, lamig + pagdurugo
+11198	Knockback sa lupa -{0}%, oras ng pagbangon -{1}%
+11199	Damage mula sa pader/hadlang -{0}%
+11200	Natatanggap na damage -{0}%, natatanggap na healing -30%
+11201	Shield +1; ibinabalik ang naharang na projectile, power {0}
+11202	Umiikot na kristal, power {0}; harang gamit ang Shield: susunod na pangunahing atake +{1}% at shockwave
+11203	Power ng umiikot na talim +{0}%, pagitan ng tama -25%, radius -20%
+11204	Pangunahing atake: homing projectile, power {0}, isang beses kada {1}s
+11205	Kakayahang lumiko ng homing projectile ng card +{0}%
+11206	2 homing magic projectile kada {1}s, power {0}; 1 pusong nakasara
+11207	Talon sa ere +1; pangunahing atake sa ere: homing magic, power {0}
+11208	Damage +{0}% laban sa kalabang 3.5m o higit pa ang layo
+11209	Bumabalik na talim kada {1}s, power {0} (pagpunta/pagbalik)
+11210	{1} palaso ng liwanag kada {2}s, power {0}
+11211	Damage ng atake ng kalaban -{0}% habang bumababa sa pababang atake
+11212	Talon sa ere +1; unang damage sa ere matapos umalis sa lupa -{0}%
+11213	Range ng mga projectile ng card +{0}%
+11214	Talon sa ere +1; tama sa ere at paglapag → BREAK ng susunod na pangunahing atake sa lupa +{0}%
+11215	Talon sa ere +{1}, range ng atake sa ere +{0}%; 1 pusong nakasara
+11216	Pagitan ng putok ng awtomatikong card -{0}%, range +{1}%
+11217	Homing magic orb kada {1}s, power {0}
+11218	Marka ng pangunahing atake sa loob ng {1}s; damage ng projectile ng card laban sa minarkahan +{0}%
+11219	1 kopya ng projectile ng card, power {0}%; pangunahing atake -10%
+11220	2 umiikot na espada, power {0}; homing na espada kada {2}s, power {1}
+11221	Marka ng pangunahing atake → espadang anino, power {0}, isang beses kada {1}s
+11222	Mga tama ng projectile ng 2 magkaibang card → follow-up attack, power {0}
+11223	Pangunahing atake + projectile ng card → susunod na pangunahing atake +{0}%
+11224	Damage ng projectile -{0}%, contact damage +20%
+11225	{1} tama ng mga projectile ng card → armor charge; susunod na damage na matatanggap -{0}%
+11226	Bilang ng muling paghahanap ng target ng homing projectile: {0}
+11227	Power ng awtomatikong card +{0}%, pagitan -{1}%, bilis ng pangunahing atake -12%
+11228	Elemento ng projectile ng card ({1}): {0}% chance
+11229	Projectile na hindi tumama → paghihintay sa susunod na putok -{0}%
+11230	Tatlong Kasunod na Espada
+11231	Dakilang Selyo ng Pagbasag
+11232	Dobleng Putok
+11233	Nagkrus na Putok
+11234	Selyo ng Pangwakas na Tama
+11235	Perpektong Pagsalubong
+11236	Kanyon ng Kabilugan
+11237	Kontrata ng Pagkubkob
+11238	Kalasag ng Taliba
+11239	Tagahati ng Pulutong
+11240	Walang Katapusang Combo
+11241	Pinatalas na Penetration
+11242	Singsing ng Apat na Talim
+11243	Pader ng Kristal
+11244	Hawlang Bakal
+11245	Kristal na Tagapagtanggol
+11246	Umuugong na Kristal
+11247	Dakilang Sibat ng Dugong Yelo
+11248	Di Matitinag na Angkla
+11249	Proteksyon sa Banggaan
+11250	Selyadong Puso
+11251	Pader ng mga Salamin
+11252	Kabilugang Kristal na Buwan
+11253	Perpektong Masikip na Orbit
+11254	Kambal na Gabay na Liwanag
+11255	Tagabasa ng Hangin
+11256	Sayaw ng mga Mahiwagang Kasama
+11257	Gabay ng Kalangitan
+11258	Selyo ng Malayong Abot
+11259	Dakilang Pagbabalik
+11260	Ulan ng Bulalakaw
+11261	Banal na Kalasag ng Pagbaba
+11262	Mga Pakpak ng Proteksyon
+11263	Malakas na Hanging Tulak
+11264	Shockwave ng Paglapag
+11265	Kontrata ng Langit
+11266	Walang Hanggang Pagbigkas
+11267	Kambal na Mahiwagang Parol
+11268	Ganap na Pagtudla
+11269	Maramihang Paghahati
+11270	Hukbo ng Sanlibong Espada
+11271	Dakilang Tulos ng Anino
+11272	Punto ng Pagtatagpo
+11273	Talim ng Resonance
+11274	Perpektong Paglihis
+11275	Mahiwagang Kuta
+11276	Selyo ng Pagbabalik
+11277	Kapalit ng Mahika
+11278	Mga Hibla ng Bahaghari
+11279	Sunod-sunod na Pagbigkas
+11280	Sa loob ng 60 segundo, nadaragdagan ng 2 maliit na espada ang magkabilang gilid ng orihinal na maliit na espada (humigit-kumulang 1.5 beses ang kabuuang power). Tumataas din ang power ng mga ito.
+11281	Sa loob ng 60 segundo, mas mabilis pang mapuno ang BREAK sa mga pangunahing atake sa lupa.
+11282	Sa loob ng 60 segundo, nagpapaputok ng 2 projectile sa bawat pagkakataon (humigit-kumulang 1.5 beses ang kabuuang power). Umiikli rin ang pagitan ng pagpapaputok.
+11283	Sa loob ng 60 segundo, lumalakas ang parehong projectile at tumatagos sa 1 kalaban ang tuwid na projectile.
+11284	Sa loob ng 60 segundo, tumataas ang bonus sa damage at ang limitasyon ng natitirang HP ng mga kalabang saklaw ng epekto.
+11285	Sa loob ng 60 segundo, tumataas ang bonus sa damage at nagkakaroon ng +10% sa pagpuno ng BREAK laban sa mga umaatakeng boss.
+11286	Sa loob ng 60 segundo, lumalaki ang saklaw at tumataas ang power ng pagsabog.
+11287	Sa loob ng 60 segundo, tumataas pa ang power at nababawasan ang pagkawala ng power matapos tumagos sa mga kalaban.
+11288	Sa loob ng 60 segundo, tumataas ang damage reduction at humahaba ang tagal nito.
+11289	Sa loob ng 60 segundo, lumalaki ang saklaw ng pagtulak at dumarami ang mga kalabang naaapektuhan.
+11290	Sa loob ng 60 segundo, humahaba pa ang palugit para sa magkakasunod na tama.
+11291	Sa loob ng 60 segundo, karagdagang penetration +1.
+11292	Sa loob ng 60 segundo, nagiging 4 ang bilang ng mga talim at tumataas din ang power ng mga ito.
+11293	Sa loob ng 60 segundo, tumataas ang damage reduction.
+11294	Sa loob ng 60 segundo, nagiging 5 ang bilang ng mga talim at tumataas din ang power ng mga ito.
+11295	Sa loob ng 60 segundo, umiikli ang pagitan ng pagsira sa mga projectile. Ang mga nasirang projectile ay nagiging mahihinang homing crystal na lumilipad patungo sa kalaban.
+11296	Sa loob ng 60 segundo, bilang ng mga talbog +1.
+11297	Sa loob ng 60 segundo, tumataas ang power ng sibat at lumalakas ang epekto ng lamig at pagdurugo.
+11298	Sa loob ng 60 segundo, mas nababawasan ang knockback at mas mabilis ang pagbangon mula sa tama.
+11299	Sa loob ng 60 segundo, tumataas ang damage reduction.
+11300	Sa loob ng 60 segundo, tumataas ang maximum HP at damage reduction (bumabalik sa normal pagkatapos).
+11301	Sa loob ng 60 segundo, tumataas ang power at kakayahang sumubaybay sa target ng mga reflected projectile.
+11302	Sa loob ng 60 segundo, lumalakas ang kristal at ang pinalakas na tama pagkatapos humarang.
+11303	Sa loob ng 60 segundo, tumataas pa ang power ng mga umiikot na talim (nananatiling maliit ang radius ng pag-ikot).
+11304	Sa loob ng 60 segundo, nagpapaputok ng 2 projectile sa bawat pagkakataon (humigit-kumulang 1.5 beses ang kabuuang power).
+11305	Sa loob ng 60 segundo, tumataas pa ang kakayahang lumiko ng mga homing projectile.
+11306	Sa loob ng 60 segundo, nagpapaputok ng 3 projectile sa bawat pagkakataon.
+11307	Sa loob ng 60 segundo, dumarami ang mga talon sa ere at nagiging 2 ang bilang ng homing magic projectile.
+11308	Sa loob ng 60 segundo, tumataas ang bonus sa damage.
+11309	Sa loob ng 60 segundo, lumalaki ang talim at lumalakas ang tama nito sa pagbalik.
+11310	Sa loob ng 60 segundo, dumarami ang mga palaso at lumalaki ang saklaw ng mga ito.
+11311	Sa loob ng 60 segundo, tumataas ang damage reduction at nagpapatuloy ang epekto nito hanggang 0.5 segundo pagkatapos lumapag.
+11312	Sa loob ng 60 segundo, dumarami ang mga talon sa ere at tumataas ang damage reduction.
+11313	Sa loob ng 60 segundo, humahaba pa ang range ng mga projectile.
+11314	Sa loob ng 60 segundo, dumarami ang mga talon sa ere at lumilikha rin ng maliit na shockwave ang pinalakas na atake pagkatapos lumapag.
+11315	Sa loob ng 60 segundo, dumarami ang mga talon sa ere at lumalaki ang range ng mga atake sa ere.
+11316	Sa loob ng 60 segundo, umiikli pa ang pagitan ng pagpapaputok (hindi nagbabago ang limitasyon ng kabuuang pagbawas sa pagitan).
+11317	Sa loob ng 60 segundo, nagpapaputok ng 2 projectile sa bawat pagkakataon (humigit-kumulang 1.5 beses ang kabuuang power).
+11318	Sa loob ng 60 segundo, humahaba ang tagal ng marka at tumataas ang power ng mga projectile laban sa minarkahang kalaban.
+11319	Sa loob ng 60 segundo, nagiging 2 ang bilang ng mga kopya ng projectile (may limitasyon ang kabuuang bilang ng mga kopya).
+11320	Sa loob ng 60 segundo, nagiging 4 ang bilang ng umiikot na espada at 2 ang bilang ng espadang inilulunsad sa bawat pagkakataon.
+11321	Sa loob ng 60 segundo, lumalaki ang espada at lumilikha ng maliit na shockwave sa paligid ng lugar ng pagbagsak nito.
+11322	Sa loob ng 60 segundo, nagdudulot ng damage sa maliit na lugar ang follow-up attack.
+11323	Sa loob ng 60 segundo, tumataas ang bonus sa damage at nadaragdagan din ang BREAK ng boss.
+11324	Sa loob ng 60 segundo, tumataas ang damage reduction laban sa mga projectile.
+11325	Sa loob ng 60 segundo, tumataas ang damage reduction na ibinibigay ng armor.
+11326	Sa loob ng 60 segundo, bilang ng muling paghahanap ng target +1.
+11327	Sa loob ng 60 segundo, tumataas pa ang power ng mga awtomatikong umaatakeng card.
+11328	Sa loob ng 60 segundo, tumataas ang tsansa na maidagdag ang epekto ng elemento.
+11329	Sa loob ng 60 segundo, mas umiikli ang paghihintay sa susunod na putok kapag hindi tumama ang projectile.
+11330	Kita sa Combo
+11331	Kita sa Pangangaso
+11332	Maharlikang Gantimpala
+11333	Kita sa Daan
+11334	Kita sa Pagligtas
+11335	Dalubhasa sa Combo
+11336	Dalubhasa sa Pangangaso
+11337	Maharlikang Pagsubok
+11338	Dalubhasa sa Daan
+11339	Dalubhasa sa Survival
+11340	Mapanganib na Gantimpala
+11341	Pagkubkob ng Kalangitan
+11342	Sangandaan ng Tadhana
+11343	Malaking Pusta
+11344	Sunod-sunod na Gantimpala
+11345	Martsang Bakal
+11346	Pangangaso ng Tropeo
+11347	Lampas sa Abot-tanaw
+11348	Di Magagaping Kuta
+11349	Umaapaw na Proteksyon
+11350	Sukdulang Paghihiganti
+11351	Piging ng Pagwasak
+11352	Di Masisirang Puso
+11353	Ragasa sa Ere
+11354	Tagawasak ng Langit
+11355	Perpektong Pagsisid
+11356	Dalubhasa sa Pag-angat
+11357	Supersonic na Talim
+11358	Alab ng Muling Pagbangon
+11359	Malaking Pagsabog ng Kalasag
+11360	Pader ng Dugo
+11361	Sukdulang Kaguluhan
+11362	Ganap na Konsentrasyon
+11363	Panginoon ng BREAK
+11364	Walang Hanggang Paglakas
+11365	Huling Pagbilis
+11366	Pusta ng Kapahamakan
+11367	Lampas sa Isa Pang Pagkakataon
+11368	Paggising ng ULTIMATE
+11369	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang MILE na nakukuha sa magkakasunod na tama (katumbas ng Lv13).
+11370	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang MILE na nakukuha sa pagkatalo ng mga karaniwang kalaban (katumbas ng Lv13).
+11371	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang bonus na MILE mula sa mga boss (katumbas ng Lv13).
+11372	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang MILE na nakukuha kada 1km (katumbas ng Lv13).
+11373	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang MILE na nakukuha kada 30 segundo (katumbas ng Lv13).
+11374	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang EXP na nakukuha sa magkakasunod na tama (katumbas ng Lv13; nananatiling epektibo ang EXP curve).
+11375	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang EXP na nakukuha sa pagkatalo ng mga karaniwang kalaban (katumbas ng Lv13; nananatiling epektibo ang EXP curve).
+11376	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang bonus na EXP mula sa mga boss (katumbas ng Lv13; nananatiling epektibo ang EXP curve).
+11377	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang EXP na nakukuha kada 1km (katumbas ng Lv13; nananatiling epektibo ang EXP curve).
+11378	Sa loob ng 60 segundo, lumalampas sa halaga ng Lv9 ang EXP na nakukuha kada 30 segundo (katumbas ng Lv13; nananatiling epektibo ang EXP curve).
+11379	Sa loob ng 60 segundo, parehong tumataas nang higit sa Lv9 ang panganib at mga gantimpala (katumbas ng Lv13).
+11380	Sa loob ng 60 segundo, parehong lumalakas nang higit sa Lv9 ang mga atake mula sa itaas at mga gantimpala (katumbas ng Lv13).
+11381	Sa loob ng 60 segundo, parehong tumataas nang higit sa Lv9 ang panganib at mga gantimpala sa mga sangandaan (katumbas ng Lv13).
+11382	Sa loob ng 60 segundo, parehong tumataas nang higit sa Lv9 ang damage na natatanggap mula sa mga boss at ang mga gantimpala mula sa kanila (katumbas ng Lv13).
+11383	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang mga gantimpala sa chain (katumbas ng Lv13).
+11384	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang mga gantimpala sa tuloy-tuloy na pagtakbo (katumbas ng Lv13).
+11385	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang mga gantimpala sa nakuhang tropeo (katumbas ng Lv13).
+11386	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang mga gantimpala sa nalakbay na distansya (katumbas ng Lv13).
+11387	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang bilang ng pansamantalang Shield at bilis ng muling pag-activate nito (hanggang 3 pa rin sa kabuuan).
+11388	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang porsiyento ng sobrang healing na ginagawang pansamantalang Shield (hanggang 3 pa rin sa kabuuan).
+11389	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang tagal ng damage reduction at bonus sa atake matapos makatanggap ng malakas na tama.
+11390	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang healing mula sa BREAK (hindi nagbabago ang pagitan).
+11391	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang healing batay sa maximum HP at bonus sa pagbawi ng Shield.
+11392	Sa loob ng 60 segundo, nababawasan ang kinakailangang bilang ng mga tama nang hindi lumalapag at tumataas ang bonus sa atake.
+11393	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang pagpuno ng BREAK mula sa mga atake sa ere.
+11394	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang mga bonus sa bilis at atake matapos lumapag mula sa mabilis na pagsisid.
+11395	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang bonus sa atake laban sa mga kalabang inihagis sa ere at ang epekto ng mabagal na pagbagsak.
+11396	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang mga bonus sa atake at BREAK kapag 130km/h o higit pa ang bilis.
+11397	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang healing at mga buff sa muling pagkabuhay (hanggang 1 beses pa rin bawat run).
+11398	Sa loob ng 60 segundo, lumalakas ang shockwave kapag nasira ang Shield at umiikli ang pagitan ng pag-activate nito.
+11399	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang porsiyento ng conversion sa mga kalasag ng dugo at ang maximum na bilang ng mga ito.
+11400	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang mga bonus batay sa pagkakaiba-iba ng mga elemento.
+11401	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang bonus sa paggamit ng 1 uri lamang ng elemento.
+11402	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang mga bonus sa atake at gantimpala laban sa mga kalabang nasa BREAK.
+11403	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang bonus sa atake sa bawat natalong kalaban at ang maximum na halaga nito (bumabalik sa normal pagkatapos).
+11404	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang mga bonus sa bilis, atake at BREAK mula 80km pataas.
+11405	Sa loob ng 60 segundo, parehong tumataas nang higit sa Lv9 ang panganib at mga gantimpala.
+11406	Sa loob ng 60 segundo, tumataas nang higit sa Lv9 ang buff matapos makaligtas sa nakamamatay na tama (hanggang 1 beses pa rin bawat run).
+11407	Sa loob ng 60 segundo, napupuno nang 1.5 beses na mas mabilis ang ULTIMATE gauge at damage ng ULTIMATE laban sa mga boss +20% (hindi nagbabago ang maximum, konsumo at mga kondisyon ng pag-activate).
+11408	Elementong mayroon ka
+11409	Elemento ng Apoy
+11410	Elemento ng Yelo
+11411	Elemento ng Kidlat
+11412	Elemento ng Hangin
+11413	Elemento ng Dugo

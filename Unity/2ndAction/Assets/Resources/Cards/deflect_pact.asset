@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: deflect_pact
   cardName: DEFLECT PACT
-  icon: {fileID: 2800000, guid: 9d6e2df93df3fee40ab3325ebcc130b6, type: 3}
+  icon: {fileID: 2800000, guid: d94eda1f4f74f0a4ea6da147ab12197c, type: 3}
   description: "\u3010\u5951\u7D04\u3011\u6575\u306E\u98DB\u3073\u9053\u5177\u306E\u30C0\u30E1\u30FC\u30B8-15%(Lv9\u3067-35%)\u30FB\u98DB\u3073\u9053\u5177\u3067\u306E\u3051\u305E\u308B\u8DDD\u96E2\u3082\u77ED\u304F\u306A\u308B\u3002\u4EE3\u308F\u308A\u306B\u6575\u306E\u4F53\u5F53\u305F\u308A\u306E\u30C0\u30E1\u30FC\u30B8+20%"
   category: 6
   sortOrder: 278

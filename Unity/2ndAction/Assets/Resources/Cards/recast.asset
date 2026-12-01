@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardDefinition
   cardId: recast
   cardName: RECAST
-  icon: {fileID: 2800000, guid: c22109a39f98f01438154776c3b5ff6e, type: 3}
+  icon: {fileID: 2800000, guid: bb7f3e0a226d22e4abd9dc0aac90ee82, type: 3}
   description: "\u30AB\u30FC\u30C9\u306E\u5F3E\u304C\u6575\u306B\u5F53\u305F\u3089\u305A\u306B\u6D88\u3048\u308B\u3068\u3001\u305D\u306E\u30AB\u30FC\u30C9\u306E\u6B21\u306E\u767A\u5C04\u307E\u3067\u306E\u5F85\u3061\u304C15%(Lv9\u306735%)\u77ED\u304F\u306A\u308B(\u5206\u8EAB\u306F\u6570\u3048\u306A\u3044\u30FB\u9593\u9694\u306E\u4E0B\u9650\u306F\u5909\u308F\u3089\u306A\u3044)"
   category: 5
   sortOrder: 283
