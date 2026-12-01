@@ -1,0 +1,35 @@
+t	dist	kind	detail
+0.0	79600	partial	build Lv9 applied, warped to 79600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	79600	start	swordsman_B swordsman last_corridor growth9 seed2 partial:80000 engage100
+0.0	79601	assist	always on
+0.0	79601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=80000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	79745	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+4.1	79745	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+8.0	79880	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+8.0	79880	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+11.5	80000	boss_start	
+11.5	80000	km	Lv=3 exp=496 mile=115 bossMile=0 bonusMile=0 enemyMile=115 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=224/224 nextGate=80000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+18.7	80000	hit	HPZero:BossCombatPart:Hitbox_Bite -20 -> 204 near[boss:Wolf@1.4;boss:Basilisk@-0.7;boss:Centipede@4.1]
+24.6	80000	hit	HPZero:BossCombatPart:Hitbox_Bite -20 -> 204 near[boss:Wolf@2.7;boss:Basilisk@3.6;boss:Centipede@5.1]
+30.3	80000	hit	HPZero:BossCombatPart:Hitbox_Breath -20 -> 204 near[boss:Basilisk@2.2;boss:Centipede@6.6]
+31.5	80000	boss_diag	CaveBoss_Basilisk act=Telegraph pose=Windup gap=2.2 front=0.5 relV=0.0 inv=False tgt=True dy=-3.2 h=3.1 w=3.1 phase=4 hp=739/4111 broken=False swings=94 drops=103 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+31.5	80000	boss_diag	CaveBoss_Centipede act=Wait pose=Idle gap=7.2 front=5.2 relV=0.0 inv=False tgt=True dy=0.3 h=2.3 w=3.8 phase=3 hp=683/3239 broken=False swings=94 drops=103 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+32.5	80000	boss_diag	CaveBoss_Basilisk act=Wait pose=Attack gap=2.2 front=0.5 relV=0.0 inv=False tgt=True dy=-0.7 h=3.1 w=3.1 phase=4 hp=607/4111 broken=False swings=97 drops=106 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+32.5	80000	boss_diag	CaveBoss_Centipede act=Wait pose=Landing gap=7.2 front=5.2 relV=0.0 inv=False tgt=True dy=-1.1 h=2.3 w=3.8 phase=3 hp=655/3239 broken=False swings=97 drops=106 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+33.5	80000	boss_diag	CaveBoss_Basilisk act=Telegraph pose=Windup gap=2.2 front=0.5 relV=0.0 inv=False tgt=True dy=-1.3 h=3.1 w=3.1 phase=4 hp=232/4111 broken=False swings=103 drops=112 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+33.5	80000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Attack gap=3.9 front=1.9 relV=-13.0 inv=False tgt=True dy=-1.7 h=2.3 w=3.8 phase=3 hp=635/3239 broken=False swings=103 drops=112 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+33.9	80000	hit	HPZero:BossCombatPart:Hitbox_Bite -20 -> 204 near[boss:Basilisk@2.2;boss:Centipede@-1.8]
+34.5	80000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Attack gap=-10.4 front=-12.4 relV=-13.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=3 hp=501/3239 broken=False swings=107 drops=116 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+35.5	80000	boss_diag	CaveBoss_Centipede act=Telegraph pose=Move gap=-24.3 front=-26.3 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=3 hp=501/3239 broken=False swings=107 drops=116 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+36.5	80000	boss_diag	CaveBoss_Centipede act=Wait pose=Windup gap=-24.3 front=22.3 relV=0.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=3 hp=501/3239 broken=False swings=107 drops=116 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+37.5	80000	boss_diag	CaveBoss_Centipede act=Wait pose=Attack gap=-19.4 front=17.3 relV=15.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=3 hp=501/3239 broken=False swings=107 drops=116 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+38.5	80000	boss_diag	CaveBoss_Centipede act=Wait pose=Attack gap=-2.9 front=0.8 relV=15.0 inv=False tgt=True dy=0.1 h=2.3 w=3.8 phase=3 hp=501/3239 broken=False swings=108 drops=116 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+38.6	80000	hit	HPZero:BossCombatPart:Hitbox_TallRush -40 -> 173 near[boss:Centipede@-1.5]
+39.5	80000	boss_diag	CaveBoss_Centipede act=Wait pose=Attack gap=10.1 front=-12.1 relV=15.0 inv=False tgt=True dy=-0.6 h=2.3 w=3.8 phase=3 hp=371/3239 broken=False swings=116 drops=118 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+40.5	80000	boss_diag	CaveBoss_Centipede act=Wait pose=Attack gap=26.5 front=-28.5 relV=15.0 inv=False tgt=True dy=1.3 h=2.3 w=3.8 phase=3 hp=371/3239 broken=False swings=116 drops=118 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+41.5	80000	boss_diag	CaveBoss_Centipede act=Exhausted pose=Idle gap=9.2 front=7.1 relV=-8.0 inv=False tgt=True dy=0.7 h=2.3 w=3.8 phase=3 hp=371/3239 broken=False swings=118 drops=118 grounded=True kmh=0 fps=60 assist=Active/前攻撃(寄る)
+42.5	80000	boss_diag	CaveBoss_Centipede act=Exhausted pose=Idle gap=2.6 front=0.6 relV=0.0 inv=False tgt=True dy=0.7 h=2.3 w=3.8 phase=3 hp=123/3239 broken=False swings=123 drops=122 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+45.6	80000	pick	boss [fe|attack_up,fe|boss_killer,fe|heart_up] -> fe|attack_up (final-evolution)
+45.6	80000	pick	boss [fe|attack_up,fe|boss_killer,fe|heart_up] -> fe|attack_up (final-evolution)
+45.6	80000	boss_end	Wolf+Basilisk+Centipede 34.1s
+45.6	80000	partial_cleared	Wolf+Basilisk+Centipede 34.1s

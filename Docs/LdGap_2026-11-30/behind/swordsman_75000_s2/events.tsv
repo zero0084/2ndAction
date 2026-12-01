@@ -1,0 +1,36 @@
+t	dist	kind	detail
+0.0	74600	partial	build Lv9 applied, warped to 74600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	74600	start	swordsman_B swordsman last_corridor growth9 seed2 partial:75000 engage100
+0.0	74601	assist	always on
+0.0	74601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=75000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	74746	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+4.1	74746	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+9.7	74940	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+9.7	74940	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+11.4	75000	boss_start	
+11.4	75000	km	Lv=3 exp=435 mile=59 bossMile=0 bonusMile=0 enemyMile=59 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=224/224 nextGate=75000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+31.3	75000	hit	HPZero:BossCombatPart:Hitbox_Slash -15 -> 209 near[boss:BlackKnight@-1.3]
+31.4	75000	boss_diag	WildBoss_BlackKnight act=Strike pose=Attack gap=-1.1 front=-0.2 relV=0.0 inv=False tgt=True dy=1.6 h=2.9 w=2.5 phase=3 hp=1830/4200 broken=False swings=77 drops=58 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+32.4	75000	boss_diag	WildBoss_BlackKnight act=Telegraph pose=Windup gap=-1.3 front=0.0 relV=0.0 inv=False tgt=True dy=1.6 h=2.9 w=2.5 phase=3 hp=1745/4200 broken=False swings=80 drops=59 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+32.5	75000	hit	HPZero:BossCombatPart:Hitbox_Up -15 -> 197 near[boss:BlackKnight@-1.4]
+33.4	75000	boss_diag	WildBoss_BlackKnight act=Telegraph pose=Windup gap=-1.3 front=0.0 relV=0.0 inv=False tgt=True dy=-1.8 h=2.9 w=2.5 phase=3 hp=1660/4200 broken=False swings=86 drops=61 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+33.8	75000	hit	HPZero:BossCombatPart:Hitbox_Slash -15 -> 185 near[boss:BlackKnight@-1.6]
+34.4	75000	boss_diag	WildBoss_BlackKnight act=Telegraph pose=Windup gap=-1.4 front=0.0 relV=0.0 inv=False tgt=True dy=1.6 h=2.9 w=2.5 phase=3 hp=1660/4200 broken=False swings=90 drops=61 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+35.4	75000	boss_diag	WildBoss_BlackKnight act=Telegraph pose=Windup gap=-0.6 front=-0.7 relV=0.0 inv=False tgt=True dy=0.4 h=2.9 w=2.5 phase=3 hp=1530/4200 broken=False swings=95 drops=63 grounded=False kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+35.5	75000	hit	HPZero:BossCombatPart:Hitbox_Air -15 -> 180 near[boss:BlackKnight@-0.5]
+36.4	75000	boss_diag	WildBoss_BlackKnight act=Strike pose=Windup gap=-0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=1.3 h=2.9 w=2.5 phase=4 hp=1035/4200 broken=False swings=102 drops=70 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+37.4	75000	boss_diag	WildBoss_BlackKnight act=Telegraph pose=Windup gap=-1.0 front=-0.3 relV=0.0 inv=False tgt=True dy=1.6 h=2.9 w=2.5 phase=4 hp=950/4200 broken=False swings=107 drops=71 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+38.4	75000	boss_diag	WildBoss_BlackKnight act=Strike pose=Attack gap=-1.6 front=0.3 relV=3.1 inv=False tgt=True dy=0.4 h=2.9 w=2.5 phase=4 hp=820/4200 broken=False swings=112 drops=73 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+39.4	75000	boss_diag	WildBoss_BlackKnight act=Wait pose=Move gap=3.9 front=-5.2 relV=20.0 inv=False tgt=True dy=0.1 h=2.9 w=2.5 phase=4 hp=540/4200 broken=False swings=117 drops=77 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+40.4	75000	boss_diag	WildBoss_BlackKnight act=Wait pose=Move gap=22.0 front=-23.3 relV=20.0 inv=False tgt=True dy=1.6 h=2.9 w=2.5 phase=4 hp=540/4200 broken=False swings=118 drops=77 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+41.4	75000	boss_diag	WildBoss_BlackKnight act=Wait pose=Attack gap=17.4 front=16.0 relV=-28.0 inv=False tgt=True dy=-0.2 h=2.9 w=2.5 phase=4 hp=540/4200 broken=False swings=119 drops=77 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+41.9	75000	hit	HPZero:BossCombatPart:Hitbox_RushLow -30 -> 185 near[boss:BlackKnight@-0.2]
+42.4	75000	boss_diag	WildBoss_BlackKnight act=Wait pose=Attack gap=-15.0 front=-16.3 relV=-28.0 inv=False tgt=True dy=-0.2 h=2.9 w=2.5 phase=4 hp=390/4200 broken=False swings=122 drops=80 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+43.4	75000	boss_diag	WildBoss_BlackKnight act=Wait pose=Attack gap=-14.0 front=12.7 relV=28.0 inv=False tgt=True dy=1.6 h=2.9 w=2.5 phase=4 hp=390/4200 broken=False swings=122 drops=80 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+44.4	75000	boss_diag	WildBoss_BlackKnight act=Wait pose=Attack gap=17.9 front=-19.2 relV=28.0 inv=False tgt=True dy=1.6 h=2.9 w=2.5 phase=4 hp=240/4200 broken=False swings=124 drops=83 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+45.4	75000	boss_diag	WildBoss_BlackKnight act=Wait pose=Attack gap=20.0 front=18.7 relV=-32.2 inv=False tgt=True dy=0.6 h=2.9 w=2.5 phase=4 hp=240/4200 broken=False swings=125 drops=83 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+46.4	75000	boss_diag	WildBoss_BlackKnight act=Exhausted pose=Landing gap=-3.0 front=1.7 relV=4.3 inv=False tgt=True dy=1.6 h=2.9 w=2.5 phase=4 hp=73/4200 broken=False swings=130 drops=86 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+49.3	75000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+49.3	75000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+49.3	75000	boss_end	BlackKnight+GoblinRider 37.9s
+49.3	75000	partial_cleared	BlackKnight+GoblinRider 37.9s

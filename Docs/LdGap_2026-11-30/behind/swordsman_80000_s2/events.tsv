@@ -1,0 +1,32 @@
+t	dist	kind	detail
+0.0	79600	partial	build Lv9 applied, warped to 79600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	79600	start	swordsman_B swordsman last_corridor growth9 seed2 partial:80000 engage100
+0.0	79601	assist	always on
+0.0	79601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=80000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	79746	pick	levelup [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+4.1	79746	pick	levelup [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+9.2	79925	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+9.2	79925	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+11.3	80000	boss_start	
+11.3	80000	km	Lv=3 exp=435 mile=61 bossMile=0 bonusMile=0 enemyMile=61 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=80000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+31.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Attack gap=-11.9 front=-14.5 relV=-11.0 inv=False tgt=True dy=-2.9 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=80 drops=62 grounded=False kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+32.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Attack gap=-23.2 front=-25.8 relV=0.0 inv=False tgt=True dy=3.0 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=80 drops=62 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+33.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Idle gap=9.2 front=6.7 relV=0.0 inv=False tgt=True dy=4.5 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=80 drops=62 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+34.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Fly gap=17.6 front=-20.1 relV=12.0 inv=False tgt=True dy=4.0 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=80 drops=62 grounded=True kmh=0 fps=59 assist=Active/後ろ攻撃(ボス)
+35.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Fly gap=29.0 front=-31.6 relV=0.0 inv=False tgt=True dy=4.3 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=80 drops=62 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+36.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Fly gap=29.0 front=-31.6 relV=0.0 inv=False tgt=True dy=4.3 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=80 drops=62 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+37.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Fly gap=29.0 front=-31.6 relV=0.0 inv=False tgt=True dy=4.3 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=80 drops=62 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+38.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Fly gap=29.0 front=-31.6 relV=0.0 inv=False tgt=True dy=4.3 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=80 drops=62 grounded=True kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+39.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Fly gap=29.0 front=-31.6 relV=0.0 inv=False tgt=True dy=2.8 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=81 drops=62 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+40.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Fly gap=29.0 front=-31.6 relV=0.0 inv=False tgt=True dy=4.3 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=83 drops=62 grounded=True kmh=0 fps=60 assist=Active/下攻撃(降りる)
+41.3	80000	boss_diag	CaveBoss_Bat act=MoveToGap pose=Move gap=16.7 front=14.2 relV=-12.0 inv=False tgt=True dy=4.0 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=83 drops=62 grounded=True kmh=0 fps=60 assist=Active/下攻撃(降りる)
+42.3	80000	boss_diag	CaveBoss_Bat act=MoveToGap pose=Idle gap=7.8 front=5.2 relV=0.0 inv=False tgt=True dy=4.6 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=86 drops=62 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+43.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Windup gap=5.2 front=2.6 relV=0.0 inv=False tgt=True dy=5.6 h=2.7 w=4.8 phase=3 hp=470/4036 broken=False swings=87 drops=62 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+44.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Attack gap=-3.3 front=-5.9 relV=-11.0 inv=False tgt=True dy=-0.2 h=2.7 w=4.8 phase=3 hp=22/4036 broken=False swings=92 drops=67 grounded=False kmh=0 fps=60 assist=Active/後ろ攻撃(ボス)
+45.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Attack gap=-14.8 front=-17.3 relV=-11.0 inv=False tgt=True dy=-0.3 h=2.7 w=4.8 phase=3 hp=22/4036 broken=False swings=93 drops=67 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+46.3	80000	boss_diag	CaveBoss_Bat act=MoveToGap pose=Move gap=25.8 front=23.2 relV=-9.0 inv=False tgt=True dy=4.8 h=2.7 w=4.8 phase=3 hp=22/4036 broken=False swings=93 drops=67 grounded=True kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+47.3	80000	boss_diag	CaveBoss_Bat act=Wait pose=Idle gap=9.2 front=6.7 relV=0.0 inv=False tgt=True dy=4.5 h=2.7 w=4.8 phase=3 hp=22/4036 broken=False swings=93 drops=67 grounded=True kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+50.6	80000	pick	boss [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+50.6	80000	pick	boss [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+50.6	80000	boss_end	Wolf+Bat 39.2s
+50.6	80000	partial_cleared	Wolf+Bat 39.2s

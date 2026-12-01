@@ -1,0 +1,6 @@
+[buildlab] SISDMG touches=0 iframes=0 shield=0 hit=0 dmg=0 other=0 flinches=0 armored=0 moves=0 sisAlive=0.0 sisBroken=0.0 shieldBlocksAll=7 sameSwingDup=0 Normal@MechDragon[presses=82 x1=82 x2=0 x3=0 x4+=0 max=1] Up@MechDragon[presses=10 x1=10 x2=0 x3=0 x4+=0 max=1]
+[buildlab] swordsman_B last_corridor g9 seed1 partial:80000: partial_cleared 80000m 1.3min game / 1.5min real cause= 
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

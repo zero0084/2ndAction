@@ -1,0 +1,20 @@
+== halt wasteland_road/swordsman@45 (halt on)
+[halt] wasteland_road/swordsman@45: stop 0.71s slide 4.9m span 18.5m pit=False branch=False sky=False ability 52->52km/h judged 52 backRun 12/600 hits fwd 17/20 back 7/7 cleared 4 resume 0.90s dist 1000->1029 rewards 1 | holds=1/1 seek=0 '' flatChunks=14 branchPush=1 turnAways=0 lead=0.00s early shown/promoted/cancelled=0/0/0
+== halt wasteland_road/swordsman@150 (halt on)
+[halt] wasteland_road/swordsman@150: stop 0.69s slide 16.6m span 18.4m pit=False branch=False sky=False ability 174->175km/h judged 175 backRun 10/600 hits fwd 17/20 back 7/7 cleared 3 resume 0.90s dist 1000->1100 rewards 1 | holds=2/2 seek=0 '' flatChunks=28 branchPush=2 turnAways=0 lead=0.40s early shown/promoted/cancelled=1/1/0
+== halt wasteland_road/gunslinger@45 (halt on)
+[halt] wasteland_road/gunslinger@45: stop 0.69s slide 5.0m span 15.4m pit=False branch=False sky=False ability 52->52km/h judged 52 backRun 4/600 hits fwd 21/23 back 4/4 cleared 3 resume 0.90s dist 1000->1028 rewards 1 | holds=3/3 seek=0 '' flatChunks=42 branchPush=3 turnAways=0 lead=0.00s early shown/promoted/cancelled=1/1/0
+== halt wasteland_road/gunslinger@150 (halt on)
+[halt] wasteland_road/gunslinger@150: stop 0.70s slide 16.6m span 15.4m pit=False branch=False sky=False ability 174->175km/h judged 175 backRun 5/600 hits fwd 21/23 back 4/4 cleared 0 resume 0.90s dist 1000->1071 rewards 1 | holds=4/4 seek=0 '' flatChunks=56 branchPush=4 turnAways=0 lead=0.40s early shown/promoted/cancelled=2/2/0
+== halt natural_cave/swordsman@45 (halt on)
+[halt] natural_cave/swordsman@45: stop 0.70s slide 4.9m span 23.6m pit=False branch=False sky=False ability 52->52km/h judged 52 backRun 8/600 hits fwd 19/21 back 5/6 cleared 3 resume 0.90s dist 1000->1029 rewards 1 | holds=5/5 seek=0 '' flatChunks=70 branchPush=4 turnAways=1 lead=0.00s early shown/promoted/cancelled=2/2/0
+== halt natural_cave/swordsman@150 (halt on)
+[halt] natural_cave/swordsman@150: stop 0.69s slide 16.6m span 18.0m pit=False branch=False sky=False ability 173->175km/h judged 175 backRun 0/600 hits fwd 17/19 back 7/8 cleared 2 resume 0.90s dist 1000->1071 rewards 1 | holds=6/6 seek=0 '' flatChunks=83 branchPush=4 turnAways=2 lead=0.40s early shown/promoted/cancelled=4/3/1
+== halt sky_corridor/fighter@45 (halt on)
+[halt] sky_corridor/fighter@45: stop 0.70s slide 4.9m span 11.4m pit=False branch=False sky=False ability 52->52km/h judged 52 backRun 0/0 hits fwd 13/18 back 0/7 cleared 3 resume 0.90s dist 1000->1029 rewards 1 | holds=7/7 seek=0 '' flatChunks=97 branchPush=4 turnAways=2 lead=0.00s early shown/promoted/cancelled=4/3/1
+== halt sky_corridor/fighter@150 (halt on)
+[halt] sky_corridor/fighter@150: stop 0.70s slide 16.6m span 15.4m pit=False branch=False sky=False ability 173->175km/h judged 175 backRun 0/0 hits fwd 19/20 back 0/5 cleared 0 resume 0.90s dist 1000->1095 rewards 1 | holds=8/8 seek=0 '' flatChunks=111 branchPush=4 turnAways=2 lead=0.40s early shown/promoted/cancelled=4/3/1
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

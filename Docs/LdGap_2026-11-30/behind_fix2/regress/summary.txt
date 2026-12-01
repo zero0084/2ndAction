@@ -1,0 +1,2 @@
+halt | 1 CHECK(S) FAILED | exit 0 | 386s | exceptions in log 0 | mem MB first 530 max 754 last 744 (13 samples)
+== done

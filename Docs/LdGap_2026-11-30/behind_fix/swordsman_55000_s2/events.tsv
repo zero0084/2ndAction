@@ -1,0 +1,68 @@
+t	dist	kind	detail
+0.0	54600	partial	build Lv9 applied, warped to 54600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	54600	start	swordsman_B swordsman last_corridor growth9 seed2 partial:55000 engage100
+0.0	54601	assist	always on
+0.0	54601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=55000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	54745	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+4.1	54745	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+9.6	54940	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+9.6	54940	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+11.3	55000	boss_start	
+11.3	55000	km	Lv=3 exp=420 mile=25 bossMile=0 bonusMile=0 enemyMile=25 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=224/224 nextGate=55000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+31.3	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=2 hp=4410/6600 broken=False swings=67 drops=35 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+32.3	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=-2.5 h=4.3 w=2.6 phase=2 hp=4055/6600 broken=False swings=71 drops=40 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+33.3	55000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=7.3 front=-10.3 relV=9.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=2 hp=3854/6600 broken=False swings=74 drops=43 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+34.3	55000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Windup gap=9.1 front=6.2 relV=0.0 inv=False tgt=True dy=5.2 h=4.3 w=2.6 phase=2 hp=3854/6600 broken=False swings=74 drops=43 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+35.3	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Attack gap=6.6 front=3.7 relV=0.0 inv=False tgt=True dy=1.9 h=4.3 w=2.6 phase=2 hp=3854/6600 broken=False swings=79 drops=43 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+36.3	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=6.6 front=3.7 relV=0.0 inv=False tgt=True dy=5.6 h=4.3 w=2.6 phase=2 hp=3834/6600 broken=False swings=84 drops=44 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+37.3	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=6.7 front=3.8 relV=0.0 inv=False tgt=True dy=3.9 h=4.3 w=2.6 phase=2 hp=3834/6600 broken=False swings=91 drops=44 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+38.3	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=6.7 front=3.8 relV=0.0 inv=False tgt=True dy=4.1 h=4.3 w=2.6 phase=2 hp=3814/6600 broken=False swings=95 drops=45 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+39.3	55000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=3.5 front=0.6 relV=-9.0 inv=False tgt=True dy=-1.8 h=4.3 w=2.6 phase=2 hp=3794/6600 broken=False swings=102 drops=46 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+40.3	55000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=0.6 h=4.3 w=2.6 phase=2 hp=3328/6600 broken=False swings=106 drops=52 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+41.4	55000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Windup gap=3.0 front=0.1 relV=0.0 inv=True tgt=False dy=2.9 h=4.3 w=2.6 phase=3 hp=2950/6600 broken=False swings=111 drops=57 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+42.4	55000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=4.0 front=1.0 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=3 hp=2950/6600 broken=False swings=116 drops=57 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+43.4	55000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=9.3 front=6.4 relV=9.0 inv=False tgt=True dy=10.4 h=4.3 w=2.6 phase=3 hp=2950/6600 broken=False swings=118 drops=57 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+44.4	55000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=10.9 front=8.0 relV=0.0 inv=False tgt=True dy=6.0 h=4.3 w=2.6 phase=3 hp=2950/6600 broken=False swings=118 drops=57 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+45.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.8 front=5.9 relV=0.0 inv=False tgt=True dy=6.0 h=4.3 w=2.6 phase=3 hp=2950/6600 broken=False swings=120 drops=57 grounded=True kmh=0 fps=60 assist=Active/前攻撃(寄る)
+46.4	55000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=10.0 front=7.1 relV=0.0 inv=False tgt=True dy=6.0 h=4.3 w=2.6 phase=3 hp=2950/6600 broken=False swings=120 drops=57 grounded=True kmh=0 fps=60 assist=Active/前攻撃(寄る)
+47.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=9.4 front=6.4 relV=0.0 inv=False tgt=True dy=6.1 h=4.3 w=2.6 phase=3 hp=2950/6600 broken=False swings=122 drops=57 grounded=False kmh=0 fps=60 assist=Active/前攻撃(寄る)
+48.4	55000	boss_diag	SkyBoss_MechDragon act=CloseIn pose=Move gap=6.1 front=3.2 relV=-9.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2950/6600 broken=False swings=122 drops=57 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(寄る)
+49.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.2 front=-0.7 relV=0.0 inv=False tgt=True dy=2.9 h=4.3 w=2.6 phase=3 hp=2642/6600 broken=False swings=127 drops=61 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+50.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.2 front=-0.7 relV=0.0 inv=False tgt=True dy=3.2 h=4.3 w=2.6 phase=3 hp=2354/6600 broken=False swings=131 drops=65 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+51.4	55000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=6.1 front=-9.0 relV=9.0 inv=False tgt=True dy=0.7 h=4.3 w=2.6 phase=3 hp=2200/6600 broken=False swings=137 drops=67 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+52.3	55000	hit	DeathY -20 -> 204 near[boss:MechDragon@7.5]
+52.4	55000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=13.0 front=-16.0 relV=0.0 inv=False tgt=True dy=4.5 h=4.3 w=2.6 phase=3 hp=2180/6600 broken=False swings=138 drops=68 grounded=True kmh=0 fps=60 assist=Blocked/前攻撃(ボス)
+53.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.2 front=-11.1 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=3 hp=2180/6600 broken=False swings=138 drops=68 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+54.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=3 hp=2180/6600 broken=False swings=138 drops=68 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+55.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=3 hp=2180/6600 broken=False swings=138 drops=68 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+56.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=3 hp=2180/6600 broken=False swings=138 drops=68 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+57.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=8.0 front=-10.9 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=3 hp=2180/6600 broken=False swings=138 drops=68 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+58.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=0.8 h=4.3 w=2.6 phase=3 hp=1965/6600 broken=False swings=144 drops=71 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+59.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=5.8 front=2.9 relV=0.0 inv=False tgt=True dy=6.7 h=4.3 w=2.6 phase=3 hp=1945/6600 broken=False swings=148 drops=72 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+60.4	55000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=2.2 front=-0.7 relV=0.0 inv=False tgt=True dy=5.3 h=4.3 w=2.6 phase=3 hp=1945/6600 broken=False swings=149 drops=72 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+61.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=5.0 h=4.3 w=2.6 phase=3 hp=1945/6600 broken=False swings=150 drops=72 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+62.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=True tgt=False dy=-1.3 h=4.3 w=2.6 phase=4 hp=1815/6600 broken=False swings=154 drops=74 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+63.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.8 front=-0.1 relV=0.0 inv=False tgt=True dy=3.5 h=4.3 w=2.6 phase=4 hp=1815/6600 broken=False swings=160 drops=74 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+64.4	55000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=7.3 front=-10.2 relV=9.0 inv=False tgt=True dy=4.8 h=4.3 w=2.6 phase=4 hp=1730/6600 broken=False swings=164 drops=76 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+65.4	55000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=10.1 front=-13.0 relV=0.0 inv=False tgt=True dy=7.4 h=4.3 w=2.6 phase=4 hp=1730/6600 broken=False swings=164 drops=76 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+66.4	55000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=10.0 front=-12.9 relV=0.0 inv=False tgt=True dy=7.4 h=4.3 w=2.6 phase=4 hp=1730/6600 broken=False swings=164 drops=76 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+67.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=5.6 front=2.7 relV=0.0 inv=False tgt=True dy=3.6 h=4.3 w=2.6 phase=4 hp=1730/6600 broken=False swings=169 drops=76 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+68.4	55000	boss_diag	SkyBoss_MechDragon act=Telegraph pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=4.4 h=4.3 w=2.6 phase=4 hp=1614/6600 broken=False swings=173 drops=78 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+69.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=2.5 front=-0.4 relV=0.0 inv=False tgt=True dy=5.0 h=4.3 w=2.6 phase=4 hp=1614/6600 broken=False swings=175 drops=78 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+70.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=2.8 front=-0.1 relV=0.0 inv=False tgt=True dy=-1.3 h=4.3 w=2.6 phase=4 hp=1289/6600 broken=False swings=180 drops=83 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+71.4	55000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Move gap=7.8 front=-10.7 relV=9.0 inv=False tgt=True dy=5.8 h=4.3 w=2.6 phase=4 hp=1269/6600 broken=False swings=183 drops=84 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+72.4	55000	boss_diag	SkyBoss_MechDragon act=MoveToGap pose=Windup gap=9.1 front=6.1 relV=0.0 inv=False tgt=True dy=6.0 h=4.3 w=2.6 phase=4 hp=1269/6600 broken=False swings=183 drops=84 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+73.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=6.5 front=3.6 relV=0.0 inv=False tgt=True dy=3.7 h=4.3 w=2.6 phase=4 hp=1269/6600 broken=False swings=190 drops=84 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+74.2	55000	hit	HPZero:BossCombatPart:Hitbox_Laser -30 -> 140 near[boss:MechDragon@6.6]
+74.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Attack gap=8.2 front=5.2 relV=0.0 inv=False tgt=True dy=2.4 h=4.3 w=2.6 phase=4 hp=1249/6600 broken=False swings=195 drops=85 grounded=False kmh=0 fps=60 assist=Blocked/前攻撃
+75.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Windup gap=9.1 front=6.1 relV=0.0 inv=False tgt=True dy=2.5 h=4.3 w=2.6 phase=4 hp=1249/6600 broken=False swings=196 drops=85 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+76.1	55000	hit	HPZero:BossCombatPart:Hitbox_Laser -30 -> 110 near[boss:MechDragon@6.8]
+76.4	55000	boss_diag	SkyBoss_MechDragon act=Wait pose=Idle gap=8.1 front=5.1 relV=0.0 inv=False tgt=True dy=-0.2 h=4.3 w=2.6 phase=4 hp=1249/6600 broken=False swings=201 drops=85 grounded=False kmh=0 fps=60 assist=Blocked/二段ジャンプ(回避)
+77.4	55000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=1.4 h=4.3 w=2.6 phase=4 hp=1004/6600 broken=False swings=206 drops=90 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+78.4	55000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=3.0 h=4.3 w=2.6 phase=4 hp=762/6600 broken=False swings=210 drops=94 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+79.4	55000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=3.0 h=4.3 w=2.6 phase=4 hp=422/6600 broken=False swings=215 drops=99 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+80.4	55000	boss_diag	SkyBoss_MechDragon act=Exhausted pose=Idle gap=3.0 front=0.1 relV=0.0 inv=False tgt=True dy=3.0 h=4.3 w=2.6 phase=4 hp=36/6600 broken=False swings=219 drops=105 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+83.3	55000	pick	boss [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+83.3	55000	pick	boss [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+83.3	55000	boss_end	MechDragon 71.9s
+83.3	55000	partial_cleared	MechDragon 71.9s

@@ -1,0 +1,44 @@
+t	dist	kind	detail
+0.0	74600	partial	build Lv9 applied, warped to 74600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	74600	start	swordsman_B swordsman last_corridor growth9 seed3 partial:75000 engage100
+0.0	74601	assist	always on
+0.0	74601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=75000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	74745	pick	levelup [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+4.1	74745	pick	levelup [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+9.6	74940	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+9.6	74940	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+11.3	75000	boss_start	
+11.3	75000	km	Lv=3 exp=421 mile=19 bossMile=0 bonusMile=0 enemyMile=19 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=224/224 nextGate=75000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+17.9	75000	hit	HPZero:BossCombatPart:Hitbox_Rush -15 -> 209 near[boss:Phoenix@-2.7;boss:Scorpion@2.0]
+19.8	75000	hit	HPZero:BossCombatPart:Hitbox_Claw -15 -> 209 near[boss:Phoenix@3.1;boss:Scorpion@-2.1]
+25.9	75000	hit	HPZero:BossProjectile:BossProjectile -15 -> 209 near[boss:Phoenix@4.3;boss:Scorpion@1.7]
+31.3	75000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=5.0 front=-7.1 relV=0.0 inv=False tgt=True dy=6.8 h=4.0 w=4.1 phase=2 hp=2541/3638 broken=False swings=67 drops=50 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+32.3	75000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=5.0 front=-7.1 relV=0.0 inv=False tgt=True dy=6.3 h=4.0 w=4.1 phase=2 hp=2541/3638 broken=False swings=68 drops=50 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+33.3	75000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=5.0 front=-7.1 relV=0.0 inv=False tgt=True dy=7.5 h=4.0 w=4.1 phase=2 hp=2541/3638 broken=False swings=69 drops=50 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+34.3	75000	hit	HPZero:CaveBoss:Phoenix:pillar -15 -> 209 near[boss:Phoenix@5.0]
+34.3	75000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=5.1 front=-7.3 relV=0.0 inv=False tgt=True dy=7.8 h=4.0 w=4.1 phase=2 hp=2541/3638 broken=False swings=70 drops=50 grounded=False kmh=0 fps=60 assist=Blocked/二段ジャンプ(回避)
+35.3	75000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=5.4 front=-7.5 relV=0.0 inv=False tgt=True dy=7.0 h=4.0 w=4.1 phase=2 hp=2541/3638 broken=False swings=71 drops=50 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+36.3	75000	boss_diag	SkyBoss_Phoenix act=Wait pose=Attack gap=5.4 front=-7.5 relV=0.0 inv=False tgt=True dy=6.9 h=4.0 w=4.1 phase=2 hp=2541/3638 broken=False swings=72 drops=50 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+37.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=5.4 front=-7.5 relV=12.0 inv=False tgt=True dy=8.7 h=4.0 w=4.1 phase=2 hp=2541/3638 broken=False swings=72 drops=50 grounded=True kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+38.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=5.4 front=-7.5 relV=12.0 inv=False tgt=True dy=6.8 h=4.0 w=4.1 phase=2 hp=2541/3638 broken=False swings=73 drops=50 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+39.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Idle gap=5.4 front=-7.5 relV=0.0 inv=False tgt=True dy=5.2 h=4.0 w=4.1 phase=2 hp=2541/3638 broken=False swings=73 drops=50 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+40.3	75000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Windup gap=2.6 front=-4.8 relV=0.0 inv=False tgt=True dy=0.5 h=4.0 w=4.1 phase=2 hp=2261/3638 broken=False swings=79 drops=55 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+41.1	75000	hit	HPZero:BossCombatPart:Hitbox_Rush -30 -> 194 near[boss:Phoenix@2.1]
+41.3	75000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Attack gap=-4.7 front=-6.9 relV=-24.0 inv=False tgt=True dy=-1.2 h=4.0 w=4.1 phase=2 hp=2089/3638 broken=False swings=84 drops=57 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+42.3	75000	boss_diag	SkyBoss_Phoenix act=Telegraph pose=Idle gap=-18.0 front=15.8 relV=0.0 inv=False tgt=True dy=4.6 h=4.0 w=4.1 phase=2 hp=2089/3638 broken=False swings=84 drops=57 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+43.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=-6.1 front=4.0 relV=12.0 inv=False tgt=True dy=4.6 h=4.0 w=4.1 phase=2 hp=2089/3638 broken=False swings=84 drops=57 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+44.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=5.3 front=3.1 relV=12.0 inv=False tgt=True dy=0.8 h=4.0 w=4.1 phase=2 hp=1699/3638 broken=False swings=88 drops=63 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+45.3	75000	boss_diag	SkyBoss_Phoenix act=Wait pose=Idle gap=3.4 front=1.2 relV=0.0 inv=False tgt=True dy=4.9 h=4.0 w=4.1 phase=2 hp=1659/3638 broken=False swings=94 drops=65 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+46.3	75000	boss_diag	SkyBoss_Phoenix act=Exhausted pose=Windup gap=2.8 front=0.6 relV=0.0 inv=True tgt=False dy=0.4 h=4.0 w=4.1 phase=3 hp=1495/3638 broken=False swings=99 drops=67 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+47.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=5.3 front=3.1 relV=7.0 inv=False tgt=True dy=5.8 h=4.0 w=4.1 phase=3 hp=1345/3638 broken=False swings=103 drops=69 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+48.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Windup gap=2.0 front=-0.2 relV=-6.1 inv=False tgt=True dy=7.5 h=4.0 w=4.1 phase=3 hp=1345/3638 broken=False swings=104 drops=69 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(ボスへ)
+49.3	75000	boss_diag	SkyBoss_Phoenix act=Wait pose=Landing gap=0.3 front=-1.8 relV=0.0 inv=False tgt=True dy=-1.2 h=4.0 w=4.1 phase=3 hp=1063/3638 broken=False swings=109 drops=73 grounded=False kmh=0 fps=60 assist=Active/下攻撃(ボス)
+50.3	75000	boss_diag	SkyBoss_Phoenix act=Wait pose=Landing gap=0.3 front=-1.8 relV=0.0 inv=False tgt=True dy=3.1 h=4.0 w=4.1 phase=3 hp=507/3638 broken=False swings=116 drops=81 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+51.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=4.1 front=-6.3 relV=6.0 inv=False tgt=True dy=-0.6 h=4.0 w=4.1 phase=3 hp=219/3638 broken=False swings=120 drops=85 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+52.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=5.3 front=-7.4 relV=6.0 inv=False tgt=True dy=4.9 h=4.0 w=4.1 phase=3 hp=199/3638 broken=False swings=123 drops=86 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+53.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=5.3 front=-7.4 relV=12.0 inv=False tgt=True dy=5.1 h=4.0 w=4.1 phase=3 hp=199/3638 broken=False swings=123 drops=86 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+54.3	75000	boss_diag	SkyBoss_Phoenix act=MoveToGap pose=Move gap=5.3 front=-7.4 relV=12.0 inv=False tgt=True dy=4.7 h=4.0 w=4.1 phase=3 hp=199/3638 broken=False swings=123 drops=86 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+57.8	75000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+57.8	75000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+57.8	75000	boss_end	Phoenix+Scorpion 46.5s
+57.8	75000	partial_cleared	Phoenix+Scorpion 46.5s

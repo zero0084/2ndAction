@@ -1,0 +1,6 @@
+[buildlab] SISDMG touches=0 iframes=0 shield=0 hit=0 dmg=0 other=0 flinches=1 armored=0 moves=0 sisAlive=0.0 sisBroken=0.0 shieldBlocksAll=23 sameSwingDup=0 Down@AncientDemon[presses=3 x1=3 x2=0 x3=0 x4+=0 max=1] Down@Scorpion[presses=1 x1=1 x2=0 x3=0 x4+=0 max=1] DownImpact@AncientDemon[presses=1 x1=1 x2=0 x3=0 x4+=0 max=1] DownImpact@Scorpion[presses=1 x1=1 x2=0 x3=0 x4+=0 max=1] Normal@AncientDemon[presses=34 x1=34 x2=0 x3=0 x4+=0 max=1] Normal@Scorpion[presses=22 x1=22 x2=0 x3=0 x4+=0 max=1] Up@AncientDemon[presses=15 x1=15 x2=0 x3=0 x4+=0 max=1] Up@Scorpion[presses=2 x1=2 x2=0 x3=0 x4+=0 max=1]
+[buildlab] swordsman_B last_corridor g9 seed1 partial:80000: boss_timeout 80000m 5.2min game / 5.4min real cause=検証の時間上限(ボス戦)内に撃破できず AncientDemon+Scorpion @80000m HP残り42% 300s
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

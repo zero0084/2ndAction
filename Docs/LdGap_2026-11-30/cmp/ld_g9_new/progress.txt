@@ -1,0 +1,1 @@
+59.0min 98941m 67.5min-real HP 284/284 Lv87 98930m 127km/h assist=Active boss=True grounded=False y=0.9 groundY=0.0 pitHere=False pitNear=False near[boss:Guardian@2.7] abilities[attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]

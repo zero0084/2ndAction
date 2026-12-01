@@ -1,0 +1,21 @@
+t	dist	kind	detail
+0.0	69600	partial	build Lv9 applied, warped to 69600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	69600	start	swordsman_B swordsman last_corridor growth9 seed2 partial:70000 engage100
+0.0	69601	assist	always on
+0.0	69601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=70000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	69745	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+4.1	69745	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+9.6	69940	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+9.6	69940	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+11.3	70000	boss_start	
+11.3	70000	km	Lv=3 exp=420 mile=16 bossMile=0 bonusMile=0 enemyMile=16 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=224/224 nextGate=70000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+25.7	70000	hit	HPZero:SkyStrike:Fist -15 -> 209 near[boss:Titan@-1.2;boss:Wolf@-4.6]
+28.0	70000	hit	HPZero:BossCombatPart:Hitbox_Bite -15 -> 206 near[boss:Titan@-1.2;boss:Wolf@-4.5]
+31.3	70000	boss_diag	SkyBoss_Titan act=Wait pose=Attack gap=-0.4 front=-5.2 relV=0.0 inv=False tgt=True dy=2.8 h=4.4 w=5.3 phase=4 hp=687/3766 broken=False swings=91 drops=88 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+31.3	70000	boss_diag	WildBoss_Wolf act=Telegraph pose=Windup gap=0.2 front=-2.4 relV=0.0 inv=False tgt=True dy=1.4 h=2.5 w=4.2 phase=3 hp=686/2291 broken=False swings=91 drops=88 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+32.3	70000	boss_diag	SkyBoss_Titan act=Wait pose=Idle gap=-1.4 front=-4.2 relV=0.0 inv=False tgt=True dy=-1.5 h=4.4 w=5.3 phase=4 hp=399/3766 broken=False swings=97 drops=92 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+32.3	70000	boss_diag	WildBoss_Wolf act=Wait pose=Recover gap=-0.9 front=-1.3 relV=0.0 inv=False tgt=True dy=-2.9 h=2.5 w=4.2 phase=3 hp=398/2291 broken=False swings=97 drops=92 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+35.5	70000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+35.5	70000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+35.5	70000	boss_end	Titan+Centipede+Wolf|Titan+Wolf 24.2s
+35.5	70000	partial_cleared	Titan+Centipede+Wolf|Titan+Wolf 24.2s

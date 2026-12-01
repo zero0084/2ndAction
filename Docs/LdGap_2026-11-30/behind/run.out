@@ -1,0 +1,14 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 38384)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 42992)
+VBCSCompiler prewarm took 28.96 ms
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+35000 s1 "outcome":"partial_cleared" | hold=14.4s slide=11.5m maxAhead=16.7m | actual=16.4m planned=16.4m (auto=0.0 lunge=17.2 knock=-0.8) other=0.0m
+35000 s2 "outcome":"boss_timeout" |  | 
+55000 s1 "outcome":"partial_cleared" | hold=16.8s slide=13.5m maxAhead=24.0m | actual=23.5m planned=23.5m (auto=0.0 lunge=23.5 knock=0.0) other=0.0m
+55000 s2 "outcome":"partial_cleared" | hold=13.6s slide=11.5m maxAhead=12.0m | actual=9.4m planned=9.4m (auto=0.0 lunge=9.8 knock=-0.4) other=0.0m
+70000 s1 "outcome":"partial_cleared" | hold=23.5s slide=11.5m maxAhead=23.8m | actual=22.6m planned=22.6m (auto=0.0 lunge=23.0 knock=-0.4) other=0.0m
+70000 s2 "outcome":"partial_cleared" | hold=24.2s slide=11.6m maxAhead=28.4m | actual=27.8m planned=27.8m (auto=0.0 lunge=28.6 knock=-0.8) other=0.0m
+75000 s1 "outcome":"partial_cleared" | hold=37.3s slide=13.5m maxAhead=51.3m | actual=51.3m planned=51.3m (auto=0.0 lunge=51.3 knock=0.0) other=0.0m
+75000 s2 "outcome":"partial_cleared" | hold=37.9s slide=13.6m maxAhead=34.3m | actual=32.2m planned=32.2m (auto=0.0 lunge=34.4 knock=-2.2) other=0.0m
+80000 s1 "outcome":"boss_timeout" |  | 
+80000 s2 "outcome":"partial_cleared" | hold=39.2s slide=12.8m maxAhead=30.7m | actual=30.7m planned=30.7m (auto=0.0 lunge=30.7 knock=0.0) other=0.0m

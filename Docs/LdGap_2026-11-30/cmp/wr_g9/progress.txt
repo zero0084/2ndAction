@@ -1,0 +1,1 @@
+52.5min 90291m 60.9min-real HP 240/260 Lv82 90284m 127km/h assist=Active boss=False grounded=False y=4.7 groundY=0.0 pitHere=False pitNear=True near[] abilities[attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]

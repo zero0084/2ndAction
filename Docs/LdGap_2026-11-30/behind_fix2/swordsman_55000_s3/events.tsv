@@ -1,0 +1,15 @@
+t	dist	kind	detail
+0.0	54600	partial	build Lv9 applied, warped to 54600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	54600	start	swordsman_B swordsman last_corridor growth9 seed3 partial:55000 engage100
+0.0	54601	assist	always on
+0.0	54601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=55000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	54745	pick	levelup [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+4.1	54745	pick	levelup [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+9.1	54925	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+9.1	54925	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+11.2	55000	boss_start	
+11.2	55000	km	Lv=3 exp=435 mile=30 bossMile=0 bonusMile=0 enemyMile=30 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=55000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+29.5	55000	pick	boss [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+29.5	55000	pick	boss [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+29.5	55000	boss_end	Wolf+Centipede|Wolf+Centipede+Majin 18.3s
+29.5	55000	partial_cleared	Wolf+Centipede|Wolf+Centipede+Majin 18.3s

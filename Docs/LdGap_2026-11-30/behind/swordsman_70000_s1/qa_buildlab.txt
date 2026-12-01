@@ -1,0 +1,6 @@
+[buildlab] SISDMG touches=0 iframes=0 shield=0 hit=0 dmg=0 other=0 flinches=1 armored=0 moves=0 sisAlive=0.0 sisBroken=0.0 shieldBlocksAll=4 sameSwingDup=0 Down@Scorpion[presses=3 x1=3 x2=0 x3=0 x4+=0 max=1] DownImpact@Scorpion[presses=2 x1=2 x2=0 x3=0 x4+=0 max=1] Normal@CrystalGolem[presses=29 x1=29 x2=0 x3=0 x4+=0 max=1] Normal@Scorpion[presses=23 x1=23 x2=0 x3=0 x4+=0 max=1] Up@CrystalGolem[presses=3 x1=3 x2=0 x3=0 x4+=0 max=1] Up@Scorpion[presses=3 x1=3 x2=0 x3=0 x4+=0 max=1]
+[buildlab] swordsman_B last_corridor g9 seed1 partial:70000: partial_cleared 70000m 0.6min game / 0.8min real cause= 
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

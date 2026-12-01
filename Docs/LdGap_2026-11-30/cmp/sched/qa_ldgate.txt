@@ -1,0 +1,22 @@
+== S: schedule ==
+[S] gates 1-100: 1,2,3,4,55,6,7,8,9,100,11,12,13,14,155,16,17,18,19,200,255,300,355,400,455,500,555,600,655,700,755,800,855,90r,91r,92r,93r,94r,95r,96r,97r,98r (42)
+[S] after ONE MORE MILE? YES: 101,102,103,104,105,106,107,108,109,110
+[S] from 19500m next gate 20000m
+[S] from 20000m next gate 25000m
+[S] from 20500m next gate 25000m
+[S] from 22000m next gate 25000m
+[S] from 24990m next gate 25000m
+[S] from 25000m next gate 30000m
+[S] from 29000m next gate 30000m
+[S] from 44000m next gate 45000m
+[S] from 84000m next gate 85000m
+[S] from 85000m next gate 90000m
+[S] from 86000m next gate 90000m
+[S] from 88500m next gate 90000m
+[S] from 89500m next gate 90000m
+[all] boss phase starts: 
+[ldgate] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

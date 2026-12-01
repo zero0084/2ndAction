@@ -1,0 +1,22 @@
+t	dist	kind	detail
+0.0	69600	partial	build Lv9 applied, warped to 69600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	69600	start	swordsman_B swordsman last_corridor growth9 seed3 partial:70000 engage100
+0.0	69601	assist	always on
+0.0	69601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=70000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	69746	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+4.1	69746	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+9.7	69940	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+9.7	69940	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+11.4	70000	boss_start	
+11.4	70000	km	Lv=3 exp=420 mile=28 bossMile=0 bonusMile=0 enemyMile=28 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=224/224 nextGate=70000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+31.4	70000	boss_diag	SkyBoss_Titan act=Wait pose=Windup gap=2.9 front=-2.6 relV=0.0 inv=True tgt=False dy=1.7 h=4.4 w=5.3 phase=3 hp=1691/3766 broken=False swings=76 drops=70 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+32.4	70000	boss_diag	SkyBoss_Titan act=Telegraph pose=Windup gap=2.9 front=-2.6 relV=0.0 inv=False tgt=True dy=2.8 h=4.4 w=5.3 phase=3 hp=1470/3766 broken=False swings=81 drops=73 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+33.4	70000	boss_diag	SkyBoss_Titan act=Wait pose=Recover gap=2.9 front=-2.6 relV=0.0 inv=False tgt=True dy=-0.4 h=4.4 w=5.3 phase=3 hp=1182/3766 broken=False swings=86 drops=77 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+34.4	70000	boss_diag	SkyBoss_Titan act=Wait pose=Windup gap=2.9 front=-2.6 relV=0.0 inv=True tgt=False dy=2.8 h=4.4 w=5.3 phase=4 hp=1028/3766 broken=False swings=92 drops=79 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+35.4	70000	boss_diag	SkyBoss_Titan act=Telegraph pose=Windup gap=2.9 front=-2.6 relV=0.0 inv=False tgt=True dy=2.8 h=4.4 w=5.3 phase=4 hp=961/3766 broken=False swings=96 drops=80 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+36.4	70000	boss_diag	SkyBoss_Titan act=Wait pose=Attack gap=2.9 front=-2.6 relV=0.0 inv=False tgt=True dy=2.8 h=4.4 w=5.3 phase=4 hp=653/3766 broken=False swings=101 drops=84 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+37.4	70000	boss_diag	SkyBoss_Titan act=Wait pose=Idle gap=2.9 front=-2.6 relV=0.0 inv=False tgt=True dy=-1.1 h=4.4 w=5.3 phase=4 hp=211/3766 broken=False swings=108 drops=90 grounded=False kmh=0 fps=60 assist=Active/下攻撃(ボス)
+40.5	70000	pick	boss [fe|attack_up,fe|boss_killer,fe|heart_up] -> fe|attack_up (final-evolution)
+40.5	70000	pick	boss [fe|attack_up,fe|boss_killer,fe|heart_up] -> fe|attack_up (final-evolution)
+40.5	70000	boss_end	GoblinRider+Titan 29.1s
+40.5	70000	partial_cleared	GoblinRider+Titan 29.1s

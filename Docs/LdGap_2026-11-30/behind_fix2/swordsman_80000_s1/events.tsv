@@ -1,0 +1,65 @@
+t	dist	kind	detail
+0.0	79600	partial	build Lv9 applied, warped to 79600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	79600	start	swordsman_B swordsman last_corridor growth9 seed1 partial:80000 engage100
+0.0	79601	assist	always on
+0.0	79601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=80000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	79745	pick	levelup [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+4.1	79745	pick	levelup [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+7.9	79880	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+7.9	79880	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+11.3	80000	boss_start	
+11.3	80000	km	Lv=3 exp=510 mile=129 bossMile=0 bonusMile=0 enemyMile=129 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=224/224 nextGate=80000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+31.3	80000	boss_diag	WildBoss_GoblinRider act=Exhausted pose=Idle gap=-0.9 front=-0.9 relV=0.0 inv=False tgt=True dy=0.9 h=3.2 w=3.5 phase=3 hp=105/3654 broken=False swings=74 drops=61 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+31.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=1.3 front=-0.1 relV=-7.0 inv=True tgt=False dy=-3.2 h=0.0 w=0.0 phase=2 hp=2716/4002 broken=False swings=74 drops=61 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+32.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Attack gap=0.5 front=-0.8 relV=0.0 inv=False tgt=True dy=0.3 h=3.8 w=2.6 phase=2 hp=2629/4002 broken=False swings=77 drops=62 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+33.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=False tgt=True dy=1.2 h=3.8 w=2.6 phase=2 hp=2341/4002 broken=False swings=81 drops=66 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+34.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=2 hp=2274/4002 broken=False swings=81 drops=67 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+35.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=2 hp=2274/4002 broken=False swings=81 drops=67 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+36.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=2 hp=2274/4002 broken=False swings=81 drops=67 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+37.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=2 hp=2274/4002 broken=False swings=81 drops=67 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+38.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=2 hp=2274/4002 broken=False swings=81 drops=67 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+39.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=2 hp=2274/4002 broken=False swings=81 drops=67 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+40.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=-2.7 h=0.0 w=0.0 phase=2 hp=2274/4002 broken=False swings=83 drops=67 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+41.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=2 hp=2274/4002 broken=False swings=83 drops=67 grounded=True kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+42.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=True tgt=False dy=-2.7 h=0.0 w=0.0 phase=2 hp=2274/4002 broken=False swings=85 drops=67 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+43.3	80000	boss_diag	CaveBoss_Worm act=Exhausted pose=Landing gap=2.9 front=1.5 relV=-4.0 inv=False tgt=True dy=2.0 h=3.8 w=2.6 phase=2 hp=2165/4002 broken=False swings=87 drops=69 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+44.3	80000	boss_diag	CaveBoss_Worm act=Exhausted pose=Windup gap=1.9 front=0.5 relV=0.0 inv=True tgt=False dy=0.2 h=3.8 w=2.6 phase=3 hp=1997/4002 broken=False swings=92 drops=71 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+45.3	80000	boss_diag	CaveBoss_Worm act=Exhausted pose=Idle gap=2.7 front=1.3 relV=0.0 inv=True tgt=False dy=0.1 h=0.0 w=0.0 phase=3 hp=1997/4002 broken=False swings=95 drops=71 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+46.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Recover gap=1.9 front=0.6 relV=0.0 inv=False tgt=True dy=0.1 h=3.8 w=2.6 phase=3 hp=1689/4002 broken=False swings=101 drops=75 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+47.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=3.3 front=1.9 relV=12.0 inv=True tgt=False dy=-7.2 h=0.0 w=0.0 phase=3 hp=1555/4002 broken=False swings=104 drops=77 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+48.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=16.5 front=15.1 relV=12.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1555/4002 broken=False swings=104 drops=77 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+49.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=20.3 front=18.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1555/4002 broken=False swings=104 drops=77 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+50.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=15.0 front=13.6 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1555/4002 broken=False swings=104 drops=77 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+51.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Recover gap=15.0 front=13.6 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1555/4002 broken=False swings=104 drops=77 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+52.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=9.9 front=8.5 relV=-7.0 inv=True tgt=False dy=-3.4 h=0.0 w=0.0 phase=3 hp=1555/4002 broken=False swings=105 drops=77 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+53.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=2.2 front=0.8 relV=-7.0 inv=True tgt=False dy=-5.6 h=0.0 w=0.0 phase=3 hp=1555/4002 broken=False swings=106 drops=77 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+54.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-1.3 h=0.0 w=0.0 phase=3 hp=1555/4002 broken=False swings=107 drops=77 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+55.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=0.0 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=112 drops=80 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+56.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=112 drops=80 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+57.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=112 drops=80 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+58.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=112 drops=80 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+59.3	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=112 drops=80 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+60.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=112 drops=80 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+61.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=112 drops=80 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+62.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=113 drops=80 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+63.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=114 drops=80 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+64.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=3 hp=1314/4002 broken=False swings=115 drops=80 grounded=True kmh=0 fps=60 assist=Active/ジャンプ(回避)
+65.4	80000	boss_diag	CaveBoss_Worm act=Exhausted pose=Windup gap=2.8 front=1.4 relV=0.0 inv=True tgt=False dy=2.1 h=3.8 w=2.6 phase=4 hp=1230/4002 broken=False swings=118 drops=81 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+66.4	80000	boss_diag	CaveBoss_Worm act=Exhausted pose=Idle gap=1.9 front=0.5 relV=0.0 inv=True tgt=False dy=-2.0 h=0.0 w=0.0 phase=4 hp=1230/4002 broken=False swings=124 drops=81 grounded=False kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+67.4	80000	boss_diag	CaveBoss_Worm act=Exhausted pose=Idle gap=3.7 front=2.3 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=4 hp=1230/4002 broken=False swings=124 drops=81 grounded=True kmh=0 fps=60 assist=Active/二段ジャンプ(回避)
+68.4	80000	boss_diag	CaveBoss_Worm act=Telegraph pose=Windup gap=1.9 front=0.5 relV=0.0 inv=False tgt=True dy=2.1 h=3.8 w=2.6 phase=4 hp=1001/4002 broken=False swings=129 drops=85 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+69.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=1.9 front=0.5 relV=0.0 inv=True tgt=False dy=-3.6 h=0.0 w=0.0 phase=4 hp=737/4002 broken=False swings=133 drops=89 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+70.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=True tgt=False dy=-2.5 h=0.0 w=0.0 phase=4 hp=737/4002 broken=False swings=134 drops=89 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+71.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=0.5 front=-0.9 relV=0.0 inv=False tgt=True dy=0.4 h=3.8 w=2.6 phase=4 hp=514/4002 broken=False swings=139 drops=92 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+72.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=7.1 front=5.7 relV=12.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=4 hp=453/4002 broken=False swings=139 drops=93 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+73.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=20.3 front=19.0 relV=12.0 inv=True tgt=False dy=-2.2 h=0.0 w=0.0 phase=4 hp=453/4002 broken=False swings=139 drops=93 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+74.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=15.0 front=13.6 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=4 hp=453/4002 broken=False swings=139 drops=93 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+75.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=15.0 front=13.6 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=4 hp=453/4002 broken=False swings=139 drops=93 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+76.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=15.0 front=13.6 relV=0.0 inv=True tgt=False dy=-2.3 h=0.0 w=0.0 phase=4 hp=453/4002 broken=False swings=139 drops=93 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+77.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Idle gap=6.5 front=5.1 relV=-8.0 inv=True tgt=False dy=-4.3 h=0.0 w=0.0 phase=4 hp=453/4002 broken=False swings=140 drops=93 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+78.4	80000	boss_diag	CaveBoss_Worm act=Telegraph pose=Windup gap=1.9 front=0.5 relV=0.0 inv=False tgt=True dy=-0.8 h=3.8 w=2.6 phase=4 hp=372/4002 broken=False swings=143 drops=95 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+79.4	80000	boss_diag	CaveBoss_Worm act=Wait pose=Recover gap=1.9 front=0.5 relV=0.0 inv=False tgt=True dy=1.7 h=3.8 w=2.6 phase=4 hp=47/4002 broken=False swings=147 drops=100 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+82.1	80000	pick	boss [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+82.1	80000	pick	boss [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+82.1	80000	boss_end	GoblinRider+Worm 70.8s
+82.1	80000	partial_cleared	GoblinRider+Worm 70.8s

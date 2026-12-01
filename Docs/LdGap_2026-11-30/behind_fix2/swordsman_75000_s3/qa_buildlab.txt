@@ -1,0 +1,6 @@
+[buildlab] SISDMG touches=0 iframes=0 shield=0 hit=0 dmg=0 other=0 flinches=1 armored=2 moves=0 sisAlive=0.0 sisBroken=0.0 shieldBlocksAll=3 sameSwingDup=0 Down@GoblinRider[presses=2 x1=2 x2=0 x3=0 x4+=0 max=1] Down@Majin[presses=3 x1=3 x2=0 x3=0 x4+=0 max=1] Down@Wolf[presses=3 x1=3 x2=0 x3=0 x4+=0 max=1] DownImpact@GoblinRider[presses=2 x1=2 x2=0 x3=0 x4+=0 max=1] DownImpact@Majin[presses=1 x1=1 x2=0 x3=0 x4+=0 max=1] DownImpact@Wolf[presses=1 x1=1 x2=0 x3=0 x4+=0 max=1] Normal@GoblinRider[presses=23 x1=23 x2=0 x3=0 x4+=0 max=1] Normal@Majin[presses=70 x1=70 x2=0 x3=0 x4+=0 max=1] Normal@Wolf[presses=16 x1=16 x2=0 x3=0 x4+=0 max=1] Up@GoblinRider[presses=4 x1=4 x2=0 x3=0 x4+=0 max=1] Up@Majin[presses=9 x1=9 x2=0 x3=0 x4+=0 max=1] Up@Wolf[presses=5 x1=5 x2=0 x3=0 x4+=0 max=1]
+[buildlab] swordsman_B last_corridor g9 seed3 partial:75000: partial_cleared 75000m 0.6min game / 0.9min real cause= 
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

@@ -13,3 +13,5 @@ mem.tsv
 mem_names.txt
 try*/
 solo*/log.txt
+sched/log.txt
+*/run.log

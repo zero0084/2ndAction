@@ -1,0 +1,6 @@
+[buildlab] SISDMG touches=0 iframes=0 shield=0 hit=0 dmg=0 other=0 flinches=1 armored=1 moves=0 sisAlive=0.0 sisBroken=0.0 shieldBlocksAll=5 sameSwingDup=0 Down@BlackKnight[presses=5 x1=5 x2=0 x3=0 x4+=0 max=1] DownImpact@BlackKnight[presses=2 x1=2 x2=0 x3=0 x4+=0 max=1] DownImpact@GoblinRider[presses=2 x1=2 x2=0 x3=0 x4+=0 max=1] Normal@BlackKnight[presses=51 x1=51 x2=0 x3=0 x4+=0 max=1] Normal@GoblinRider[presses=31 x1=31 x2=0 x3=0 x4+=0 max=1] Up@BlackKnight[presses=8 x1=8 x2=0 x3=0 x4+=0 max=1] Up@GoblinRider[presses=4 x1=4 x2=0 x3=0 x4+=0 max=1]
+[buildlab] swordsman_B last_corridor g9 seed2 partial:75000: partial_cleared 75000m 0.8min game / 1.1min real cause= 
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

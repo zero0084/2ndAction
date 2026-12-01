@@ -1,0 +1,1 @@
+1.0min 80000m 1.2min-real HP 124/170 Lv3 80000m 0km/h assist=Active boss=True grounded=True y=1.5 groundY=1.5 pitHere=False pitNear=False near[boss:MechDragon@6.9] abilities[attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]

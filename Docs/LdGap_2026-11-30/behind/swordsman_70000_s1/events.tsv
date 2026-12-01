@@ -1,0 +1,17 @@
+t	dist	kind	detail
+0.0	69600	partial	build Lv9 applied, warped to 69600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	69600	start	swordsman_B swordsman last_corridor growth9 seed1 partial:70000 engage100
+0.0	69601	assist	always on
+0.0	69601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=70000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	69745	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+4.1	69745	pick	levelup [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+8.3	69896	pick	levelup [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+8.3	69896	pick	levelup [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+11.2	70000	boss_start	
+11.2	70000	km	Lv=3 exp=465 mile=76 bossMile=0 bonusMile=0 enemyMile=76 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=70000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+28.0	70000	hit	HPZero:BossCombatPart:Hitbox_Punch -15 -> 155 near[boss:CrystalGolem@-1.7]
+31.2	70000	boss_diag	CaveBoss_CrystalGolem act=Wait pose=Attack gap=-1.9 front=0.3 relV=0.0 inv=False tgt=True dy=2.8 h=5.0 w=3.0 phase=4 hp=288/3084 broken=False swings=68 drops=51 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+34.7	70000	pick	boss [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+34.7	70000	pick	boss [fe|heart_up,fe|boss_killer,fe|attack_up] -> fe|heart_up (final-evolution)
+34.7	70000	boss_end	Scorpion+CrystalGolem 23.5s
+34.7	70000	partial_cleared	Scorpion+CrystalGolem 23.5s

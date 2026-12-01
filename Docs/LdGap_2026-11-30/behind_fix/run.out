@@ -1,0 +1,23 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 7424)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 6732)
+VBCSCompiler prewarm took 31.68 ms
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+35000 s1 "outcome":"partial_cleared" | hold=17.2s slide=11.8m maxAhead=39.0m | actual=39.0m planned=39.0m (auto=0.0 lunge=39.0 knock=0.0) other=0.0m
+35000 s2 "outcome":"partial_cleared" | hold=20.2s slide=11.7m maxAhead=39.7m | actual=39.7m planned=39.7m (auto=0.0 lunge=39.7 knock=0.0) other=0.0m
+35000 s3 "outcome":"partial_cleared" | hold=12.3s slide=11.7m maxAhead=15.2m | actual=14.4m planned=14.4m (auto=0.0 lunge=14.4 knock=0.0) other=0.0m
+55000 s1 "outcome":"partial_cleared" | hold=15.9s slide=11.5m maxAhead=28.6m | actual=28.6m planned=28.6m (auto=0.0 lunge=28.6 knock=0.0) other=0.0m
+55000 s2 "outcome":"partial_cleared" | hold=71.9s slide=11.8m maxAhead=102.8m | actual=102.8m planned=118.3m (auto=0.0 lunge=119.6 knock=-1.3) other=-15.5m
+55000 s3 "outcome":"partial_cleared" | hold=24.5s slide=11.7m maxAhead=64.9m | actual=64.9m planned=64.9m (auto=0.0 lunge=66.3 knock=-1.4) other=0.0m
+70000 s1 "outcome":"partial_cleared" | hold=25.5s slide=11.7m maxAhead=48.9m | actual=48.9m planned=48.9m (auto=0.0 lunge=48.9 knock=0.0) other=0.0m
+70000 s2 "outcome":"partial_cleared" | hold=87.6s slide=11.8m maxAhead=113.8m | actual=113.8m planned=144.1m (auto=0.0 lunge=144.1 knock=0.0) other=-30.3m
+70000 s3 "outcome":"partial_cleared" | hold=18.8s slide=11.7m maxAhead=31.5m | actual=31.5m planned=31.5m (auto=0.0 lunge=31.5 knock=0.0) other=0.0m
+75000 s1 "outcome":"partial_cleared" | hold=28.0s slide=11.8m maxAhead=70.9m | actual=70.9m planned=70.9m (auto=0.0 lunge=70.9 knock=0.0) other=0.0m
+75000 s2 "outcome":"partial_cleared" | hold=45.9s slide=12.6m maxAhead=49.7m | actual=47.1m planned=55.5m (auto=0.0 lunge=55.9 knock=-0.4) other=-8.4m
+75000 s3 "outcome":"partial_cleared" | hold=46.5s slide=12.5m maxAhead=47.5m | actual=47.5m planned=47.5m (auto=0.0 lunge=49.8 knock=-2.2) other=0.0m
+80000 s1 "outcome":"partial_cleared" | hold=64.5s slide=13.2m maxAhead=94.0m | actual=89.7m planned=108.9m (auto=0.0 lunge=108.9 knock=0.0) other=-19.2m
+80000 s2 "outcome":"partial_cleared" | hold=34.1s slide=11.7m maxAhead=42.2m | actual=42.2m planned=42.2m (auto=0.0 lunge=44.4 knock=-2.2) other=0.0m
+80000 s3 "outcome":"partial_cleared" | hold=18.8s slide=11.5m maxAhead=28.7m | actual=28.7m planned=28.7m (auto=0.0 lunge=29.9 knock=-1.2) other=0.0m
+halt | ALL CHECKS PASSED | exit 0 | 392s | exceptions in log 0 | mem MB first 531 max 750 last 745 (13 samples)
+== done
+halt | ALL CHECKS PASSED | exit 0 | 392s | exceptions in log 0 | mem MB first 531 max 750 last 745 (13 samples)
+== done

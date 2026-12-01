@@ -1,0 +1,36 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 44640)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 36968)
+VBCSCompiler prewarm took 24.07 ms
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+35000 s1 "outcome":"partial_cleared" | hold=12.9s slide=12.8m maxAhead=17.2m | actual=17.2m planned=17.2m (auto=0.0 lunge=17.2 knock=0.0) other=0.0m
+35000 s2 "outcome":"partial_cleared" | hold=11.7s slide=11.6m maxAhead=13.8m | actual=12.4m planned=12.4m (auto=0.0 lunge=12.4 knock=0.0) other=0.0m
+35000 s3 "outcome":"partial_cleared" | hold=14.2s slide=11.7m maxAhead=27.6m | actual=26.4m planned=26.4m (auto=0.0 lunge=26.4 knock=0.0) other=0.0m
+55000 s1 "outcome":"partial_cleared" | hold=18.0s slide=11.7m maxAhead=30.6m | actual=25.7m planned=25.7m (auto=0.0 lunge=25.7 knock=0.0) other=0.0m
+55000 s2 "outcome":"partial_cleared" | hold=33.9s slide=14.2m maxAhead=67.6m | actual=61.4m planned=86.5m (auto=0.0 lunge=86.5 knock=0.0) other=-25.1m
+55000 s3 "outcome":"partial_cleared" | hold=18.3s slide=11.7m maxAhead=35.5m | actual=35.5m planned=35.5m (auto=0.0 lunge=35.5 knock=0.0) other=0.0m
+70000 s1 "outcome":"partial_cleared" | hold=65.1s slide=11.8m maxAhead=128.9m | actual=125.7m planned=130.6m (auto=0.0 lunge=130.6 knock=0.0) other=-4.9m
+70000 s2 "outcome":"partial_cleared" | hold=27.0s slide=11.5m maxAhead=30.0m | actual=29.9m planned=29.9m (auto=0.0 lunge=31.1 knock=-1.2) other=0.0m
+70000 s3 "outcome":"partial_cleared" | hold=29.1s slide=11.7m maxAhead=30.0m | actual=30.0m planned=30.0m (auto=0.0 lunge=30.5 knock=-0.5) other=0.0m
+75000 s1 "outcome":"partial_cleared" | hold=18.3s slide=12.4m maxAhead=29.5m | actual=29.5m planned=29.5m (auto=0.0 lunge=29.5 knock=0.0) other=0.0m
+75000 s2 "outcome":"partial_cleared" | hold=19.7s slide=12.4m maxAhead=24.7m | actual=24.7m planned=24.7m (auto=0.0 lunge=24.7 knock=0.0) other=0.0m
+75000 s3 "outcome":"partial_cleared" | hold=27.0s slide=11.5m maxAhead=60.4m | actual=60.4m planned=60.4m (auto=0.0 lunge=61.5 knock=-1.0) other=0.0m
+80000 s1 "outcome":"partial_cleared" | hold=70.8s slide=11.5m maxAhead=36.0m | actual=36.0m planned=36.0m (auto=0.0 lunge=36.0 knock=0.0) other=0.0m
+80000 s2 "outcome":"partial_cleared" | hold=24.6s slide=11.7m maxAhead=29.9m | actual=29.9m planned=29.9m (auto=0.0 lunge=30.3 knock=-0.4) other=0.0m
+80000 s3 "outcome":"partial_cleared" | hold=20.3s slide=13.6m maxAhead=29.5m | actual=29.5m planned=29.5m (auto=0.0 lunge=29.9 knock=-0.4) other=0.0m
+halt | 1 CHECK(S) FAILED | exit 0 | 386s | exceptions in log 0 | mem MB first 530 max 754 last 744 (13 samples)
+== done
+swordsman_35000_s1 playerRoom=0 bossStepMax=0.21m deathY=0 boss=milestone: 5,000m格 Wild/GoblinRider
+swordsman_35000_s2 playerRoom=0 bossStepMax=0.06m deathY=0 boss=milestone: 5,000m格 Wild/GoblinRider
+swordsman_35000_s3 playerRoom=90 bossStepMax=0.27m deathY=0 boss=milestone: 5,000m格 Sky/Majin
+swordsman_55000_s1 playerRoom=10 bossStepMax=0.27m deathY=0 boss=milestone: 5,000m格 Wild/GoblinRider
+swordsman_55000_s2 playerRoom=0 bossStepMax=0.06m deathY=1 boss=milestone: 5,000m格 Sky/Majin
+swordsman_55000_s3 playerRoom=148 bossStepMax=0.27m deathY=0 boss=milestone: 5,000m格 Sky/Majin
+swordsman_70000_s1 playerRoom=10 bossStepMax=0.18m deathY=0 boss=milestone: 希少な強敵 Sky/MechDragon
+swordsman_70000_s2 playerRoom=31 bossStepMax=0.66m deathY=0 boss=milestone: 10,000m格 Cave/AncientDemon
+swordsman_70000_s3 playerRoom=732 bossStepMax=0.09m deathY=0 boss=milestone: 10,000m格 Sky/Titan
+swordsman_75000_s1 playerRoom=40 bossStepMax=0.36m deathY=0 boss=milestone: 5,000m格 Wild/GoblinRider
+swordsman_75000_s2 playerRoom=35 bossStepMax=0.65m deathY=0 boss=milestone: 5,000m格 Cave/Scorpion
+swordsman_75000_s3 playerRoom=139 bossStepMax=0.27m deathY=0 boss=milestone: 5,000m格 Sky/Majin
+swordsman_80000_s1 playerRoom=17 bossStepMax=0.07m deathY=0 boss=milestone: 10,000m格 Cave/Worm
+swordsman_80000_s2 playerRoom=52 bossStepMax=0.27m deathY=0 boss=milestone: 10,000m格 Wild/Golem
+swordsman_80000_s3 playerRoom=37 bossStepMax=0.34m deathY=0 boss=milestone: 10,000m格 Wild/Cyclops

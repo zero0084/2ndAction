@@ -1,0 +1,356 @@
+t	dist	kind	detail
+0.0	0	start	swordsman_B swordsman wasteland_road growth9 seed11 normal engage100
+0.1	0	assist	always on
+17.7	76	pick	levelup [shield*,second_wind*,sonic_blade*] -> shield* (priority#3)
+17.7	76	pick	levelup [shield*,second_wind*,sonic_blade*] -> shield* (priority#3)
+44.5	225	pick	levelup [second_wind*,phoenix*,double_attack*] -> second_wind* (priority#7)
+44.5	225	pick	levelup [second_wind*,phoenix*,double_attack*] -> second_wind* (priority#7)
+64.3	345	pick	levelup [phoenix*,speed_up*,vampire*] -> vampire* (priority#5)
+64.3	345	pick	levelup [phoenix*,speed_up*,vampire*] -> vampire* (priority#5)
+94.5	540	pick	levelup [attack_speed_up*,phoenix*,double_attack*] -> attack_speed_up* (priority#4)
+94.5	540	pick	levelup [attack_speed_up*,phoenix*,double_attack*] -> attack_speed_up* (priority#4)
+132.3	801	pick	levelup [sonic_blade*,double_attack*,iron_will*] -> sonic_blade* (priority#6)
+132.3	801	pick	levelup [sonic_blade*,double_attack*,iron_will*] -> sonic_blade* (priority#6)
+158.2	1000	boss_start	
+168.8	1000	pick	boss [iron_will*,phoenix*,double_attack*] -> double_attack* (priority#8)
+168.8	1000	pick	boss [iron_will*,phoenix*,double_attack*] -> double_attack* (priority#8)
+168.8	1000	boss_end	Wolf 10.7s
+181.3	1098	pick	levelup [iron_will*,speed_up*,phoenix*] -> phoenix* (priority#9)
+181.3	1098	pick	levelup [iron_will*,speed_up*,phoenix*] -> phoenix* (priority#9)
+220.6	1459	pick	levelup [iron_will*,speed_up*] -> iron_will* (priority#10)
+220.6	1459	pick	levelup [iron_will*,speed_up*] -> iron_will* (priority#10)
+258.3	1880	pick	levelup [speed_up*] -> speed_up* (priority#11)
+258.3	1880	pick	levelup [speed_up*] -> speed_up* (priority#11)
+265.8	2000	boss_start	
+271.7	2000	boss_end	Wolf 5.9s
+320.8	3000	boss_start	
+329.2	3000	boss_end	Wolf 8.4s
+360.4	4000	boss_start	
+368.6	4000	boss_end	Wolf 8.2s
+397.0	4972	hit	DeathY -10 -> 180 near[]
+398.3	5000	boss_start	
+398.3	5000	km	Lv=15 exp=8472 mile=1157 bossMile=560 bonusMile=30 enemyMile=567 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=4 bonusZones=1 hp=180/190 nextGate=5000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+409.8	5000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+409.8	5000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+409.8	5000	boss_end	GoblinRider 11.4s
+410.4	5008	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+410.4	5008	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+420.0	5345	pick	levelup [fe|shield,fe|second_wind,fe|heart_up] -> fe|shield (final-evolution)
+420.0	5345	pick	levelup [fe|shield,fe|second_wind,fe|heart_up] -> fe|shield (final-evolution)
+438.5	6000	boss_start	
+443.3	6000	pick	boss [fe|double_attack,fe|vampire,fe|sonic_blade] -> fe|double_attack (final-evolution)
+443.3	6000	pick	boss [fe|double_attack,fe|vampire,fe|sonic_blade] -> fe|double_attack (final-evolution)
+443.3	6000	boss_end	Wolf 4.8s
+443.9	6009	pick	levelup [fe|attack_speed_up,fe|sonic_blade,fe|second_wind] -> fe|attack_speed_up (final-evolution)
+443.9	6009	pick	levelup [fe|attack_speed_up,fe|sonic_blade,fe|second_wind] -> fe|attack_speed_up (final-evolution)
+452.7	6317	pick	levelup [fe|phoenix,fe|vampire,fe|sonic_blade] -> fe|phoenix (final-evolution)
+452.7	6317	pick	levelup [fe|phoenix,fe|vampire,fe|sonic_blade] -> fe|phoenix (final-evolution)
+471.9	7000	boss_start	
+481.9	7000	pick	boss [fe|speed_up,fe|iron_will,fe|shield] -> fe|speed_up (final-evolution)
+481.9	7000	pick	boss [fe|speed_up,fe|iron_will,fe|shield] -> fe|speed_up (final-evolution)
+481.9	7000	boss_end	GoblinRider 10.0s
+482.5	7009	pick	levelup [fe|iron_will,fe|second_wind,fe|shield] -> fe|iron_will (final-evolution)
+482.5	7009	pick	levelup [fe|iron_will,fe|second_wind,fe|shield] -> fe|iron_will (final-evolution)
+499.0	7657	hit	HPZero:TerrainWall:WallHazard -10 -> 220 near[]
+507.7	8000	boss_start	
+515.7	8000	pick	boss [fe|double_attack,fe|attack_speed_up,fe|phoenix] -> fe|double_attack (final-evolution)
+515.7	8000	pick	boss [fe|double_attack,fe|attack_speed_up,fe|phoenix] -> fe|double_attack (final-evolution)
+515.7	8000	boss_end	Wolf 8.0s
+516.4	8010	pick	levelup [fe|attack_speed_up,fe|phoenix,fe|attack_up] -> fe|attack_speed_up (final-evolution)
+516.4	8010	pick	levelup [fe|attack_speed_up,fe|phoenix,fe|attack_up] -> fe|attack_speed_up (final-evolution)
+540.8	9000	boss_start	
+551.0	9000	pick	boss [fe|speed_up,fe|vampire,fe|boss_killer] -> fe|speed_up (final-evolution)
+551.0	9000	pick	boss [fe|speed_up,fe|vampire,fe|boss_killer] -> fe|speed_up (final-evolution)
+551.0	9000	boss_end	GoblinRider 10.2s
+551.7	9010	pick	levelup [fe|iron_will,fe|second_wind,fe|shield] -> fe|iron_will (final-evolution)
+551.7	9010	pick	levelup [fe|iron_will,fe|second_wind,fe|shield] -> fe|iron_will (final-evolution)
+576.3	9984	pick	levelup [fe|double_attack,fe|boss_killer,fe|sonic_blade] -> fe|double_attack (final-evolution)
+576.3	9984	pick	levelup [fe|double_attack,fe|boss_killer,fe|sonic_blade] -> fe|double_attack (final-evolution)
+576.7	10000	boss_start	
+576.7	10000	km	Lv=23 exp=17176 mile=3306 bossMile=1788 bonusMile=580 enemyMile=938 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=9 bonusZones=4 hp=240/240 nextGate=10000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+586.5	10000	pick	boss [fe|phoenix,fe|attack_speed_up,fe|heart_up] -> fe|phoenix (final-evolution)
+586.5	10000	pick	boss [fe|phoenix,fe|attack_speed_up,fe|heart_up] -> fe|phoenix (final-evolution)
+586.5	10000	boss_end	Serpent 9.8s
+592.2	10214	pick	levelup [fe|vampire,fe|attack_up,fe|sonic_blade] -> fe|vampire (final-evolution)
+592.2	10214	pick	levelup [fe|vampire,fe|attack_up,fe|sonic_blade] -> fe|vampire (final-evolution)
+603.2	10660	pick	levelup [fe|attack_speed_up,fe|second_wind,fe|attack_up] -> fe|attack_speed_up (final-evolution)
+603.2	10660	pick	levelup [fe|attack_speed_up,fe|second_wind,fe|attack_up] -> fe|attack_speed_up (final-evolution)
+611.7	11000	boss_start	
+622.0	11000	pick	boss [fe|speed_up,fe|iron_will,fe|boss_killer] -> fe|speed_up (final-evolution)
+622.0	11000	pick	boss [fe|speed_up,fe|iron_will,fe|boss_killer] -> fe|speed_up (final-evolution)
+622.0	11000	boss_end	GoblinRider 10.3s
+639.5	11691	pick	levelup [fe|double_attack,fe|heart_up,fe|iron_will] -> fe|double_attack (final-evolution)
+639.5	11691	pick	levelup [fe|double_attack,fe|heart_up,fe|iron_will] -> fe|double_attack (final-evolution)
+647.1	12000	boss_start	
+656.2	12000	pick	boss [fe|vampire,fe|shield,fe|phoenix] -> fe|vampire (final-evolution)
+656.2	12000	pick	boss [fe|vampire,fe|shield,fe|phoenix] -> fe|vampire (final-evolution)
+656.2	12000	boss_end	Serpent 9.1s
+677.1	12831	pick	levelup [fe|shield,fe|heart_up,fe|boss_killer] -> fe|shield (final-evolution)
+677.1	12831	pick	levelup [fe|shield,fe|heart_up,fe|boss_killer] -> fe|shield (final-evolution)
+681.2	13000	boss_start	
+692.0	13000	pick	boss [fe|speed_up,fe|phoenix,fe|second_wind] -> fe|speed_up (final-evolution)
+692.0	13000	pick	boss [fe|speed_up,fe|phoenix,fe|second_wind] -> fe|speed_up (final-evolution)
+692.0	13000	boss_end	GoblinRider 10.8s
+698.0	13227	pick	levelup [fe|iron_will,fe|attack_speed_up,fe|sonic_blade] -> fe|iron_will (final-evolution)
+698.0	13227	pick	levelup [fe|iron_will,fe|attack_speed_up,fe|sonic_blade] -> fe|iron_will (final-evolution)
+700.9	13345	pick	levelup [fe|double_attack,fe|attack_up,fe|heart_up] -> fe|double_attack (final-evolution)
+700.9	13345	pick	levelup [fe|double_attack,fe|attack_up,fe|heart_up] -> fe|double_attack (final-evolution)
+717.1	14000	boss_start	
+724.9	14000	pick	boss [fe|vampire,fe|attack_speed_up,fe|boss_killer] -> fe|vampire (final-evolution)
+724.9	14000	pick	boss [fe|vampire,fe|attack_speed_up,fe|boss_killer] -> fe|vampire (final-evolution)
+724.9	14000	boss_end	Wolf 7.9s
+736.4	14449	pick	levelup [fe|sonic_blade,fe|phoenix,fe|second_wind] -> fe|sonic_blade (final-evolution)
+736.4	14449	pick	levelup [fe|sonic_blade,fe|phoenix,fe|second_wind] -> fe|sonic_blade (final-evolution)
+750.5	15000	boss_start	
+750.5	15000	km	Lv=30 exp=29319 mile=5673 bossMile=3505 bonusMile=710 enemyMile=1458 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=14 bonusZones=6 hp=250/250 nextGate=15000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+760.7	15000	pick	boss [fe|speed_up,fe|iron_will,fe|attack_up] -> fe|speed_up (final-evolution)
+760.7	15000	pick	boss [fe|speed_up,fe|iron_will,fe|attack_up] -> fe|speed_up (final-evolution)
+760.7	15000	boss_end	Serpent 10.2s
+773.7	15512	pick	levelup [fe|double_attack,fe|shield,fe|iron_will] -> fe|double_attack (final-evolution)
+773.7	15512	pick	levelup [fe|double_attack,fe|shield,fe|iron_will] -> fe|double_attack (final-evolution)
+785.8	16000	boss_start	
+796.0	16000	pick	boss [fe|vampire,fe|phoenix,fe|shield] -> fe|vampire (final-evolution)
+796.0	16000	pick	boss [fe|vampire,fe|phoenix,fe|shield] -> fe|vampire (final-evolution)
+796.0	16000	boss_end	GoblinRider 10.2s
+811.4	16608	pick	levelup [fe|attack_speed_up,fe|second_wind,fe|boss_killer] -> fe|attack_speed_up (final-evolution)
+811.4	16608	pick	levelup [fe|attack_speed_up,fe|second_wind,fe|boss_killer] -> fe|attack_speed_up (final-evolution)
+821.1	17000	boss_start	
+832.6	17000	pick	boss [fe|speed_up,fe|heart_up,fe|attack_up] -> fe|speed_up (final-evolution)
+832.6	17000	pick	boss [fe|speed_up,fe|heart_up,fe|attack_up] -> fe|speed_up (final-evolution)
+832.6	17000	boss_end	Serpent 11.5s
+855.6	17916	pick	levelup [fe|double_attack,fe|sonic_blade,fe|second_wind] -> fe|double_attack (final-evolution)
+855.6	17916	pick	levelup [fe|double_attack,fe|sonic_blade,fe|second_wind] -> fe|double_attack (final-evolution)
+858.2	18000	boss_start	
+868.2	18000	pick	boss [fe|vampire,fe|heart_up,fe|shield] -> fe|vampire (final-evolution)
+868.2	18000	pick	boss [fe|vampire,fe|heart_up,fe|shield] -> fe|vampire (final-evolution)
+868.2	18000	boss_end	GoblinRider 10.0s
+881.2	18509	pick	levelup [fe|boss_killer,fe|sonic_blade,fe|attack_up] -> fe|boss_killer (final-evolution)
+881.2	18509	pick	levelup [fe|boss_killer,fe|sonic_blade,fe|attack_up] -> fe|boss_killer (final-evolution)
+893.4	19000	boss_start	
+905.3	19000	pick	boss [fe|speed_up,fe|attack_speed_up,fe|iron_will] -> fe|speed_up (final-evolution)
+905.3	19000	pick	boss [fe|speed_up,fe|attack_speed_up,fe|iron_will] -> fe|speed_up (final-evolution)
+905.3	19000	boss_end	Serpent 11.9s
+927.5	19879	pick	levelup [fe|double_attack,fe|phoenix,fe|second_wind] -> fe|double_attack (final-evolution)
+927.5	19879	pick	levelup [fe|double_attack,fe|phoenix,fe|second_wind] -> fe|double_attack (final-evolution)
+930.5	20000	boss_start	
+930.5	20000	km	Lv=35 exp=38878 mile=9486 bossMile=5712 bonusMile=1860 enemyMile=1914 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=19 bonusZones=9 hp=230/230 nextGate=20000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+942.1	20000	pick	boss [fe|vampire,fe|boss_killer,fe|heart_up] -> fe|vampire (final-evolution)
+942.1	20000	pick	boss [fe|vampire,fe|boss_killer,fe|heart_up] -> fe|vampire (final-evolution)
+942.1	20000	boss_end	Cyclops 11.5s
+950.3	20317	pick	levelup [fe|shield,fe|sonic_blade,fe|phoenix] -> fe|shield (final-evolution)
+950.3	20317	pick	levelup [fe|shield,fe|sonic_blade,fe|phoenix] -> fe|shield (final-evolution)
+985.0	21624	pick	levelup [fe|speed_up,fe|attack_up,fe|attack_speed_up] -> fe|speed_up (final-evolution)
+985.0	21624	pick	levelup [fe|speed_up,fe|attack_up,fe|attack_speed_up] -> fe|speed_up (final-evolution)
+1032.7	23523	pick	levelup [fe|double_attack,fe|vampire,fe|iron_will] -> fe|double_attack (final-evolution)
+1032.7	23523	pick	levelup [fe|double_attack,fe|vampire,fe|iron_will] -> fe|double_attack (final-evolution)
+1073.5	25000	boss_start	
+1073.5	25000	km	Lv=38 exp=47281 mile=10957 bossMile=6252 bonusMile=1920 enemyMile=2785 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=20 bonusZones=10 hp=230/230 nextGate=25000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+1082.1	25000	pick	boss [fe|speed_up,fe|vampire,fe|attack_up] -> fe|speed_up (final-evolution)
+1082.1	25000	pick	boss [fe|speed_up,fe|vampire,fe|attack_up] -> fe|speed_up (final-evolution)
+1082.1	25000	boss_end	Wolf 8.7s
+1082.8	25009	pick	levelup [fe|sonic_blade,fe|boss_killer,fe|attack_speed_up] -> fe|sonic_blade (final-evolution)
+1082.8	25009	pick	levelup [fe|sonic_blade,fe|boss_killer,fe|attack_speed_up] -> fe|sonic_blade (final-evolution)
+1121.1	26558	pick	levelup [fe|double_attack,fe|second_wind,fe|shield] -> fe|double_attack (final-evolution)
+1121.1	26558	pick	levelup [fe|double_attack,fe|second_wind,fe|shield] -> fe|double_attack (final-evolution)
+1161.7	28105	pick	levelup [fe|speed_up,fe|phoenix,fe|heart_up] -> fe|speed_up (final-evolution)
+1161.7	28105	pick	levelup [fe|speed_up,fe|phoenix,fe|heart_up] -> fe|speed_up (final-evolution)
+1181.4	28906	pick	levelup [fe|iron_will,fe|double_attack,fe|phoenix] -> fe|iron_will (final-evolution)
+1181.4	28906	pick	levelup [fe|iron_will,fe|double_attack,fe|phoenix] -> fe|iron_will (final-evolution)
+1208.9	30000	boss_start	
+1208.9	30000	km	Lv=42 exp=56848 mile=13189 bossMile=6529 bonusMile=3275 enemyMile=3385 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=21 bonusZones=14 hp=260/260 nextGate=30000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+1219.5	30000	pick	boss [fe|second_wind,fe|attack_speed_up,fe|attack_up] -> fe|second_wind (final-evolution)
+1219.5	30000	pick	boss [fe|second_wind,fe|attack_speed_up,fe|attack_up] -> fe|second_wind (final-evolution)
+1219.5	30000	boss_end	GoblinRider+Spider 10.6s
+1220.2	30009	pick	levelup [fe|heart_up,fe|boss_killer,fe|shield] -> fe|heart_up (final-evolution)
+1220.2	30009	pick	levelup [fe|heart_up,fe|boss_killer,fe|shield] -> fe|heart_up (final-evolution)
+1247.8	30988	pick	levelup [fe|speed_up,fe|vampire,fe|iron_will] -> fe|speed_up (final-evolution)
+1247.8	30988	pick	levelup [fe|speed_up,fe|vampire,fe|iron_will] -> fe|speed_up (final-evolution)
+1298.5	33040	pick	levelup [fe|sonic_blade,fe|double_attack,fe|attack_speed_up] -> fe|sonic_blade (final-evolution)
+1298.5	33040	pick	levelup [fe|sonic_blade,fe|double_attack,fe|attack_speed_up] -> fe|sonic_blade (final-evolution)
+1348.9	34826	hit	HPZero:TerrainWall:WallHazard -20 -> 210 near[]
+1354.2	35000	boss_start	
+1354.2	35000	km	Lv=45 exp=65836 mile=15501 bossMile=7712 bonusMile=3390 enemyMile=4399 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=23 bonusZones=15 hp=221/230 nextGate=35000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+1362.5	35000	hit	HPZero:BossCombatPart:Hitbox_Sweep -10 -> 220 near[boss:Cyclops@-3.0;boss:Wolf@-1.4]
+1365.0	35000	hit	HPZero:BossCombatPart:Hitbox_Stomp -10 -> 220 near[boss:Cyclops@1.1]
+1368.1	35000	pick	boss [fe|speed_up,fe|phoenix,fe|second_wind] -> fe|speed_up (final-evolution)
+1368.1	35000	pick	boss [fe|speed_up,fe|phoenix,fe|second_wind] -> fe|speed_up (final-evolution)
+1368.1	35000	boss_end	Cyclops+Wolf 13.9s
+1368.7	35009	pick	levelup [fe|boss_killer,fe|sonic_blade,fe|shield] -> fe|boss_killer (final-evolution)
+1368.7	35009	pick	levelup [fe|boss_killer,fe|sonic_blade,fe|shield] -> fe|boss_killer (final-evolution)
+1400.9	36311	pick	levelup [fe|double_attack,fe|iron_will,fe|heart_up] -> fe|double_attack (final-evolution)
+1400.9	36311	pick	levelup [fe|double_attack,fe|iron_will,fe|heart_up] -> fe|double_attack (final-evolution)
+1425.5	37303	pick	levelup [fe|vampire,fe|attack_up,fe|phoenix] -> fe|vampire (final-evolution)
+1425.5	37303	pick	levelup [fe|vampire,fe|attack_up,fe|phoenix] -> fe|vampire (final-evolution)
+1463.8	38666	pick	levelup [fe|speed_up,fe|attack_up,fe|double_attack] -> fe|speed_up (final-evolution)
+1463.8	38666	pick	levelup [fe|speed_up,fe|attack_up,fe|double_attack] -> fe|speed_up (final-evolution)
+1496.9	40000	boss_start	
+1496.9	40000	km	Lv=49 exp=76674 mile=17785 bossMile=8733 bonusMile=3420 enemyMile=5632 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=25 bonusZones=16 hp=230/230 nextGate=40000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+1512.4	40000	pick	boss [fe|vampire,fe|heart_up,fe|sonic_blade] -> fe|vampire (final-evolution)
+1512.4	40000	pick	boss [fe|vampire,fe|heart_up,fe|sonic_blade] -> fe|vampire (final-evolution)
+1512.4	40000	boss_end	Golem+Wolf 15.5s
+1513.0	40010	pick	levelup [fe|attack_speed_up,fe|iron_will,fe|second_wind] -> fe|attack_speed_up (final-evolution)
+1513.0	40010	pick	levelup [fe|attack_speed_up,fe|iron_will,fe|second_wind] -> fe|attack_speed_up (final-evolution)
+1540.6	41021	pick	levelup [fe|shield,fe|boss_killer,fe|speed_up] -> fe|shield (final-evolution)
+1540.6	41021	pick	levelup [fe|shield,fe|boss_killer,fe|speed_up] -> fe|shield (final-evolution)
+1561.5	41753	boss_start	
+1570.9	42090	boss_end	Griffin 9.4s
+1599.1	43061	pick	levelup [fe|phoenix,fe|iron_will,fe|attack_speed_up] -> fe|phoenix (final-evolution)
+1599.1	43061	pick	levelup [fe|phoenix,fe|iron_will,fe|attack_speed_up] -> fe|phoenix (final-evolution)
+1615.8	43647	hit	HPZero:TerrainWall:WallHazard -20 -> 210 near[enemy:Enemy@1.8;enemy:Enemy@2.8;enemy:Enemy@2.9]
+1634.1	44277	hit	HPZero:Enemy:Air_air_red_eagle -10 -> 220 near[enemy:Air_air_red_eagle@0.1]
+1654.9	45000	boss_start	
+1654.9	45000	km	Lv=52 exp=86530 mile=20857 bossMile=10556 bonusMile=3420 enemyMile=6881 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=28 bonusZones=16 hp=230/230 nextGate=45000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+1674.1	45000	pick	boss [fe|second_wind,fe|heart_up,fe|sonic_blade] -> fe|second_wind (final-evolution)
+1674.1	45000	pick	boss [fe|second_wind,fe|heart_up,fe|sonic_blade] -> fe|second_wind (final-evolution)
+1674.1	45000	boss_end	Serpent+GoblinRider 19.1s
+1674.7	45008	pick	levelup [fe|attack_up,fe|speed_up,fe|double_attack] -> fe|attack_up (final-evolution)
+1674.7	45008	pick	levelup [fe|attack_up,fe|speed_up,fe|double_attack] -> fe|attack_up (final-evolution)
+1699.1	45863	pick	levelup [fe|boss_killer,fe|shield,fe|vampire] -> fe|boss_killer (final-evolution)
+1699.1	45863	pick	levelup [fe|boss_killer,fe|shield,fe|vampire] -> fe|boss_killer (final-evolution)
+1770.3	48345	pick	levelup [fe|second_wind,fe|iron_will,fe|double_attack] -> fe|second_wind (final-evolution)
+1770.3	48345	pick	levelup [fe|second_wind,fe|iron_will,fe|double_attack] -> fe|second_wind (final-evolution)
+1817.6	50000	boss_start	
+1817.6	50000	km	Lv=55 exp=95846 mile=23476 bossMile=11967 bonusMile=4000 enemyMile=7509 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=30 bonusZones=19 hp=230/230 nextGate=50000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+1831.7	50000	pick	boss [fe|shield,fe|heart_up,fe|attack_up] -> fe|shield (final-evolution)
+1831.7	50000	pick	boss [fe|shield,fe|heart_up,fe|attack_up] -> fe|shield (final-evolution)
+1831.7	50000	boss_end	Griffin+Wolf 14.2s
+1832.4	50008	pick	levelup [fe|sonic_blade,fe|boss_killer,fe|attack_speed_up] -> fe|sonic_blade (final-evolution)
+1832.4	50008	pick	levelup [fe|sonic_blade,fe|boss_killer,fe|attack_speed_up] -> fe|sonic_blade (final-evolution)
+1853.1	50735	hit	HPZero:Enemy:Enemy -20 -> 210 near[enemy:Enemy@1.1;enemy:Enemy@0.7;enemy:Enemy@-2.3]
+1864.4	51121	pick	levelup [fe|phoenix,fe|vampire,fe|speed_up] -> fe|phoenix (final-evolution)
+1864.4	51121	pick	levelup [fe|phoenix,fe|vampire,fe|speed_up] -> fe|phoenix (final-evolution)
+1884.9	51838	hit	DeathY -20 -> 210 near[]
+1888.5	51949	pick	levelup [fe|vampire,fe|second_wind,fe|iron_will] -> fe|vampire (final-evolution)
+1888.5	51949	pick	levelup [fe|vampire,fe|second_wind,fe|iron_will] -> fe|vampire (final-evolution)
+1913.3	52821	hit	HPZero:Enemy:Air_air_locust -10 -> 220 near[enemy:Air_air_locust@-2.1;enemy:Air_air_locust@-0.7;enemy:Air_air_locust@-0.4;enemy:Air_air_locust@-0.3;enemy:Air_air_locust@1.1]
+1920.5	53066	hit	HPZero:Enemy:Air_air_red_eagle -10 -> 220 near[enemy:Air_air_red_eagle@-1.2]
+1966.9	54693	hit	DeathY -20 -> 210 near[]
+1970.8	54813	pick	levelup [fe|sonic_blade,fe|attack_up,fe|boss_killer] -> fe|sonic_blade (final-evolution)
+1970.8	54813	pick	levelup [fe|sonic_blade,fe|attack_up,fe|boss_killer] -> fe|sonic_blade (final-evolution)
+1976.2	55000	boss_start	
+1976.2	55000	km	Lv=59 exp=108079 mile=26253 bossMile=13475 bonusMile=4030 enemyMile=8748 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=32 bonusZones=20 hp=230/230 nextGate=55000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+1986.8	55000	hit	HPZero:BossCombatPart:Hitbox_Pound -10 -> 220 near[boss:Golem@-4.0;boss:GoblinRider@0.5]
+1995.4	55000	pick	boss [fe|phoenix,fe|double_attack,fe|shield] -> fe|phoenix (final-evolution)
+1995.4	55000	pick	boss [fe|phoenix,fe|double_attack,fe|shield] -> fe|phoenix (final-evolution)
+1995.4	55000	boss_end	Golem+GoblinRider 19.2s
+2026.6	56087	pick	levelup [fe|heart_up,fe|attack_speed_up,fe|speed_up] -> fe|heart_up (final-evolution)
+2026.6	56087	pick	levelup [fe|heart_up,fe|attack_speed_up,fe|speed_up] -> fe|heart_up (final-evolution)
+2110.2	59039	pick	levelup [fe|second_wind,fe|heart_up,fe|attack_up] -> fe|second_wind (final-evolution)
+2110.2	59039	pick	levelup [fe|second_wind,fe|heart_up,fe|attack_up] -> fe|second_wind (final-evolution)
+2137.2	60000	boss_start	
+2137.2	60000	km	Lv=61 exp=116371 mile=29801 bossMile=15272 bonusMile=4745 enemyMile=9784 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=34 bonusZones=21 hp=230/230 nextGate=60000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+2150.2	60000	hit	HPZero:BossProjectile:BossProjectile -20 -> 210 near[boss:Serpent@11.4;boss:Hydra@-2.9]
+2155.4	60000	hit	HPZero:BossCombatPart:Hitbox_Erupt -20 -> 210 near[boss:Serpent@1.9]
+2157.2	60000	boss_diag	WildBoss_Serpent act=Wait pose=Windup gap=0.2 front=-1.1 relV=0.0 inv=True tgt=False dy=1.6 h=2.9 w=2.5 phase=4 hp=491/2123 broken=False swings=81 drops=54 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+2158.2	60000	boss_diag	WildBoss_Serpent act=Strike pose=Attack gap=-0.3 front=-1.6 relV=0.0 inv=False tgt=True dy=0.8 h=2.9 w=2.5 phase=4 hp=306/2123 broken=False swings=86 drops=57 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2159.3	60000	boss_diag	WildBoss_Serpent act=Wait pose=Idle gap=-0.5 front=-0.8 relV=0.0 inv=False tgt=True dy=-2.7 h=2.9 w=2.5 phase=4 hp=121/2123 broken=False swings=89 drops=60 grounded=False kmh=0 fps=59 assist=Active/前攻撃(ボス)
+2162.8	60000	pick	boss [fe|phoenix,fe|attack_speed_up,fe|double_attack] -> fe|phoenix (final-evolution)
+2162.8	60000	pick	boss [fe|phoenix,fe|attack_speed_up,fe|double_attack] -> fe|phoenix (final-evolution)
+2162.8	60000	boss_end	Serpent+Hydra 25.6s
+2163.5	60008	pick	levelup [fe|shield,fe|boss_killer,fe|sonic_blade] -> fe|shield (final-evolution)
+2163.5	60008	pick	levelup [fe|shield,fe|boss_killer,fe|sonic_blade] -> fe|shield (final-evolution)
+2209.3	61614	pick	levelup [fe|iron_will,fe|vampire,fe|speed_up] -> fe|iron_will (final-evolution)
+2209.3	61614	pick	levelup [fe|iron_will,fe|vampire,fe|speed_up] -> fe|iron_will (final-evolution)
+2211.0	61671	hit	HPZero:Enemy:Enemy -20 -> 240 near[enemy:Enemy@0.2]
+2278.4	64024	hit	HPZero:TerrainWall:WallHazard -20 -> 210 near[]
+2282.2	64129	pick	levelup [fe|attack_up,fe|iron_will,fe|sonic_blade] -> fe|attack_up (final-evolution)
+2282.2	64129	pick	levelup [fe|attack_up,fe|iron_will,fe|sonic_blade] -> fe|attack_up (final-evolution)
+2306.8	65000	boss_start	
+2306.8	65000	km	Lv=64 exp=129023 mile=33842 bossMile=17696 bonusMile=4953 enemyMile=11193 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=36 bonusZones=22 hp=230/230 nextGate=65000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+2322.2	65000	pick	boss [fe|vampire,fe|boss_killer,fe|speed_up] -> fe|vampire (final-evolution)
+2322.2	65000	pick	boss [fe|vampire,fe|boss_killer,fe|speed_up] -> fe|vampire (final-evolution)
+2322.2	65000	boss_end	Cyclops+Spider 15.4s
+2322.8	65008	pick	levelup [fe|shield,fe|phoenix,fe|double_attack] -> fe|shield (final-evolution)
+2322.8	65008	pick	levelup [fe|shield,fe|phoenix,fe|double_attack] -> fe|shield (final-evolution)
+2356.2	66190	pick	levelup [fe|attack_speed_up,fe|heart_up,fe|second_wind] -> fe|attack_speed_up (final-evolution)
+2356.2	66190	pick	levelup [fe|attack_speed_up,fe|heart_up,fe|second_wind] -> fe|attack_speed_up (final-evolution)
+2370.2	66670	pick	levelup [fe|boss_killer,fe|attack_up,fe|phoenix] -> fe|boss_killer (final-evolution)
+2370.2	66670	pick	levelup [fe|boss_killer,fe|attack_up,fe|phoenix] -> fe|boss_killer (final-evolution)
+2459.5	69836	pick	levelup [fe|sonic_blade,fe|vampire,fe|double_attack] -> fe|sonic_blade (final-evolution)
+2459.5	69836	pick	levelup [fe|sonic_blade,fe|vampire,fe|double_attack] -> fe|sonic_blade (final-evolution)
+2464.1	70000	boss_start	
+2464.1	70000	km	Lv=68 exp=142870 mile=38241 bossMile=19736 bonusMile=6289 enemyMile=12216 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=38 bonusZones=24 hp=230/230 nextGate=70000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+2475.0	70000	hit	HPZero:WildBoss:TrackedHazard -20 -> 210 near[boss:Demon@1.8]
+2481.6	70000	pick	boss [fe|shield,fe|attack_speed_up,fe|iron_will] -> fe|shield (final-evolution)
+2481.6	70000	pick	boss [fe|shield,fe|attack_speed_up,fe|iron_will] -> fe|shield (final-evolution)
+2481.6	70000	boss_end	Demon+GoblinRider+Wolf 17.5s
+2482.3	70008	pick	levelup [fe|second_wind,fe|heart_up,fe|speed_up] -> fe|second_wind (final-evolution)
+2482.3	70008	pick	levelup [fe|second_wind,fe|heart_up,fe|speed_up] -> fe|second_wind (final-evolution)
+2493.2	70392	hit	HPZero:Enemy:Air_air_locust -10 -> 220 near[enemy:Air_air_locust@1.8;enemy:Air_air_locust@0.2;enemy:Air_air_locust@0.3;enemy:Air_air_locust@1.7;enemy:Air_air_locust@2.8;enemy:Air_air_locust@0.0;enemy:Air_air_locust@0.3]
+2495.0	70444	hit	HPZero:TerrainWall:WallHazard -20 -> 210 near[]
+2496.0	70470	hit	DeathY -20 -> 190 near[]
+2558.5	72661	pick	levelup [fe|double_attack,fe|vampire,fe|iron_will] -> fe|double_attack (final-evolution)
+2558.5	72661	pick	levelup [fe|double_attack,fe|vampire,fe|iron_will] -> fe|double_attack (final-evolution)
+2562.8	72811	hit	HPZero:Enemy:LaneSweep -20 -> 210 near[enemy:Enemy@3.2]
+2625.0	75000	boss_start	
+2625.0	75000	km	Lv=70 exp=154030 mile=42623 bossMile=22549 bonusMile=6289 enemyMile=13785 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=41 bonusZones=24 hp=230/230 nextGate=75000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+2646.4	75000	pick	boss [fe|sonic_blade,fe|attack_speed_up,fe|speed_up] -> fe|sonic_blade (final-evolution)
+2646.4	75000	pick	boss [fe|sonic_blade,fe|attack_speed_up,fe|speed_up] -> fe|sonic_blade (final-evolution)
+2646.4	75000	boss_end	GoblinRider+Hydra+Wolf 21.4s
+2647.1	75008	pick	levelup [fe|phoenix,fe|second_wind,fe|heart_up] -> fe|phoenix (final-evolution)
+2647.1	75008	pick	levelup [fe|phoenix,fe|second_wind,fe|heart_up] -> fe|phoenix (final-evolution)
+2650.3	75122	hit	HPZero:TerrainWall:WallHazard -20 -> 210 near[]
+2656.6	75337	hit	HPZero:Enemy:LaneSweep -20 -> 197 near[]
+2672.1	75873	boss_start	
+2683.0	76270	hit	HPZero:TerrainWall:WallHazard -20 -> 210 near[boss:Griffin@-1.9]
+2686.4	76384	boss_end	Griffin 14.3s
+2689.1	76481	pick	levelup [fe|shield,fe|attack_up,fe|boss_killer] -> fe|shield (final-evolution)
+2689.1	76481	pick	levelup [fe|shield,fe|attack_up,fe|boss_killer] -> fe|shield (final-evolution)
+2713.5	77345	pick	levelup [fe|double_attack,fe|attack_speed_up,fe|speed_up] -> fe|double_attack (final-evolution)
+2713.5	77345	pick	levelup [fe|double_attack,fe|attack_speed_up,fe|speed_up] -> fe|double_attack (final-evolution)
+2773.6	79461	pick	levelup [fe|attack_up,fe|vampire,fe|sonic_blade] -> fe|attack_up (final-evolution)
+2773.6	79461	pick	levelup [fe|attack_up,fe|vampire,fe|sonic_blade] -> fe|attack_up (final-evolution)
+2779.4	79667	hit	HPZero:EnemyMelee:AirStrikeHitbox -20 -> 210 near[enemy:Air_air_locust@0.9;enemy:Air_air_locust@-1.1;enemy:Air_air_locust@0.5;enemy:Air_air_locust@0.2;enemy:Air_air_locust@1.4;enemy:Air_air_locust@-1.1]
+2780.4	79691	hit	HPZero:TerrainWall:WallHazard -20 -> 196 near[]
+2781.2	79711	hit	DeathY -20 -> 176 near[]
+2790.0	80000	boss_start	
+2790.0	80000	km	Lv=74 exp=169242 mile=47347 bossMile=25903 bonusMile=6989 enemyMile=14455 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=45 bonusZones=27 hp=184/230 nextGate=80000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+2795.6	80000	hit	HPZero:BossCombatPart:Hitbox_Sweep -20 -> 194 near[boss:Dragon@-0.3;boss:Cyclops@6.6]
+2807.8	80000	pick	boss [fe|phoenix,fe|iron_will,fe|heart_up] -> fe|phoenix (final-evolution)
+2807.8	80000	pick	boss [fe|phoenix,fe|iron_will,fe|heart_up] -> fe|phoenix (final-evolution)
+2807.8	80000	boss_end	Dragon+Cyclops 17.9s
+2808.5	80008	pick	levelup [fe|second_wind,fe|shield,fe|boss_killer] -> fe|second_wind (final-evolution)
+2808.5	80008	pick	levelup [fe|second_wind,fe|shield,fe|boss_killer] -> fe|second_wind (final-evolution)
+2840.3	81129	pick	levelup [fe|attack_speed_up,fe|heart_up,fe|boss_killer] -> fe|attack_speed_up (final-evolution)
+2840.3	81129	pick	levelup [fe|attack_speed_up,fe|heart_up,fe|boss_killer] -> fe|attack_speed_up (final-evolution)
+2865.5	82020	hit	HPZero:TerrainWall:WallHazard -20 -> 210 near[]
+2866.5	82042	hit	DeathY -20 -> 190 near[]
+2895.6	83044	hit	HPZero:Enemy:Enemy -30 -> 200 near[enemy:Enemy@-2.0;enemy:Enemy@0.1;enemy:Enemy@2.2;enemy:Enemy@-1.6]
+2901.8	83253	hit	HPZero:TerrainWall:WallHazard -20 -> 210 near[]
+2902.9	83280	hit	DeathY -20 -> 190 near[]
+2914.3	83661	pick	levelup [fe|speed_up,fe|attack_up,fe|iron_will] -> fe|speed_up (final-evolution)
+2914.3	83661	pick	levelup [fe|speed_up,fe|attack_up,fe|iron_will] -> fe|speed_up (final-evolution)
+2947.3	85000	boss_start	
+2947.3	85000	km	Lv=77 exp=184144 mile=52256 bossMile=29163 bonusMile=7501 enemyMile=15592 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=47 bonusZones=29 hp=230/230 nextGate=85000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+2967.3	85000	boss_diag	WildBoss_GoblinRider act=Telegraph pose=Windup gap=9.9 front=8.0 relV=0.0 inv=False tgt=True dy=1.4 h=3.2 w=3.5 phase=3 hp=131/3178 broken=False swings=90 drops=131 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2967.3	85000	boss_diag	WildBoss_Golem act=Strike pose=Attack gap=1.3 front=-2.8 relV=0.0 inv=False tgt=True dy=1.4 h=3.4 w=5.5 phase=4 hp=78/3250 broken=False swings=90 drops=131 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+2968.3	85000	boss_diag	WildBoss_GoblinRider act=Wait pose=Attack gap=3.7 front=1.9 relV=0.0 inv=False tgt=True dy=-0.9 h=3.2 w=3.5 phase=3 hp=48/3178 broken=False swings=94 drops=133 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+2971.1	85000	pick	boss [fe|vampire,fe|double_attack,fe|phoenix] -> fe|vampire (final-evolution)
+2971.1	85000	pick	boss [fe|vampire,fe|double_attack,fe|phoenix] -> fe|vampire (final-evolution)
+2971.1	85000	boss_end	GoblinRider+Wolf+Golem|GoblinRider+Golem 23.8s
+2971.8	85010	pick	levelup [fe|second_wind,fe|sonic_blade,fe|shield] -> fe|second_wind (final-evolution)
+2971.8	85010	pick	levelup [fe|second_wind,fe|sonic_blade,fe|shield] -> fe|second_wind (final-evolution)
+2975.7	85160	pick	levelup [fe|sonic_blade,fe|phoenix,fe|iron_will] -> fe|sonic_blade (final-evolution)
+2975.7	85160	pick	levelup [fe|sonic_blade,fe|phoenix,fe|iron_will] -> fe|sonic_blade (final-evolution)
+3020.5	86734	pick	levelup [fe|double_attack,fe|attack_up,fe|attack_speed_up] -> fe|double_attack (final-evolution)
+3020.5	86734	pick	levelup [fe|double_attack,fe|attack_up,fe|attack_speed_up] -> fe|double_attack (final-evolution)
+3060.9	88145	hit	HPZero:TerrainWall:WallHazard -20 -> 210 near[]
+3069.0	88422	hit	HPZero:Enemy:LaneSweep -30 -> 194 near[enemy:Enemy@3.1;enemy:Enemy@-1.7;enemy:Enemy@-0.7;enemy:Enemy@1.8;enemy:Enemy@-0.4]
+3080.1	88801	hit	HPZero:Enemy:Enemy -30 -> 190 near[enemy:Air_air_red_eagle@1.9;enemy:Enemy@1.1]
+3114.3	90000	boss_start	
+3114.3	90000	km	Lv=80 exp=200687 mile=56255 bossMile=31751 bonusMile=7531 enemyMile=16973 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=50 bonusZones=30 hp=230/230 nextGate=90000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+3128.7	90000	hit	HPZero:BossCombatPart:Hitbox_RushHigh -30 -> 200 near[boss:BlackKnight@-0.7;boss:Demon@2.6]
+3134.3	90000	boss_diag	WildBoss_BlackKnight act=Telegraph pose=Windup gap=0.5 front=-0.8 relV=0.0 inv=False tgt=True dy=-1.7 h=2.9 w=2.5 phase=3 hp=646/2800 broken=False swings=91 drops=78 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3135.3	90000	boss_diag	WildBoss_BlackKnight act=Wait pose=Idle gap=0.5 front=-0.8 relV=0.0 inv=False tgt=True dy=-1.4 h=2.9 w=2.5 phase=3 hp=591/2800 broken=False swings=93 drops=79 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3136.0	90000	hit	HPZero:BossCombatPart:Hitbox_Slash -30 -> 200 near[boss:BlackKnight@0.5]
+3136.3	90000	boss_diag	WildBoss_BlackKnight act=Telegraph pose=Windup gap=0.9 front=-0.4 relV=0.0 inv=False tgt=True dy=0.9 h=2.9 w=2.5 phase=3 hp=380/2800 broken=False swings=98 drops=82 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3137.4	90000	boss_diag	WildBoss_BlackKnight act=Telegraph pose=Windup gap=0.7 front=-0.6 relV=0.0 inv=False tgt=True dy=0.4 h=2.9 w=2.5 phase=3 hp=85/2800 broken=False swings=103 drops=87 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+3141.6	90000	pick	boss [fe|shield,fe|speed_up,fe|heart_up] -> fe|shield (final-evolution)
+3141.6	90000	pick	boss [fe|shield,fe|speed_up,fe|heart_up] -> fe|shield (final-evolution)
+3141.6	90000	boss_end	BlackKnight+Demon 27.2s
+3142.2	90008	pick	levelup [fe|boss_killer,fe|vampire,fe|second_wind] -> fe|boss_killer (final-evolution)
+3142.2	90008	pick	levelup [fe|boss_killer,fe|vampire,fe|second_wind] -> fe|boss_killer (final-evolution)
+3142.9	90031	pick	levelup [fe|iron_will,fe|second_wind,fe|attack_speed_up] -> fe|iron_will (final-evolution)
+3142.9	90031	pick	levelup [fe|iron_will,fe|second_wind,fe|attack_speed_up] -> fe|iron_will (final-evolution)
+3143.6	90056	hit	HPZero:TerrainWall:WallHazard -20 -> 240 near[]
+3156.9	90500	stop_at	Lv=82 exp=209167 mile=61208 bossMile=36556 bonusMile=7531 enemyMile=17121 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=52 bonusZones=30 hp=254/260 nextGate=95000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]

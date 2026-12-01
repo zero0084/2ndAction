@@ -1,0 +1,2 @@
+halt | ALL CHECKS PASSED | exit 0 | 392s | exceptions in log 0 | mem MB first 531 max 750 last 745 (13 samples)
+== done

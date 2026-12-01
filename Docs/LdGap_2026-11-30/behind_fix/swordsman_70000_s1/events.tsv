@@ -1,0 +1,18 @@
+t	dist	kind	detail
+0.0	69600	partial	build Lv9 applied, warped to 69600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	69600	start	swordsman_B swordsman last_corridor growth9 seed1 partial:70000 engage100
+0.0	69601	assist	always on
+0.0	69601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=70000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	69745	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+4.1	69745	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+8.8	69910	pick	levelup [fe|attack_up,fe|boss_killer,fe|heart_up] -> fe|attack_up (final-evolution)
+8.8	69910	pick	levelup [fe|attack_up,fe|boss_killer,fe|heart_up] -> fe|attack_up (final-evolution)
+11.3	70000	boss_start	
+11.3	70000	km	Lv=3 exp=451 mile=51 bossMile=0 bonusMile=0 enemyMile=51 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=224/224 nextGate=70000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+31.3	70000	boss_diag	SkyBoss_Leviathan act=Wait pose=Windup gap=6.0 front=0.8 relV=0.0 inv=True tgt=False dy=2.5 h=2.5 w=6.6 phase=4 hp=919/3524 broken=False swings=77 drops=55 grounded=True kmh=0 fps=60 assist=Active/前攻撃
+32.3	70000	boss_diag	SkyBoss_Leviathan act=Wait pose=Idle gap=4.3 front=-0.9 relV=0.0 inv=False tgt=True dy=2.5 h=2.5 w=6.6 phase=4 hp=713/3524 broken=False swings=81 drops=57 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+33.3	70000	boss_diag	SkyBoss_Leviathan act=Strike pose=Attack gap=4.3 front=-0.9 relV=0.0 inv=False tgt=True dy=1.1 h=2.5 w=6.6 phase=4 hp=301/3524 broken=False swings=87 drops=61 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+36.8	70000	pick	boss [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+36.8	70000	pick	boss [fe|boss_killer,fe|attack_up,fe|heart_up] -> fe|boss_killer (final-evolution)
+36.8	70000	boss_end	Leviathan+GoblinRider 25.5s
+36.8	70000	partial_cleared	Leviathan+GoblinRider 25.5s

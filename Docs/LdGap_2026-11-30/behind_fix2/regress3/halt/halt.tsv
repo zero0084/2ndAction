@@ -1,0 +1,9 @@
+stage	char	kmh	halt	stopSec	slideM	playerSpanM	pitInArena	branch	onSky	abilityKmh0	abilityKmhHalt	judged	backRunFrames	bossFrames	fwdHits	backHits	fwdSent	backSent	cleared	resumeSec	distMoves	rewards
+wasteland_road	swordsman	45	True	0.71	4.9	18.5	False	False	False	52	52	52	12	600	17	7	20	7	4	0.90	True	1
+wasteland_road	swordsman	150	True	0.69	16.6	18.4	False	False	False	174	175	175	10	600	17	7	20	7	3	0.90	True	1
+wasteland_road	gunslinger	45	True	0.69	5.0	15.4	False	False	False	52	52	52	4	600	21	4	23	4	3	0.90	True	1
+wasteland_road	gunslinger	150	True	0.70	16.6	15.4	False	False	False	174	175	175	5	600	21	4	23	4	0	0.90	True	1
+natural_cave	swordsman	45	True	0.70	4.9	23.6	False	False	False	52	52	52	8	600	19	5	21	6	3	0.90	True	1
+natural_cave	swordsman	150	True	0.69	16.6	18.0	False	False	False	173	175	175	0	600	17	7	19	8	2	0.90	True	1
+sky_corridor	fighter	45	True	0.70	4.9	11.4	False	False	False	52	52	52	0	0	13	0	18	7	3	0.90	True	1
+sky_corridor	fighter	150	True	0.70	16.6	15.4	False	False	False	173	175	175	0	0	19	0	20	5	0	0.90	True	1

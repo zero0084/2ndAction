@@ -1,0 +1,28 @@
+######## release compile check 17:19:43
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 28404)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 31320)
+VBCSCompiler prewarm took 110.29 ms
+exit=0
+(Filename: Assets/Editor/ReleaseCompileCheck.cs Line: 20)
+ReleaseCompileCheck.Run
+ReleaseCompileCheck:Run () (at Assets/Editor/ReleaseCompileCheck.cs:20)
+[1096/1100  0s] CopyFiles Builds/ReleaseCompileCheck/Assembly-CSharp.pdb
+[1097/1100  0s] CopyFiles Builds/ReleaseCompileCheck/Assembly-CSharp.dll
+[ReleaseCompileCheck] compiled assemblies=66: Assembly-CSharp.dll, unity-websocket-sharp.dll, Unity.Burst.dll, Unity.Collections.dll, Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.dll, Unity.Collections.Tests.CoreCLR.PrivateJobNested.dll, Unity.Collections.Tests.CoreCLR.ProtectedJobNested.dll, Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.dll, Unity.InternalAPIEngineBridge.004.dll, Unity.Mathematics.dll, Unity.Multiplayer.Tools.Adapters.dll, Unity.Multiplayer.Tools.Adapters.Ngo1.dll, Unity.Multiplayer.Tools.Adapters.Ngo1WithUtp2.dll, Unity.Multiplayer.Tools.Adapters.Utp2.dll, Unity.Multiplayer.Tools.Common.dll, Unity.Multiplayer.Tools.Initialization.dll, Unity.Multiplayer.Tools.MetricEvents.dll, Unity.Multiplayer.Tools.MetricTestData.dll, Unity.Multiplayer.Tools.MetricTypes.dll, Unity.Multiplayer.Tools.NetStats.dll, Unity.Multiplayer.Tools.NetStatsMonitor.Component.dll, Unity.Multiplayer.Tools.NetStatsMonitor.Configuration.dll, Unity.Multiplayer.Tools.NetStatsMonitor.Implementation.dll, Unity.Multiplayer.Tools.NetStatsReporting.dll, Unity.Multiplayer.Tools.NetVis.Configuration.dll, Unity.Multiplayer.Tools.NetworkProfiler.Runtime.dll, Unity.Multiplayer.Tools.NetworkSimulator.Runtime.dll, Unity.Multiplayer.Tools.NetworkSolutionInterface.dll, Unity.Netcode.Runtime.dll, Unity.Networking.Transport.dll, Unity.Networking.Transport.NetcodeInterop.dll, Unity.Profiling.Core.dll, Unity.Purchasing.AppleMacosStub.dll, Unity.Purchasing.AppleStub.dll, Unity.Purchasing.Codeless.dll, Unity.Purchasing.dll, Unity.Purchasing.LiveContentAdapterService.dll, Unity.Purchasing.PaymentProviderService.dll, Unity.Purchasing.SecurityCore.dll, Unity.Purchasing.SecurityStub.dll, Unity.Purchasing.Stores.dll, Unity.Purchasing.Stores.XboxCloudServices.dll, Unity.Purchasing.Utilities.dll, Unity.Purchasing.WebshopService.dll, Unity.Services.Authentication.dll, Unity.Services.Authentication.PlayerAccounts.dll, Unity.Services.CloudCode.dll, Unity.Services.Core.Analytics.dll, Unity.Services.Core.Components.dll, Unity.Services.Core.Configuration.dll, Unity.Services.Core.Device.dll, Unity.Services.Core.dll, Unity.Services.Core.Environments.dll, Unity.Services.Core.Environments.Internal.dll, Unity.Services.Core.Internal.dll, Unity.Services.Core.Networking.dll, Unity.Services.Core.Registration.dll, Unity.Services.Core.Scheduler.dll, Unity.Services.Core.Telemetry.dll, Unity.Services.Core.Threading.dll, Unity.Services.Leaderboards.dll, Unity.Services.Multiplayer.dll, Unity.Services.QoS.dll, Unity.Services.Wire.Internal.dll, Unity.TextMeshPro.dll, UnityEngine.UI.dll
+######## apk 17:21:43
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 43916)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 20676)
+VBCSCompiler prewarm took 24.44 ms
+exit=0
+BuildAndroid: result=Succeeded size=2548915437 path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/Android/2ndAction.apk
+BuildAndroid: stamping version 2026-12-01 1721 code 460
+BuildAndroid:Build () (at Assets/Editor/BuildAndroid.cs:24)
+BuildAndroid:Build () (at Assets/Editor/BuildAndroid.cs:30)
+BuildAndroid:Build () (at Assets/Editor/BuildAndroid.cs:46)
+BuildAndroid:Build () (at Assets/Editor/BuildAndroid.cs:47)
+BuildAndroid:Build () (at Assets/Editor/BuildAndroid.cs:53)
+Completed library C:\GameProject\2ndAction\Unity\2ndAction\Library\BurstCache\Android-Arm\70450b630f1655c0113f2922e28c8c58.so with result FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch
+-rw-r--r-- 1 0084k 197611 537035724 2026-12-01_17:30:06 /c/GameProject/2ndAction/Unity/2ndAction/Builds/Android/2ndAction.apk
+182:  AndroidBundleVersionCode: 460
+182:  AndroidBundleVersionCode: 459
+######## all done 17:30:20

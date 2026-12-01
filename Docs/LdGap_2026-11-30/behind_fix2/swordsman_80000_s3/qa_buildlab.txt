@@ -1,0 +1,6 @@
+[buildlab] SISDMG touches=0 iframes=0 shield=0 hit=0 dmg=0 other=0 flinches=1 armored=2 moves=0 sisAlive=0.0 sisBroken=0.0 shieldBlocksAll=4 sameSwingDup=0 Down@Centipede[presses=4 x1=4 x2=0 x3=0 x4+=0 max=1] Down@Cyclops[presses=3 x1=3 x2=0 x3=0 x4+=0 max=1] Down@Wolf[presses=4 x1=4 x2=0 x3=0 x4+=0 max=1] DownImpact@Centipede[presses=3 x1=3 x2=0 x3=0 x4+=0 max=1] DownImpact@Cyclops[presses=2 x1=2 x2=0 x3=0 x4+=0 max=1] DownImpact@Wolf[presses=4 x1=4 x2=0 x3=0 x4+=0 max=1] Normal@Centipede[presses=33 x1=33 x2=0 x3=0 x4+=0 max=1] Normal@Cyclops[presses=45 x1=45 x2=0 x3=0 x4+=0 max=1] Normal@Wolf[presses=33 x1=33 x2=0 x3=0 x4+=0 max=1] Up@Centipede[presses=5 x1=5 x2=0 x3=0 x4+=0 max=1] Up@Cyclops[presses=7 x1=7 x2=0 x3=0 x4+=0 max=1] Up@Wolf[presses=3 x1=3 x2=0 x3=0 x4+=0 max=1]
+[buildlab] swordsman_B last_corridor g9 seed3 partial:80000: partial_cleared 80000m 0.5min game / 0.8min real cause= 
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

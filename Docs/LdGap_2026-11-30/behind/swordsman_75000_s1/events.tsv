@@ -1,0 +1,26 @@
+t	dist	kind	detail
+0.0	74600	partial	build Lv9 applied, warped to 74600m HP 170/170 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+0.0	74600	start	swordsman_B swordsman last_corridor growth9 seed1 partial:75000 engage100
+0.0	74601	assist	always on
+0.0	74601	km	Lv=1 exp=6 mile=0 bossMile=0 bonusMile=0 enemyMile=0 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=170/170 nextGate=75000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+4.1	74745	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+4.1	74745	pick	levelup [fe|boss_killer,fe|heart_up,fe|attack_up] -> fe|boss_killer (final-evolution)
+8.1	74886	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+8.1	74886	pick	levelup [fe|heart_up,fe|attack_up,fe|boss_killer] -> fe|heart_up (final-evolution)
+11.3	75000	boss_start	
+11.3	75000	km	Lv=3 exp=511 mile=135 bossMile=0 bonusMile=0 enemyMile=135 distMile=0 timeoutKills=0 abil=12 stacks=108 lv9=12 bossKills=0 hp=224/224 nextGate=75000 [attack_up:9,heart_up:9,boss_killer:9,shield:9,attack_speed_up:9,vampire:9,sonic_blade:9,second_wind:9,double_attack:9,phoenix:9,iron_will:9,speed_up:9]
+31.3	75000	boss_diag	CaveBoss_Mole act=Wait pose=Recover gap=0.6 front=-0.5 relV=0.0 inv=False tgt=True dy=-0.6 h=2.7 w=2.1 phase=2 hp=2051/3183 broken=False swings=87 drops=83 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+32.3	75000	boss_diag	CaveBoss_Mole act=MoveToGap pose=Move gap=0.6 front=-1.7 relV=6.0 inv=False tgt=True dy=-1.5 h=2.7 w=2.1 phase=2 hp=1917/3183 broken=False swings=90 drops=85 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+33.3	75000	boss_diag	CaveBoss_Mole act=MoveToGap pose=Move gap=0.6 front=-1.7 relV=6.0 inv=False tgt=True dy=1.0 h=2.7 w=2.1 phase=2 hp=1562/3183 broken=False swings=94 drops=92 grounded=False kmh=0 fps=60 assist=Active/前攻撃(ボス)
+34.3	75000	boss_diag	CaveBoss_Mole act=Strike pose=Windup gap=0.6 front=-0.5 relV=0.0 inv=True tgt=False dy=0.9 h=2.7 w=2.1 phase=3 hp=1254/3183 broken=False swings=100 drops=97 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+35.3	75000	boss_diag	CaveBoss_Mole act=Telegraph pose=Windup gap=0.6 front=-0.5 relV=0.0 inv=False tgt=True dy=-0.1 h=2.7 w=2.1 phase=3 hp=1254/3183 broken=False swings=103 drops=100 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+36.3	75000	boss_diag	CaveBoss_Mole act=Wait pose=Recover gap=0.6 front=-0.5 relV=0.0 inv=False tgt=True dy=-1.4 h=2.7 w=2.1 phase=3 hp=966/3183 broken=False swings=108 drops=105 grounded=False kmh=0 fps=60 assist=Active/前攻撃
+37.3	75000	boss_diag	CaveBoss_Mole act=Wait pose=Idle gap=0.6 front=-0.5 relV=0.0 inv=True tgt=False dy=-1.7 h=0.0 w=0.0 phase=3 hp=966/3183 broken=False swings=110 drops=105 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+38.3	75000	boss_diag	CaveBoss_Mole act=Wait pose=Attack gap=0.6 front=-0.5 relV=0.0 inv=False tgt=True dy=-2.0 h=2.7 w=2.1 phase=3 hp=966/3183 broken=False swings=113 drops=107 grounded=False kmh=0 fps=60 assist=Active/ジャンプ(回避)
+39.3	75000	boss_diag	CaveBoss_Mole act=Wait pose=Windup gap=0.6 front=-0.5 relV=0.0 inv=True tgt=False dy=0.3 h=2.7 w=2.1 phase=4 hp=765/3183 broken=False swings=118 drops=112 grounded=False kmh=0 fps=17 assist=Active/前攻撃(ボス)
+40.3	75000	boss_diag	CaveBoss_Mole act=MoveToGap pose=Move gap=0.6 front=-1.7 relV=6.0 inv=False tgt=True dy=1.5 h=2.7 w=2.1 phase=4 hp=698/3183 broken=False swings=122 drops=118 grounded=True kmh=0 fps=59 assist=Active/前攻撃(ボス)
+41.3	75000	boss_diag	CaveBoss_Mole act=MoveToGap pose=Move gap=0.6 front=-1.7 relV=6.0 inv=False tgt=True dy=1.5 h=2.7 w=2.1 phase=4 hp=390/3183 broken=False swings=127 drops=122 grounded=True kmh=0 fps=60 assist=Active/前攻撃(ボス)
+48.6	75000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+48.6	75000	pick	boss [fe|attack_up,fe|heart_up,fe|boss_killer] -> fe|attack_up (final-evolution)
+48.6	75000	boss_end	Mole|Mole+Majin 37.3s
+48.6	75000	partial_cleared	Mole|Mole+Majin 37.3s
