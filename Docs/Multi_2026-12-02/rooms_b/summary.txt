@@ -1,0 +1,52 @@
+== F room full / in progress (local)
+== natn NP=2 (local coop) after 400s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=265 maxStepErr=0.631 maxStep=1.105 backSteps=10 | Exception 0
+NATRESULT run=0 me=P1 kind=lost shownMile=253 walletShown=80 savedMile=80 runMile=253 dist=1555.9 hud=1555.9 lv=7 up=6 kills=33 bkills=0 reason= share=2 vs=- rows=[P1:Down:0.0/1611.7:k33:b0 P2:Down:0.0/1563.2:k31:b1] ops
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=261 maxStepErr=0.276 maxStep=1.322 backSteps=92 | Exception 0
+NATRESULT run=0 me=P2 kind=lost shownMile=253 walletShown=60 savedMile=60 runMile=253 dist=1507.7 hud=1555.9 lv=8 up=8 kills=31 bkills=1 reason= share=2 vs=- rows=[P1:Down:0.0/1611.7:k33:b0 P2:Down:0.0/1563.2:k31:b1] ops
+p3_extra: NO SUMMARY | Exception 0
+p4_extra: NO SUMMARY | Exception 0
+ p3 (extra):
+      1 JOIN retry #1 (ROOM FULL)
+      1 JOIN retry #10 (ROOM FULL)
+      1 JOIN retry #11 (ROOM FULL)
+      1 JOIN retry #12 (ROOM FULL)
+      1 JOIN retry #13 (ROOM FULL)
+      1 JOIN retry #14 (ROOM FULL)
+ p4 (extra):
+      1 JOIN retry #1 (RUN IN PROGRESS)
+      1 JOIN retry #10 (RUN IN PROGRESS)
+      1 JOIN retry #11 (RUN IN PROGRESS)
+      1 JOIN retry #12 (RUN IN PROGRESS)
+      1 JOIN retry #13 (RUN IN PROGRESS)
+      1 JOIN retry #14 (RUN IN PROGRESS)
+== L lobby leave & rejoin (local)
+== natn NP=2 (local coop) after 310s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=148 maxStepErr=0.472 maxStep=0.739 backSteps=16 | Exception 0
+NATRESULT run=0 me=P1 kind=win(take home) shownMile=264 walletShown=344 savedMile=344 runMile=264 dist=1288.7 hud=1288.7 lv=7 up=7 kills=38 bkills=1 reason= share=1 vs=- rows=[P1:Escaped:1349.9/1349.9:k38:b1 P2:Out:95.2/
+p2_join: SUMMARY reason=TIMEOUT waiting for players role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep=0.000 backSteps=0/0 | Exception 0
+[NET] Client connected clientId=1
+[NET] Client connected clientId=2
+[NET] Run start broadcast stage=wasteland_road seed=32514573 mode=Coop reaperMin=0 (start time is decided after all players are ready)
+[NET] Client connected (local clientId=1)
+[AURA] lobby leave (me=P2 key=k42303)
+[NET] Client connected (local clientId=2)
+[NET] Run start received from clientId=0 stage=wasteland_road seed=32514573 mode=Coop reaperMin=0
+== K crash then rejoin attempt mid-run (local)
+== natn NP=2 (local coop) after 320s
+p1_host: SUMMARY reason=NAT time limit 5 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=133 maxStepErr=0.312 maxStep=0.84 | Exception 0
+p2_again: SUMMARY reason=TIMEOUT waiting for players role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep=0.000 backSteps=0/0 | Exception 0
+p2_join: NO SUMMARY | Exception 0
+t=150 force-kill p2 (windows pid 19508) 成功: PID 19508 のプロセスは強制終了されました。
+ p2 again:
+      1 JOIN retry #1 (RUN IN PROGRESS)
+      1 JOIN retry #10 (RUN IN PROGRESS)
+      1 JOIN retry #11 (RUN IN PROGRESS)
+      1 JOIN retry #12 (RUN IN PROGRESS)
+      1 JOIN retry #13 (RUN IN PROGRESS)
+      1 JOIN retry #14 (RUN IN PROGRESS)
+[Reward] MILE share for this run: 1/2 (Coop)
+[NET][ENEMY] Death id=1 type=goblin cause=hit share=1/2 rewardee=P1
+[NET][ENEMY] Death id=2 type=goblin cause=hit share=1/2 rewardee=P2
+[NET][REWARD] kill id=2 reward applied share=1/2 mine=False base=5.00 runMile=5 carry=0.000 (HOST)
+== rooms b done

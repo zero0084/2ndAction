@@ -1,0 +1,62 @@
+== R1 full / in progress (local)
+  fourth_inrun.log: SUMMARY reason=TIMEOUT waiting for players role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep | players  | exc 0
+  host.log: SUMMARY reason=TIMEOUT waiting for players role=HOST exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep | players  | exc 0
+      5 Unity.Netcode.NetworkConnectionManager:InvokeOnClientDisconnectCallback (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManage
+      4 Unity.Netcode.NetworkConnectionManager:OnClientDisconnectFromServer (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs
+      4 Unity.Netcode.NetworkConnectionManager:DisconnectRemoteClient (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs:1591)
+      2 NetSession:OnClientDisconnected (ulong) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetSession.cs:435)
+      2 NetSession:OnClientDisconnected (ulong) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetSession.cs:430)
+      1 [NET] UI: P?が切断しました(残り2人)
+  join.log: SUMMARY reason=TIMEOUT waiting for run start role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxSt | players  | exc 0
+      1 [NET] Connection lost (clientId=1, reason=[Disconnect Event][Client-1][TransportClientId-4294967296][ClosedByRemote] Connection was closed by remote endpoint.)
+      1 Unity.Netcode.NetworkConnectionManager:InvokeOnClientDisconnectCallback (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManage
+      1 Unity.Netcode.NetworkConnectionManager:DisconnectEventHandler (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs:682)
+      1 NetSession:OnClientDisconnected (ulong) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetSession.cs:444)
+  third_lobby.log: SUMMARY reason=TIMEOUT waiting for run start role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxSt | players  | exc 0
+      1 [NET] Connection lost (clientId=2, reason=[Disconnect Event][Client-2][TransportClientId-4294967296][ClosedByRemote] Connection was closed by remote endpoint.)
+      1 Unity.Netcode.NetworkConnectionManager:InvokeOnClientDisconnectCallback (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManage
+      1 Unity.Netcode.NetworkConnectionManager:DisconnectEventHandler (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs:682)
+      1 NetSession:OnClientDisconnected (ulong) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetSession.cs:444)
+== R2 lobby leave & rejoin (local)
+  host.log: SUMMARY reason=TIMEOUT waiting for players role=HOST exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep | players  | exc 0
+      6 Unity.Netcode.NetworkConnectionManager:DisconnectEventHandler (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs:672)
+      5 Unity.Netcode.NetworkConnectionManager:InvokeOnClientDisconnectCallback (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManage
+      4 Unity.Netcode.NetworkConnectionManager:OnClientDisconnectFromServer (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs
+      2 [NET] UI: P?が切断しました(残り1人)
+      2 Unity.Netcode.NetworkConnectionManager:OnClientDisconnectFromServer (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs
+      2 NetSession:OnClientDisconnected (ulong) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetSession.cs:435)
+  join.log: SUMMARY reason=TIMEOUT waiting for players role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep | players  | exc 0
+      2 Unity.Netcode.Transports.UTP.UnityTransport:DisconnectLocalClient () (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Transports/UTP/UnityTransport.cs:1478)
+      2 Unity.Netcode.NetworkConnectionManager:InvokeOnClientDisconnectCallback (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManage
+      2 Unity.Netcode.NetworkConnectionManager:DisconnectEventHandler (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs:682)
+      2 NetSession:OnClientDisconnected (ulong) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetSession.cs:439)
+      1 [NET] Disconnected after local leave (clientId=2)
+      1 [NET] Disconnected after local leave (clientId=1)
+== R3 two runs in one room (local)
+== natn NP=2 (local coop) after 480s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=396 maxStepErr=0.312 maxStep=1.127 backSteps=12 | Exception 0
+NATRESULT run=0 me=P1 kind=win(take home) shownMile=188 walletShown=268 savedMile=268 runMile=188 dist=1084.5 hud=1096.5 lv=6 up=5 kills=18 bkills=0 reason= share=2 vs=- rows=[P1:Escaped:1149.9/1149.9:k18:b0 P2:Escaped:1081.7/1081.7:k26:b1] ops=70/72/miss2
+NATRESULT run=1 me=P1 kind=win(take home) shownMile=172 walletShown=440 savedMile=440 runMile=172 dist=1080.4 hud=1115.0 lv=6 up=6 kills=23 bkills=1 reason= share=2 vs=- rows=[P1:Escaped:1113.1/1113.1:k23:b1 P2:Escaped:1148.7/1148.7:k15:b0] ops=147/149/miss2
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=395 maxStepErr=0.775 maxStep=1.313 backSteps=11 | Exception 0
+NATRESULT run=0 me=P2 kind=win(take home) shownMile=188 walletShown=248 savedMile=248 runMile=188 dist=1028.3 hud=1096.5 lv=6 up=5 kills=26 bkills=1 reason= share=2 vs=- rows=[P1:Escaped:1149.9/1149.9:k18:b0 P2:Escaped:1081.7/1081.7:k26:b1] ops=76/79/miss2
+NATRESULT run=1 me=P2 kind=win(take home) shownMile=173 walletShown=421 savedMile=421 runMile=173 dist=1116.3 hud=1115.0 lv=5 up=4 kills=15 bkills=0 reason= share=2 vs=- rows=[P1:Escaped:1113.1/1113.1:k23:b1 P2:Escaped:1148.7/1148.7:k15:b0] ops=123/127/miss4
+[C2NET] cards applied guard_ring:9,cruise_shot:9 authority=True multi=True
+[C2NET] cards applied guard_ring:9,cruise_shot:9 authority=True multi=True
+[C2NET] cards applied steel_cage:9,arcane_lantern:9 authority=False multi=True
+[C2NET] cards applied steel_cage:9,arcane_lantern:9 authority=False multi=True
+== R5 crash then try to rejoin mid-run (local)
+  killed JOIN at +90s
+  host.log: SUMMARY reason=TIMEOUT waiting for players role=HOST exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep | players  | exc 0
+      3 Unity.Netcode.NetworkConnectionManager:InvokeOnClientDisconnectCallback (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManage
+      2 Unity.Netcode.NetworkConnectionManager:OnClientDisconnectFromServer (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs
+      2 Unity.Netcode.NetworkConnectionManager:DisconnectRemoteClient (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs:1591)
+      1 [NET] UI: P?が切断しました(残り1人)
+      1 [NET] Disconnected after local leave (clientId=0)
+      1 [NET] Client disconnected clientId=1 (P0) remaining others=0
+  join.log: SUMMARY reason=TIMEOUT waiting for run start role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxSt | players  | exc 0
+      1 [NET] Connection lost (clientId=1, reason=[Disconnect Event][Client-1][TransportClientId-4294967296][ClosedByRemote] Connection was closed by remote endpoint.)
+      1 Unity.Netcode.NetworkConnectionManager:InvokeOnClientDisconnectCallback (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManage
+      1 Unity.Netcode.NetworkConnectionManager:DisconnectEventHandler (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs:682)
+      1 NetSession:OnClientDisconnected (ulong) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetSession.cs:444)
+  join_again.log: SUMMARY reason=TIMEOUT waiting for players role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep | players  | exc 0
+== rooms done

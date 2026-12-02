@@ -1,0 +1,273 @@
+==== c2_12_online NP=2 online coop 14min 17:47
+== natn NP=2 (online coop) after 625s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=556 maxStepErr=0.822 maxStep=3.387 backSteps=12 | Exception 0
+NATRESULT run=0 me=P1 kind=win(take home) shownMile=1307 walletShown=1427 savedMile=1427 runMile=1307 dist=6524.4 hud=7095.8 lv=16 up=17 kills=99 bkills=2 reason= share=2 vs=- rows=[P1:Escaped:7446.2/7446.2:k99:b2 P2:Escaped:7412.6/7412.6:k91:b5] ops=285/288/m
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=558 maxStepErr=0.709 maxStep=2.422 backSteps=83 | Exception 1
+NATRESULT run=0 me=P2 kind=win(take home) shownMile=1315 walletShown=1375 savedMile=1375 runMile=1315 dist=6093.8 hud=7095.8 lv=15 up=18 kills=91 bkills=5 reason= share=2 vs=- rows=[P1:Escaped:7446.2/7446.2:k99:b2 P2:Escaped:7412.6/7412.6:k91:b5] ops=214/222/m
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	39	6524	0	0	136	117	52	5	6	0	0	0	0	0	0	0	0	0	0	0	260	451	197	0	238	44	0	59.6	54.0	2245	24	223	259	247	0	 | crystal_moon:16 guard_ring:28 steel_cage:63 ward_orbit:29
+p2	JOIN	39	6094	257	241	0	0	0	0	0	0	0	0	0	0	41	0	0	0	0	0	260	451	197	282	0	0	0	59.5	46.1	2486	25	222	255	239	1	crescent_gun:59/85 crossfire:71/84 cruise_shot:86/42 follow_blade:41/30 | 
+sync p2 vs HOST: spawns 260/260 dmgEvents 451/451 deaths 197/197 dup 0
+## 置き直し/復帰の記録
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 22m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 29m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 40m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 40m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 31m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 14m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 87m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 2372 (serial 2)
+  P2: [NET][REJOIN] P2 placed at 2372 (moved 166m, waited 0.00s) serial 2
+  P2: [NET][WARPAUDIT] rejoin moved 166.2m -> distance +1.02m, EXP +1.0, distance MILE base +0.010, ledger walked +1.02m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3441 (serial 3)
+  P2: [NET][REJOIN] P2 placed at 3441 (moved 178m, waited 0.00s) serial 3
+  P2: [NET][WARPAUDIT] rejoin moved 178.3m -> distance +1.51m, EXP +1.5, distance MILE base +0.015, ledger walked +1.51m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3661 (serial 4)
+  P2: [NET][REJOIN] P2 placed at 3661 (moved 153m, waited 0.00s) serial 4
+  P2: [NET][WARPAUDIT] rejoin moved 153.1m -> distance +1.58m, EXP +1.6, distance MILE base +0.016, ledger walked +1.58m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 5614 (serial 7)
+  P2: [NET][REJOIN] P2 placed at 5614 (moved 225m, waited 0.00s) serial 7
+  P2: [NET][WARPAUDIT] rejoin moved 225.0m -> distance +1.58m, EXP +1.6, distance MILE base +0.016, ledger walked +1.58m (from before the move to 2 frames after)
+==== c2_21_online NP=2 online coop 14min 17:58
+== natn NP=2 (online coop) after 590s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=518 maxStepErr=0.681 maxStep=2.170 backSteps=57 | Exception 0
+NATRESULT run=0 me=P1 kind=win(take home) shownMile=1130 walletShown=1250 savedMile=1250 runMile=1130 dist=6459.0 hud=6743.5 lv=17 up=20 kills=100 bkills=4 reason= share=2 vs=- rows=[P1:Escaped:7143.1/7143.1:k100:b4 P2:Escaped:7059.6/7059.6:k70:b2] ops=234/237
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=516 maxStepErr=1.075 maxStep=2.848 backSteps=19 | Exception 1
+NATRESULT run=0 me=P2 kind=win(take home) shownMile=1130 walletShown=1190 savedMile=1190 runMile=1130 dist=6054.6 hud=6743.5 lv=15 up=15 kills=70 bkills=2 reason= share=2 vs=- rows=[P1:Escaped:7143.1/7143.1:k100:b4 P2:Escaped:7059.6/7059.6:k70:b2] ops=250/259/
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	36	6234	259	165	0	0	0	0	0	0	0	0	0	0	28	0	0	0	0	0	242	520	172	0	387	126	0	59.7	52.6	2372	21	223	261	245	0	crescent_gun:55/43 crossfire:65/74 cruise_shot:74/32 follow_blade:65/16 | 
+p2	JOIN	36	6000	0	0	390	103	79	0	10	0	0	0	0	0	0	0	0	0	0	0	242	520	172	504	0	0	0	59.5	46.6	2470	19	221	254	253	1	 | crystal_moon:68 guard_ring:84 steel_cage:137 ward_orbit:101
+sync p2 vs HOST: spawns 242/242 dmgEvents 520/520 deaths 172/172 dup 0
+## 置き直し/復帰の記録
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 5m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 18m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 13m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 20m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 9m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 19m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 14m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 18m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 35m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 2084 (serial 1)
+  P2: [NET][REJOIN] P2 placed at 2084 (moved 155m, waited 0.00s) serial 1
+  P2: [NET][WARPAUDIT] rejoin moved 155.1m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 5298 (serial 3)
+  P2: [NET][REJOIN] P2 placed at 5298 (moved 116m, waited 0.00s) serial 3
+  P2: [NET][WARPAUDIT] rejoin moved 115.8m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 5746 (serial 4)
+  P2: [NET][REJOIN] P2 placed at 5746 (moved 333m, waited 0.00s) serial 4
+  P2: [NET][WARPAUDIT] rejoin moved 333.4m -> distance +1.63m, EXP +1.6, distance MILE base +0.016, ledger walked +1.63m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 6204 (serial 5)
+  P2: [NET][REJOIN] P2 placed at 6204 (moved 155m, waited 0.00s) serial 5
+  P2: [NET][WARPAUDIT] rejoin moved 154.6m -> distance +1.61m, EXP +1.6, distance MILE base +0.016, ledger walked +1.61m (from before the move to 2 frames after)
+==== v2_23_online NP=2 online versus 12min 18:09
+== natn NP=2 (online versus) after 425s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=2 remoteShownSeconds=348 maxStepErr=3.627 maxStep=3.441 backSteps=77 | Exception 0
+NATRESULT run=0 me=P1 kind=versus-pay(take home) shownMile=831 walletShown=941 savedMile=941 runMile=594 dist=2503.1 hud=2503.1 lv=10 up=10 kills=67 bkills=1 reason= share=1 vs=#1/2 base=594 rank=178 reaper=59 rows=[P1:Eliminated:2526.2/2526.2:k67:b1 P2:Elimin
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=351 maxStepErr=0.928 maxStep=1.534 backSteps=65 | Exception 1
+NATRESULT run=0 me=P2 kind=versus-pay(take home) shownMile=303 walletShown=393 savedMile=393 runMile=289 dist=1702.7 hud=1702.7 lv=7 up=7 kills=26 bkills=1 reason= share=1 vs=#2/2 base=289 rank=14 reaper=0 rows=[P1:Eliminated:2526.2/2526.2:k67:b1 P2:Eliminated
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	25	2491	181	131	0	0	0	0	0	0	0	0	0	0	13	0	0	0	0	0	117	202	95	0	58	44	0	59.6	54.0	2502	23	225	253	243	0	crescent_gun:36/44 crossfire:44/54 cruise_shot:49/20 follow_blade:52/13 | 
+p2	JOIN	25	1703	54	94	6	0	0	0	0	0	0	0	76	12	2	0	0	0	0	0	117	202	95	102	0	0	0	59.2	45.8	2481	21	221	248	248	1	arcane_lantern:23/38 familiar_pact:22/51 guiding_light:9/5 | convergence:6
+sync p2 vs HOST: spawns 117/117 dmgEvents 202/202 deaths 95/95 dup 0
+  P1: choice open kind=LevelUp t=226.8 options=[air_attack_up,jump_power_up,hunt_training] lv=7 others=[P2:Alive+choosing@1272]
+  P2: choice open kind=LevelUp t=87.5 options=[attack_range_up,attack_up,speed_down] lv=4 others=[P1:Alive+choosing@435]
+  P2: choice open kind=LevelUp t=226.3 options=[attack_speed_up,attack_up,air_attack_up] lv=7 others=[P1:Alive+choosing@1314]
+
+## MILE と保存(ラン前 → RESULT → ホーム → 最後 → 再起動後)
+  P1: ラン前 0 | ラン1 versus-pay(take 表示 +831 所持の表示 941 保存 941 → ホーム 941 | 最後 941
+  P2: ラン前 0 | ラン1 versus-pay(take 表示 +303 所持の表示 393 保存 393 → ホーム 393 | 最後 393
+
+## MILE の流れの照合(チャレンジの達成分も数える。RESULT の表示 = 確定した額 / ホームの所持 = 前 + 確定 + チャレンジ)
+  P1: 問題なし | チャレンジ+60(nodmg_boss) / チャレンジ+20(air_kill) / チャレンジ+30(reaper_meet) / RESULT versus-pay(take home) 表示+831 / ホーム 941 一致
+  P2: 問題なし | チャレンジ+20(air_kill) / チャレンジ+40(air_stay) / チャレンジ+30(reaper_meet) / RESULT versus-pay(take home) 表示+303 / ホーム 393 一致
+
+## キャラ/デッキ(人ごと。ほかの人と混ざらないか)
+  P1: 保存のキャラ ['swordsman'] ラン中のキャラ ['swordsman'] デッキ ['12:ed4c038a', '9:f669daa5'] 所持 ['12/12:21a1e58c', '21/19:23a41d43']
+  P2: 保存のキャラ ['dual_blade', 'swordsman'] ラン中のキャラ ['dual_blade'] デッキ ['12:ed4c038a', '9:4ea6835f'] 所持 ['12/12:21a1e58c', '24/21:df809162']
+
+## RESULT の行
+  P1: NATRESULT run=0 me=P1 kind=versus-pay(take home) shownMile=831 walletShown=941 savedMile=941 runMile=594 dist=2503.1 hud=2503.1 lv=10 up=10 kills=67 bkills=1 reason= share=1 vs=#1/2 base=594 rank=178 reaper=59 rows=[P1:Eliminated:2526.2/2526.2:k67:b1 P2:
+  P2: NATRESULT run=0 me=P2 kind=versus-pay(take home) shownMile=303 walletShown=393 savedMile=393 runMile=289 dist=1702.7 hud=1702.7 lv=7 up=7 kills=26 bkills=1 reason= share=1 vs=#2/2 base=289 rank=14 reaper=0 rows=[P1:Eliminated:2526.2/2526.2:k67:b1 P2:Elim
+
+## ボスの撃破(HOST の記録)と、ボスの報酬の選択
+  P1: ボスの報酬の選択 1 回
+  P2: ボスの報酬の選択 1 回
+
+## 置き直し/復帰の記録
+==== v2_32_online NP=2 online versus 12min 18:17
+== natn NP=2 (online versus) after 410s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=341 maxStepErr=0.317 maxStep=0.845 backSteps=39 | Exception 0
+NATRESULT run=0 me=P1 kind=versus-pay(take home) shownMile=1004 walletShown=1114 savedMile=1114 runMile=717 dist=2287.8 hud=2287.8 lv=10 up=11 kills=75 bkills=2 reason= share=1 vs=#1/2 base=717 rank=215 reaper=72 rows=[P1:Eliminated:2456.6/2456.6:k75:b2 P2:Eli
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=341 maxStepErr=0.643 maxStep=2.448 backSteps=93 | Exception 1
+NATRESULT run=0 me=P2 kind=versus-pay(take home) shownMile=111 walletShown=201 savedMile=201 runMile=106 dist=970.8 hud=970.8 lv=5 up=4 kills=19 bkills=0 reason= share=1 vs=#2/2 base=106 rank=5 reaper=0 rows=[P1:Eliminated:2456.6/2456.6:k75:b2 P2:Eliminated:97
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	24	2224	137	169	3	0	0	1	0	0	0	1	179	23	6	0	0	0	0	0	99	197	94	0	19	8	0	59.5	53.4	2408	20	223	251	241	0	arcane_lantern:48/105 familiar_pact:42/51 guiding_light:47/13 | convergence:3
+p2	JOIN	24	971	46	26	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	99	197	94	27	0	0	0	59.2	46.3	2494	23	222	244	243	1	crescent_gun:10/13 crossfire:12/9 cruise_shot:13/2 follow_blade:11/2 | 
+sync p2 vs HOST: spawns 99/99 dmgEvents 197/197 deaths 94/94 dup 0
+
+## 重なった場面(カードの選択が開いた時のほかの人の状態)
+  P1: choice open kind=LevelUp t=51.8 options=[attack_up,attack_range_up,jump_power_up] lv=3 others=[P2:Alive+choosing@245]
+
+## MILE と保存(ラン前 → RESULT → ホーム → 最後 → 再起動後)
+  P1: ラン前 0 | ラン1 versus-pay(take 表示 +1004 所持の表示 1114 保存 1114 → ホーム 1114 | 最後 1114
+  P2: ラン前 0 | ラン1 versus-pay(take 表示 +111 所持の表示 201 保存 201 → ホーム 201 | 最後 201
+
+## MILE の流れの照合(チャレンジの達成分も数える。RESULT の表示 = 確定した額 / ホームの所持 = 前 + 確定 + チャレンジ)
+  P1: 問題なし | チャレンジ+20(air_kill) / チャレンジ+60(nodmg_boss) / チャレンジ+30(reaper_meet) / RESULT versus-pay(take home) 表示+1004 / ホーム 1114 一致
+  P2: 問題なし | チャレンジ+20(air_kill) / チャレンジ+40(air_stay) / チャレンジ+30(reaper_meet) / RESULT versus-pay(take home) 表示+111 / ホーム 201 一致
+
+## キャラ/デッキ(人ごと。ほかの人と混ざらないか)
+  P1: 保存のキャラ ['swordsman'] ラン中のキャラ ['swordsman'] デッキ ['12:ed4c038a', '9:f669daa5'] 所持 ['12/12:21a1e58c', '21/18:9986f537']
+  P2: 保存のキャラ ['dual_blade', 'swordsman'] ラン中のキャラ ['dual_blade'] デッキ ['10:726a1234', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '24/22:ba54b8dd']
+
+## RESULT の行
+  P1: NATRESULT run=0 me=P1 kind=versus-pay(take home) shownMile=1004 walletShown=1114 savedMile=1114 runMile=717 dist=2287.8 hud=2287.8 lv=10 up=11 kills=75 bkills=2 reason= share=1 vs=#1/2 base=717 rank=215 reaper=72 rows=[P1:Eliminated:2456.6/2456.6:k75:b2 
+  P2: NATRESULT run=0 me=P2 kind=versus-pay(take home) shownMile=111 walletShown=201 savedMile=201 runMile=106 dist=970.8 hud=970.8 lv=5 up=4 kills=19 bkills=0 reason= share=1 vs=#2/2 base=106 rank=5 reaper=0 rows=[P1:Eliminated:2456.6/2456.6:k75:b2 P2:Elimina
+
+## ボスの撃破(HOST の記録)と、ボスの報酬の選択
+  P1: ボスの報酬の選択 2 回
+  P2: ボスの報酬の選択 0 回
+
+## 置き直し/復帰の記録
+==== cdown_join_online NP=2 online coop 8min 18:25
+== natn NP=2 (online coop) after 490s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=2 remoteShownSeconds=463 maxStepErr=0.562 maxStep=1.18 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=469 maxStepErr=0.619 maxStep=1.23 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	4514	211	127	0	0	0	0	0	0	0	0	0	0	13	0	0	0	0	0	182	389	144	0	276	111	0	59.6	52.7	2434	20	223	257	242	0	crescent_gun:45/53 crossfire:48/48 cruise_shot:57/22 follow_blade:61/4 | 
+p2	JOIN	33	4792	154	296	28	0	0	0	0	0	0	2	203	38	53	0	0	0	0	0	182	378	144	377	0	0	0	59.4	46.2	2463	24	222	249	236	0	arcane_lantern:63/99 familiar_pact:49/148 guiding_light:42/49 | convergence:28
+sync p2 vs HOST: spawns 182/182 dmgEvents 378/389 deaths 144/144 dup 0
+  P1: 保存のキャラ ['swordsman'] ラン中のキャラ ['swordsman'] デッキ ['12:ed4c038a', '9:f669daa5'] 所持 ['12/12:21a1e58c', '21/18:96bd0112']
+  P2: 保存のキャラ ['dual_blade', 'swordsman'] ラン中のキャラ ['dual_blade'] デッキ ['12:ed4c038a', '9:4ea6835f'] 所持 ['12/12:21a1e58c', '24/20:4fc7e613']
+
+## RESULT の行
+
+## ボスの撃破(HOST の記録)と、ボスの報酬の選択
+  P1: ボスの報酬の選択 3 回
+  P2: ボスの報酬の選択 1 回
+
+## 置き直し/復帰の記録
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 25m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 20m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 22m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 14m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 11m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 30m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 98m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3124 (serial 1)
+  P2: [NET][REJOIN] P2 placed at 3124 (moved 95m, waited 0.00s) serial 1
+  P2: [NET][WARPAUDIT] rejoin moved 94.5m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+==== ckilljoin_online NP=2 online coop 7min 18:34
+== natn NP=2 (online coop) after 430s
+p1_host: SUMMARY reason=NAT time limit 7 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=221 maxStepErr=0.449 maxStep=1.25 | Exception 0
+p2_join: NO SUMMARY | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	28	3158	0	0	147	97	55	2	3	0	0	0	0	0	0	0	0	0	0	0	134	227	106	0	31	10	0	59.5	52.6	2389	22	223	254	239	0	 | crystal_moon:13 guard_ring:32 steel_cage:66 ward_orbit:36
+p2	JOIN	15	1064	40	34	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	69	73	56	36	0	0	0	58.8	46.2	2505	19	222	239	231	0	crescent_gun:10/14 crossfire:13/12 cruise_shot:15/6 follow_blade:2/2 | 
+sync p2 vs HOST: spawns 69/134 dmgEvents 73/227 deaths 56/106 dup 0
+  P2: 問題なし | チャレンジ+20(air_kill) / チャレンジ+40(air_stay)
+
+## キャラ/デッキ(人ごと。ほかの人と混ざらないか)
+  P1: 保存のキャラ ['swordsman'] ラン中のキャラ ['swordsman'] デッキ ['11:0248873f', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '21/19:40c28624']
+  P2: 保存のキャラ ['dual_blade', 'swordsman'] ラン中のキャラ ['dual_blade'] デッキ ['10:726a1234', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '24/20:1b415b32']
+
+## RESULT の行
+
+## ボスの撃破(HOST の記録)と、ボスの報酬の選択
+  P1: ボスの報酬の選択 2 回
+  P2: ボスの報酬の選択 1 回
+
+## 置き直し/復帰の記録
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 26m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 43m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 49m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 56m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+==== ckillhost_online NP=2 online coop 7min 18:42
+== natn NP=2 (online coop) after 460s
+p1_host: NO SUMMARY | Exception 0
+p2_join: SUMMARY reason=NAT time limit 7 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=222 maxStepErr=0.423 maxStep=1.21 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	15	1162	0	0	23	28	14	2	2	0	0	0	0	0	0	0	0	0	0	0	59	68	50	0	32	11	0	59.2	52.9	2240	20	222	252	252	0	 | crystal_moon:2 guard_ring:6 steel_cage:10 ward_orbit:5
+p2	HOST	23	2661	176	143	0	0	0	0	0	0	0	0	0	0	13	0	0	0	0	0	64	78	59	57	0	0	0	59.2	45.7	2553	24	221	252	238	0	crescent_gun:42/50 crossfire:46/56 cruise_shot:57/26 follow_blade:31/11 | 
+sync p2 vs HOST: spawns 64/59 dmgEvents 78/68 deaths 59/50 dup 0
+  P1: 問題なし | チャレンジ+20(air_kill) / チャレンジ+60(nodmg_boss) / チャレンジ+40(air_stay)
+  P2: 問題なし | チャレンジ+20(air_kill) / チャレンジ+40(air_stay) / チャレンジ+60(nodmg_boss)
+
+## キャラ/デッキ(人ごと。ほかの人と混ざらないか)
+  P1: 保存のキャラ ['swordsman'] ラン中のキャラ ['swordsman'] デッキ ['12:ed4c038a', '9:f669daa5'] 所持 ['12/12:21a1e58c', '21/17:dd2b8b61']
+  P2: 保存のキャラ ['dual_blade', 'swordsman'] ラン中のキャラ ['dual_blade'] デッキ ['11:53b63c4b', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '24/21:54185e4f']
+
+## RESULT の行
+
+## ボスの撃破(HOST の記録)と、ボスの報酬の選択
+  P1: ボスの報酬の選択 1 回
+  P2: ボスの報酬の選択 2 回
+
+## 置き直し/復帰の記録
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 31m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 40m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 43m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 43m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 24m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 30m during the choice (< 120m) -> stays
+==== vkillhost_online NP=2 online versus 8min 18:50
+== natn NP=2 (online versus) after 520s
+p1_host: NO SUMMARY | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=220 maxStepErr=0.414 maxStep=0.56 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	15	1126	79	46	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	77	120	70	0	74	49	0	59.3	54.1	2000	19	223	251	251	0	crescent_gun:17/17 crossfire:19/23 cruise_shot:21/6 follow_blade:22/0 | 
+p2	HOST	26	3954	209	446	29	0	0	0	0	0	0	2	280	50	55	0	0	0	0	0	77	126	73	150	0	0	0	59.4	48.4	2316	29	222	246	236	0	arcane_lantern:86/153 familiar_pact:71/237 guiding_light:52/56 | convergence:29
+sync p2 vs HOST: spawns 77/77 dmgEvents 126/120 deaths 73/70 dup 0
+  P2: NATBOOT×1, NATSEED×1, bossKill local×4, choice open×17, choice pick×17, connection lost×1, connection lost:×1, levelup 1->2×1, levelup 10->11×1, levelup 11->12×1, levelup 12->13×1, levelup 13->14×1, levelup 14->15×1, levelup 2->3×1, levelup
+
+## 重なった場面(カードの選択が開いた時のほかの人の状態)
+  P1: choice open kind=LevelUp t=210.8 options=[exp_up,air_attack_up,hunt_training] lv=7 others=[P2:Alive+choosing@1266]
+  P2: choice open kind=LevelUp t=209.8 options=[attack_up,jump_power_up,attack_speed_up] lv=7 others=[P1:Alive+choosing@1184]
+
+## MILE と保存(ラン前 → RESULT → ホーム → 最後 → 再起動後)
+  P1: ラン前 0
+  P2: ラン前 0
+
+## MILE の流れの照合(チャレンジの達成分も数える。RESULT の表示 = 確定した額 / ホームの所持 = 前 + 確定 + チャレンジ)
+  P1: 問題なし | チャレンジ+20(air_kill) / チャレンジ+60(nodmg_boss) / チャレンジ+40(air_stay)
+  P2: 問題なし | チャレンジ+20(air_kill) / チャレンジ+40(air_stay) / チャレンジ+60(nodmg_boss)
+
+## キャラ/デッキ(人ごと。ほかの人と混ざらないか)
+  P1: 保存のキャラ ['swordsman'] ラン中のキャラ ['swordsman'] デッキ ['10:16873524', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '21/20:cc40ebd8']
+  P2: 保存のキャラ ['dual_blade', 'swordsman'] ラン中のキャラ ['dual_blade'] デッキ ['10:726a1234', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '24/19:0d55bf7a']
+
+## RESULT の行
+
+## ボスの撃破(HOST の記録)と、ボスの報酬の選択
+  P1: ボスの報酬の選択 1 回
+  P2: ボスの報酬の選択 3 回
+
+## 置き直し/復帰の記録
+== all done 19:00

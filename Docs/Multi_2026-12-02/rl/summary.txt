@@ -1,0 +1,36 @@
+==== long_150 NP=2 local coop 150min 21:18
+== natn NP=2 (local coop) after 4515s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=4456 maxStepErr=12.404 maxStep=4.625 backSteps= | Exception 0
+NATRESULT run=0 me=P1 kind=lost shownMile=45589 walletShown=610 savedMile=610 runMile=45589 dist=97479.5 hud=102000.2 lv=139 up=90 kills=1290 bkills=42 reason= share=2 vs=- rows=[P1:Eliminated:104677.4/104677.4:k1290:b42 P2:Down:0.0/104932.8:k919:b20] ops=4663
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=4441 maxStepErr=5.193 maxStep=4.984 backSteps=1 | Exception 0
+NATRESULT run=0 me=P2 kind=lost shownMile=45561 walletShown=520 savedMile=520 runMile=45561 dist=91975.2 hud=102000.2 lv=65 up=79 kills=919 bkills=20 reason= share=2 vs=- rows=[P1:Eliminated:104677.4/104677.4:k1290:b42 P2:Down:0.0/104932.8:k919:b20] ops=3970/4
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	305	97480	5850	6384	2818	1503	713	16	0	0	23	0	0	0	2027	0	0	0	0	0	3636	22792	2271	0	12281	860	0	58.4	37.2	3966	549	211	305	305	0	crescent_gun:1007/1613 crossfire:1186/1493 cruise_shot:1559/891 follow_blade:1021/969 sword_array:1077/1418 | crystal_moon:302 guard_ring:696 steel_cage:1097 ward_orbit:723
+p2	JOIN	306	91975	3957	7893	2831	1607	933	0	0	0	0	28	5181	1290	2469	0	0	0	0	0	3639	22912	2271	13193	0	0	0	59.0	45.4	2833	354	211	286	285	0	arcane_lantern:1531/2200 familiar_pact:1224/3651 guiding_light:1202/2042 | convergence:941 steel_cage:1890
+sync p2 vs HOST: spawns 3639/3636 dmgEvents 22912/22792 deaths 2271/2271 dup 0
+## 置き直し/復帰の記録
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 22m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 22m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 11m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 28m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 1m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 39m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 2289 (serial 1)
+  P2: [NET][REJOIN] P2 placed at 2289 (moved 164m, waited 0.00s) serial 1
+  P2: [NET][WARPAUDIT] rejoin moved 164.1m -> distance +1.46m, EXP +1.5, distance MILE base +0.015, ledger walked +1.46m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3077 (serial 2)
+  P2: [NET][REJOIN] P2 placed at 3077 (moved 80m, waited 0.00s) serial 2
+  P2: [NET][WARPAUDIT] rejoin moved 80.3m -> distance +2.48m, EXP +2.5, distance MILE base +0.025, ledger walked +2.48m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3407 (serial 3)
+  P2: [NET][REJOIN] P2 placed at 3407 (moved 206m, waited 0.00s) serial 3
+  P2: [NET][WARPAUDIT] rejoin moved 206.3m -> distance +1.46m, EXP +1.5, distance MILE base +0.015, ledger walked +1.46m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 4266 (serial 4)
+  P2: [NET][REJOIN] P2 placed at 4266 (moved 140m, waited 0.00s) serial 4
+  P2: [NET][WARPAUDIT] rejoin moved 139.5m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+== all done 22:36

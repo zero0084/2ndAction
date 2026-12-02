@@ -15,6 +15,11 @@ logs = sorted(glob.glob(os.path.join(D, 'p*_*.log')))
 P = {}
 for f in logs:
     pn = int(re.match(r'p(\d)', os.path.basename(f)).group(1))
+    # 2026-12-02: ONLINE では参加の順番が起動の順番と違うことがある(p6 のファイルが P8 だった)→ 記録の me=P<n> を使う
+    with open(f, encoding='utf-8', errors='replace') as fh:
+        for line in fh:
+            mme = re.search(r'NAT utc=\S+ t=\S+ run=\d+ me=P(\d+) ', line)
+            if mme: pn = int(mme.group(1)); break
     P[pn] = dict(file=f, nat=[], ent=[], ev=[], snap=[], res=[], summ=None, exc=0, kill=[], net=[], reward=[], seq=[])
     for line in open(f, encoding='utf-8', errors='replace'):
         if 'Exception' in line and ('Exception:' in line or line.startswith('NullReference')): P[pn]['exc'] += 1

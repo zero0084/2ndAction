@@ -1,0 +1,460 @@
+==== n2_coop_orbit NP=2 local coop 8min 19:35
+== natn NP=2 (local coop) after 490s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=468 maxStepErr=0.799 maxStep=1.75 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=468 maxStepErr=0.718 maxStep=2.88 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	4707	59	78	108	76	34	0	0	0	1	0	0	0	0	0	0	0	0	0	213	535	143	0	303	34	0	59.3	45.9	2900	24	210	243	234	0	sword_array:59/78 | crystal_moon:5 guard_ring:27 steel_cage:50 ward_orbit:26
+p2	JOIN	33	4843	75	104	161	95	64	0	0	0	0	0	0	0	0	0	0	0	0	0	213	535	143	334	0	0	0	59.4	48.5	2690	24	210	244	244	0	sword_array:75/104 | crystal_moon:12 guard_ring:34 steel_cage:67 ward_orbit:48
+sync p2 vs HOST: spawns 213/213 dmgEvents 535/535 deaths 143/143 dup 0
+  P1: ボスの報酬の選択 3 回
+  P2: ボスの報酬の選択 2 回
+
+## 置き直し/復帰の記録
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 3m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 28m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 34m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 40m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 59m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 28m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 2324 (serial 2)
+  P2: [NET][REJOIN] P2 placed at 2324 (moved 162m, waited 0.00s) serial 2
+  P2: [NET][WARPAUDIT] rejoin moved 161.5m -> distance +1.13m, EXP +1.1, distance MILE base +0.011, ledger walked +1.13m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 4569 (serial 5)
+  P2: [NET][REJOIN] P2 placed at 4569 (moved 206m, waited 0.00s) serial 5
+  P2: [NET][WARPAUDIT] rejoin moved 206.3m -> distance +1.53m, EXP +1.5, distance MILE base +0.015, ledger walked +1.53m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 4860 (serial 6)
+  P2: [NET][REJOIN] P2 placed at 4860 (moved 164m, waited 0.00s) serial 6
+  P2: [NET][WARPAUDIT] rejoin moved 163.7m -> distance +1.54m, EXP +1.5, distance MILE base +0.015, ledger walked +1.54m (from before the move to 2 frames after)
+==== n4_coop_orbit NP=4 local coop 8min 19:44
+== natn NP=4 (local coop) after 470s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=470 maxStepErr=1.292 maxStep=3.15 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=465 maxStepErr=2.022 maxStep=4.65 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=464 maxStepErr=1.155 maxStep=2.59 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=467 maxStepErr=1.088 maxStep=2.60 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	5192	33	37	73	29	15	0	0	0	1	0	0	0	0	0	0	0	0	0	231	856	203	0	776	127	0	57.3	43.1	6632	73	222	254	244	0	sword_array:33/37 | crystal_moon:8 guard_ring:22 steel_cage:27 ward_orbit:16
+p2	JOIN	33	5577	68	94	146	76	47	0	0	0	0	0	0	0	0	0	0	0	0	0	231	856	203	304	0	0	0	58.5	51.3	2850	65	211	243	243	0	sword_array:68/94 | crystal_moon:15 guard_ring:32 steel_cage:58 ward_orbit:41
+p3	JOIN	33	4932	34	32	52	21	14	0	0	0	0	0	0	0	0	0	0	0	0	0	231	856	203	107	0	0	0	58.3	47.0	2845	71	211	244	244	0	sword_array:34/32 | crystal_moon:4 guard_ring:15 steel_cage:17 ward_orbit:16
+p4	JOIN	33	5910	79	125	325	133	111	0	0	0	0	0	0	0	0	0	0	0	0	0	231	856	203	492	0	0	0	58.5	45.8	3849	72	211	246	242	0	sword_array:79/125 | crystal_moon:35 guard_ring:78 steel_cage:121 ward_orbit:91
+sync p2 vs HOST: spawns 231/231 dmgEvents 856/856 deaths 203/203 dup 0
+sync p3 vs HOST: spawns 231/231 dmgEvents 856/856 deaths 203/203 dup 0
+sync p4 vs HOST: spawns 231/231 dmgEvents 856/856 deaths 203/203 dup 0
+  P2: [NET][WARPAUDIT] rejoin moved 98.1m -> distance +2.62m, EXP +2.6, distance MILE base +0.026, ledger walked +2.62m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3332 (serial 9)
+  P2: [NET][REJOIN] P2 placed at 3332 (moved 153m, waited 0.00s) serial 9
+  P2: [NET][WARPAUDIT] rejoin moved 152.7m -> distance +2.46m, EXP +2.5, distance MILE base +0.025, ledger walked +2.46m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3556 (serial 10)
+  P2: [NET][REJOIN] P2 placed at 3556 (moved 90m, waited 0.00s) serial 10
+  P2: [NET][WARPAUDIT] rejoin moved 89.5m -> distance +2.19m, EXP +2.2, distance MILE base +0.022, ledger walked +2.19m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 1003 (serial 2)
+  P3: [NET][REJOIN] P3 placed at 1003 (moved 146m, waited 0.00s) serial 2
+  P3: [NET][WARPAUDIT] rejoin moved 145.6m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 2061 (serial 4)
+  P3: [NET][REJOIN] P3 placed at 2061 (moved 252m, waited 0.00s) serial 4
+  P3: [NET][WARPAUDIT] rejoin moved 251.6m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 3086 (serial 7)
+  P3: [NET][REJOIN] P3 placed at 3086 (moved 255m, waited 0.00s) serial 7
+  P3: [NET][WARPAUDIT] rejoin moved 254.7m -> distance +1.26m, EXP +1.3, distance MILE base +0.013, ledger walked +1.26m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 4174 (serial 11)
+  P3: [NET][REJOIN] P3 placed at 4174 (moved 213m, waited 0.00s) serial 11
+  P3: [NET][WARPAUDIT] rejoin moved 212.9m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P4: [NET][PLAYER] [REJOIN] order for P4: place at 2061 (serial 5)
+  P4: [NET][REJOIN] P4 placed at 2061 (moved 94m, waited 0.00s) serial 5
+  P4: [NET][WARPAUDIT] rejoin moved 94.3m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P4: [NET][PLAYER] [REJOIN] order for P4: place at 4174 (serial 12)
+  P4: [NET][REJOIN] P4 placed at 4174 (moved 224m, waited 0.00s) serial 12
+  P4: [NET][WARPAUDIT] rejoin moved 224.0m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+==== n8_coop_orbit NP=8 local coop 8min 19:53
+== natn NP=8 (local coop) after 405s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=465 maxStepErr=4.589 maxStep=4.21 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=462 maxStepErr=1.844 maxStep=4.16 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=463 maxStepErr=1.563 maxStep=4.51 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=466 maxStepErr=1.867 maxStep=3.88 | Exception 0
+p5_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=462 maxStepErr=9.994 maxStep=4.33 | Exception 0
+p6_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=460 maxStepErr=1.253 maxStep=3.92 | Exception 0
+p7_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=463 maxStepErr=1.666 maxStep=4.48 | Exception 0
+p8_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=461 maxStepErr=2.544 maxStep=4.28 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	32	4960	17	13	17	19	9	0	0	0	0	0	0	0	0	0	0	0	0	0	232	797	205	0	882	365	0	26.7	20.6	5932	1273	239	268	266	0	sword_array:17/13 | crystal_moon:2 guard_ring:4 steel_cage:7 ward_orbit:4
+p2	JOIN	32	5216	26	24	38	22	9	0	0	0	0	0	0	0	0	0	0	0	0	0	231	797	205	75	0	0	0	33.5	24.4	2625	828	211	245	242	0	sword_array:26/24 | crystal_moon:4 guard_ring:9 steel_cage:15 ward_orbit:10
+p3	JOIN	32	5716	33	35	70	25	18	0	0	0	0	0	0	0	0	0	0	0	0	0	232	797	205	126	0	0	0	34.1	25.8	3016	1195	211	246	243	0	sword_array:33/35 | crystal_moon:6 guard_ring:19 steel_cage:29 ward_orbit:16
+p4	JOIN	32	5730	64	99	253	91	71	0	0	0	0	0	0	0	0	0	0	0	0	0	231	797	205	386	0	0	0	32.6	22.2	2877	816	212	247	243	0	sword_array:64/99 | crystal_moon:33 guard_ring:65 steel_cage:88 ward_orbit:67
+p5	JOIN	32	6000	47	56	137	51	33	0	0	0	0	0	0	0	0	0	0	0	0	0	232	797	205	230	0	0	0	32.6	24.9	8065	1193	211	247	243	0	sword_array:47/56 | crystal_moon:13 guard_ring:33 steel_cage:57 ward_orbit:34
+p6	JOIN	32	5403	34	31	62	24	17	0	0	0	0	0	0	0	0	0	0	0	0	0	232	797	205	111	0	0	0	32.0	23.9	10332	1137	210	247	247	0	sword_array:34/31 | crystal_moon:9 guard_ring:15 steel_cage:20 ward_orbit:18
+p7	JOIN	32	5364	25	34	86	28	19	0	0	0	0	0	0	0	0	0	0	0	0	0	232	797	205	133	0	0	0	32.1	8.7	16247	1134	211	244	242	0	sword_array:25/34 | crystal_moon:13 guard_ring:23 steel_cage:30 ward_orbit:20
+p8	JOIN	32	5697	53	53	110	40	27	0	0	0	0	0	0	0	0	0	0	0	0	0	231	797	205	185	0	0	0	37.1	4.7	12765	766	210	248	242	0	sword_array:53/53 | crystal_moon:16 guard_ring:30 steel_cage:34 ward_orbit:30
+sync p2 vs HOST: spawns 231/232 dmgEvents 797/797 deaths 205/205 dup 0
+sync p3 vs HOST: spawns 232/232 dmgEvents 797/797 deaths 205/205 dup 0
+sync p4 vs HOST: spawns 231/232 dmgEvents 797/797 deaths 205/205 dup 0
+sync p5 vs HOST: spawns 232/232 dmgEvents 797/797 deaths 205/205 dup 0
+sync p6 vs HOST: spawns 232/232 dmgEvents 797/797 deaths 205/205 dup 0
+sync p7 vs HOST: spawns 232/232 dmgEvents 797/797 deaths 205/205 dup 0
+sync p8 vs HOST: spawns 231/232 dmgEvents 797/797 deaths 205/205 dup 0
+  P6: [NET][WARPAUDIT] rejoin moved 188.9m -> distance +4.28m, EXP +5.1, distance MILE base +0.043, ledger walked +4.28m (from before the move to 2 frames after)
+  P6: [NET][PLAYER] [REJOIN] order for P6: place at 7212 (serial 23)
+  P6: [NET][REJOIN] P6 placed at 7212 (moved 138m, waited 0.00s) serial 23
+  P6: [NET][WARPAUDIT] rejoin moved 138.2m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P7: place at 2062 (serial 4)
+  P7: [NET][REJOIN] P7 placed at 2062 (moved 133m, waited 0.00s) serial 4
+  P7: [NET][WARPAUDIT] rejoin moved 133.4m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P7: place at 4123 (serial 10)
+  P7: [NET][REJOIN] P7 placed at 4123 (moved 156m, waited 0.00s) serial 10
+  P7: [NET][WARPAUDIT] rejoin moved 156.2m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P7: place at 6414 (serial 18)
+  P7: [NET][REJOIN] P7 placed at 6414 (moved 1973m, waited 0.00s) serial 18
+  P7: [NET][WARPAUDIT] rejoin moved 1972.7m -> distance +6.47m, EXP +6.5, distance MILE base +0.065, ledger walked +6.47m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P7: place at 7212 (serial 24)
+  P7: [NET][REJOIN] P7 placed at 7212 (moved 72m, waited 0.00s) serial 24
+  P7: [NET][WARPAUDIT] rejoin moved 72.2m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P8: [NET][PLAYER] [REJOIN] order for P8: place at 4122 (serial 11)
+  P8: [NET][REJOIN] P8 placed at 6170 (moved 258m, waited 0.05s) serial 11
+  P8: [NET][WARPAUDIT] rejoin moved 257.6m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P8: [NET][PLAYER] [REJOIN] order for P8: place at 7212 (serial 25)
+  P8: [NET][REJOIN] P8 placed at 7212 (moved 70m, waited 0.00s) serial 25
+  P8: [NET][WARPAUDIT] rejoin moved 69.5m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P8: [NET][PLAYER] [REJOIN] order for P8: place at 8421 (serial 31)
+  P8: [NET][REJOIN] P8 placed at 8421 (moved 166m, waited 0.00s) serial 31
+  P8: [NET][WARPAUDIT] rejoin moved 165.6m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+==== n2_coop_homing NP=2 local coop 8min 20:02
+== natn NP=2 (local coop) after 495s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=471 maxStepErr=0.793 maxStep=1.86 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=460 maxStepErr=0.889 maxStep=2.42 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	4952	198	245	0	0	0	0	0	0	0	0	262	0	18	0	0	0	0	0	199	562	169	0	310	117	0	59.3	44.3	3766	20	210	241	234	0	arcane_lantern:79/120 familiar_pact:64/100 guiding_light:46/25 seeker_wings:9/0 | 
+p2	JOIN	33	4714	203	372	0	0	0	0	0	0	0	0	269	0	50	0	0	0	0	0	199	562	169	422	0	0	0	59.5	48.8	2589	18	210	242	242	0	arcane_lantern:76/119 familiar_pact:66/188 guiding_light:49/53 seeker_wings:12/12 | 
+sync p2 vs HOST: spawns 199/199 dmgEvents 562/562 deaths 169/169 dup 0
+## 置き直し/復帰の記録
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 20m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 35m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 26m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 6m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 gap grew 41m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P1 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P1: [NET][PLAYER] [REJOIN] P1 gap grew 29m during the choice (< 120m) -> stays
+  P1: [NET][PLAYER] [REJOIN] P2 no alive ally ahead (all choosing/down/behind) -> no rejoin
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3222 (serial 2)
+  P2: [NET][REJOIN] P2 placed at 3222 (moved 190m, waited 0.00s) serial 2
+  P2: [NET][WARPAUDIT] rejoin moved 190.1m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 4566 (serial 4)
+  P2: [NET][REJOIN] P2 placed at 4566 (moved 181m, waited 0.00s) serial 4
+  P2: [NET][WARPAUDIT] rejoin moved 180.9m -> distance +1.65m, EXP +1.6, distance MILE base +0.016, ledger walked +1.65m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 5342 (serial 5)
+  P2: [NET][REJOIN] P2 placed at 5342 (moved 96m, waited 0.00s) serial 5
+  P2: [NET][WARPAUDIT] rejoin moved 95.9m -> distance +0.00m, EXP +15.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 5601 (serial 6)
+  P2: [NET][REJOIN] P2 placed at 5601 (moved 165m, waited 0.00s) serial 6
+  P2: [NET][WARPAUDIT] rejoin moved 165.0m -> distance +1.64m, EXP +1.6, distance MILE base +0.016, ledger walked +1.64m (from before the move to 2 frames after)
+==== n4_coop_homing NP=4 local coop 8min 20:11
+== natn NP=4 (local coop) after 475s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=464 maxStepErr=1.111 maxStep=2.42 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=468 maxStepErr=0.926 maxStep=1.36 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=469 maxStepErr=1.029 maxStep=3.52 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=471 maxStepErr=1.872 maxStep=4.53 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	5432	121	87	0	0	0	0	0	0	0	0	157	0	11	0	0	0	0	0	252	802	210	0	743	272	0	58.6	49.8	2388	41	222	252	243	0	arcane_lantern:39/33 familiar_pact:36/38 guiding_light:33/15 seeker_wings:13/1 | 
+p2	JOIN	33	5776	151	270	0	0	0	0	0	0	0	0	205	0	29	0	0	0	0	0	252	800	210	299	0	0	0	58.9	50.3	2584	28	210	242	226	0	arcane_lantern:64/91 familiar_pact:54/146 guiding_light:27/30 seeker_wings:6/3 | 
+p3	JOIN	33	5386	118	108	0	0	0	0	0	0	0	0	146	0	12	0	0	0	0	0	252	802	210	120	0	0	0	58.6	49.1	3133	55	211	242	228	0	arcane_lantern:30/36 familiar_pact:28/55 guiding_light:45/13 seeker_wings:15/4 | 
+p4	JOIN	33	6514	345	534	0	0	0	0	0	0	0	0	443	0	61	0	0	0	0	0	252	802	210	595	0	0	0	58.6	47.4	3366	54	211	241	226	0	arcane_lantern:119/181 familiar_pact:98/234 guiding_light:94/90 seeker_wings:34/29 | 
+sync p2 vs HOST: spawns 252/252 dmgEvents 800/802 deaths 210/210 dup 0
+sync p3 vs HOST: spawns 252/252 dmgEvents 802/802 deaths 210/210 dup 0
+sync p4 vs HOST: spawns 252/252 dmgEvents 802/802 deaths 210/210 dup 0
+  P2: [NET][WARPAUDIT] rejoin moved 122.2m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3242 (serial 9)
+  P2: [NET][REJOIN] P2 placed at 3242 (moved 106m, waited 0.00s) serial 9
+  P2: [NET][WARPAUDIT] rejoin moved 106.4m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3544 (serial 11)
+  P2: [NET][REJOIN] P2 placed at 3544 (moved 191m, waited 0.00s) serial 11
+  P2: [NET][WARPAUDIT] rejoin moved 191.0m -> distance +1.59m, EXP +1.6, distance MILE base +0.016, ledger walked +1.59m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 1004 (serial 2)
+  P3: [NET][REJOIN] P3 placed at 1004 (moved 123m, waited 0.00s) serial 2
+  P3: [NET][WARPAUDIT] rejoin moved 123.1m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 2080 (serial 7)
+  P3: [NET][REJOIN] P3 placed at 2080 (moved 228m, waited 0.00s) serial 7
+  P3: [NET][WARPAUDIT] rejoin moved 228.1m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 3242 (serial 10)
+  P3: [NET][REJOIN] P3 placed at 3242 (moved 133m, waited 0.00s) serial 10
+  P3: [NET][WARPAUDIT] rejoin moved 133.3m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 4284 (serial 14)
+  P3: [NET][REJOIN] P3 placed at 4284 (moved 218m, waited 0.00s) serial 14
+  P3: [NET][WARPAUDIT] rejoin moved 218.2m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P4: [NET][PLAYER] [REJOIN] order for P4: place at 2112 (serial 6)
+  P4: [NET][REJOIN] P4 placed at 2112 (moved 76m, waited 0.00s) serial 6
+  P4: [NET][WARPAUDIT] rejoin moved 76.0m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P4: [NET][PLAYER] [REJOIN] order for P4: place at 5488 (serial 18)
+  P4: [NET][REJOIN] P4 placed at 5488 (moved 201m, waited 0.00s) serial 18
+  P4: [NET][WARPAUDIT] rejoin moved 201.5m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+==== n8_coop_homing NP=8 local coop 8min 20:20
+== natn NP=8 (local coop) after 405s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=465 maxStepErr=2.369 maxStep=4.24 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=466 maxStepErr=3.016 maxStep=3.73 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=470 maxStepErr=2.589 maxStep=4.59 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=470 maxStepErr=1.534 maxStep=4.43 | Exception 0
+p5_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=470 maxStepErr=1.707 maxStep=4.88 | Exception 0
+p6_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=468 maxStepErr=2.744 maxStep=4.24 | Exception 0
+p7_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=471 maxStepErr=3.086 maxStep=4.63 | Exception 0
+p8_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=470 maxStepErr=1.792 maxStep=4.00 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	6038	67	38	0	0	0	0	0	0	0	0	85	0	3	0	0	0	0	0	264	784	219	0	889	683	0	33.3	26.7	2367	965	240	277	260	0	arcane_lantern:25/13 familiar_pact:18/24 guiding_light:16/0 seeker_wings:8/1 | 
+p2	JOIN	33	6137	146	228	0	0	0	0	0	0	0	0	191	0	44	0	0	0	0	0	264	783	218	272	0	0	0	35.5	29.3	2577	739	211	242	227	0	arcane_lantern:52/62 familiar_pact:45/112 guiding_light:36/40 seeker_wings:13/14 | 
+p3	JOIN	33	6421	122	126	0	0	0	0	0	0	0	0	151	0	19	0	0	0	0	0	264	784	219	145	0	0	0	35.6	28.8	3133	695	210	243	227	0	arcane_lantern:32/31 familiar_pact:29/63 guiding_light:41/23 seeker_wings:20/9 | 
+p4	JOIN	33	6438	137	174	0	0	0	0	0	0	0	0	180	0	18	0	0	0	0	0	264	784	219	192	0	0	0	33.7	28.4	3949	848	211	242	227	0	arcane_lantern:50/57 familiar_pact:43/87 guiding_light:35/26 seeker_wings:9/4 | 
+p5	JOIN	33	5832	143	157	0	0	0	0	0	0	0	0	189	0	11	0	0	0	0	0	264	784	219	168	0	0	0	34.2	29.7	5449	705	211	244	227	0	arcane_lantern:58/52 familiar_pact:46/81 guiding_light:32/22 seeker_wings:7/2 | 
+p6	JOIN	33	6189	169	236	0	0	0	0	0	0	0	0	226	0	19	0	0	0	0	0	264	784	219	255	0	0	0	34.5	29.2	7749	840	211	243	227	0	arcane_lantern:69/82 familiar_pact:57/127 guiding_light:36/23 seeker_wings:7/4 | 
+p7	JOIN	33	6413	191	290	0	0	0	0	0	0	0	0	248	0	28	0	0	0	0	0	264	784	219	318	0	0	0	33.6	20.2	9515	742	211	243	226	0	arcane_lantern:71/87 familiar_pact:57/134 guiding_light:49/52 seeker_wings:14/17 | 
+p8	JOIN	33	6510	160	201	0	0	0	0	0	0	0	0	205	0	18	0	0	0	0	0	264	784	219	219	0	0	0	38.8	15.4	9365	516	211	242	226	0	arcane_lantern:55/58 familiar_pact:45/107 guiding_light:45/26 seeker_wings:15/10 | 
+sync p2 vs HOST: spawns 264/264 dmgEvents 783/784 deaths 218/219 dup 0
+sync p3 vs HOST: spawns 264/264 dmgEvents 784/784 deaths 219/219 dup 0
+sync p4 vs HOST: spawns 264/264 dmgEvents 784/784 deaths 219/219 dup 0
+sync p5 vs HOST: spawns 264/264 dmgEvents 784/784 deaths 219/219 dup 0
+sync p6 vs HOST: spawns 264/264 dmgEvents 784/784 deaths 219/219 dup 0
+sync p7 vs HOST: spawns 264/264 dmgEvents 784/784 deaths 219/219 dup 0
+sync p8 vs HOST: spawns 264/264 dmgEvents 784/784 deaths 219/219 dup 0
+  P6: [NET][WARPAUDIT] rejoin moved 171.5m -> distance +0.00m, EXP +26.1, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P6: [NET][PLAYER] [REJOIN] order for P6: place at 5348 (serial 31)
+  P6: [NET][REJOIN] P6 placed at 5348 (moved 132m, waited 0.00s) serial 31
+  P6: [NET][WARPAUDIT] rejoin moved 131.8m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P7: place at 1087 (serial 7)
+  P7: [NET][REJOIN] P7 placed at 1087 (moved 115m, waited 0.00s) serial 7
+  P7: [NET][WARPAUDIT] rejoin moved 115.0m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P7: place at 2210 (serial 12)
+  P7: [NET][REJOIN] P7 placed at 2210 (moved 137m, waited 0.00s) serial 12
+  P7: [NET][WARPAUDIT] rejoin moved 137.1m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P7: place at 3217 (serial 19)
+  P7: [NET][REJOIN] P7 placed at 3217 (moved 173m, waited 0.05s) serial 19
+  P7: [NET][WARPAUDIT] rejoin moved 173.3m -> distance +4.33m, EXP +6.1, distance MILE base +0.043, ledger walked +4.33m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P7: place at 5537 (serial 33)
+  P7: [NET][REJOIN] P7 placed at 5537 (moved 100m, waited 0.00s) serial 33
+  P7: [NET][WARPAUDIT] rejoin moved 100.0m -> distance +3.89m, EXP +7.0, distance MILE base +0.039, ledger walked +3.89m (from before the move to 2 frames after)
+  P8: [NET][PLAYER] [REJOIN] order for P8: place at 2210 (serial 13)
+  P8: [NET][REJOIN] P8 placed at 2210 (moved 96m, waited 0.00s) serial 13
+  P8: [NET][WARPAUDIT] rejoin moved 95.7m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P8: [NET][PLAYER] [REJOIN] order for P8: place at 4522 (serial 26)
+  P8: [NET][REJOIN] P8 placed at 4522 (moved 124m, waited 0.00s) serial 26
+  P8: [NET][WARPAUDIT] rejoin moved 123.9m -> distance +2.43m, EXP +2.4, distance MILE base +0.024, ledger walked +2.43m (from before the move to 2 frames after)
+  P8: [NET][PLAYER] [REJOIN] order for P8: place at 5348 (serial 32)
+  P8: [NET][REJOIN] P8 placed at 5348 (moved 223m, waited 0.00s) serial 32
+  P8: [NET][WARPAUDIT] rejoin moved 222.7m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+==== n2_versus_attack NP=2 local versus 8min 20:29
+== natn NP=2 (local versus) after 495s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=470 maxStepErr=0.807 maxStep=1.90 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=469 maxStepErr=0.766 maxStep=1.68 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	2766	274	169	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	200	522	151	0	340	53	0	59.5	47.9	2311	24	210	238	236	0	bloodfrost:35/3 crescent_gun:35/31 crossfire:40/27 cruise_shot:48/10 echo_crystal:46/10 return_blade:39/1 star_rain:31/87 | shadow_spike:1
+p2	JOIN	33	4996	414	339	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	200	522	151	390	0	0	0	59.5	48.4	2513	22	210	242	225	0	bloodfrost:52/24 crescent_gun:52/47 crossfire:60/49 cruise_shot:75/32 echo_crystal:70/42 return_blade:56/14 star_rain:49/131 | shadow_spike:8
+sync p2 vs HOST: spawns 200/200 dmgEvents 522/522 deaths 151/151 dup 0
+## 重なった場面(カードの選択が開いた時のほかの人の状態)
+  P1: choice open kind=LevelUp t=52.9 options=[attack_range_up,hunt_training,jump_count_up] lv=3 others=[P2:Alive+choosing@264]
+  P1: choice open kind=LevelUp t=184.2 options=[attack_up,jump_power_up,attack_range_up] lv=6 others=[P2:Alive+choosing@1055]
+  P1: choice open kind=LevelUp t=355.2 options=[air_attack_up,jump_count_up,speed_down] lv=10 others=[P2:Alive+choosing@2795]
+  P2: choice open kind=LevelUp t=53.9 options=[hunt_training,attack_up,air_attack_up] lv=3 others=[P1:Alive+choosing@255]
+
+## MILE と保存(ラン前 → RESULT → ホーム → 最後 → 再起動後)
+  P1: ラン前 0
+  P2: ラン前 0
+
+## MILE の流れの照合(チャレンジの達成分も数える。RESULT の表示 = 確定した額 / ホームの所持 = 前 + 確定 + チャレンジ)
+  P1: 問題なし | チャレンジ+20(air_kill) / チャレンジ+60(nodmg_boss) / チャレンジ+30(reaper_meet)
+  P2: 問題なし | チャレンジ+20(air_kill) / チャレンジ+40(air_stay)
+
+## キャラ/デッキ(人ごと。ほかの人と混ざらないか)
+  P1: 保存のキャラ ['swordsman'] ラン中のキャラ ['swordsman'] デッキ ['12:ed4c038a', '9:f669daa5'] 所持 ['12/12:21a1e58c', '21/18:5cd2035d']
+  P2: 保存のキャラ ['dual_blade', 'swordsman'] ラン中のキャラ ['dual_blade'] デッキ ['10:726a1234', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '24/20:2cd48039']
+
+## RESULT の行
+
+## ボスの撃破(HOST の記録)と、ボスの報酬の選択
+  P1: ボスの報酬の選択 1 回
+  P2: ボスの報酬の選択 1 回
+
+## 置き直し/復帰の記録
+==== n4_versus_attack NP=4 local versus 8min 20:38
+== natn NP=4 (local versus) after 475s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=463 maxStepErr=3.694 maxStep=3.81 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=469 maxStepErr=3.714 maxStep=3.53 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=471 maxStepErr=3.705 maxStep=3.52 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=468 maxStepErr=3.738 maxStep=3.55 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	3827	60	21	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	194	561	156	0	552	93	0	59.2	49.2	2413	29	222	248	243	0	bloodfrost:8/3 crescent_gun:8/4 crossfire:8/5 cruise_shot:11/3 echo_crystal:10/2 return_blade:8/1 star_rain:7/3 | 
+p2	JOIN	33	5359	274	204	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	194	561	156	234	0	0	0	59.2	51.2	2883	24	211	243	242	0	bloodfrost:34/7 crescent_gun:34/53 crossfire:41/37 cruise_shot:51/13 echo_crystal:46/23 return_blade:39/9 star_rain:29/62 | shadow_spike:4
+p3	JOIN	33	2195	25	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	194	561	156	10	0	0	0	59.1	48.4	3133	45	212	240	239	0	bloodfrost:3/1 crescent_gun:3/1 crossfire:4/2 cruise_shot:4/1 echo_crystal:4/1 return_blade:4/0 star_rain:3/2 | 
+p4	JOIN	33	5448	495	366	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	194	561	156	401	0	0	0	58.9	46.2	3733	48	211	245	244	0	bloodfrost:63/20 crescent_gun:63/75 crossfire:73/67 cruise_shot:89/32 echo_crystal:82/40 return_blade:69/7 star_rain:56/125 | shadow_spike:6
+sync p2 vs HOST: spawns 194/194 dmgEvents 561/561 deaths 156/156 dup 0
+sync p3 vs HOST: spawns 194/194 dmgEvents 561/561 deaths 156/156 dup 0
+sync p4 vs HOST: spawns 194/194 dmgEvents 561/561 deaths 156/156 dup 0
+  P2: ラン前 0
+  P3: ラン前 0
+  P4: ラン前 0
+
+## MILE の流れの照合(チャレンジの達成分も数える。RESULT の表示 = 確定した額 / ホームの所持 = 前 + 確定 + チャレンジ)
+  P1: 問題なし | チャレンジ+60(nodmg_boss) / チャレンジ+30(reaper_meet) / チャレンジ+20(air_kill)
+  P2: 問題なし | チャレンジ+40(air_stay) / チャレンジ+20(air_kill)
+  P3: 問題なし | チャレンジ+20(air_kill)
+  P4: 問題なし | チャレンジ+20(air_kill) / チャレンジ+40(air_stay)
+
+## キャラ/デッキ(人ごと。ほかの人と混ざらないか)
+  P1: 保存のキャラ ['swordsman'] ラン中のキャラ ['swordsman'] デッキ ['10:16873524', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '21/19:01c0a88f']
+  P2: 保存のキャラ ['dual_blade', 'swordsman'] ラン中のキャラ ['dual_blade'] デッキ ['10:726a1234', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '24/22:57db415b']
+  P3: 保存のキャラ ['gunslinger', 'swordsman'] ラン中のキャラ ['gunslinger'] デッキ ['10:afb202be', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '27/22:05379997']
+  P4: 保存のキャラ ['ninja', 'swordsman'] ラン中のキャラ ['ninja'] デッキ ['10:2eced5a6', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '30/22:0350fd0e']
+
+## RESULT の行
+
+## ボスの撃破(HOST の記録)と、ボスの報酬の選択
+  P1: ボスの報酬の選択 0 回
+  P2: ボスの報酬の選択 1 回
+  P3: ボスの報酬の選択 0 回
+  P4: ボスの報酬の選択 2 回
+
+## 置き直し/復帰の記録
+==== n8_versus_attack NP=8 local versus 8min 20:47
+== natn NP=8 (local versus) after 405s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=463 maxStepErr=2.712 maxStep=4.62 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=464 maxStepErr=1.546 maxStep=4.89 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=466 maxStepErr=2.701 maxStep=4.50 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=468 maxStepErr=1.707 maxStep=4.58 | Exception 0
+p5_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=460 maxStepErr=1.679 maxStep=4.72 | Exception 0
+p6_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=464 maxStepErr=1.896 maxStep=4.06 | Exception 0
+p7_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=464 maxStepErr=2.193 maxStep=4.86 | Exception 0
+p8_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=467 maxStepErr=1.491 maxStep=4.24 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	5506	80	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	681	191	0	690	209	0	32.6	28.5	2385	1017	239	264	258	0	bloodfrost:10/0 crescent_gun:10/4 crossfire:13/4 cruise_shot:13/1 echo_crystal:13/0 return_blade:11/0 star_rain:10/0 | 
+p2	JOIN	33	5873	290	131	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	680	190	153	0	0	0	34.3	28.9	2572	858	211	241	226	0	bloodfrost:37/8 crescent_gun:37/32 crossfire:43/22 cruise_shot:53/13 echo_crystal:49/12 return_blade:39/9 star_rain:32/35 | shadow_spike:4
+p3	JOIN	33	4869	42	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	681	191	3	0	0	0	36.4	30.4	3416	660	211	242	223	0	bloodfrost:6/0 crescent_gun:6/2 crossfire:6/1 cruise_shot:6/0 echo_crystal:6/0 return_blade:6/0 star_rain:6/0 | 
+p4	JOIN	33	252	54	22	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	681	191	22	0	0	0	46.0	35.1	4166	453	211	232	219	0	bloodfrost:7/0 crescent_gun:7/1 crossfire:8/1 cruise_shot:9/0 echo_crystal:9/0 return_blade:7/0 star_rain:7/20 | 
+p5	JOIN	32	5476	223	67	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	641	182	71	0	0	0	34.4	28.3	5516	1202	211	242	242	0	bloodfrost:29/2 crescent_gun:29/8 crossfire:33/12 cruise_shot:39/7 echo_crystal:37/8 return_blade:31/0 star_rain:25/30 | 
+p6	JOIN	32	5361	120	30	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	640	181	31	0	0	0	35.8	29.9	8115	1085	211	243	226	0	bloodfrost:15/1 crescent_gun:15/4 crossfire:18/8 cruise_shot:21/3 echo_crystal:21/2 return_blade:15/0 star_rain:15/12 | 
+p7	JOIN	32	5214	517	310	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	642	182	344	0	0	0	33.9	22.1	8682	1160	212	243	230	0	bloodfrost:67/15 crescent_gun:67/63 crossfire:75/54 cruise_shot:92/23 echo_crystal:83/23 return_blade:72/12 star_rain:61/120 | shadow_spike:4
+p8	JOIN	33	5993	365	229	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	681	191	260	0	0	0	39.5	18.4	8449	463	211	243	225	0	bloodfrost:47/14 crescent_gun:47/52 crossfire:53/36 cruise_shot:67/19 echo_crystal:60/25 return_blade:49/15 star_rain:42/68 | shadow_spike:6
+sync p2 vs HOST: spawns 232/232 dmgEvents 680/681 deaths 190/191 dup 0
+sync p3 vs HOST: spawns 232/232 dmgEvents 681/681 deaths 191/191 dup 0
+sync p4 vs HOST: spawns 232/232 dmgEvents 681/681 deaths 191/191 dup 0
+sync p5 vs HOST: spawns 232/232 dmgEvents 641/681 deaths 182/191 dup 0
+sync p6 vs HOST: spawns 232/232 dmgEvents 640/681 deaths 181/191 dup 0
+sync p7 vs HOST: spawns 232/232 dmgEvents 642/681 deaths 182/191 dup 0
+sync p8 vs HOST: spawns 232/232 dmgEvents 681/681 deaths 191/191 dup 0
+  P8: 問題なし | チャレンジ+20(air_kill) / チャレンジ+40(air_stay)
+
+## キャラ/デッキ(人ごと。ほかの人と混ざらないか)
+  P1: 保存のキャラ ['swordsman'] ラン中のキャラ ['swordsman'] デッキ ['10:16873524', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '21/18:7c7402ba']
+  P2: 保存のキャラ ['dual_blade', 'swordsman'] ラン中のキャラ ['dual_blade'] デッキ ['12:ed4c038a', '9:4ea6835f'] 所持 ['12/12:21a1e58c', '24/20:3b97346c']
+  P3: 保存のキャラ ['gunslinger', 'swordsman'] ラン中のキャラ ['gunslinger'] デッキ ['12:ed4c038a', '9:60979617'] 所持 ['12/12:21a1e58c', '27/20:39e51c25']
+  P4: 保存のキャラ ['ninja', 'swordsman'] ラン中のキャラ ['ninja'] デッキ ['10:2eced5a6', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '30/23:64a495c5']
+  P5: 保存のキャラ ['ninja', 'swordsman'] ラン中のキャラ ['ninja'] デッキ ['12:0b5c680c', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '33/24:16246a20']
+  P6: 保存のキャラ ['ninja', 'swordsman'] ラン中のキャラ ['ninja'] デッキ ['12:ed4c038a', '9:2553871f'] 所持 ['12/12:21a1e58c', '36/23:c8493f74']
+  P7: 保存のキャラ ['ninja', 'swordsman'] ラン中のキャラ ['ninja'] デッキ ['12:ed4c038a', '9:39a03ef7'] 所持 ['12/12:21a1e58c', '39/24:62d99fe6']
+  P8: 保存のキャラ ['ninja', 'swordsman'] ラン中のキャラ ['ninja'] デッキ ['10:56e6e7c6', '12:ed4c038a'] 所持 ['12/12:21a1e58c', '42/29:3d4a6261']
+
+## RESULT の行
+
+## ボスの撃破(HOST の記録)と、ボスの報酬の選択
+  P1: ボスの報酬の選択 0 回
+  P2: ボスの報酬の選択 0 回
+  P3: ボスの報酬の選択 0 回
+  P4: ボスの報酬の選択 0 回
+  P5: ボスの報酬の選択 0 回
+  P6: ボスの報酬の選択 0 回
+  P7: ボスの報酬の選択 3 回
+  P8: ボスの報酬の選択 2 回
+
+## 置き直し/復帰の記録
+==== n4_coop_attack_online NP=4 online coop 8min 20:57
+== natn NP=4 (online coop) after 465s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=467 maxStepErr=1.277 maxStep=3.10 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=462 maxStepErr=1.595 maxStep=3.77 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=463 maxStepErr=1.063 maxStep=4.66 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=467 maxStepErr=1.180 maxStep=4.11 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	33	5618	198	89	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	714	195	0	634	198	0	58.4	54.9	2479	50	234	274	257	0	bloodfrost:25/7 crescent_gun:25/17 crossfire:30/27 cruise_shot:35/10 echo_crystal:32/8 return_blade:29/4 star_rain:22/16 | shadow_spike:1
+p2	JOIN	33	5991	408	312	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	714	195	360	0	0	0	58.8	50.9	2584	42	222	254	237	0	bloodfrost:53/18 crescent_gun:53/59 crossfire:61/53 cruise_shot:73/23 echo_crystal:65/30 return_blade:57/21 star_rain:46/108 | shadow_spike:7
+p3	JOIN	33	5557	247	104	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	714	195	123	0	0	0	57.8	47.1	2818	81	222	254	240	0	bloodfrost:31/6 crescent_gun:31/20 crossfire:37/24 cruise_shot:47/9 echo_crystal:41/9 return_blade:32/5 star_rain:28/31 | shadow_spike:2
+p4	JOIN	33	5632	490	319	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	232	714	195	345	0	0	0	57.4	42.1	3633	98	222	253	239	0	bloodfrost:65/19 crescent_gun:65/65 crossfire:73/59 cruise_shot:85/24 echo_crystal:80/27 return_blade:68/8 star_rain:54/117 | shadow_spike:3
+sync p2 vs HOST: spawns 232/232 dmgEvents 714/714 deaths 195/195 dup 0
+sync p3 vs HOST: spawns 232/232 dmgEvents 714/714 deaths 195/195 dup 0
+sync p4 vs HOST: spawns 232/232 dmgEvents 714/714 deaths 195/195 dup 0
+  P2: [NET][WARPAUDIT] rejoin moved 121.1m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P2: [NET][PLAYER] [REJOIN] order for P2: place at 3202 (serial 8)
+  P2: [NET][REJOIN] P2 placed at 3202 (moved 164m, waited 0.00s) serial 8
+  P2: [NET][WARPAUDIT] rejoin moved 164.3m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 1042 (serial 2)
+  P3: [NET][REJOIN] P3 placed at 1042 (moved 119m, waited 0.00s) serial 2
+  P3: [NET][WARPAUDIT] rejoin moved 118.5m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 3191 (serial 6)
+  P3: [NET][REJOIN] P3 placed at 3191 (moved 284m, waited 0.00s) serial 6
+  P3: [NET][WARPAUDIT] rejoin moved 284.3m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P3: [NET][PLAYER] [REJOIN] order for P3: place at 4206 (serial 9)
+  P3: [NET][REJOIN] P3 placed at 4206 (moved 235m, waited 0.00s) serial 9
+  P3: [NET][WARPAUDIT] rejoin moved 234.6m -> distance +1.96m, EXP +2.0, distance MILE base +0.020, ledger walked +1.96m (from before the move to 2 frames after)
+  P4: [NET][PLAYER] [REJOIN] order for P4: place at 3191 (serial 7)
+  P4: [NET][REJOIN] P4 placed at 3191 (moved 82m, waited 0.00s) serial 7
+  P4: [NET][WARPAUDIT] rejoin moved 82.4m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P4: [NET][PLAYER] [REJOIN] order for P4: place at 4420 (serial 10)
+  P4: [NET][REJOIN] P4 placed at 4420 (moved 133m, waited 0.00s) serial 10
+  P4: [NET][WARPAUDIT] rejoin moved 133.4m -> distance +1.50m, EXP +1.8, distance MILE base +0.015, ledger walked +1.50m (from before the move to 2 frames after)
+  P4: [NET][PLAYER] [REJOIN] order for P4: place at 5230 (serial 11)
+  P4: [NET][REJOIN] P4 placed at 5230 (moved 180m, waited 0.00s) serial 11
+  P4: [NET][WARPAUDIT] rejoin moved 180.2m -> distance +0.29m, EXP +0.4, distance MILE base +0.003, ledger walked +0.29m (from before the move to 2 frames after)
+  P4: [NET][PLAYER] [REJOIN] order for P4: place at 5757 (serial 12)
+  P4: [NET][REJOIN] P4 placed at 5757 (moved 157m, waited 0.00s) serial 12
+  P4: [NET][WARPAUDIT] rejoin moved 156.8m -> distance +1.50m, EXP +1.8, distance MILE base +0.015, ledger walked +1.50m (from before the move to 2 frames after)
+==== n8_coop_homing_online NP=8 online coop 8min 21:06
+== natn NP=8 (online coop) after 440s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=464 maxStepErr=14.034 maxStep=4.3 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=461 maxStepErr=18.133 maxStep=4.9 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=464 maxStepErr=1.939 maxStep=4.18 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=465 maxStepErr=1.988 maxStep=4.14 | Exception 0
+p5_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=462 maxStepErr=4.957 maxStep=4.92 | Exception 0
+p6_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=1 remoteShownSeconds=442 maxStepErr=2.060 maxStep=4.15 | Exception 1
+p7_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=464 maxStepErr=2.096 maxStep=4.68 | Exception 0
+p8_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=461 maxStepErr=20.035 maxStep=4.4 | Exception 0
+player	role	samples	lastDist	fired	hits	orbitHits	orbitChance	orbitHitEnemies	def	shieldBlocks	reflects	erased	armorUses	copies	converge	marks	weave	burn	chill	bolt	lifesteal	spawns	dmgEvents	deaths	reqSent	reqApplied	reqIgnored	dup	fpsAvg	fpsMin	worstMs	slow50	unityMBfirst	unityMBmax	unityMBlast	exceptions	cards
+p1	HOST	32	5551	60	35	0	0	0	0	0	0	0	0	78	0	6	0	0	0	0	0	237	696	204	0	743	606	0	39.5	31.6	2502	596	252	280	275	0	arcane_lantern:20/15 familiar_pact:18/14 guiding_light:14/4 seeker_wings:8/2 | 
+p2	JOIN	32	5398	62	93	0	0	0	0	0	0	0	0	85	0	8	0	0	0	0	0	239	700	206	101	0	0	0	31.3	23.5	2668	1151	223	256	256	0	arcane_lantern:27/25 familiar_pact:23/55 guiding_light:10/11 seeker_wings:2/2 | 
+p3	JOIN	32	5469	131	197	0	0	0	0	0	0	0	0	166	0	23	0	0	0	0	0	239	700	206	220	0	0	0	31.9	25.8	3516	1229	223	257	257	0	arcane_lantern:38/49 familiar_pact:35/95 guiding_light:45/40 seeker_wings:13/13 | 
+p4	JOIN	32	6080	151	211	0	0	0	0	0	0	0	0	196	0	23	0	0	0	0	0	239	701	207	234	0	0	0	31.6	26.0	4183	1307	222	254	242	0	arcane_lantern:50/61 familiar_pact:45/105 guiding_light:47/39 seeker_wings:9/6 | 
+p5	JOIN	32	5456	117	157	0	0	0	0	0	0	0	0	155	0	15	0	0	0	0	0	239	701	207	172	0	0	0	31.5	24.6	5199	1369	223	255	254	0	arcane_lantern:44/50 familiar_pact:38/78 guiding_light:32/27 seeker_wings:3/2 | 
+p6	HOST	33	5976	168	260	0	0	0	0	0	0	0	0	216	0	25	0	0	0	0	0	251	718	212	269	0	0	0	31.2	25.2	8582	1155	223	247	239	1	arcane_lantern:58/75 familiar_pact:48/122 guiding_light:47/48 seeker_wings:15/15 | 
+p7	JOIN	32	5772	176	235	0	0	0	0	0	0	0	0	230	0	15	0	0	0	0	0	239	700	206	250	0	0	0	30.2	19.2	9098	1047	223	255	241	0	arcane_lantern:66/81 familiar_pact:54/113 guiding_light:47/33 seeker_wings:9/8 | 
+p8	JOIN	32	5849	97	132	0	0	0	0	0	0	0	0	128	0	11	0	0	0	0	0	245	701	207	143	0	0	0	30.0	8.4	10432	1518	222	257	257	0	arcane_lantern:35/37 familiar_pact:31/61 guiding_light:22/22 seeker_wings:9/12 | 
+sync p2 vs HOST: spawns 239/237 dmgEvents 700/696 deaths 206/204 dup 0
+sync p3 vs HOST: spawns 239/237 dmgEvents 700/696 deaths 206/204 dup 0
+sync p4 vs HOST: spawns 239/237 dmgEvents 701/696 deaths 207/204 dup 0
+sync p5 vs HOST: spawns 239/237 dmgEvents 701/696 deaths 207/204 dup 0
+sync p6 vs HOST: spawns 251/237 dmgEvents 718/696 deaths 212/204 dup 0
+sync p7 vs HOST: spawns 239/237 dmgEvents 700/696 deaths 206/204 dup 0
+sync p8 vs HOST: spawns 245/237 dmgEvents 701/696 deaths 207/204 dup 0
+  P6: [NET][WARPAUDIT] rejoin moved 127.1m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P6: [NET][PLAYER] [REJOIN] order for P8: place at 5184 (serial 15)
+  P6: [NET][REJOIN] P8 placed at 5184 (moved 91m, waited 0.12s) serial 15
+  P6: [NET][WARPAUDIT] rejoin moved 91.4m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P6: [NET][PLAYER] [REJOIN] order for P8: place at 5524 (serial 22)
+  P6: [NET][REJOIN] P8 placed at 5524 (moved 233m, waited 0.00s) serial 22
+  P6: [NET][WARPAUDIT] rejoin moved 232.5m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P6: [NET][PLAYER] [REJOIN] order for P8: place at 7646 (serial 23)
+  P6: [NET][REJOIN] P8 placed at 7646 (moved 2027m, waited 0.00s) serial 23
+  P6: [NET][WARPAUDIT] rejoin moved 2027.1m -> distance +6.29m, EXP +6.3, distance MILE base +0.063, ledger walked +6.29m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P6: place at 5184 (serial 13)
+  P7: [NET][REJOIN] P6 placed at 5184 (moved 86m, waited 0.11s) serial 13
+  P7: [NET][WARPAUDIT] rejoin moved 85.8m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P6: place at 7488 (serial 21)
+  P7: [NET][REJOIN] P6 placed at 7488 (moved 2003m, waited 0.00s) serial 21
+  P7: [NET][WARPAUDIT] rejoin moved 2002.6m -> distance +6.02m, EXP +6.0, distance MILE base +0.060, ledger walked +6.02m (from before the move to 2 frames after)
+  P7: [NET][PLAYER] [REJOIN] order for P6: place at 8267 (serial 28)
+  P7: [NET][REJOIN] P6 placed at 8267 (moved 92m, waited 0.00s) serial 28
+  P7: [NET][WARPAUDIT] rejoin moved 92.0m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P8: [NET][PLAYER] [REJOIN] order for P7: place at 1059 (serial 3)
+  P8: [NET][REJOIN] P7 placed at 1059 (moved 90m, waited 0.00s) serial 3
+  P8: [NET][WARPAUDIT] rejoin moved 90.1m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+  P8: [NET][PLAYER] [REJOIN] order for P7: place at 5184 (serial 14)
+  P8: [NET][REJOIN] P7 placed at 7232 (moved 229m, waited 0.02s) serial 14
+  P8: [NET][WARPAUDIT] rejoin moved 229.4m -> distance +0.00m, EXP +0.0, distance MILE base +0.000, ledger walked +0.00m (from before the move to 2 frames after)
+== all done 21:18

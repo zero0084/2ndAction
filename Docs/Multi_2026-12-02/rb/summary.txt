@@ -1,0 +1,20 @@
+==== n2_coop_none 22:37
+== natn NP=2 (local coop) after 495s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=463 maxStepErr=0.762 maxStep=2.07 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=462 maxStepErr=4.473 maxStep=4.02 | Exception 0
+==== n4_coop_none 22:45
+== natn NP=4 (local coop) after 475s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=467 maxStepErr=0.705 maxStep=3.60 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=460 maxStepErr=3.793 maxStep=4.94 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=466 maxStepErr=3.736 maxStep=3.58 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=470 maxStepErr=3.769 maxStep=3.33 | Exception 0
+==== n8_coop_none 22:54
+== natn NP=8 (local coop) after 405s
+p1_host: SUMMARY reason=NAT time limit 8 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=461 maxStepErr=2.905 maxStep=3.82 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=462 maxStepErr=2.257 maxStep=4.21 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=461 maxStepErr=2.868 maxStep=4.58 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=465 maxStepErr=2.739 maxStep=4.16 | Exception 0
+p5_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=461 maxStepErr=2.980 maxStep=4.72 | Exception 0
+p6_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=465 maxStepErr=2.737 maxStep=3.83 | Exception 0
+p7_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=463 maxStepErr=2.452 maxStep=4.87 | Exception 0
+p8_join: SUMMARY reason=NAT time limit 8 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=465 maxStepErr=1.643 maxStep=3.87 | Exception 0

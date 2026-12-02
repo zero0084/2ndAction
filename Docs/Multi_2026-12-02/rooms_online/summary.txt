@@ -1,0 +1,62 @@
+== R1 full / in progress (online)
+  fourth_inrun.log: SUMMARY reason=ONLINE connect failed role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep=0.000 | players  | exc 0
+      1 [NETTEST] utc=10:22:20.639 ONLINE FIND #22: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35081' coop 2/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:22:17.889 ONLINE FIND #21: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35081' coop 2/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:22:15.141 ONLINE FIND #20: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35081' coop 2/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:22:12.374 ONLINE FIND #19: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35081' coop 2/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:22:09.625 ONLINE FIND #18: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35081' coop 2/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:22:06.793 ONLINE FIND #17: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35081' coop 2/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+  host.log: SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=2 remoteShownSeconds=88 maxStepErr=0.390 maxStep=1.026 bac | players players=1/8 | exc 0
+      4 Unity.Netcode.NetworkConnectionManager:InvokeOnClientDisconnectCallback (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManage
+      3 [NET][PLAYER] Damage claim P2 src=AutoTestChoiceClaim kind=Environment id=0 REJECTED: choosing card (paused in place)
+      3 Unity.Netcode.NetworkConnectionManager:OnClientDisconnectFromServer (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs
+      3 Unity.Netcode.NetworkConnectionManager:DisconnectEventHandler (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs:672)
+      2 NetSession:OnClientDisconnected (ulong) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetSession.cs:430)
+      1 [Reward] MILE share 1/3 -> 1/2 (1 player(s) left/disconnected); distance so far 164m stays at the old share (banked 54.8m)
+  join.log: SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=87 maxStepErr=0.290 maxStep=1.424 bac | players players=3/8 | exc 2
+      1 [Reward] MILE share 1/3 -> 1/2 (1 player(s) left/disconnected); distance so far 162m stays at the old share (banked 54.0m)
+      1 [NET] Disconnected after local leave (clientId=1)
+      1 [NETTEST] utc=10:22:22.688 CHOICE PROBE me=P2 hp 50->50 claimRejected=0
+      1 [NETTEST] utc=10:21:57.392 CHOICECHK role=JOIN me=P2 window=2.05s localMaxMove=0.000 localDistGain=0.000 remoteMove=13.63 enemyMove=1713.89 targetedWhileChoosing=0 hpLossWhileChoosing=0 probe=
+      1 [NETTEST] utc=10:21:48.977 CHOICE PROBE me=P2 hp 50->50 claimRejected=0
+      1 [NETTEST] utc=10:21:24.149 CHOICECHK role=JOIN me=P2 window=2.25s localMaxMove=0.000 localDistGain=0.000 remoteMove=13.08 enemyMove=826.79 targetedWhileChoosing=0 hpLossWhileChoosing=0 probe=[
+  third_lobby.log: SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=29 maxStepErr=0.376 maxStep=0.732 bac | players players=3/8 | exc 0
+      1 [NET] Disconnected after local leave (clientId=2)
+      1 [NETTEST] utc=10:21:15.384 CHOICECHK role=JOIN me=P3 window=2.20s localMaxMove=0.000 localDistGain=0.000 remoteMove=11.00 enemyMove=0.00 targetedWhileChoosing=0 hpLossWhileChoosing=0 probe=[hp
+      1 [NETTEST] utc=10:21:14.917 CHOICE EXIT PROBE me=P3 0.3s after close: hp 50->50 claimRejected=0 graceRejects=0
+      1 [NETTEST] utc=10:21:13.436 CHOICE PROBE me=P3 hp 50->50 claimRejected=0
+      1 Unity.Netcode.Transports.UTP.UnityTransport:DisconnectLocalClient () (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Transports/UTP/UnityTransport.cs:1478)
+      1 Unity.Netcode.NetworkConnectionManager:InvokeOnClientDisconnectCallback (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManage
+== R3 two runs in one room (online)
+== natn NP=2 (online coop) after 470s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=2 remoteShownSeconds=382 maxStepErr=0.312 maxStep=1.022 backSteps=63 | Exception 0
+NATRESULT run=0 me=P1 kind=win(take home) shownMile=182 walletShown=262 savedMile=262 runMile=182 dist=1082.6 hud=1103.2 lv=6 up=6 kills=21 bkills=1 reason= share=2 vs=- rows=[P1:Escaped:1095.3/1095.3:k21:b1 P2:Escaped:1117.2/1117.2:k21:b0] ops=75/77/miss2
+NATRESULT run=1 me=P1 kind=win(take home) shownMile=198 walletShown=460 savedMile=460 runMile=198 dist=1083.4 hud=1083.4 lv=6 up=5 kills=31 bkills=0 reason= share=2 vs=- rows=[P1:Escaped:1118.8/1118.8:k31:b0 P2:Escaped:1056.1/1056.1:k18:b1] ops=152/154/miss2
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=386 maxStepErr=1.455 maxStep=1.946 backSteps=41 | Exception 1
+NATRESULT run=0 me=P2 kind=win(take home) shownMile=183 walletShown=243 savedMile=243 runMile=183 dist=1104.7 hud=1103.2 lv=6 up=5 kills=21 bkills=0 reason= share=2 vs=- rows=[P1:Escaped:1095.3/1095.3:k21:b1 P2:Escaped:1117.2/1117.2:k21:b0] ops=53/55/miss2
+NATRESULT run=1 me=P2 kind=win(take home) shownMile=198 walletShown=441 savedMile=441 runMile=198 dist=1020.7 hud=1083.4 lv=6 up=5 kills=18 bkills=1 reason= share=2 vs=- rows=[P1:Escaped:1118.8/1118.8:k31:b0 P2:Escaped:1056.1/1056.1:k18:b1] ops=110/113/miss3
+[C2NET] cards applied guard_ring:9,cruise_shot:9 authority=True multi=True
+[C2NET] cards applied guard_ring:9,cruise_shot:9 authority=True multi=True
+[C2NET] cards applied steel_cage:9,arcane_lantern:9 authority=False multi=True
+[C2NET] cards applied steel_cage:9,arcane_lantern:9 authority=False multi=True
+== R5 crash then try to rejoin mid-run (online)
+  killed JOIN at +90s
+  host.log: SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=61 maxStepErr=0.454 maxStep=1.135 bac | players players=1/8 | exc 0
+      2 Unity.Netcode.NetworkConnectionManager:DisconnectEventHandler (ulong) (at ./Library/PackageCache/com.unity.netcode.gameobjects@297aac4ac093/Runtime/Connection/NetworkConnectionManager.cs:672)
+      1 [Reward] MILE share 1/2 -> 1/1 (1 player(s) left/disconnected); distance so far 327m stays at the old share (banked 163.3m)
+      1 [ONLINE] Player removed after disconnect (2/8)
+      1 [NET][PLAYER] P2 disconnected -> excluded (state=Out, distance=283.7m)
+      1 [NET][PLAYER] Damage claim P2 src=AutoTestChoiceExitClaim kind=Environment id=0 REJECTED: just closed the card choice (0.30s ago)
+      1 [NET][PLAYER] Damage claim P2 src=AutoTestChoiceClaim kind=Environment id=0 REJECTED: choosing card (paused in place)
+  join.log:  | players players=2/8 | exc 0
+      1 [NETTEST] utc=10:33:24.736 CHOICECHK role=JOIN me=P2 window=2.12s localMaxMove=0.000 localDistGain=0.000 remoteMove=10.85 enemyMove=0.00 targetedWhileChoosing=0 hpLossWhileChoosing=0 probe=[hp
+      1 [NETTEST] utc=10:33:21.738 CHOICE EXIT PROBE me=P2 0.3s after close: hp 50->50 claimRejected=0 graceRejects=0
+      1 [NETTEST] utc=10:33:20.338 CHOICE PROBE me=P2 hp 50->50 claimRejected=0
+  join_again.log: SUMMARY reason=ONLINE connect failed role=JOIN exceptions=0 errors=0 remoteShownSeconds=0 maxStepErr=0.000 maxStep=0.000 | players  | exc 0
+      1 [NETTEST] utc=10:34:58.618 ONLINE FIND #22: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35085' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:34:55.735 ONLINE FIND #21: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35085' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:34:53.002 ONLINE FIND #20: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35085' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:34:50.253 ONLINE FIND #19: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35085' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:34:47.503 ONLINE FIND #18: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35085' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 [NETTEST] utc=10:34:44.753 ONLINE FIND #17: 1 rooms (mode coop) status=Ready FOUND 'QAROOM35085' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+== rooms done

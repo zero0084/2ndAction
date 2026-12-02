@@ -1,0 +1,34 @@
+== F room full / in progress (online)
+== natn NP=2 (online coop) after 370s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=247 maxStepErr=0.396 maxStep=1.188 backSteps=36 | Exception 0
+NATRESULT run=0 me=P1 kind=win(take home) shownMile=236 walletShown=316 savedMile=316 runMile=236 dist=1559.2 hud=1559.2 lv=8 up=7 kills=40 bkills=0 reason= share=2 vs=- rows=[P1:Escaped:1583.2/1583.2:k40:b0 P2:Escaped:1
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=247 maxStepErr=0.487 maxStep=1.286 backSteps=45 | Exception 1
+NATRESULT run=0 me=P2 kind=win(take home) shownMile=236 walletShown=256 savedMile=256 runMile=236 dist=1435.2 hud=1559.2 lv=7 up=7 kills=22 bkills=1 reason= share=2 vs=- rows=[P1:Escaped:1583.2/1583.2:k40:b0 P2:Escaped:1
+p3_extra: NO SUMMARY | Exception 0
+p4_extra: NO SUMMARY | Exception 0
+ p3 (extra):
+ p4 (extra):
+      1 ONLINE FIND #10: 1 rooms (mode coop) status=Ready FOUND 'QANATN22671' coop 2/2 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #11: 1 rooms (mode coop) status=Ready FOUND 'QANATN22671' coop 2/2 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #12: 1 rooms (mode coop) status=Ready FOUND 'QANATN22671' coop 2/2 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #13: 1 rooms (mode coop) status=Ready FOUND 'QANATN22671' coop 2/2 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #14: 1 rooms (mode coop) status=Ready FOUND 'QANATN22671' coop 2/2 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #15: 1 rooms (mode coop) status=Ready FOUND 'QANATN22671' coop 2/2 IN PROGRESS protocol=19 version=2026-12-02 1143
+== K crash then rejoin attempt mid-run (online)
+== natn NP=2 (online coop) after 315s
+p1_host: SUMMARY reason=NAT time limit 5 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=141 maxStepErr=0.368 maxStep=0.84 | Exception 0
+p2_again: NO SUMMARY | Exception 0
+p2_join: NO SUMMARY | Exception 0
+t=150 force-kill p2 (windows pid 24572) 成功: PID 24572 のプロセスは強制終了されました。
+ p2 again:
+      1 ONLINE FIND #10: 1 rooms (mode coop) status=Ready FOUND 'QANATN22524' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #11: 1 rooms (mode coop) status=Ready FOUND 'QANATN22524' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #12: 1 rooms (mode coop) status=Ready FOUND 'QANATN22524' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #13: 1 rooms (mode coop) status=Ready FOUND 'QANATN22524' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #14: 1 rooms (mode coop) status=Ready FOUND 'QANATN22524' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+      1 ONLINE FIND #15: 1 rooms (mode coop) status=Ready FOUND 'QANATN22524' coop 1/8 IN PROGRESS protocol=19 version=2026-12-02 1143
+[Reward] MILE share for this run: 1/2 (Coop)
+[NET][ENEMY] Death id=1 type=goblin cause=hit share=1/2 rewardee=P2
+[NET][REWARD] kill id=1 reward applied share=1/2 mine=False base=5.00 runMile=2 carry=0.500 (HOST)
+[NET][ENEMY] Death id=2 type=goblin cause=hit share=1/2 rewardee=P2
+== rooms b done
