@@ -917,7 +917,7 @@ public class NetAttackSync : MonoBehaviour
         try { pc.TakeDamage(source: $"Net{t.Type}#{id}"); }
         finally { NetMatch.ClearClaimContext(); }
         bool sent = NetMatch.Instance != null && NetMatch.Instance.StatClaimsSent > sentBefore;
-        if (!sent) Log($"touch attackId={id} no claim (local: invincible={pc.IsHitInvincible} reacting={pc.IsReacting} shield/lock/pending) - same as single player");
+        if (!sent) Log($"touch attackId={id} no claim (local: invincible={pc.IsHitInvincible} reacting={pc.IsReacting} shield/lock/pending) - same as single player; why={pc.NetNoClaimReason()}");
     }
 
     public string DebugSummary()

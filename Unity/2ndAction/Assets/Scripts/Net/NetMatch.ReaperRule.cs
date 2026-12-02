@@ -18,6 +18,30 @@ public partial class NetMatch
 
     static bool IsReaperNoReviveStage(string stageId) => stageId == "wasteland_road" || stageId == "natural_cave" || stageId == "sky_corridor";
 
+    // 2026-12-02 マルチ総合試験(不具合): 死神(時間制/100,000m)が他の端末の人を捕まえて大鎌を振っても、その人の端末では当たらなかった。
+    //  原因: 死神は HOST の画面の分身(通信の遅れの分だけ本人より後ろ)を追って 1.3m まで詰めるが、本人の端末の大鎌のミラーは
+    //  その死神の位置に付くので、本当の体(遅れ × 速さ だけ前)に届かない(VERSUS 4回で JOIN への死神の被弾 0、HOST は毎回脱落)。
+    //  直し: HOST の死神が他の端末の人を捕まえて振った時は、HOST がその人への被弾を確定する(落石の HostDamageRemoteInRange と同じ経路)。
+    //  選択中/無敵中/倒れている人は当てない。死神の攻撃として扱う(HP 0 なら復活不可の規則)。本人の端末のミラーが後から触れても、
+    //  HOST の無敵時間で二重にはならない。
+    public static int ReaperRemoteStrikes { get; private set; } // 確認用
+    public static bool HostReaperStrikeRemote(Transform target, int amount, string source)
+    {
+        if (Instance == null || !NetCombat.Authority || target == null) return false;
+        foreach (NetPlayer p in NetPlayer.All)
+        {
+            if (p == null || p.IsOwner || p.Avatar == null || p.Avatar.transform != target) continue;
+            Rec rec = Get(p.PlayerNumber);
+            if (rec == null || rec.State != PState.Alive || rec.Choosing) return false;
+            if (Time.realtimeSinceStartup < rec.InvulnUntil) return false;
+            ReaperRemoteStrikes++;
+            Instance.ApplyHostDamage(rec, false, 1.5f, source + "(host-judged)", Mathf.Max(1, amount), fromReaper: true);
+            Instance.SendHitResult(rec, -1, true, false, 1f, 0f, source);
+            return true;
+        }
+        return false;
+    }
+
     // この規則が効くラン(マルチ・通常の3マップ)
     public static bool ReaperNoReviveApplies
     {

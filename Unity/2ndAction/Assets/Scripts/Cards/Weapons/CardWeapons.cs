@@ -109,13 +109,40 @@ public class CardWeapons : MonoBehaviour
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
     // 開発用(マルチの試験): -c2Cards id:lv,id:lv … ランが始まったらこの端末のプレイヤーへカードを足す / 30秒ごとに数を記録([C2NET])
     static string devCards; static bool devApplied; static float devLogAt, devProbeAt;
+    // 2026-12-02 マルチ総合試験: -c2NoProbe 1(JOIN の20秒ごとの試しの被弾を止める)/ -c2Log 秒(記録の間隔)
+    static bool devNoProbe; static float devLogEvery = 30f;
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
-    static void DevArgs() { var a = QaArgs.All; for (int i = 0; i < a.Length - 1; i++) if (a[i] == "-c2Cards") devCards = a[i + 1]; }
+    static void DevArgs()
+    {
+        var a = QaArgs.All;
+        for (int i = 0; i < a.Length - 1; i++)
+        {
+            if (a[i] == "-c2Cards") devCards = a[i + 1];
+            if (a[i] == "-c2NoProbe") devNoProbe = a[i + 1] != "0";
+            if (a[i] == "-c2Log" && float.TryParse(a[i + 1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out float s)) devLogEvery = Mathf.Max(2f, s);
+        }
+    }
+    // 回る刃の「当たる機会」: 刃の届く所(半径 + 体の分)に入った敵(別々の数)/ 刃が当たった敵(別々の数)
+    static readonly HashSet<Component> devOrbitChance = new HashSet<Component>(), devOrbitHitSet = new HashSet<Component>();
+    static readonly List<Component> devBuf = new List<Component>();
+    static int devFrames; static float devDtSum, devDtMax; static int devSlow;
+    public static void DevNoteOrbitHit(Component v) { if (v != null) devOrbitHitSet.Add(v); }
+    void DevSample()
+    {
+        devFrames++; float dt = Time.unscaledDeltaTime; devDtSum += dt; if (dt > devDtMax) devDtMax = dt; if (dt > 0.05f) devSlow++;
+        var pc = PlayerController.Instance;
+        if (pc == null || CardOrbit.All.Count == 0 || GM == null || !GM.HasStarted) return;
+        float r = 0f; foreach (var o in CardOrbit.All) if (o != null) r = Mathf.Max(r, o.radius);
+        devBuf.Clear();
+        CardProcs.CollectTargets(pc.transform.position + Vector3.up * 0.9f, r + 0.9f, devBuf, true);
+        foreach (var c in devBuf) if (c != null && Targetable(c)) devOrbitChance.Add(c);
+    }
     void DevTick()
     {
         var gm = GM;
         if (devCards == null || gm == null) return;
-        if (!gm.HasStarted) { devApplied = false; return; }
+        DevSample();
+        if (!gm.HasStarted) { if (devApplied) { devOrbitChance.Clear(); devOrbitHitSet.Clear(); } devApplied = false; return; }
         if (!devApplied && gm.HasStarted && Time.timeSinceLevelLoad > 3f)
         {
             devApplied = true;
@@ -129,12 +156,29 @@ public class CardWeapons : MonoBehaviour
             Debug.Log($"[C2NET] cards applied {devCards} authority={NetCombat.Authority} multi={NetRunLauncher.IsMultiplayerRun}");
         }
         // JOIN の防御カードの確かめ: 20秒ごとに敵の弾の被弾を1回(本当の被弾と同じ入口 → 軽減の倍率が HOST への申告に乗る)
-        if (JoinSide && devApplied && Time.time >= devProbeAt && PlayerController.Instance != null)
+        if (!devNoProbe && JoinSide && devApplied && Time.time >= devProbeAt && PlayerController.Instance != null)
         {
             devProbeAt = Time.time + 20f;
             if (devProbeAt > 25f) { PlayerController.Instance.TakeDamage(false, "Fireball:C2Probe", CombatScale.PlayerHit); Debug.Log($"[C2NET] join probe Fireball (TakeDamage -> HOST へ申告) claimMul={CardDefense.ClaimMul("HPZero:Fireball:C2Probe"):0.###}"); }
         }
-        if (Time.time >= devLogAt) { devLogAt = Time.time + 30f; Debug.Log($"[C2NET] fired={Fired} hits={HitsBy.Values.Sum()} dmg={DamageBy.Values.Sum()} live={CardShot.Live.Count} orbits={CardOrbit.All.Count} orbitHits={CardOrbit.HitsTotal} join={JoinSide} defReduced={CardDefense.Reduced} hostJoinReduced={CardDefense.JoinClaimsReduced}"); }
+        if (Time.time >= devLogAt)
+        {
+            devLogAt = Time.time + devLogEvery;
+            Debug.Log($"[C2NET] fired={Fired} hits={HitsBy.Values.Sum()} dmg={DamageBy.Values.Sum()} live={CardShot.Live.Count} orbits={CardOrbit.All.Count} orbitHits={CardOrbit.HitsTotal} join={JoinSide} defReduced={CardDefense.Reduced} hostJoinReduced={CardDefense.JoinClaimsReduced}");
+            // 2026-12-02 マルチ総合試験: カードごと・回る刃の機会・防御/反射/属性・敵の同期の数・フレーム時間・メモリ
+            var nc = NetCombat.Instance;
+            int blades = 0; foreach (var o in CardOrbit.All) if (o != null) blades += o.Count;
+            Debug.Log($"[C2MP] t={Time.time:0} dist={gm.MaxDistance:0} join={JoinSide} " +
+                $"by=[{string.Join(" ", FiredBy.OrderBy(k => k.Key).Select(k => k.Key + ":" + k.Value + "/" + (HitsBy.TryGetValue(k.Key, out int h) ? h : 0)))}] " +
+                $"orbitBy=[{string.Join(" ", HitsBy.Where(k => !FiredBy.ContainsKey(k.Key)).OrderBy(k => k.Key).Select(k => k.Key + ":" + k.Value))}] " +
+                $"orbitChance={devOrbitChance.Count} orbitHitEnemies={devOrbitHitSet.Count} blades={blades} live={CardShot.Live.Count} " +
+                $"def={CardDefense.Reduced} shieldBlocks={GameManager.ShieldBlocks} reflects={Reflects} erased={BulletsErased} armorUses={ArmorUses} moon={MoonCharges} synergy={SynergyCharges} " +
+                $"copies={Copies} converge={Converges} marks={Marks} spikes={Spikes} weave={WeaveApplied} recast={RecastHelps} pushes={Pushes} " +
+                $"burn={ElementSystem.BurnProcs} chill={ElementSystem.ChillProcs} bolt={ElementSystem.LightningProcs} bleed={ElementSystem.BleedProcs} lifesteal={ElementTelemetry.LifestealHeals} " +
+                $"net[{(nc != null ? $"spawns={nc.StatSpawns} dmgEvents={nc.StatDamageEvents} deaths={nc.StatDeaths} reqSent={nc.StatHitRequestsSent} reqApplied={nc.StatHitRequestsApplied} reqIgnored={nc.StatHitRequestsIgnored} dup={nc.StatDuplicateHits} sig={nc.DebugSignature()}" : "-")}] " +
+                $"fps={(devDtSum > 0f ? devFrames / devDtSum : 0f):0.0} worstMs={devDtMax * 1000f:0} slow50={devSlow} monoMB={System.GC.GetTotalMemory(false) / 1048576} unityMB={UnityEngine.Profiling.Profiler.GetTotalAllocatedMemoryLong() / 1048576} lives={gm.Lives}/{gm.maxLives}");
+            devFrames = 0; devDtSum = 0f; devDtMax = 0f; devSlow = 0;
+        }
     }
 #endif
 
@@ -532,6 +576,9 @@ public class CardWeapons : MonoBehaviour
     public static void OnOrbitHit(CardOrbit o, Component victim, int dmg)
     {
         Tally(o.cardId, dmg);
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        DevNoteOrbitHit(victim);
+#endif
         NoteCardHit(o.cardId, victim, dmg, false);
     }
 

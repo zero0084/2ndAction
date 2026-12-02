@@ -47,6 +47,9 @@ public abstract class ReaperBase : MonoBehaviour
     BossTelegraphMarker scytheMark;
     double reaperX, lastPlayerX;
     bool haveLast;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    float devChaseLogAt;
+#endif
     float escapedTimer, groundY, rootY, nextStrike;
     bool groundKnown, striking;
 
@@ -257,6 +260,14 @@ public abstract class ReaperBase : MonoBehaviour
 
         if (CurrentPhase == Phase.Captured && !striking && Time.time >= nextStrike) StartCoroutine(CaptureStrike());
         UpdateCombat(dt);
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        // 2026-12-02 マルチ総合試験: 追う相手(自分の端末/他の端末)ごとの詰まり方の記録(1秒ごと、マルチだけ)
+        if (NetRunLauncher.IsMultiplayerRun && Time.time >= devChaseLogAt)
+        {
+            devChaseLogAt = Time.time + 1f;
+            Debug.Log($"[ReaperChase] t={Time.time:F1} target={(local ? "local" : "remote")} phase={CurrentPhase} gap={Gap:F1} targetGap={target:F1} actual={actual:F1} cruise={cruise:F1} follow={FollowSpeed:F1} reaper={ReaperSpeed:F1} stunned={Stunned} strikes={Strikes}");
+        }
+#endif
     }
 
     // ===================================================================== //
@@ -396,6 +407,16 @@ public abstract class ReaperBase : MonoBehaviour
         FreezeDiagnostics.LogEvent($"[Reaper] {data.sister} strike gap={Gap:F2} reached={reached}");
         if (reached && !DebugNoReap && !NetRunLauncher.IsMultiplayerRun && ch.captureLethalSolo && player == (PlayerController.Instance != null ? PlayerController.Instance.transform : null))
             GameManager.Instance.ReapPlayer("Reaper:" + data.sister);
+        // 2026-12-02: マルチで HOST の死神が他の端末の人(分身)を捕まえた時は、HOST がその人への被弾を確定する(NetMatch.HostReaperStrikeRemote)。
+        //  自分の端末の人は今までどおり大鎌の判定(BossHitbox)で当たる
+        if (reached && NetRunLauncher.IsMultiplayerRun && NetCombat.Authority && player != null && (PlayerController.Instance == null || player != PlayerController.Instance.transform))
+        {
+            bool hit = NetMatch.HostReaperStrikeRemote(player, BossManager.ScaleDamage(scythe.damageAmount), "BossCombatPart:" + scythe.gameObject.name);
+            FreezeDiagnostics.LogEvent($"[Reaper] {data.sister} remote strike host-judged hit={hit}");
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            Debug.Log($"[ReaperChase] remote strike gap={Gap:F2} host-judged hit={hit}");
+#endif
+        }
         yield return scythe.Strike(1f, 0.28f);
         nextStrike = Time.time + ch.captureRetry;
         striking = false;
