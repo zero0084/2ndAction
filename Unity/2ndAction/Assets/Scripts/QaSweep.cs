@@ -190,6 +190,7 @@ public partial class QaSweep : MonoBehaviour
             if (a[i] == "-qaLdReward") { mode = "ldreward"; dir = a[i + 1]; } // 2026-12-01 ラスダンの MILE ×2 / 敵の攻撃 ×1.1
             if (a[i] == "-qaLdName") { mode = "ldname"; dir = a[i + 1]; } // 2026-12-01 正式名称「終焉ノ路」の表示
             if (a[i] == "-qaCards200") { mode = "cards200"; dir = a[i + 1]; } // 2026-12-01 カード200枚化(新しい50枚・FE・組み合わせ)
+            if (a[i] == "-qaC2Verify") { mode = "c2verify"; dir = a[i + 1]; } // 2026-12-02 確認版の追加確認(CONTINUE/命中率/見やすさ)
             if (a[i] == "-qaC200Shots") { mode = "c200shots"; dir = a[i + 1]; } // 2026-12-01 カード200枚化の見え方の撮影
             if (a[i] == "-qaFinalBoss") { mode = "finalboss"; dir = a[i + 1]; } // 2026-11-06 通常マップの専用ラスボス
             if (a[i] == "-qaMaxSpeed") { mode = "maxspeed"; dir = a[i + 1]; }
@@ -436,6 +437,7 @@ public partial class QaSweep : MonoBehaviour
         else if (mode == "ldreward") yield return LdRewardMode();
         else if (mode == "ldname") yield return LdNameMode();
         else if (mode == "cards200") yield return Cards200Mode();
+        else if (mode == "c2verify") yield return C2VerifyMode();
         else if (mode == "c200shots") yield return Cards200ShotsMode();
         else if (mode == "finalboss") yield return FinalBossMode();
         else if (mode == "maxspeed") yield return MaxSpeedMode();
@@ -1398,6 +1400,15 @@ public partial class QaSweep : MonoBehaviour
         if (yesMeters > 0f) { Check(yesAt >= 0f, "answered YES to ONE MORE MILE and ran on"); yield break; }
         var r = ReaperBase.Active;
         L($"end: gameOver={gm.IsGameOver} distance={gm.MaxDistance:F0}m reaperSpawned={bm.DeathSpawned} reaper={(r != null ? r.GetType().Name : "-")} bossFights={bossFights} defeated={bossKills} forced={bossForced} stuck={stuck} real={Time.realtimeSinceStartup - t0:F0}s");
+        // 2026-12-02: -qaStopAt で途中(例 20,000m)で止めた時は、100,000m まで走った時だけの3項目(死神で終わる / 99関門 / 死神の後の RESULT)を
+        //  不合格に数えず [SKIP] と書く(試験の設定どおりの終了を、不具合と区別するため)。代わりに止めた所までの関門と詰まりを確かめる
+        if (stopAt > 0f && gm.MaxDistance < 99990f)
+        {
+            L($"[SKIP] stopped at {stopAt:F0}m by -qaStopAt (by design): the 100,000m-only checks (reaper ends the run / all 99 gates / RESULT after the reaper) are not run");
+            Check(!gm.IsGameOver && gm.MaxDistance >= stopAt - 1f, $"stopAt: reached {stopAt:F0}m without the run ending ({gm.MaxDistance:F0}m)");
+            Check(bossFights > 0 && bossKills == bossFights && stuck == 0, $"stopAt: every boss gate up to {stopAt:F0}m fought and defeated ({bossKills}/{bossFights}), stuck {stuck}");
+            yield break;
+        }
         Check(gm.IsGameOver && bm.DeathSpawned && gm.MaxDistance >= 99990f, "ran to 100,000m and the reaper ended the run");
         Check(bossKills >= 99, $"all 99 regular boss gates fought and defeated ({bossKills})");
         yield return new WaitForSecondsRealtime(1.5f);

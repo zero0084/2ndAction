@@ -1,0 +1,65 @@
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+== qa: ALL CHECKS PASSED exceptions 0
+[E] guard_ring: Lv9 136 / FE 390
+[E] steel_cage: Lv9 336 / FE 731
+[E] ward_orbit: Lv9 198 / FE 231
+[E] crystal_moon: Lv9 30 / FE 32
+[E] orbit_pact: Lv9 180 / FE 200
+[E] sword_array: Lv9 126 / FE 308
+[B] baseline (main attack only, 10s): 1160
+[B] new guard_ring Lv1: +20 (2.0/s) fps 60.0 live max 0
+[B] new guard_ring Lv5: +198 (19.8/s) fps 59.9 live max 0
+[B] new guard_ring Lv9: +352 (35.2/s) fps 60.0 live max 0
+[B] new steel_cage Lv1: +260 (26.0/s) fps 59.9 live max 0
+[B] new steel_cage Lv5: +477 (47.7/s) fps 60.0 live max 0
+[B] new steel_cage Lv9: +716 (71.6/s) fps 60.0 live max 0
+[B] new ward_orbit Lv1: +205 (20.5/s) fps 60.0 live max 0
+[B] new ward_orbit Lv5: +295 (29.5/s) fps 60.0 live max 0
+[B] new ward_orbit Lv9: +394 (39.4/s) fps 60.0 live max 0
+[B] new crystal_moon Lv1: +-24 (-2.4/s) fps 60.0 live max 0
+[B] new crystal_moon Lv5: +40 (4.0/s) fps 60.0 live max 0
+[B] new crystal_moon Lv9: +60 (6.0/s) fps 60.0 live max 0
+[B] new sword_array Lv1: +170 (17.0/s) fps 59.9 live max 1
+[B] new sword_array Lv5: +185 (18.5/s) fps 60.0 live max 1
+[B] new sword_array Lv9: +288 (28.8/s) fps 60.0 live max 1
+guard_ring	1	0		dmg:guard_ring	44	0	11	44	5
+guard_ring	5	0		dmg:guard_ring	120	0	20	120	5
+guard_ring	9	0		dmg:guard_ring	160	0	20	160	5
+steel_cage	1	0		dmg:steel_cage	135	0	27	135	5
+steel_cage	5	0		dmg:steel_cage	234	0	26	234	5
+steel_cage	9	0		dmg:steel_cage	406	0	29	406	5
+ward_orbit	1	0		dmg:ward_orbit	115	0	23	115	5
+ward_orbit	5	0		dmg:ward_orbit	161	0	23	161	5
+ward_orbit	9	0		dmg:ward_orbit	225	0	25	225	5
+crystal_moon	1	0		dmg:crystal_moon	12	0	4	12	5
+crystal_moon	5	0		dmg:crystal_moon	12	0	3	12	5
+crystal_moon	9	0		dmg:crystal_moon	18	0	3	18	5
+orbit_pact	1	0	guard_ring	dmg:guard_ring	154	0	22	154	5
+orbit_pact	5	0	guard_ring	dmg:guard_ring	184	0	23	184	5
+orbit_pact	9	0	guard_ring	dmg:guard_ring	189	0	21	189	5
+sword_array	1	0		dmg:sword_array	75	1	14	75	5
+sword_array	5	0		dmg:sword_array	119	1	16	119	5
+sword_array	9	0		dmg:sword_array	126	2	12	126	5
+guard_ring	9	0		dmg:guard_ring	136	0	17	136	4.5
+guard_ring	9	1		dmg:guard_ring	390	0	39	390	4.5
+steel_cage	9	0		dmg:steel_cage	336	0	25	344	4.5
+steel_cage	9	1		dmg:steel_cage	731	0	43	731	4.5
+ward_orbit	9	0		dmg:ward_orbit	198	0	22	198	4.5
+ward_orbit	9	1		dmg:ward_orbit	231	0	21	231	4.5
+crystal_moon	9	0		dmg:crystal_moon	30	0	5	30	4.5
+crystal_moon	9	1		dmg:crystal_moon	32	0	4	32	4.5
+orbit_pact	9	0	guard_ring	dmg:guard_ring	180	0	20	180	4.5
+orbit_pact	9	1	guard_ring	dmg:guard_ring	200	0	20	200	4.5
+sword_array	9	0		dmg:sword_array	126	2	12	126	4.5
+sword_array	9	1		dmg:sword_array	308	2	24	308	4.5
+-- host.log
+[C2NET] fired=0 hits=0 dmg=0 live=0 orbits=2 orbitHits=0 join=False defReduced=0 hostJoinReduced=0
+me=P1 alive=3 [30:14 31:19 32:19] spawns=32 dmgEvents=61 deaths=29 reqSent=0 reqApplied=61 reqIgnored=5 dup=0 kills(local)=0 bossKills(local)=0
+[NETTEST] utc=01:22:41.885 SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=117 maxStepErr=0.278 maxStep=0.554 backS
+Exception lines 0
+-- join.log
+[C2NET] fired=0 hits=37 dmg=241 live=0 orbits=2 orbitHits=37 join=True defReduced=0 hostJoinReduced=0
+me=P2 alive=3 [30:14 31:19 32:19] spawns=32 dmgEvents=61 deaths=29 reqSent=66 reqApplied=0 reqIgnored=0 dup=0 kills(local)=29 bossKills(local)=0
+[NETTEST] utc=01:22:41.866 SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=117 maxStepErr=0.145 maxStep=0.440 backS
+Exception lines 0
+== done

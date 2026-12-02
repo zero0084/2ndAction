@@ -1,0 +1,55 @@
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+== K: ALL CHECKS PASSED exceptions 0
+== done
+-- host.log
+ONLINE CREATE ok=True in 18.52s
+[C2NET] fired=97 hits=92 dmg=881 live=1 orbits=2 orbitHits=9 join=False defReduced=0 hostJoinReduced=1
+[C2NET] fired=122 hits=117 dmg=1102 live=1 orbits=2 orbitHits=12 join=False defReduced=0 hostJoinReduced=1
+[NETTEST] utc=23:56:40.877 SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=145 maxStepErr=1.380 maxStep=1.412 backSteps=7/8805 sigA=65:DE561F1D sigB= sigC= ping avg=
+Exception lines 0
+-- join.log
+ONLINE JOIN ok=True in 3.86s
+[C2NET] join probe Fireball (TakeDamage -> HOST へ申告) claimMul=0.4
+[C2NET] fired=49 hits=21 dmg=325 live=0 orbits=1 orbitHits=0 join=True defReduced=0 hostJoinReduced=0
+[NETTEST] utc=23:56:40.878 SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=145 maxStepErr=0.266 maxStep=0.884 backSteps=5/8807 sigA=65:DE561F1D sigB= sigC= ping avg=
+Exception lines 0
+== V_land: ALL CHECKS PASSED exceptions 0
+== V_port: ALL CHECKS PASSED exceptions 0
+== done
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+-- online2 host.log
+ONLINE CREATE ok=True in 15.93s
+[C2NET] fired=54 hits=103 dmg=957 live=0 orbits=2 orbitHits=7 join=False defReduced=0 hostJoinReduced=1
+me=P1 alive=2 [48:19 49:19] spawns=49 dmgEvents=124 deaths=47 reqSent=0 reqApplied=17 reqIgnored=10 dup=0 kills(local)=34 bossKills(local)=0
+[NETTEST] utc=00:11:27.567 SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=146 maxStepErr=0.270 maxStep=0.550 backSteps=4/8929 sigA=64:
+Exception lines 0
+-- online2 join.log
+ONLINE JOIN ok=True in 3.87s
+[C2NET] fired=51 hits=27 dmg=417 live=0 orbits=1 orbitHits=0 join=True defReduced=0 hostJoinReduced=0
+me=P2 alive=2 [48:19 49:19] spawns=49 dmgEvents=124 deaths=47 reqSent=27 reqApplied=0 reqIgnored=0 dup=0 kills(local)=13 bossKills(local)=0
+[NETTEST] utc=00:11:27.584 SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=147 maxStepErr=0.296 maxStep=1.022 backSteps=4/8923 sigA=64:
+Exception lines 0
+== V_land: ALL CHECKS PASSED exceptions 0
+== V_port: ALL CHECKS PASSED exceptions 0
+-- online3 (JOIN leads) host.log
+ONLINE CREATE ok=True in 18.37s
+[C2NET] fired=8 hits=14 dmg=131 live=0 orbits=0 orbitHits=0 join=False defReduced=0 hostJoinReduced=1
+me=P1 alive=0 [] spawns=43 dmgEvents=84 deaths=43 reqSent=0 reqApplied=70 reqIgnored=25 dup=0 kills(local)=5 bossKills(local)=0
+[NETTEST] utc=00:21:48.420 SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=143 maxStepErr=0.339 maxStep=0.444 backSteps=4/8789 sigA=67:
+Exception lines 0
+-- online3 (JOIN leads) join.log
+ONLINE JOIN ok=True in 4.43s
+[C2NET] fired=57 hits=72 dmg=972 live=0 orbits=2 orbitHits=36 join=True defReduced=0 hostJoinReduced=0
+me=P2 alive=0 [] spawns=43 dmgEvents=84 deaths=43 reqSent=95 reqApplied=0 reqIgnored=0 dup=0 kills(local)=38 bossKills(local)=0
+[NETTEST] utc=00:21:48.420 SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=146 maxStepErr=0.338 maxStep=0.501 backSteps=4/8894 sigA=67:
+Exception lines 0
+BuildAndroid: probe result=Succeeded size=2580780241 path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/SizeProbe/c2verify.apk split=False
+== done
+== F:  exceptions 0
+== done
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+== done
+BuildWindowsProductSandbox: result=Succeeded path=C:/GameProject/2ndAction/Unity/2ndAction/Builds/WindowsDevSandbox/OneMoreMile.exe product=One More Mile Test
+== done
+== F: ALL CHECKS PASSED exceptions 0
+== done

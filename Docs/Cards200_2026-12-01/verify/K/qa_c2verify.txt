@@ -1,0 +1,11 @@
+[c2v] screen 1280x720 only=K
+==== K: CONTINUE with the new cards
+K before: lv[aegis_wings=1,arcane_armor=9,arcane_lantern=3,casting_pact=2,cruise_shot=9,crystal_moon=1,element_weave=2,familiar_pact=2,guard_ring=5,leap_pact=4,mirror_shield=2,pierce_tuning=3,sealed_armor=4,seeker_wings=1,split_pact=1,star_rain=5,steel_cage=3,sword_array=13,synergy_blade=3,ward_orbit=2] maxLives=40 sealed=3 jumps=6 shieldCap=1 orbits[crystal_moonx1,guard_ringx1,steel_cagex1,sword_arrayx1,ward_orbitx1] feSword=True lives=27 shields=0 feRemain=55.0 armor=True moon=True synergy=True
+K after : lv[aegis_wings=1,arcane_armor=9,arcane_lantern=3,casting_pact=2,cruise_shot=9,crystal_moon=1,element_weave=2,familiar_pact=2,guard_ring=5,leap_pact=4,mirror_shield=2,pierce_tuning=3,sealed_armor=4,seeker_wings=1,split_pact=1,star_rain=5,steel_cage=3,sword_array=13,synergy_blade=3,ward_orbit=2] maxLives=40 sealed=3 jumps=6 shieldCap=1 orbits[crystal_moonx1,guard_ringx1,steel_cagex1,sword_arrayx1,ward_orbitx1] feSword=True lives=27 shields=1 feRemain=53.0 armor=False moon=False synergy=False
+K: shields at save 0 / after CONTINUE 1 (capacity 1; existing Shield rule)
+K after resume 8s: fired arcane_lantern=6 cruise_shot=9 familiar_pact=4 star_rain=4 sword_array=7 orbitHits=163 armorCharges=1 copies=37
+[c2v] test save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

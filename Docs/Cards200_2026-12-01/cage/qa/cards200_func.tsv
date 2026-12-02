@@ -1,0 +1,31 @@
+card	lv	fe	helpers	metric	value	fired	hits	damage	secs
+guard_ring	1	0		dmg:guard_ring	44	0	11	44	5
+guard_ring	5	0		dmg:guard_ring	120	0	20	120	5
+guard_ring	9	0		dmg:guard_ring	160	0	20	160	5
+steel_cage	1	0		dmg:steel_cage	135	0	27	135	5
+steel_cage	5	0		dmg:steel_cage	234	0	26	234	5
+steel_cage	9	0		dmg:steel_cage	406	0	29	406	5
+ward_orbit	1	0		dmg:ward_orbit	115	0	23	115	5
+ward_orbit	5	0		dmg:ward_orbit	161	0	23	161	5
+ward_orbit	9	0		dmg:ward_orbit	225	0	25	225	5
+crystal_moon	1	0		dmg:crystal_moon	12	0	4	12	5
+crystal_moon	5	0		dmg:crystal_moon	12	0	3	12	5
+crystal_moon	9	0		dmg:crystal_moon	18	0	3	18	5
+orbit_pact	1	0	guard_ring	dmg:guard_ring	154	0	22	154	5
+orbit_pact	5	0	guard_ring	dmg:guard_ring	184	0	23	184	5
+orbit_pact	9	0	guard_ring	dmg:guard_ring	189	0	21	189	5
+sword_array	1	0		dmg:sword_array	75	1	14	75	5
+sword_array	5	0		dmg:sword_array	119	1	16	119	5
+sword_array	9	0		dmg:sword_array	126	2	12	126	5
+guard_ring	9	0		dmg:guard_ring	136	0	17	136	4.5
+guard_ring	9	1		dmg:guard_ring	390	0	39	390	4.5
+steel_cage	9	0		dmg:steel_cage	336	0	25	344	4.5
+steel_cage	9	1		dmg:steel_cage	731	0	43	731	4.5
+ward_orbit	9	0		dmg:ward_orbit	198	0	22	198	4.5
+ward_orbit	9	1		dmg:ward_orbit	231	0	21	231	4.5
+crystal_moon	9	0		dmg:crystal_moon	30	0	5	30	4.5
+crystal_moon	9	1		dmg:crystal_moon	32	0	4	32	4.5
+orbit_pact	9	0	guard_ring	dmg:guard_ring	180	0	20	180	4.5
+orbit_pact	9	1	guard_ring	dmg:guard_ring	200	0	20	200	4.5
+sword_array	9	0		dmg:sword_array	126	2	12	126	4.5
+sword_array	9	1		dmg:sword_array	308	2	24	308	4.5

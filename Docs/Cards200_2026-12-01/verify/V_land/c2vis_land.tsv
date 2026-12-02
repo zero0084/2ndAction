@@ -1,0 +1,17 @@
+orient	stage	scene	kmh	target	meanCover	maxCover	frames>30%	frames>60%	samples	liveShotsMax	orbitBlades
+land	wasteland_road	run	100	player	0.454	0.81	0.836	0.214	2043	28	12
+land	wasteland_road	run	100	enemy	0.025	0.56	0.029	0.000	1055	28	12
+land	wasteland_road	run	100	boss	-	-	-	-	0	28	12
+land	wasteland_road	run	100	telegraph	-	-	-	-	0	28	12
+land	wasteland_road	boss	0	player	0.283	0.83	0.443	0.063	2480	26	12
+land	wasteland_road	boss	0	enemy	-	-	-	-	0	26	12
+land	wasteland_road	boss	0	boss	0.053	0.50	0.058	0.000	2291	26	12
+land	wasteland_road	boss	0	telegraph	0.210	0.92	0.355	0.070	299	26	12
+land	natural_cave	run	100	player	0.468	1.00	0.857	0.229	2048	28	12
+land	natural_cave	run	100	enemy	0.014	0.69	0.022	0.006	505	28	12
+land	natural_cave	run	100	boss	-	-	-	-	0	28	12
+land	natural_cave	run	100	telegraph	-	-	-	-	0	28	12
+land	natural_cave	boss	0	player	0.270	0.83	0.388	0.051	2531	26	12
+land	natural_cave	boss	0	enemy	-	-	-	-	0	26	12
+land	natural_cave	boss	0	boss	0.060	0.64	0.084	0.000	2368	26	12
+land	natural_cave	boss	0	telegraph	0.291	0.83	0.506	0.155	168	26	12

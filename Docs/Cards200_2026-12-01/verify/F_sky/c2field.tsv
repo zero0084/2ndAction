@@ -1,0 +1,5 @@
+card	stage	dist	kmh	secs	seen	hitByAny	killed	killRatio	medianTtk	fired	shotsSpawned	shotsMissed	missRate	cardHits	hitsPerFire	cardDmg	allDmg	cardShare	killsCard	killsMain	killsBoth	killsOther	enemiesTouchedByCard	fps
+(none)	sky_corridor	800	33	120	33	5	16	0.485	0.467	0	0	0	-	0	-	0	160	0.000	0	16	0	0	0	59.9
+guiding_light	sky_corridor	800	33	120	33	6	15	0.455	0.783	13	13	7	0.538	6	0.462	66	146	0.452	0	13	1	1	6	59.9
+return_blade	sky_corridor	800	33	120	39	2	19	0.487	0.783	26	26	0	0.000	2	0.077	34	34	1.000	0	19	0	0	2	60.0
+star_rain	sky_corridor	800	33	120	36	21	19	0.528	0.833	20	100	0	0.000	34	1.700	272	424	0.642	5	14	0	0	17	59.9

@@ -377,12 +377,16 @@ public partial class QaSweep
         var sb = new StringBuilder("card\tlv\tgroup\ttotal\tbaseline\tcard_part\tper_sec\tfps_avg\tlive_max\n");
         string[] olds = { "sonic_blade", "shockwave", "double_attack", "piercing_blade", "combo_master", "flame_blade", "thunder_strike", "wind_cutter", "attack_up" };
         var news = NewCards.Cards.Where(c => c.category == CardCategory.Attack || c.id == "steel_cage" || c.id == "familiar_pact" || c.id == "ward_orbit" || c.id == "crystal_moon").Select(c => c.id).ToArray();
+        // 2026-12-02: -c2BalIds id,id(この札だけ)/ -c2BalLvls 1,5,9(既定 1,9)。STEEL CAGE の序盤の調整の比べ用
+        string onlyIds = Arg("-c2BalIds", "");
+        if (onlyIds != "") { var keep = onlyIds.Split(','); olds = olds.Where(keep.Contains).ToArray(); news = news.Where(keep.Contains).ToArray(); }
+        int[] lvls = Arg("-c2BalLvls", "1,9").Split(',').Select(int.Parse).ToArray();
         float baseline = 0f;
         yield return C2Damage(new string[0], 9, secs, (d, f, lm) => { baseline = d; sb.AppendLine($"(none)\t-\tbase\t{d:0}\t{d:0}\t0\t0\t{f:0.0}\t{lm}"); });
         L($"[B] baseline (main attack only, {secs}s): {baseline:0}");
         foreach (var grp in new[] { ("existing", olds), ("new", news) })
             foreach (var id in grp.Item2)
-                foreach (int lv in new[] { 1, 9 })
+                foreach (int lv in lvls)
                 {
                     float got = 0f, fps = 0f; int lm = 0;
                     yield return C2Damage(new[] { id }, lv, secs, (d, f, l) => { got = d; fps = f; lm = l; });

@@ -334,7 +334,9 @@ public static class NewCards
     public static int RingBlades(int lv) => lv >= 5 ? 2 : 1;
     public const float OrbitHitInterval = 0.5f, OrbitRadius = 1.6f;
     public static float ShotWard(int lv) => Mathf.Min(0.45f, At(lv, 0.10f, 0.20f, 0.30f));
-    public static float CagePower(int lv) => At(lv, 0.40f, 0.55f, 0.70f);
+    // 2026-12-02 マスター/エステル: 序盤を弱く(威力 Lv1 8→5 / Lv5 11→9 / Lv9 14 のまま)。
+    //  FINAL EVOLUTION(Lv9 より上)は変えない: Lv9 から先は以前と同じ傾き(4 Lv で +0.15)で Lv13 相当 = 0.85(威力17)のまま
+    public static float CagePower(int lv) => lv <= 9 ? At(lv, 0.25f, 0.45f, 0.70f) : 0.70f + 0.0375f * (Mathf.Min(lv, MaxLv) - 9);
     public static float WardOrbitPower(int lv) => At(lv, 0.25f, 0.35f, 0.45f);
     public static float WardOrbitInterval(int lv) => Mathf.Max(3f, At(lv, 6f, 5f, 4f));
     public const float WardOrbitReach = 2.4f;

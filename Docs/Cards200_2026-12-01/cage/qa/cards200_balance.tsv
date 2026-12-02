@@ -1,0 +1,17 @@
+card	lv	group	total	baseline	card_part	per_sec	fps_avg	live_max
+(none)	-	base	1160	1160	0	0	60.0	0
+guard_ring	1	new	1180	1160	20	2.0	60.0	0
+guard_ring	5	new	1358	1160	198	19.8	59.9	0
+guard_ring	9	new	1512	1160	352	35.2	60.0	0
+steel_cage	1	new	1420	1160	260	26.0	59.9	0
+steel_cage	5	new	1637	1160	477	47.7	60.0	0
+steel_cage	9	new	1876	1160	716	71.6	60.0	0
+ward_orbit	1	new	1365	1160	205	20.5	60.0	0
+ward_orbit	5	new	1455	1160	295	29.5	60.0	0
+ward_orbit	9	new	1554	1160	394	39.4	60.0	0
+crystal_moon	1	new	1136	1160	-24	-2.4	60.0	0
+crystal_moon	5	new	1200	1160	40	4.0	60.0	0
+crystal_moon	9	new	1220	1160	60	6.0	60.0	0
+sword_array	1	new	1330	1160	170	17.0	59.9	1
+sword_array	5	new	1345	1160	185	18.5	60.0	1
+sword_array	9	new	1448	1160	288	28.8	60.0	1
