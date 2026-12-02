@@ -1,0 +1,2 @@
+fullrun20k | ALL CHECKS PASSED | exit 0 | 1275s | exceptions in log 0 | mem MB first 390 max 795 last 785 (42 samples)
+== done

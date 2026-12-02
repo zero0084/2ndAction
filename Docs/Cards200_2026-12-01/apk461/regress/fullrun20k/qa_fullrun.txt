@@ -1,0 +1,46 @@
+full run: stage=wasteland_road char=swordsman target speed=natural attack power +120 timeScale=1
+   MILE at 1000m: take-home 231 = distance 10 + zako 221 + boss 0 + bonus 0
+   MILE at 2000m: take-home 564 = distance 20 + zako 377 + boss 137 + bonus 30
+   MILE at 3000m: take-home 2362 = distance 30 + zako 456 + boss 276 + bonus 1600
+   MILE at 4000m: take-home 2610 = distance 40 + zako 553 + boss 417 + bonus 1600
+   damage by reason: road:DeathY=2
+   4999m  game   6.9min  real    485s  speed 102km/h  lv? cards=25 bosses 4/4 stuck=0 hits(lives lost)=2 fps~60
+   MILE at 5000m: take-home 2835 = distance 50 + zako 593 + boss 560 + bonus 1632
+   damage by reason: road:DeathY=5
+   9999m  game  10.4min  real    741s  speed 97km/h  lv? cards=42 bosses 9/9 stuck=0 hits(lives lost)=5 fps~60
+   MILE at 10000m: take-home 6491 = distance 100 + zako 835 + boss 1788 + bonus 3768
+   damage by reason: road:DeathY=5
+  14999m  game  14.0min  real   1001s  speed 100km/h  lv? cards=56 bosses 14/14 stuck=0 hits(lives lost)=5 fps~60
+   MILE at 15000m: take-home 9109 = distance 150 + zako 1771 + boss 3380 + bonus 3808
+   damage by reason: road:DeathY=5
+  20000m  game  17.5min  real   1255s  speed 109km/h  lv? cards=71 bosses 19/19 stuck=0 hits(lives lost)=5 fps~60
+   MILE at 20000m: take-home 12500 = distance 200 + zako 2309 + boss 5587 + bonus 4404
+   MILE at stop: take-home 12500 = distance 200 + zako 2309 + boss 5587 + bonus 4404
+stop at 20000m (game 17.5min): damage by reason: road:DeathY=5
+
+bosses:
+  1000m wasteland_road/Wolf alive=1 -> defeated in 3.4s
+  2000m wasteland_road/Wolf alive=1 -> defeated in 3.2s
+  3000m wasteland_road/Wolf alive=1 -> defeated in 5.7s
+  4000m wasteland_road/Wolf alive=1 -> defeated in 3.2s
+  5000m wasteland_road/GoblinRider alive=1 -> defeated in 6.8s
+  6000m wasteland_road/Wolf alive=1 -> defeated in 2.1s
+  7000m wasteland_road/GoblinRider alive=1 -> defeated in 5.5s
+  8000m wasteland_road/Wolf alive=1 -> defeated in 2.2s
+  9000m wasteland_road/GoblinRider alive=1 -> defeated in 6.1s
+  10000m wasteland_road/Serpent alive=1 -> defeated in 7.8s
+  11000m wasteland_road/Wolf alive=1 -> defeated in 5.0s
+  12000m wasteland_road/Serpent alive=1 -> defeated in 6.5s
+  13000m wasteland_road/Wolf alive=1 -> defeated in 5.0s
+  14000m wasteland_road/GoblinRider alive=1 -> defeated in 5.4s
+  15000m wasteland_road/Serpent alive=1 -> defeated in 6.5s
+  16000m wasteland_road/GoblinRider alive=1 -> defeated in 5.5s
+  17000m wasteland_road/Serpent alive=1 -> defeated in 7.8s
+  18000m wasteland_road/GoblinRider alive=1 -> defeated in 5.3s
+  19000m wasteland_road/Serpent alive=1 -> defeated in 6.0s
+end: gameOver=False distance=20000m reaperSpawned=False reaper=- bossFights=19 defeated=19 forced=0 stuck=0 real=1255s
+[SKIP] stopped at 20000m by -qaStopAt (by design): the 100,000m-only checks (reaper ends the run / all 99 gates / RESULT after the reaper) are not run
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

@@ -1,0 +1,2 @@
+    versionCode=461 minSdk=26 targetSdk=36
+    versionName=2026-12-02 1143
