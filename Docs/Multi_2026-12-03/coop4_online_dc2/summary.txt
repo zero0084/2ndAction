@@ -1,0 +1,7 @@
+== natn NP=4 (online coop) after 180s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=101 maxStepErr=0.467 maxStep=0.740 backSteps=32 | Exception 0
+NATRESULT run=0 me=P1 kind=lost shownMile=27 walletShown=0 savedMile=0 runMile=27 dist=444.6 hud=495.6 lv=3 up=2 kills=1 bkills=0 reason= share=2 vs=- rows=[P1:Down:0.0/444.6:k1:b0 P3:Out:428.5/428.5:k0:b0 P2:Out:449.9/449.9:k5:b0 P4:Down:0.0/496.6:k15:b0] ops=20/21/miss1
+p2_join: NO SUMMARY | Exception 0
+p3_join: NO SUMMARY | Exception 0
+p4_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=105 maxStepErr=0.265 maxStep=0.623 backSteps=39 | Exception 1
+NATRESULT run=0 me=P4 kind=lost shownMile=27 walletShown=60 savedMile=60 runMile=27 dist=497.9 hud=495.6 lv=4 up=3 kills=15 bkills=0 reason= share=2 vs=- rows=[P1:Down:0.0/444.6:k1:b0 P3:Out:428.5/428.5:k0:b0 P2:Out:449.9/449.9:k5:b0 P4:Down:0.0/496.6:k15:b0] ops=45/51/miss6

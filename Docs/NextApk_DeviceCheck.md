@@ -3,6 +3,17 @@
 ここに書いた項目は、次の製品版 APK を作った時に実機(Android)で確かめる。確かめたら「結果」を書き、終わった項目は日付付きで下の「済み」へ移す。
 
 ## 未確認
+### VERSUS の試合時間 12分・JOIN のカードの効果(2026-12-03、確認用 APK 462・表示 2026-12-03 1007・コミット 96df6876。Google Play へは提出しない)
+APK: Unity/2ndAction/Builds/Android/2ndAction.apk(控え 2ndAction_462_20261203-1007.apk)。APK 461 の上にそのまま入る(エミュレーターで確認済み)。下の「マルチ総合テスト」の死神の修正 f62944a7 もこの APK に入っています。詳しくは Docs/Multi_2026-12-03/REPORT.md
+- [ ] VERSUS 2台: 上の欄に試合の残り時間(TIME)が出る。残り 60/30/10 秒で TIME LIMIT の予告、12分で TIME UP → RESULT。2台の順位・距離・MILE が同じ
+- [ ] VERSUS: 片方がカード選択中 / 一時停止中に 12分になる → 選択が閉じて RESULT へ(時間は止まらない)
+- [ ] VERSUS: 12分より前に全員脱落 → 今までどおり終わる
+- [ ] CO-OP 2台で JOIN が FLAME BLADE / FROST EDGE / THUNDER STRIKE を持つ → HOST の画面でも敵が遅く/止まる、敵の HP が早く減る
+- [ ] JOIN が WARD ORBIT → 近くの敵の弾が両方の画面から消える。JOIN が SHIELD + MIRROR SHIELD → 弾を防ぐと反射の弾が出て敵に当たる
+- [ ] JOIN が HERD SPLITTER / TORNADO → 雑魚が押される/引かれるのが両方の画面で同じ
+- [ ] JOIN が VAMPIRE / BLOOD BLADE で HP が減っている時、命中・出血で少しずつ回復する
+- [ ] 実機でアプリを裏へ回して戻した時の VERSUS の残り時間(実時間で進んでいる)
+- 判断待ち: 死神の時間 20分/30分/なし は 12分の上限より後なので、死神が出ない(REPORT §2-4)
 ### マルチ総合テスト(2026-12-02〜03、死神の修正 f62944a7 は APK 461 に入っていない → 次の確認用 APK)
 - [ ] VERSUS 2台・REAPER TIME 5分: 死神が出たら JOIN の端末にも大鎌が当たり、死神で脱落する(修正前は JOIN に当たらず HOST だけが倒れた)。HOST/JOIN を入れ替えてもう1回
 - [ ] CO-OP 2台: 両方カードを持ち、自動攻撃・追尾・回る刃が出て当たる。JOIN が普通に後ろを走っていても回る刃が当たる

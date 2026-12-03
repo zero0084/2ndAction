@@ -1,0 +1,2 @@
+    versionCode=462 minSdk=26 targetSdk=36
+    versionName=2026-12-03 1007
