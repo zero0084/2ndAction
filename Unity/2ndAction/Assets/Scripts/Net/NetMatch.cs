@@ -170,7 +170,7 @@ public partial class NetMatch : MonoBehaviour
             if (me.State == PState.Alive && (me.Hp != gm.Lives || me.MaxHp != gm.MaxLives)) { me.Hp = gm.Lives; me.MaxHp = gm.MaxLives; dirty = true; }
             bool choosing = gm.IsLocalNetHoldOpen; // 2026-11-24: 一時停止のメニューの間も「選択中」と同じ(自分だけ止まり、狙われない)
             if (me.Choosing != choosing) { if (!choosing) me.ChoiceEndedAt = Time.realtimeSinceStartup; me.Choosing = choosing; dirty = true; Log($"P{local} IsChoosingCard={choosing}"); HostOnChoosingChanged(me, choosing); }
-            if (me.State == PState.Alive && !DistanceFrozenByTime) me.Distance = pc.DistanceExact; // 2026-12-03: 時間切れの後は動かさない
+            if (me.State == PState.Alive && !DistanceFrozenByTime) me.Distance = OwnDistance(pc); // 2026-12-03: 時間切れの後は動かさない / 依頼G: VERSUS はゲームの距離(OwnDistance)
             foreach (NetPlayer p in NetPlayer.All)
             {
                 if (p == null || p.IsOwner) continue;

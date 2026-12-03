@@ -645,6 +645,7 @@ public partial class NetAutoTest : MonoBehaviour
     void LateUpdate()
     {
         if (step == Step.Running || step == Step.AfterLeave) { MeasureRemote(); WriteTrace(); WriteEnemyTrace(); }
+        VDistTick(); // 依頼G: 結果の画面の間も(NetMatch が有効な間)
         if (step == Step.Running) MeasureReaper();
     }
 

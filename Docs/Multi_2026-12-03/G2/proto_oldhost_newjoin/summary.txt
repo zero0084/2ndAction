@@ -1,0 +1,12 @@
+[LANWATCH] utc=06:35:57.502 t=4.7 discovery started
+[LANWATCH] utc=06:35:58.182 t=5.4 FOUND fa076787 ROOM FA07 Versus 1/8 VERSION MISMATCH 192.168.1.200:7780 joinable=False after 0.75s
+[LANWATCH] utc=06:36:07.413 t=14.6 FORCE JOIN fa076787 VERSION MISMATCH -> 192.168.1.200:7780
+[LAN] Join failed 192.168.1.200:7780 (VERSION MISMATCH)
+[LANWATCH] utc=06:36:08.012 t=15.2 JOIN RESULT failed: VERSION MISMATCH
+[LANWATCH] utc=06:36:25.410 t=32.6 SUMMARY rooms=1 sent=76 received=92 multicastLock=True exceptions=0 lastError=''
+[LANWATCH] utc=06:36:25.412 t=32.6 after stop: multicastLock=False
+[LANWATCH] utc=06:35:47.996 t=6.8 ROOM mode=versus reaperMin=10 timeLimit='TIME LIMIT: 12 MIN'
+[LANWATCH] utc=06:35:49.384 t=8.2 ROOM SHOT host choose_buttons screen=Choose active=False host=False connected=False players=-1
+[LANWATCH] utc=06:35:51.552 t=10.4 ROOM host started=True port=7780
+[LANWATCH] utc=06:35:52.366 t=11.2 ROOM SHOT host room_created screen=Room active=True host=True connected=True players=1
+[NET] Rejected clientId=1: version 'OMM-NET-22' != 'OMM-NET-21'

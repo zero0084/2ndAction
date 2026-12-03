@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // 2026-11-28 マスター依頼②: マルチ中に、自分の順位と先頭との差(距離)を出す。表示だけ(勝敗・報酬・距離の計算は変えない)。
-//  ・使う距離はどちらのモードもコース上の位置(自分 = PlayerController.DistanceExact、ほかの人 = 位置の同期の NetPlayer.RemoteDistance。
+//  ・(2026-12-03 依頼G: VERSUS は個人の距離 = NetMatch.OwnDistance。以下は CO-OP)使う距離はコース上の位置(自分 = PlayerController.DistanceExact、ほかの人 = 位置の同期の NetPlayer.RemoteDistance。
 //    VERSUS の順位の判定(BuildResults)が使う rec.Distance と同じ物差し)。
 //  ・VERSUS: 「2位 / 4人　先頭まで 125m」。順位は BuildResults と同じ並べ方(脱落/脱出 = 確定した距離、DOWN = 倒れた距離、走っている人 = 今の位置、
 //    同じ距離は番号の小さい方が上)。退出(切断)した人は数えない。「先頭」は走っている人(生存)の一番前 = 走り終えた人とは比べない。
@@ -29,7 +29,7 @@ public partial class NetMatch
 
     static double LivePos(Rec r, int local)
     {
-        if (r.Pn == local) { var pc = PlayerController.Instance; return pc != null ? pc.DistanceExact : r.Distance; }
+        if (r.Pn == local) { var pc = PlayerController.Instance; return pc != null ? OwnDistance(pc) : r.Distance; } // 依頼G: VERSUS は個人の距離
         foreach (NetPlayer p in NetPlayer.All) if (p != null && !p.IsOwner && p.PlayerNumber == r.Pn) return p.RemoteDistance;
         return r.Distance;
     }

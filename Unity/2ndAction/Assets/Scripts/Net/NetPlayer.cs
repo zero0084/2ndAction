@@ -411,7 +411,7 @@ public class NetPlayer : NetworkBehaviour
         bool running = gm != null && gm.HasStarted && !gm.IsGameOver && !gm.CountdownActive && !pc.IsDeadPosing && !pc.IsFinishing && !pc.NetIsDowned && !pc.NetIsChoosing; // カード選択中の本人も走行中ではない
         if (running) s.Flags |= NetPlayerSnapshot.FlagRunning;
         s.RunSpeed = running ? pc.CurrentAutoRunSpeed : 0f;
-        s.Distance = pc.DistanceExact;
+        s.Distance = NetMatch.OwnDistance(pc); // 依頼G(通信の版 22): VERSUS は個人の距離(ゲームの距離)、CO-OP は今まで通りコース上の位置
         return true;
     }
 
@@ -420,6 +420,7 @@ public class NetPlayer : NetworkBehaviour
     bool remoteRunning;
     float lastSnapshotRealtime = -99f;
     public float RemoteRunSpeed => remoteRunSpeed;
+    public float LastSnapshotRealtime => lastSnapshotRealtime; // 依頼G: TIME UP の申告の許す幅
     double remoteDistance;
     public double RemoteDistance => remoteDistance;
 

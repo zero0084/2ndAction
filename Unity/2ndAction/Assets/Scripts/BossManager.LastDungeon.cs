@@ -600,7 +600,7 @@ public partial class BossManager
             if (gm != null)
             {
                 float target = (RushLastK + 1) * gateIntervalMeters, md = gm.MaxDistance;
-                if (!NetRunLauncher.IsMultiplayerRun || (md >= target - 0.5f && md - target < 30f)) gm.ClampMaxDistanceTo(target);
+                if (!NetRunLauncher.IsMultiplayerRun || (!NetMatch.VersusIndependentDistance && md >= target - 0.5f && md - target < 30f)) gm.ClampMaxDistanceTo(target);
                 gm.BeginBossDistanceExclusion();
             }
             Debug.Log($"[BossRush] 99km hold: {enc.Remaining} boss(es) remain (alive {ActiveCount(enc)}, queue {enc.Queued}) - the run stops until all are defeated");

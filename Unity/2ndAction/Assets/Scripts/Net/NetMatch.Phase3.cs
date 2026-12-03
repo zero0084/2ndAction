@@ -171,6 +171,7 @@ public partial class NetMatch
                 // 状態の優先順位(2026-09-28): Eliminated/Down > ChoosingCard - 表示中の選択を閉じてから倒れる。
                 gm.NetCloseAllChoices(me.State == PState.Eliminated ? "local player ELIMINATED" : "local player DOWN", me.State == PState.Eliminated);
                 pc.NetEnterDown(me.State == PState.Eliminated);
+                if (me.State == PState.Eliminated && VersusIndependentDistance && me.FinalDistance > 0) gm.AlignVersusFinalDistance(me.FinalDistance); // 依頼G
                 if (AudioManager.Instance != null) AudioManager.Instance.PlaySe(SeId.NetDown); // 2026-10-06
                 gm.NetSetLocalLives(0);
             }

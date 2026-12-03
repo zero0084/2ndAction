@@ -3,6 +3,14 @@
 ここに書いた項目は、次の製品版 APK を作った時に実機(Android)で確かめる。確かめたら「結果」を書き、終わった項目は日付付きで下の「済み」へ移す。
 
 ## 未確認
+### VERSUS の距離の統一・小さな画面のロビー(2026-12-03 依頼G、確認用 APK 465・表示 2026-12-03 1622。Google Play へは提出しない)
+APK: Unity/2ndAction/Builds/Android/2ndAction.apk(控え 2ndAction_465_20261203-1622.apk)。APK 463 の上にそのまま入る(エミュレーターで確認済み)。通信の版が 22 になったので、**463/464 とは同じ部屋に入れない(2台とも 465 にする)**。報告 Docs/Multi_2026-12-03/G/REPORT.md
+- [ ] VERSUS 2台で 1,000m のボス戦を越える: ボス戦の間も画面左上の距離が増え、ボス戦の終わりに距離が急に増えたり減ったりしない
+- [ ] 12分の TIME UP(または全員脱落)の RESULT: 大きな距離・「#順位 ○m」・VERSUS RESULT の自分の行が同じ数。2台の順位表が同じ
+- [ ] VERSUS で片方が脱落: 脱落した端末の画面左上・RESULT の距離が、相手の端末の順位表のその人の距離と同じ
+- [ ] CO-OP 2台: 今まで通り(走行中はチーム距離、ボス戦は全員が関門の距離で戦い、そろって進む)
+- [ ] 短辺 720px 未満の小さな端末(または縦画面の狭い端末): 部屋の画面の右端が切れず、ボタンが全部押せる。普通のスマホの見え方は変わらない
+- [ ] 片方だけ 463/464 → 部屋の一覧で VERSION MISMATCH、参加できない
 ### VERSUS の死神 5分/10分/なし・時間表示(2026-12-03 依頼F、確認用 APK 463・表示 2026-12-03 1209。Google Play へは提出しない)
 APK: Unity/2ndAction/Builds/Android/2ndAction.apk(控え 2ndAction_463_20261203-1209.apk)。APK 462 の上にそのまま入る(エミュレーターで確認済み)。通信の版が 21 になったので、**2台とも APK 463 にする**(462 とは同じ部屋に入れない)。詳しくは Docs/Multi_2026-12-03/F/REPORT.md
 - [ ] VERSUS の部屋: HOST・JOIN の両方に「TIME LIMIT: 12 MIN」。REAPER TIME のボタンが 5 MIN → 10 MIN → なし と回り、JOIN の表示も同じに変わる
@@ -11,7 +19,7 @@ APK: Unity/2ndAction/Builds/Android/2ndAction.apk(控え 2ndAction_463_20261203-
 - [ ] REAPER TIME 5 MIN: 5分で死神が乱入(上の欄に残り時間)、HOST/JOIN とも大鎌で脱落する
 - [ ] 縦画面・横画面で、部屋の画面・走行中の TIME / TIME LIMIT / TIME UP・RESULT の文字が切れない
 - [ ] 片方だけ APK 462 のまま → 部屋の一覧で VERSION MISMATCH、参加できない
-- 判断待ち: RESULT の大きな距離と順位表の距離が、ボス戦が入ると違う(REPORT §3-1)/ 短辺 720px 未満の小さな画面で部屋の画面の右端が切れる(§3-2)
+- ~~判断待ち: RESULT の大きな距離と順位表の距離が違う / 小さな画面で右端が切れる~~ → 依頼G で修正(APK 465)
 ### VERSUS の試合時間 12分・JOIN のカードの効果(2026-12-03、確認用 APK 462・表示 2026-12-03 1007・コミット 96df6876。Google Play へは提出しない)
 APK: Unity/2ndAction/Builds/Android/2ndAction.apk(控え 2ndAction_462_20261203-1007.apk)。APK 461 の上にそのまま入る(エミュレーターで確認済み)。下の「マルチ総合テスト」の死神の修正 f62944a7 もこの APK に入っています。詳しくは Docs/Multi_2026-12-03/REPORT.md
 - [ ] VERSUS 2台: 上の欄に試合の残り時間(TIME)が出る。残り 60/30/10 秒で TIME LIMIT の予告、12分で TIME UP → RESULT。2台の順位・距離・MILE が同じ

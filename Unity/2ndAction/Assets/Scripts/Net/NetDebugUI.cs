@@ -68,7 +68,9 @@ public class NetDebugUI : MonoBehaviour
         if (OnlineServices.InSession) _ = OnlineServices.LeaveAsync("app quit");
     }
 
-    float Scale => Mathf.Max(1f, Mathf.Min(Screen.width, Screen.height) / 720f);
+    // 2026-12-03 依頼G(小さな画面): 以前は下限 1 で、短辺 720px 未満の画面では論理の幅が 720 より狭くなり、部屋の画面の右端が切れていた。
+    //  短辺 720px 未満は「普通のスマホ(短辺 720〜)と同じ配置のまま縮める」= 論理の短辺をいつも 720 にする。720px 以上は今まで通り
+    float Scale => Mathf.Max(0.4f, Mathf.Min(Screen.width, Screen.height) / 720f);
 
     void EnsureStyles()
     {

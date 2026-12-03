@@ -1,0 +1,5 @@
+== natn NP=2 (local versus) after 255s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=174 maxStepErr=0.314 maxStep=1.016 backSteps=11 | Exception 0
+NATRESULT run=0 me=P1 kind=versus-pay(take home) shownMile=330 walletShown=350 savedMile=350 runMile=314 dist=1028.6 hud=1028.6 lv=6 up=5 kills=33 bkills=1 reason= share=1 vs=#2/2 base=314 rank=16 reaper=0 rows=[P1:Alive:1028.6/1028.6:k33:b1 P2:Alive:1052.2/1052.2:k8:b0] ops=81/83/miss2
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=179 maxStepErr=0.267 maxStep=1.267 backSteps=32 | Exception 0
+NATRESULT run=0 me=P2 kind=versus-pay(take home) shownMile=65 walletShown=125 savedMile=125 runMile=50 dist=1052.2 hud=1052.2 lv=5 up=4 kills=8 bkills=0 reason= share=1 vs=#1/2 base=50 rank=15 reaper=0 rows=[P1:Alive:1028.6/1028.6:k33:b1 P2:Alive:1052.2/1052.2:k8:b0] ops=112/115/miss3

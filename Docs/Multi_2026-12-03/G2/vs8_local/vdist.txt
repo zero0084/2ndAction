@@ -1,0 +1,66 @@
+devices: [1, 2, 3, 4, 5, 6, 7, 8]  HOST=P1  mode=Versus
+
+P1 (p1_host.log) rows=160 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 865.7 -> 1024.8m: own +159.1m (position +159.1m) in 22.5s
+   boss 1770.2 -> 1966.4m: own +196.2m (position +196.2m) in 17.2s
+
+P2 (p2_join.log) rows=160 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 899.6 -> 1023.6m: own +124.0m (position +124.0m) in 22.6s
+   boss 1832.5 -> 2058.3m: own +225.8m (position +225.8m) in 17.2s
+   HOST table vs own: 154 within latency (max 1.85m), 0 beyond
+
+P3 (p3_join.log) rows=161 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 850.3 -> 988.1m: own +137.8m (position +137.8m) in 22.5s
+   boss 1685.4 -> 1856.5m: own +171.1m (position +171.1m) in 17.1s
+   HOST table vs own: 154 within latency (max 3.27m), 0 beyond
+
+P4 (p4_join.log) rows=164 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 930.3 -> 1084.0m: own +153.6m (position +153.6m) in 22.5s
+   boss 2002.3 -> 2055.9m: own +53.6m (position +53.6m) in 17.2s
+   HOST table vs own: 154 within latency (max 4.62m), 0 beyond; while stopped max |diff| 0.00m (8)
+
+P5 (p5_join.log) rows=163 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 993.0 -> 1082.8m: own +89.7m (position +89.7m) in 22.6s
+   boss 1892.1 -> 2054.7m: own +162.6m (position +162.6m) in 17.2s
+   HOST table vs own: 154 within latency (max 6.39m), 0 beyond; while stopped max |diff| 0.00m (9)
+
+P6 (p6_join.log) rows=163 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 1000.6 -> 1081.6m: own +80.9m (position +80.9m) in 22.5s
+   boss 1978.5 -> 2053.5m: own +75.0m (position +75.0m) in 17.2s
+   HOST table vs own: 154 within latency (max 4.41m), 0 beyond; while stopped max |diff| 0.01m (14)
+
+P7 (p7_join.log) rows=164 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 935.6 -> 1080.4m: own +144.7m (position +144.7m) in 22.5s
+   boss 1940.3 -> 2052.3m: own +112.0m (position +112.0m) in 17.2s
+   HOST table vs own: 154 within latency (max 2.99m), 0 beyond; while stopped max |diff| 0.00m (8)
+
+P8 (p8_join.log) rows=164 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 994.1 -> 1079.2m: own +85.0m (position +85.0m) in 22.5s
+   boss 1913.2 -> 2051.1m: own +137.9m (position +137.9m) in 17.2s
+   HOST table vs own: 154 within latency (max 6.14m), 0 beyond; while stopped max |diff| 0.00m (12)
+
+JOIN P2 received table vs owners: 1085 samples, max diff +15.40m, beyond 0, during a position-sync stall 0, while stopped max |diff| 0.00m
+
+JOIN P3 received table vs owners: 1078 samples, max diff +15.28m, beyond 0, during a position-sync stall 0, while stopped max |diff| 0.01m
+
+JOIN P4 received table vs owners: 1078 samples, max diff +15.50m, beyond 0, during a position-sync stall 0, while stopped max |diff| 0.00m
+
+JOIN P5 received table vs owners: 1078 samples, max diff +17.70m, beyond 0, during a position-sync stall 0, while stopped max |diff| 0.00m
+
+JOIN P6 received table vs owners: 1078 samples, max diff +16.75m, beyond 0, during a position-sync stall 0, while stopped max |diff| 0.09m
+
+JOIN P7 received table vs owners: 1078 samples, max diff +14.48m, beyond 0, during a position-sync stall 0, while stopped max |diff| 0.00m
+
+JOIN P8 received table vs owners: 1085 samples, max diff +14.34m, beyond 0, during a position-sync stall 0, while stopped max |diff| 0.00m
+
+result table identical on all devices: True
+   #7 P1: table 2140.15m / own at timeup 2140.15m (diff +0.00) / HUD after result 2140.15m
+   #2 P2: table 2235.09m / own at timeup 2235.09m (diff +0.00) / HUD after result 2235.09m
+   #8 P3: table 1966.26m / own at timeup 1966.26m (diff +0.00) / HUD after result 1966.26m
+   #4 P4: table 2175.00m / own at timeup 2175.00m (diff +0.00) / HUD after result 2175.00m
+   #5 P5: table 2168.11m / own at timeup 2168.11m (diff +0.00) / HUD after result 2168.11m
+   #3 P6: table 2220.67m / own at timeup 2220.67m (diff +0.00) / HUD after result 2220.67m
+   #1 P7: table 2255.71m / own at timeup 2255.71m (diff +0.00) / HUD after result 2255.71m
+   #6 P8: table 2155.74m / own at timeup 2155.74m (diff +0.00) / HUD after result 2155.74m
+
+VDIST OK

@@ -1256,7 +1256,10 @@ public partial class GameManager : MonoBehaviour
     // マルチプレイPhase 2.5: この端末でカード選択(レベルアップ/ボス報酬)を開いているか。
     public bool IsLocalChoiceOpen => levelUpPending;
     // 画面の DISTANCE(2026-11-24): 疾走中は疾走の距離 / 協力のマルチは HOST が決めるチーム走行距離(TeamDistance)/ それ以外は自分の距離
-    public double HudDistanceExact => SprintActive && SprintRunner.Instance != null ? SprintRunner.Instance.DistanceNow : TeamDistance.Active ? TeamDistance.Display : MaxDistanceExact;
+    public double HudDistanceExact => SprintActive && SprintRunner.Instance != null ? SprintRunner.Instance.DistanceNow : TeamDistance.Active ? TeamDistance.Display
+        : NetMatch.VersusDistanceActive ? NetMatch.VersusOfficialDistance(MaxDistanceExact) : MaxDistanceExact; // 2026-12-03 依頼G: VERSUS は順位表と同じ正式な距離
+    // RESULT の大きな距離(VERSUS は順位表と同じ正式な距離。SOLO/CO-OP は今まで通りの個人の距離)
+    double ResultDistanceExact => NetMatch.VersusDistanceActive ? NetMatch.VersusOfficialDistance(MaxDistance) : MaxDistance;
     // 2026-11-24: マルチでこの端末のプレイヤーだけを止める状態 = カード選択 + 一時停止のメニュー(マルチでは時間を止めない。止めると HOST の世界ごと全員が止まった)
     public bool IsLocalNetHoldOpen => levelUpPending || (MpRun.PauseOnlyMe && showPauseMenu);
     public int Level { get; private set; } = 1;
@@ -5113,7 +5116,7 @@ public partial class GameManager : MonoBehaviour
         Rect dist = new Rect(x, y, w, distH);
         ResultBlock(dist, false);
         LocGUI.Label(new Rect(dist.x + 14f * s, dist.y + 6f * s, dist.width * 0.5f, 22f * s), teamRows > 0 ? Loc.Reviewed(TeamDistance.LabelPersonal, "DISTANCE") : "DISTANCE", UiKit.Label(15f * s, TextAnchor.MiddleLeft, false, UiTheme.TextSub)); // 2026-11-25: 協力は「個人距離」
-        string distText = Mathf.FloorToInt(MaxDistance).ToString("N0") + " m";
+        string distText = Mathf.FloorToInt((float)ResultDistanceExact).ToString("N0") + " m"; // 2026-12-03 依頼G: VERSUS は順位表と同じ正式な距離
         LocGUI.Label(new Rect(dist.x, dist.y + 18f * s, dist.width, 60f * s), distText, UiKit.Label(50f * s, TextAnchor.MiddleCenter, true, UiTheme.Text));
         if (win && IsNewBestDistance)
         {
@@ -5144,7 +5147,7 @@ public partial class GameManager : MonoBehaviour
             DrawMileMedal(new Rect(bx, mile.y + 26f * s, coin, coin));
             GUI.Label(new Rect(bx + coin + 10f * s, mile.y + 22f * s, aw + 8f, 48f * s), amt, ast);
             var vst = UiKit.Label(14f * s, TextAnchor.MiddleCenter, false, UiTheme.TextSub);
-            string l1 = $"#{VersusRank}/{VersusPlayers}   {Mathf.FloorToInt(MaxDistance):N0} m   " + Loc.T(LocPendingReview.Pend(LocPendingReview.ResultBaseMile) ?? "MILE") + " " + VersusBaseMile.ToString("N0");
+            string l1 = $"#{VersusRank}/{VersusPlayers}   {Mathf.FloorToInt((float)ResultDistanceExact):N0} m   " + Loc.T(LocPendingReview.Pend(LocPendingReview.ResultBaseMile) ?? "MILE") + " " + VersusBaseMile.ToString("N0");
             string l2 = Loc.T(LocPendingReview.Pend(LocPendingReview.ResultRankBonus) ?? "RANK BONUS") + $" +{VersusRankBonusRate * 100f:0.#}% (+{VersusRankMile:N0})"
                 + (VersusReaperMile > 0 || VersusReaperBonusRate > 0f ? $"   REAPER BONUS +{VersusReaperBonusRate * 100f:0.#}% (+{VersusReaperMile:N0})" : "")
                 + "    " + Loc.F("所持MILE  {0}", TotalOwnedMile.ToString("N0"));

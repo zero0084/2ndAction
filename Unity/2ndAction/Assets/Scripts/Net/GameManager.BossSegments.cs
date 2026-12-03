@@ -8,6 +8,8 @@ using UnityEngine;
 //  ・距離の物差し(WorldRange: 他の人の距離 = 自分の距離 + 位置の差)も、2人の間にある区間の分を引く(チーム距離・敵の出現・次の関門が区間の分ずれない)
 //  ・置き直し(協力の復帰)で区間を飛び越えた時は、置き直しの除外から区間の分を引く(二重に除かない)
 //  ソロは今まで通り(関門で距離を止める BeginBossDistanceExclusion)。
+//  2026-12-03 依頼G(マスター方針): この区間は CO-OP だけ。VERSUS はプレイヤーごとに独立した距離(ボス戦中も実際に前へ進んだ分を数える・
+//  区間で一律に除かない・位置をそろえない)なので、区間を開かない/閉じない(MpSegOffset は常に 0 = 物差しもそのまま)。
 public partial class GameManager
 {
     static readonly List<Vector2d> mpBossSegs = new List<Vector2d>();
@@ -29,6 +31,7 @@ public partial class GameManager
     {
         EnsureSegRun();
         if (!MpRun.On) return;
+        if (NetMatch.VersusIndependentDistance) { Debug.Log($"[Distance] VERSUS boss at {a:F1} - each player's distance keeps counting (no boss segment)"); return; } // 依頼G
         foreach (var s in mpBossSegs)
         {
             if (System.Math.Abs(s.A - a) < 0.5) return; // 同じ遭遇の送り直し
@@ -43,7 +46,7 @@ public partial class GameManager
     public void MpCloseBossSegment(double a, double b)
     {
         EnsureSegRun();
-        if (!MpRun.On) return;
+        if (!MpRun.On || NetMatch.VersusIndependentDistance) return; // 依頼G: VERSUS は区間を作らない
         for (int i = 0; i < mpBossSegs.Count; i++)
         {
             var s = mpBossSegs[i];
@@ -117,6 +120,17 @@ public partial class GameManager
             MaxDistanceExact = System.Math.Max(0.0, MaxDistanceExact - d);
             Debug.Log($"[Distance] boss segment arrived {d:F2}m after the gate - distance set back to {MaxDistanceExact:F1}");
         }
+    }
+    // 2026-12-03 依頼G: VERSUS の脱落。HP 0 を決めるのは HOST で、その瞬間に HOST が持っていた本人の距離が順位表の確定値。本人の端末は知らせが届くまで
+    //  (通信の遅れの間)走り続けるので、ゲームの距離が数 m 多くなる → 確定値へそろえる(下げるだけ・差が NetSecurity.DistanceSlack 以内の時だけ)。
+    //  画面/RESULT/順位表/距離の MILE が同じ数になる。ソロ/CO-OP は呼ばない
+    public void AlignVersusFinalDistance(double final)
+    {
+        double gap = MaxDistanceExact - final;
+        if (gap <= 0.0 || gap > NetSecurity.DistanceSlack) { if (gap > NetSecurity.DistanceSlack) Debug.LogWarning($"[Distance] VERSUS final {final:F1}m is {gap:F1}m behind this device - not aligned"); return; }
+        MaxDistanceExact = final; MaxDistance = (float)final;
+        if (HighestReachedDistance > MaxDistance) HighestReachedDistance = MaxDistance; // 距離の MILE(MileDistanceForRun)はこちらも見る。VERSUS には続きから(チェックポイント)が無い
+        Debug.Log($"[Distance] VERSUS eliminated: distance aligned to the HOST's final {final:F2}m (-{gap:F2}m run during the network delay)");
     }
     static bool mpSegJustAdded;
     float mpSegNoHoldSince = -1f;

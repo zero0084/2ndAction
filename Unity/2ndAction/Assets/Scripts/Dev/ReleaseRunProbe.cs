@@ -287,7 +287,7 @@ public class ReleaseRunProbe : MonoBehaviour
         yield return WaitFor(() => gm.IsGameOver, 40f);
         yield return new WaitForSecondsRealtime(3f);
         int runMile = gm.RunMile, mileAfter = gm.TotalOwnedMile;
-        L($"escape: confirmed {ok} over {gm.IsGameOver} win {gm.IsWin} reason {gm.DeathReason} d {gm.MaxDistance:F0}m RESULT MILE {runMile} (take-home) owned {mileBefore} -> {mileAfter} best {gm.BestDistance:F0}m suspended {RunCheckpoint.HasActiveRun}");
+        L($"escape: confirmed {ok} over {gm.IsGameOver} win {gm.IsWin} reason {gm.DeathReason} d {gm.MaxDistance:F0}m hud {gm.HudDistanceExact:F0}m RESULT MILE {runMile} (take-home) owned {mileBefore} -> {mileAfter} best {gm.BestDistance:F0}m suspended {RunCheckpoint.HasActiveRun}");
         Check(ok && gm.IsGameOver && gm.IsWin, "the result is an escape success");
         Check(runMile > 0 && mileAfter - mileBefore == runMile, $"the take-home MILE is added once ({mileBefore} + {runMile} = {mileAfter})");
         Check(!RunCheckpoint.HasActiveRun, "the suspended run is cleared after the escape");

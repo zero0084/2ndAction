@@ -1,0 +1,34 @@
+devices: [1, 2, 3, 4]  HOST=P1  mode=Versus
+
+P1 (p1_host.log) rows=159 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 801.6 -> 915.4m: own +113.8m (position +113.8m) in 15.9s
+   boss 1752.3 -> 1845.9m: own +93.6m (position +93.6m) in 9.3s
+
+P2 (p2_join.log) rows=158 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 863.7 -> 937.3m: own +73.5m (position +73.5m) in 15.9s
+   boss 1858.3 -> 1987.5m: own +129.2m (position +129.2m) in 9.3s
+   HOST table vs own: 154 within latency (max 7.01m), 0 beyond
+
+P3 (p3_join.log) rows=161 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 825.9 -> 916.3m: own +90.4m (position +90.4m) in 15.9s
+   boss 1769.6 -> 1879.7m: own +110.0m (position +110.0m) in 9.3s
+   HOST table vs own: 154 within latency (max 1.32m), 0 beyond
+
+P4 (p4_join.log) rows=164 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 1002.0 -> 1043.1m: own +41.1m (position +41.1m) in 15.9s
+   boss 2003.1 -> 2076.4m: own +73.4m (position +73.4m) in 9.3s
+   HOST table vs own: 154 within latency (max 54.71m), 0 beyond; while stopped max |diff| 0.08m (7)
+
+JOIN P2 received table vs owners: 462 samples, max diff +71.42m, beyond 0, during a position-sync stall 4 (max +71.4m, HOST saw it 7885ms old), while stopped max |diff| 3.12m
+
+JOIN P3 received table vs owners: 462 samples, max diff +54.71m, beyond 0, during a position-sync stall 3 (max +54.7m, HOST saw it 7885ms old), while stopped max |diff| 3.11m
+
+JOIN P4 received table vs owners: 465 samples, max diff +16.55m, beyond 0, during a position-sync stall 0
+
+result table identical on all devices: True
+   #4 P1: table 2178.75m / own at timeup 2178.75m (diff +0.00) / HUD after result 2178.75m
+   #2 P2: table 2283.97m / own at timeup 2283.97m (diff +0.00) / HUD after result 2283.97m
+   #3 P3: table 2183.58m / own at timeup 2183.58m (diff +0.00) / HUD after result 2183.58m
+   #1 P4: table 2335.91m / own at timeup 2335.91m (diff +0.00) / HUD after result 2335.91m
+
+VDIST OK
