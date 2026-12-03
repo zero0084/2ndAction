@@ -1,0 +1,38 @@
+devices: [1, 2, 3, 4]  HOST=P1  mode=Versus
+
+P1 (p1_host.log) rows=82 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+
+P2 (p2_join.log) rows=81 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   HOST table vs own: 77 within latency (max 48.59m), 0 beyond
+
+P3 (p3_join.log) rows=44 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   HOST table vs own: 43 within latency (max 46.09m), 0 beyond
+
+P4 (p4_join.log) rows=86 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.6m
+   HOST table vs own: 58 within latency (max 25.11m), 0 beyond
+
+JOIN P2 received table vs owners: 178 samples, max diff +45.97m, beyond 7, during a position-sync stall 2 (max +46.0m, HOST saw it 10003ms old)
+   t=48.8 P4 diff=+22.87m (HOST age 153ms)
+   t=50.8 P1 diff=+30.56m (HOST age 0ms)
+   t=50.8 P3 diff=+30.06m (HOST age 19ms)
+   t=50.8 P4 diff=+23.00m (HOST age 153ms)
+   t=52.8 P1 diff=+40.95m (HOST age 0ms)
+   t=52.8 P3 diff=+40.88m (HOST age 19ms)
+
+JOIN P3 received table vs owners: 129 samples, max diff +67.42m, beyond 10, during a position-sync stall 3 (max +48.6m, HOST saw it 7833ms old)
+   t=77.0 P2 diff=+17.84m (HOST age 26ms)
+   t=77.0 P4 diff=+20.38m (HOST age 26ms)
+   t=79.0 P2 diff=+30.62m (HOST age 19ms)
+   t=79.0 P4 diff=+36.02m (HOST age 19ms)
+   t=81.0 P1 diff=+26.96m (HOST age 0ms)
+   t=81.0 P2 diff=+43.46m (HOST age 19ms)
+
+JOIN P4 received table vs owners: 197 samples, max diff +48.59m, beyond 0, during a position-sync stall 5 (max +48.6m, HOST saw it 10003ms old)
+
+result table identical on all devices: True
+   #2 P1: table 796.34m / own at timeup 796.34m (diff +0.00) / HUD after result 796.34m
+   #1 P2: table 810.12m / own at timeup 810.12m (diff +0.00) / HUD after result 810.12m
+   #4 P3: table 359.56m / own at last 405.66m (diff -46.10) / HUD after result nanm
+   #3 P4: table 679.06m / own at elimination 679.06m (diff +0.00) / HUD after result 679.06m
+
+VDIST NG

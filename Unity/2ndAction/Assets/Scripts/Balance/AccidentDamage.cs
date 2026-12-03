@@ -60,7 +60,10 @@ public static class AccidentDamage
     }
 
     // GameManager.TryDamagePlayer から(距離の帯の調整の後)
-    public static int Apply(int dmg, string reason)
+    public static int Apply(int dmg, string reason) => Apply(dmg, reason, CurrentKmh, GameManager.Instance != null ? GameManager.Instance.MaxDistance : 0f);
+
+    // 2026-12-05 依頼I: マルチの HOST が JOIN の被弾に掛ける時は、その人の速さと距離で(以前は JOIN に事故の段階が掛からず、高速でも常にハート1つ)
+    public static int Apply(int dmg, string reason, float kmh, float maxDistance)
     {
         if (!Enabled) return dmg;
         var kind = Classify(reason);
@@ -68,9 +71,9 @@ public static class AccidentDamage
         if (kind == Kind.None) return dmg;
         var t = DifficultyTuning.I;
         if (!KindEnabled(t, kind)) return dmg;
-        int tier = TierAt(CurrentKmh);
+        int tier = TierAt(kmh);
         float fromKm = FromKmOverride >= 0f ? FromKmOverride : t.accidentFromKm;
-        if (GameManager.Instance != null && GameManager.Instance.MaxDistance < fromKm * 1000f) tier = 0; // 序盤の猶予(設定)
+        if (maxDistance < fromKm * 1000f) tier = 0; // 序盤の猶予(設定)
         int hearts = t.accidentHearts != null && t.accidentHearts.Length > tier ? t.accidentHearts[tier] : tier + 1;
         int target = Mathf.Max(1, hearts) * CombatScale.HpPerHeart;
         int result = Mathf.Max(dmg, target);

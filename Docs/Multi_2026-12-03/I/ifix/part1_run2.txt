@@ -1,0 +1,132 @@
+== elem_after (60 s) exc=0
+== elem_beforeH (60 s) exc=0
+grep: /c/GameProject/2ndAction/Docs/Multi_2026-12-03/I/ifix/elem_beforeH/p2_join.log: No such file or directory
+roken=False legacyH=False
+IELEM HOST added gain=0.120 f=0.000->0.120 brokenBefore=False broken=False legacyH=False
+IFIX_SUMMARY role=HOST scenario=elem legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX_SUMMARY role=JOIN scenario=elem legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== elem_beforeH (60 s) exc=0
+IFIX init role=HOST scenario=elem events=0 legacyI=False legacyH=True cards=
+IELEM HOST added gain=0.120 f=0.000->0.120 brokenBefore=False broken=False legacyH=True
+IELEM HOST added gain=0.120 f=0.000->0.120 brokenBefore=False broken=False legacyH=True
+IFIX_SUMMARY role=HOST scenario=elem legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=elem events=0 legacyI=False legacyH=True cards=
+IELEM JOIN added (puppet view f=0.000->0.120) sent=0 legacyH=True
+IELEM JOIN added (puppet view f=0.120->0.240) sent=0 legacyH=True
+IFIX_SUMMARY role=JOIN scenario=elem legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== after_after (66 s) exc=0
+IFIX init role=HOST scenario=after events=12 legacyI=False legacyH=False cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IDMG ev=6:band:20 host=20(1) join=20(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=13:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=31:band:10 host=10(1) join=0(0) noise=0 hostShield=0 same=False kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=41:band:10 host=0(0) join=10(1) noise=0 hostShield=0 same=False kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IFIX_SUMMARY role=HOST scenario=after legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=8 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=after events=12 legacyI=False legacyH=False cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IFIX_SUMMARY role=JOIN scenario=after legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== after_beforeH (63 s) exc=0
+IFIX init role=HOST scenario=after events=12 legacyI=False legacyH=True cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IDMG ev=6:band:20 host=20(1) join=20(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=13:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=31:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=41:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IFIX_SUMMARY role=HOST scenario=after legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=after events=12 legacyI=False legacyH=True cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IFIX_SUMMARY role=JOIN scenario=after legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== herd_after (42 s) exc=0
+IFIX init role=HOST scenario=herd events=0 legacyI=False legacyH=False cards=herd_splitter:9
+IHERD spawned round=0 total=6
+IHERD kill round=0 role=HOST by=main target=Enemy@37.5 herdLv=9 legacyH=False
+IHERD round=0 host: kills P1 +1 P2 +1 ownPushes +2 joinPushesApplied +2 moves(HOST group | JOIN group)=[dead 1.20 1.20 | dead 1.20 1.20] legacyH=False
+IHERD spawned round=1 total=12
+IHERD kill round=1 role=HOST by=card target=Enemy@37.5 herdLv=9 legacyH=False
+IHERD round=1 host: kills P1 +1 P2 +1 ownPushes +0 joinPushesApplied +0 moves(HOST group | JOIN group)=[dead 0.11 0.00 | dead 0.00 0.00] legacyH=False
+IFIX_SUMMARY role=HOST scenario=herd legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=2 stagSent=0 hostStag=0 pushSent=0 hostPush=2
+IFIX init role=JOIN scenario=herd events=0 legacyI=False legacyH=False cards=herd_splitter:9
+IHERD kill round=0 role=JOIN by=main target=Enemy@46.5 herdLv=9 legacyH=False
+IHERD round=0 join: ownPushes(sent) +3 pushSent=2 kills(table) P2=1
+IHERD kill round=1 role=JOIN by=card target=Enemy@46.5 herdLv=9 legacyH=False
+IHERD round=1 join: ownPushes(sent) +0 pushSent=2 kills(table) P2=2
+IFIX_SUMMARY role=JOIN scenario=herd legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=2 hostPush=0
+== herd_beforeH (42 s) exc=0
+IFIX init role=HOST scenario=herd events=0 legacyI=False legacyH=True cards=herd_splitter:9
+IHERD spawned round=0 total=6
+IHERD kill round=0 role=HOST by=main target=Enemy@35.6 herdLv=9 legacyH=True
+IHERD round=0 host: kills P1 +1 P2 +1 ownPushes +2 joinPushesApplied +0 moves(HOST group | JOIN group)=[dead 1.20 1.20 | dead 0.00 0.00] legacyH=True
+IHERD spawned round=1 total=12
+IHERD kill round=1 role=HOST by=card target=Enemy@35.6 herdLv=9 legacyH=True
+IHERD round=1 host: kills P1 +1 P2 +1 ownPushes +0 joinPushesApplied +2 moves(HOST group | JOIN group)=[dead 0.10 0.00 | dead 1.20 1.20] legacyH=True
+IFIX_SUMMARY role=HOST scenario=herd legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=2
+IFIX init role=JOIN scenario=herd events=0 legacyI=False legacyH=True cards=herd_splitter:9
+IHERD kill round=0 role=JOIN by=main target=Enemy@44.6 herdLv=9 legacyH=True
+IHERD round=0 join: ownPushes(sent) +0 pushSent=0 kills(table) P2=1
+IHERD kill round=1 role=JOIN by=card target=Enemy@44.6 herdLv=9 legacyH=True
+IHERD round=1 join: ownPushes(sent) +3 pushSent=2 kills(table) P2=2
+IFIX_SUMMARY role=JOIN scenario=herd legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=2 hostPush=0
+== c1_after (63 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+[NET][CHOICE] choice UI closed (local player DOWN) uiWasOpen=False bossReward=False bossQueued=False droppedLevelUps=0 keptLevelUps=0
+IEV 10:downhost:0 role=HOST kmh=18 dist=52 hp=0/50 legacyI=False
+IBKILL boss=WildBoss_Wolf by=P2 dead=True hp=0
+IEV 18:bkill:2 role=HOST kmh=18 dist=52 hp=0/50 legacyI=False
+[NET][BOSS] Reward Recipient = P2 (local=P1)
+NetMatch:SendBossRewardOffer (int) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetMatch.cs:863)
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+ICHOICE open t=23.7 role=JOIN cards=0 pendingLv=0 bossQ=False kind=BossReward state=Alive
+ICHOICE close t=25.9 role=JOIN cards=1 pendingLv=0 bossQ=False kind=BossReward state=Alive
+ICARDS t=25.9 role=JOIN 0->1 open=False state=Alive
+== c1_beforeH (63 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+[NET][CHOICE] choice UI closed (local player DOWN) uiWasOpen=False bossReward=False bossQueued=False droppedLevelUps=0 keptLevelUps=0
+IEV 10:downhost:0 role=HOST kmh=18 dist=55 hp=0/50 legacyI=False
+IBKILL boss=WildBoss_Wolf by=P2 dead=True hp=0
+IEV 18:bkill:2 role=HOST kmh=18 dist=55 hp=0/50 legacyI=False
+[NET][CHOICE] choice UI closed (local player Down) uiWasOpen=False bossReward=False bossQueued=True droppedLevelUps=0 keptLevelUps=0
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+== c3_after (84 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IBKILL boss=WildBoss_Wolf by=P2 dead=True hp=0
+IEV 18:bkill:2 role=HOST kmh=18 dist=89 hp=980/50 legacyI=False
+[NET][BOSS] Reward Recipient = P2 (local=P1)
+NetMatch:SendBossRewardOffer (int) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetMatch.cs:863)
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+ICHOICE open t=13.0 role=JOIN cards=0 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+ICHOICE close t=39.9 role=JOIN cards=1 pendingLv=0 bossQ=True kind=LevelUp state=Alive
+ICARDS t=39.9 role=JOIN 0->1 open=False state=Alive
+ICHOICE open t=40.7 role=JOIN cards=1 pendingLv=0 bossQ=False kind=BossReward state=Alive
+ICHOICE close t=42.7 role=JOIN cards=2 pendingLv=0 bossQ=False kind=BossReward state=Alive
+ICARDS t=42.7 role=JOIN 1->2 open=False state=Alive
+== c3_beforeH (84 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IBKILL boss=WildBoss_Wolf by=P2 dead=True hp=0
+IEV 18:bkill:2 role=HOST kmh=18 dist=83 hp=970/50 legacyI=False
+[NET][BOSS] Reward Recipient = P2 (local=P1)
+NetMatch:SendBossRewardOffer (int) (at C:/GameProject/2ndAction/Unity/2ndAction/Assets/Scripts/Net/NetMatch.cs:863)
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+ICHOICE open t=13.0 role=JOIN cards=0 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+[BossReward] Deferred wait exceeded 12s (a Presentation's IsRunning is stuck true) - forcing Boss Reward through anyway. milestone=False defeat=False finish=False levelUpPending=True choiceBusy=True ult=False extra=0
+ICHOICE close t=39.9 role=JOIN cards=1 pendingLv=0 bossQ=False kind=BossReward state=Alive
+ICARDS t=39.9 role=JOIN 0->1 open=False state=Alive
+== c3h_after (84 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IBKILL boss=WildBoss_Wolf by=P1 dead=True hp=0
+IEV 18:bkill:1 role=HOST kmh=18 dist=88 hp=980/50 legacyI=False
+[NET][BOSS] Reward Recipient = P1 (local=P1)
+ICHOICE open t=23.7 role=HOST cards=0 pendingLv=1 bossQ=False kind=BossReward state=Alive
+ICHOICE close t=39.9 role=HOST cards=1 pendingLv=1 bossQ=False kind=BossReward state=Alive
+ICARDS t=39.9 role=HOST 0->1 open=False state=Alive
+ICHOICE open t=40.7 role=HOST cards=1 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+ICHOICE close t=42.7 role=HOST cards=2 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+ICARDS t=42.7 role=HOST 1->2 open=False state=Alive
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+== c3h_beforeH (84 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IBKILL boss=WildBoss_Wolf by=P1 dead=True hp=0
+IEV 18:bkill:1 role=HOST kmh=18 dist=89 hp=990/50 legacyI=False
+[NET][BOSS] Reward Recipient = P1 (local=P1)
+ICHOICE open t=23.7 role=HOST cards=0 pendingLv=1 bossQ=False kind=BossReward state=Alive
+ICHOICE close t=39.9 role=HOST cards=1 pendingLv=1 bossQ=False kind=BossReward state=Alive
+ICARDS t=39.9 role=HOST 0->1 open=False state=Alive
+ICHOICE open t=40.6 role=HOST cards=1 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+ICHOICE close t=42.7 role=HOST cards=2 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+ICARDS t=42.7 role=HOST 1->2 open=False state=Alive
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive

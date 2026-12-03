@@ -1,0 +1,699 @@
+== kb_after (42 s) exc=0
+IFIX init role=HOST scenario=kb events=0 legacyI=False legacyH=False cards=
+IKB spawned 3 dummies (A=HOST's target, B=JOIN's target, C=control) ids=4,5,6
+IKB hit round=0 role=HOST scale=1 noKb=False target=Enemy legacyH=False
+IKB round=0 scale=1 noKb=False hostPush=0.54 joinPush=0.54 control=0.00 diff=0.00 remoteKb=1 legacyH=False
+IKB hit round=1 role=HOST scale=0.3 noKb=False target=Enemy legacyH=False
+IKB round=1 scale=0.3 noKb=False hostPush=0.16 joinPush=0.16 control=0.00 diff=0.00 remoteKb=2 legacyH=False
+IKB hit round=2 role=HOST scale=0 noKb=True target=Enemy legacyH=False
+IKB round=2 scale=0 noKb=True hostPush=0.00 joinPush=0.00 control=0.00 diff=0.00 remoteKb=3 legacyH=False
+IFIX_SUMMARY role=HOST scenario=kb legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=3 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=kb events=0 legacyI=False legacyH=False cards=
+IKB hit round=0 role=JOIN scale=1 noKb=False target=Enemy legacyH=False
+IKB hit round=1 role=JOIN scale=0.3 noKb=False target=Enemy legacyH=False
+IKB hit round=2 role=JOIN scale=0 noKb=True target=Enemy legacyH=False
+IFIX_SUMMARY role=JOIN scenario=kb legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== elem_after (60 s) exc=0
+IFIX init role=HOST scenario=elem events=0 legacyI=False legacyH=False cards=
+IELEM add round=0 role=HOST fraction=0.12 puppet=False f0=0.000 legacyH=False
+IELEM round=0 by=HOST gain=0.071 f=0.071 hostStagger=0 broken=False legacyH=False
+IELEM round=1 by=JOIN gain=0.000 f=1.000 hostStagger=1 broken=True legacyH=False
+IELEM add round=2 role=HOST fraction=0.12 puppet=False f0=0.943 legacyH=False
+IELEM round=2 by=HOST gain=0.057 f=1.000 hostStagger=1 broken=True legacyH=False
+IELEM round=3 by=JOIN gain=0.000 f=1.000 hostStagger=2 broken=True legacyH=False
+IFIX_SUMMARY role=HOST scenario=elem legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=2 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=elem events=0 legacyI=False legacyH=False cards=
+IELEM join view round=0 f=0.000 sent=0
+IELEM add round=1 role=JOIN fraction=0.12 puppet=True f0=0.000 legacyH=False
+IELEM join view round=1 f=0.000 sent=1
+IELEM join view round=2 f=0.000 sent=1
+IELEM add round=3 role=JOIN fraction=0.12 puppet=True f0=0.000 legacyH=False
+IELEM join view round=3 f=0.000 sent=2
+IFIX_SUMMARY role=JOIN scenario=elem legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=2 hostStag=0 pushSent=0 hostPush=0
+== after_after (63 s) exc=0
+IFIX init role=HOST scenario=after events=12 legacyI=False legacyH=False cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IDMG ev=6:band:20 host=20(1) join=20(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=13:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=31:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=41:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IFIX_SUMMARY role=HOST scenario=after legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=10 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=after events=12 legacyI=False legacyH=False cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IFIX_SUMMARY role=JOIN scenario=after legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== herd_after (45 s) exc=0
+IFIX init role=HOST scenario=herd events=0 legacyI=False legacyH=False cards=herd_splitter:9
+IHERD spawned round=0 total=6
+IHERD kill round=0 role=HOST by=main target=Enemy@37.8 herdLv=9 legacyH=False
+IHERD round=0 host: kills P1 +1 P2 +1 ownPushes +2 joinPushesApplied +2 moves(HOST group | JOIN group)=[dead 1.20 1.20 | dead 1.20 1.20] legacyH=False
+IHERD spawned round=1 total=12
+IHERD kill round=1 role=HOST by=card target=Enemy@37.8 herdLv=9 legacyH=False
+IHERD round=1 host: kills P1 +1 P2 +1 ownPushes +0 joinPushesApplied +2 moves(HOST group | JOIN group)=[dead 0.11 0.00 | dead 1.20 1.20] legacyH=False
+IFIX_SUMMARY role=HOST scenario=herd legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=2 stagSent=0 hostStag=0 pushSent=0 hostPush=4
+IFIX init role=JOIN scenario=herd events=0 legacyI=False legacyH=False cards=herd_splitter:9
+IHERD kill round=0 role=JOIN by=main target=Enemy@46.8 herdLv=9 legacyH=False
+IHERD round=0 join: ownPushes(sent) +3 pushSent=2 kills(table) P2=1
+IHERD kill round=1 role=JOIN by=card target=Enemy@46.8 herdLv=9 legacyH=False
+IHERD round=1 join: ownPushes(sent) +3 pushSent=4 kills(table) P2=2
+IFIX_SUMMARY role=JOIN scenario=herd legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=4 hostPush=0
+== kb_beforeH (42 s) exc=0
+IFIX init role=HOST scenario=kb events=0 legacyI=False legacyH=True cards=
+IKB spawned 3 dummies (A=HOST's target, B=JOIN's target, C=control) ids=7,8,9
+IKB hit round=0 role=HOST scale=1 noKb=False target=Enemy legacyH=True
+IKB round=0 scale=1 noKb=False hostPush=0.54 joinPush=0.54 control=0.00 diff=0.00 remoteKb=0 legacyH=True
+IKB hit round=1 role=HOST scale=0.3 noKb=False target=Enemy legacyH=True
+IKB round=1 scale=0.3 noKb=False hostPush=0.16 joinPush=0.54 control=0.00 diff=0.38 remoteKb=0 legacyH=True
+IKB hit round=2 role=HOST scale=0 noKb=True target=Enemy legacyH=True
+IKB round=2 scale=0 noKb=True hostPush=0.00 joinPush=0.54 control=0.00 diff=0.54 remoteKb=0 legacyH=True
+IFIX_SUMMARY role=HOST scenario=kb legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=kb events=0 legacyI=False legacyH=True cards=
+IKB hit round=0 role=JOIN scale=1 noKb=False target=Enemy legacyH=True
+IKB hit round=1 role=JOIN scale=0.3 noKb=False target=Enemy legacyH=True
+IKB hit round=2 role=JOIN scale=0 noKb=True target=Enemy legacyH=True
+IFIX_SUMMARY role=JOIN scenario=kb legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== elem_beforeH (60 s) exc=0
+IFIX init role=HOST scenario=elem events=0 legacyI=False legacyH=True cards=
+IELEM add round=0 role=HOST fraction=0.12 puppet=False f0=1.000 legacyH=True
+IELEM round=0 by=HOST gain=0.000 f=1.000 hostStagger=0 broken=True legacyH=True
+IELEM round=1 by=JOIN gain=0.000 f=1.000 hostStagger=0 broken=True legacyH=True
+IELEM add round=2 role=HOST fraction=0.12 puppet=False f0=1.000 legacyH=True
+IELEM round=2 by=HOST gain=0.000 f=1.000 hostStagger=0 broken=True legacyH=True
+IELEM round=3 by=JOIN gain=0.107 f=0.857 hostStagger=0 broken=False legacyH=True
+IFIX_SUMMARY role=HOST scenario=elem legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=elem events=0 legacyI=False legacyH=True cards=
+IELEM join view round=0 f=0.000 sent=0
+IELEM add round=1 role=JOIN fraction=0.12 puppet=True f0=0.000 legacyH=True
+IELEM join view round=1 f=0.120 sent=0
+IELEM join view round=2 f=0.120 sent=0
+IELEM add round=3 role=JOIN fraction=0.12 puppet=True f0=0.120 legacyH=True
+IELEM join view round=3 f=0.240 sent=0
+IFIX_SUMMARY role=JOIN scenario=elem legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== after_beforeH (63 s) exc=0
+IFIX init role=HOST scenario=after events=12 legacyI=False legacyH=True cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IDMG ev=6:band:20 host=20(1) join=20(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=13:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=31:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=41:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IFIX_SUMMARY role=HOST scenario=after legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=after events=12 legacyI=False legacyH=True cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IFIX_SUMMARY role=JOIN scenario=after legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== herd_beforeH (45 s) exc=0
+IFIX init role=HOST scenario=herd events=0 legacyI=False legacyH=True cards=herd_splitter:9
+IHERD spawned round=0 total=6
+IHERD kill round=0 role=HOST by=main target=Enemy@37.9 herdLv=9 legacyH=True
+IHERD round=0 host: kills P1 +1 P2 +1 ownPushes +2 joinPushesApplied +0 moves(HOST group | JOIN group)=[dead 1.20 1.20 | dead 0.00 0.00] legacyH=True
+IHERD spawned round=1 total=12
+IHERD kill round=1 role=HOST by=card target=Enemy@37.9 herdLv=9 legacyH=True
+IHERD round=1 host: kills P1 +1 P2 +1 ownPushes +0 joinPushesApplied +2 moves(HOST group | JOIN group)=[dead 0.11 0.00 | dead 1.20 1.20] legacyH=True
+IFIX_SUMMARY role=HOST scenario=herd legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=2
+IFIX init role=JOIN scenario=herd events=0 legacyI=False legacyH=True cards=herd_splitter:9
+IHERD kill round=0 role=JOIN by=main target=Enemy@46.9 herdLv=9 legacyH=True
+IHERD round=0 join: ownPushes(sent) +0 pushSent=0 kills(table) P2=1
+IHERD kill round=1 role=JOIN by=card target=Enemy@46.9 herdLv=9 legacyH=True
+IHERD round=1 join: ownPushes(sent) +3 pushSent=2 kills(table) P2=2
+IFIX_SUMMARY role=JOIN scenario=herd legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=2 hostPush=0
+== c1_after (72 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IWATCH t=0.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=339
+IWATCH t=2.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=458
+IWATCH t=4.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=22.4 gameOver=False runOver=False netActive=True runState=Running frame=569
+IWATCH t=6.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=32.7 gameOver=False runOver=False netActive=True runState=Running frame=690
+IWATCH t=8.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=42.7 gameOver=False runOver=False netActive=True runState=Running frame=809
+[NET][CHOICE] choice UI closed (local player DOWN) uiWasOpen=False bossReward=False bossQueued=False droppedLevelUps=0 keptLevelUps=0
+IEV 10:downhost:0 role=HOST kmh=18 dist=52 hp=0/50 legacyI=False
+IWATCH t=10.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=927
+IWATCH t=12.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=1041
+IWATCH t=14.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=1160
+IWATCH t=16.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=1280
+IWATCH t=18.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=1397
+IWATCH t=20.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=1518
+IWATCH t=22.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=1639
+IWATCH t=24.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=1760
+IWATCH t=26.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=1881
+IWATCH t=28.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=2002
+IWATCH t=30.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=2123
+IWATCH t=32.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=2244
+IWATCH t=34.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=2365
+IWATCH t=36.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=2486
+IWATCH t=38.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=2607
+IWATCH t=40.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=2728
+IWATCH t=42.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=2849
+IWATCH t=44.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=2970
+IWATCH t=46.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=3091
+IWATCH t=48.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=3212
+IWATCH t=50.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=3333
+IWATCH t=52.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=3454
+IWATCH t=54.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=3575
+IWATCH t=56.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=3696
+IWATCH t=58.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=52.4 gameOver=False runOver=False netActive=True runState=Running frame=3817
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.3 gameOver=False runOver=False netActive=True runState=Running frame=232
+IWATCH t=2.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.3 gameOver=False runOver=False netActive=True runState=Running frame=350
+IWATCH t=4.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=22.9 gameOver=False runOver=False netActive=True runState=Running frame=465
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=33.1 gameOver=False runOver=False netActive=True runState=Running frame=586
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=45.6 gameOver=False runOver=False netActive=True runState=Running frame=706
+IEV 10:downhost:0 role=JOIN kmh=18 dist=55 hp=30/50 legacyI=False
+IWATCH t=10.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=55.6 gameOver=False runOver=False netActive=True runState=Running frame=827
+IWATCH t=12.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=67.1 gameOver=False runOver=False netActive=True runState=Running frame=947
+IWATCH t=14.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=75.5 gameOver=False runOver=False netActive=True runState=Running frame=1055
+IWATCH t=16.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=83.0 gameOver=False runOver=False netActive=True runState=Running frame=1173
+IWATCH t=18.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=85.5 gameOver=False runOver=False netActive=True runState=Running frame=1294
+IWATCH t=20.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=91.1 gameOver=False runOver=False netActive=True runState=Running frame=1415
+IWATCH t=22.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=93.8 gameOver=False runOver=False netActive=True runState=Running frame=1536
+IWATCH t=24.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=98.9 gameOver=False runOver=False netActive=True runState=Running frame=1649
+IWATCH t=26.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=102.3 gameOver=False runOver=False netActive=True runState=Running frame=1770
+IWATCH t=28.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=103.6 gameOver=False runOver=False netActive=True runState=Running frame=1891
+IWATCH t=30.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.1 gameOver=False runOver=False netActive=True runState=Running frame=2012
+IWATCH t=32.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.1 gameOver=False runOver=False netActive=True runState=Running frame=2133
+IWATCH t=34.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.2 gameOver=False runOver=False netActive=True runState=Running frame=2254
+IWATCH t=36.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.3 gameOver=False runOver=False netActive=True runState=Running frame=2375
+IWATCH t=38.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.3 gameOver=False runOver=False netActive=True runState=Running frame=2496
+IWATCH t=40.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.4 gameOver=False runOver=False netActive=True runState=Running frame=2617
+IWATCH t=42.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.4 gameOver=False runOver=False netActive=True runState=Running frame=2738
+IWATCH t=44.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.4 gameOver=False runOver=False netActive=True runState=Running frame=2859
+IWATCH t=46.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.4 gameOver=False runOver=False netActive=True runState=Running frame=2977
+IWATCH t=48.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.4 gameOver=False runOver=False netActive=True runState=Running frame=3098
+IWATCH t=50.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.4 gameOver=False runOver=False netActive=True runState=Running frame=3219
+IWATCH t=52.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.5 gameOver=False runOver=False netActive=True runState=Running frame=3340
+IWATCH t=54.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.5 gameOver=False runOver=False netActive=True runState=Running frame=3461
+IWATCH t=56.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.5 gameOver=False runOver=False netActive=True runState=Running frame=3582
+IWATCH t=58.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=104.5 gameOver=False runOver=False netActive=True runState=Running frame=3703
+== c2_after (72 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IWATCH t=0.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=362
+IWATCH t=2.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=481
+IWATCH t=4.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=22.5 gameOver=False runOver=False netActive=True runState=Running frame=592
+IWATCH t=6.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=32.7 gameOver=False runOver=False netActive=True runState=Running frame=713
+IWATCH t=8.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=45.3 gameOver=False runOver=False netActive=True runState=Running frame=834
+IWATCH t=10.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=55.5 gameOver=False runOver=False netActive=True runState=Running frame=955
+IWATCH t=12.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=66.7 gameOver=False runOver=False netActive=True runState=Running frame=1074
+IWATCH t=14.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=76.6 gameOver=False runOver=False netActive=True runState=Running frame=1195
+IWATCH t=16.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=87.4 gameOver=False runOver=False netActive=True runState=Running frame=1316
+IWATCH t=18.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=98.7 gameOver=False runOver=False netActive=True runState=Running frame=1437
+IWATCH t=20.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=110.0 gameOver=False runOver=False netActive=True runState=Running frame=1558
+IWATCH t=22.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=121.2 gameOver=False runOver=False netActive=True runState=Running frame=1679
+IWATCH t=24.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=132.0 gameOver=False runOver=False netActive=True runState=Running frame=1800
+IWATCH t=26.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=144.8 gameOver=False runOver=False netActive=True runState=Running frame=1921
+IWATCH t=28.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=155.1 gameOver=False runOver=False netActive=True runState=Running frame=2042
+IWATCH t=30.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=168.0 gameOver=False runOver=False netActive=True runState=Running frame=2163
+IWATCH t=32.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=179.0 gameOver=False runOver=False netActive=True runState=Running frame=2283
+IWATCH t=34.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=191.4 gameOver=False runOver=False netActive=True runState=Running frame=2404
+IWATCH t=36.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=202.1 gameOver=False runOver=False netActive=True runState=Running frame=2525
+IWATCH t=38.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=213.2 gameOver=False runOver=False netActive=True runState=Running frame=2646
+IWATCH t=40.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=224.7 gameOver=False runOver=False netActive=True runState=Running frame=2767
+IWATCH t=42.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=236.7 gameOver=False runOver=False netActive=True runState=Running frame=2888
+IWATCH t=44.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=249.7 gameOver=False runOver=False netActive=True runState=Running frame=3009
+IWATCH t=46.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=260.9 gameOver=False runOver=False netActive=True runState=Running frame=3130
+IWATCH t=48.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=274.3 gameOver=False runOver=False netActive=True runState=Running frame=3251
+IWATCH t=50.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=285.3 gameOver=False runOver=False netActive=True runState=Running frame=3372
+IWATCH t=52.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=298.1 gameOver=False runOver=False netActive=True runState=Running frame=3493
+IWATCH t=54.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=310.3 gameOver=False runOver=False netActive=True runState=Running frame=3614
+IWATCH t=56.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=323.0 gameOver=False runOver=False netActive=True runState=Running frame=3734
+IWATCH t=58.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=335.5 gameOver=False runOver=False netActive=True runState=Running frame=3855
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=233
+IWATCH t=2.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.3 gameOver=False runOver=False netActive=True runState=Running frame=350
+IWATCH t=4.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=22.8 gameOver=False runOver=False netActive=True runState=Running frame=466
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=32.9 gameOver=False runOver=False netActive=True runState=Running frame=587
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=45.5 gameOver=False runOver=False netActive=True runState=Running frame=708
+ICHOICE open t=10.0 role=JOIN cards=0 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+IWATCH t=10.1 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=False bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=826
+IWATCH t=12.1 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=938
+IWATCH t=14.1 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=1059
+IWATCH t=16.1 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=1180
+IWATCH t=18.1 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=1301
+IWATCH t=20.1 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=1422
+IWATCH t=22.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=1543
+IWATCH t=24.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=1664
+IWATCH t=26.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=1785
+IWATCH t=28.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=1906
+IWATCH t=30.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=2027
+IWATCH t=32.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=2147
+IWATCH t=34.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=2268
+IWATCH t=36.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=2389
+IWATCH t=38.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=2510
+IWATCH t=40.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.1 gameOver=False runOver=False netActive=True runState=Running frame=2631
+ICHOICE close t=41.8 role=JOIN cards=1 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+ICARDS t=41.8 role=JOIN 0->1 open=False state=Alive
+IWATCH t=42.3 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=217.1 gameOver=False runOver=False netActive=True runState=Running frame=2744
+IWATCH t=44.3 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=230.2 gameOver=False runOver=False netActive=True runState=Running frame=2865
+IWATCH t=46.3 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=241.0 gameOver=False runOver=False netActive=True runState=Running frame=2986
+IWATCH t=48.3 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=254.4 gameOver=False runOver=False netActive=True runState=Running frame=3107
+IWATCH t=50.4 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=265.3 gameOver=False runOver=False netActive=True runState=Running frame=3228
+IWATCH t=52.4 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=278.7 gameOver=False runOver=False netActive=True runState=Running frame=3349
+IWATCH t=54.4 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=290.5 gameOver=False runOver=False netActive=True runState=Running frame=3469
+IWATCH t=56.4 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=303.0 gameOver=False runOver=False netActive=True runState=Running frame=3590
+IWATCH t=58.4 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=315.4 gameOver=False runOver=False netActive=True runState=Running frame=3711
+== c3_after (84 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IWATCH t=0.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=442
+IWATCH t=2.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=561
+IWATCH t=4.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=22.5 gameOver=False runOver=False netActive=True runState=Running frame=672
+IWATCH t=6.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=32.7 gameOver=False runOver=False netActive=True runState=Running frame=793
+IWATCH t=8.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=45.3 gameOver=False runOver=False netActive=True runState=Running frame=914
+IWATCH t=10.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=55.4 gameOver=False runOver=False netActive=True runState=Running frame=1035
+IWATCH t=12.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=67.0 gameOver=False runOver=False netActive=True runState=Running frame=1150
+IWATCH t=14.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=76.8 gameOver=False runOver=False netActive=True runState=Running frame=1271
+IWATCH t=16.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=84.4 gameOver=False runOver=False netActive=True runState=Running frame=1390
+IWATCH t=18.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=91.4 gameOver=False runOver=False netActive=True runState=Running frame=1508
+IWATCH t=20.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=98.4 gameOver=False runOver=False netActive=True runState=Running frame=1629
+IWATCH t=22.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=102.0 gameOver=False runOver=False netActive=True runState=Running frame=1750
+IWATCH t=24.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=102.2 gameOver=False runOver=False netActive=True runState=Running frame=1870
+IWATCH t=26.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=104.2 gameOver=False runOver=False netActive=True runState=Running frame=1991
+IWATCH t=28.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=105.0 gameOver=False runOver=False netActive=True runState=Running frame=2112
+IWATCH t=30.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=105.4 gameOver=False runOver=False netActive=True runState=Running frame=2233
+IWATCH t=32.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=105.5 gameOver=False runOver=False netActive=True runState=Running frame=2354
+IWATCH t=34.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=105.6 gameOver=False runOver=False netActive=True runState=Running frame=2475
+IWATCH t=36.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=104.1 gameOver=False runOver=False netActive=True runState=Running frame=2592
+IWATCH t=38.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=104.7 gameOver=False runOver=False netActive=True runState=Running frame=2713
+IWATCH t=40.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=102.0 gameOver=False runOver=False netActive=True runState=Running frame=2833
+IWATCH t=42.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=102.6 gameOver=False runOver=False netActive=True runState=Running frame=2954
+IWATCH t=44.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=102.9 gameOver=False runOver=False netActive=True runState=Running frame=3075
+IWATCH t=46.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=102.8 gameOver=False runOver=False netActive=True runState=Running frame=3196
+IWATCH t=48.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=100.8 gameOver=False runOver=False netActive=True runState=Running frame=3316
+IWATCH t=50.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=100.1 gameOver=False runOver=False netActive=True runState=Running frame=3437
+IWATCH t=52.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=99.7 gameOver=False runOver=False netActive=True runState=Running frame=3557
+IWATCH t=54.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=True state=Alive hp=990 dist=109.0 gameOver=False runOver=False netActive=True runState=Running frame=3678
+IWATCH t=56.6 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=True state=Alive hp=990 dist=120.4 gameOver=False runOver=False netActive=True runState=Running frame=3798
+ICHOICE open t=57.9 role=HOST cards=0 pendingLv=0 bossQ=False kind=BossReward state=Alive
+IWATCH t=58.6 role=HOST cards=0 pendingLv=0 open=True seq=True waiting=False bossQ=False state=Alive hp=990 dist=127.1 gameOver=False runOver=False netActive=True runState=Running frame=3911
+ICHOICE close t=60.0 role=HOST cards=1 pendingLv=0 bossQ=False kind=BossReward state=Alive
+ICARDS t=60.0 role=HOST 0->1 open=False state=Alive
+IWATCH t=60.6 role=HOST cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=130.3 gameOver=False runOver=False netActive=True runState=Running frame=4031
+IWATCH t=62.6 role=HOST cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=142.6 gameOver=False runOver=False netActive=True runState=Running frame=4152
+IWATCH t=64.6 role=HOST cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=153.4 gameOver=False runOver=False netActive=True runState=Running frame=4273
+IWATCH t=66.6 role=HOST cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=166.3 gameOver=False runOver=False netActive=True runState=Running frame=4394
+IWATCH t=68.7 role=HOST cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=176.7 gameOver=False runOver=False netActive=True runState=Running frame=4515
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=249
+IWATCH t=2.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=366
+IWATCH t=4.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=22.6 gameOver=False runOver=False netActive=True runState=Running frame=481
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=32.7 gameOver=False runOver=False netActive=True runState=Running frame=602
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=45.3 gameOver=False runOver=False netActive=True runState=Running frame=723
+IWATCH t=10.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=55.4 gameOver=False runOver=False netActive=True runState=Running frame=844
+IWATCH t=12.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=67.5 gameOver=False runOver=False netActive=True runState=Running frame=964
+ICHOICE open t=13.0 role=JOIN cards=0 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+IWATCH t=14.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=False bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=1076
+IWATCH t=16.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=1197
+IWATCH t=18.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=1318
+IWATCH t=20.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=1439
+IWATCH t=22.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=1560
+IWATCH t=24.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=1681
+IWATCH t=26.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=1802
+IWATCH t=28.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=1923
+IWATCH t=30.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=2044
+IWATCH t=32.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=2165
+IWATCH t=34.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=2286
+IWATCH t=36.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=2407
+IWATCH t=38.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=2528
+ICHOICE close t=39.9 role=JOIN cards=1 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+ICARDS t=39.9 role=JOIN 0->1 open=False state=Alive
+IWATCH t=40.4 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=74.5 gameOver=False runOver=False netActive=True runState=Running frame=2649
+IWATCH t=42.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=77.1 gameOver=False runOver=False netActive=True runState=Running frame=2770
+IWATCH t=44.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=83.6 gameOver=False runOver=False netActive=True runState=Running frame=2891
+IWATCH t=46.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=83.6 gameOver=False runOver=False netActive=True runState=Running frame=3012
+IWATCH t=48.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=94.5 gameOver=False runOver=False netActive=True runState=Running frame=3132
+IWATCH t=50.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=99.5 gameOver=False runOver=False netActive=True runState=Running frame=3253
+IWATCH t=52.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=99.2 gameOver=False runOver=False netActive=True runState=Running frame=3373
+IWATCH t=54.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=108.6 gameOver=False runOver=False netActive=True runState=Running frame=3494
+IWATCH t=56.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=120.3 gameOver=False runOver=False netActive=True runState=Running frame=3615
+IWATCH t=58.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=132.1 gameOver=False runOver=False netActive=True runState=Running frame=3736
+IWATCH t=60.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=143.9 gameOver=False runOver=False netActive=True runState=Running frame=3857
+IWATCH t=62.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=156.6 gameOver=False runOver=False netActive=True runState=Running frame=3978
+IWATCH t=64.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=167.8 gameOver=False runOver=False netActive=True runState=Running frame=4099
+IWATCH t=66.7 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=181.0 gameOver=False runOver=False netActive=True runState=Running frame=4220
+IWATCH t=68.7 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=191.8 gameOver=False runOver=False netActive=True runState=Running frame=4341
+HOST pid 2908 stopped at +32s
+== c5_after (51 s) exc=0
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=233
+IWATCH t=2.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=351
+IWATCH t=4.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=19.1 gameOver=False runOver=False netActive=True runState=Running frame=467
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=29.2 gameOver=False runOver=False netActive=True runState=Running frame=588
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=41.8 gameOver=False runOver=False netActive=True runState=Running frame=709
+IEV 10:rhp:1 role=JOIN kmh=18 dist=51 hp=20/50 legacyI=False
+IWATCH t=10.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=51.9 gameOver=False runOver=False netActive=True runState=Running frame=830
+IEV 11:jdown:0 role=JOIN kmh=18 dist=56 hp=10/50 legacyI=False
+[NET][CHOICE] choice UI closed (local player DOWN) uiWasOpen=False bossReward=False bossQueued=False droppedLevelUps=0 keptLevelUps=0
+IWATCH t=12.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=946
+IWATCH t=14.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=1066
+IWATCH t=16.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=1187
+IWATCH t=18.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=1308
+IWATCH t=20.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=1429
+IWATCH t=22.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=1550
+IWATCH t=24.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=1671
+IWATCH t=26.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=1792
+IWATCH t=28.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=1913
+IWATCH t=30.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=False runOver=False netActive=False runState=Running frame=2025
+IWATCH t=32.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=2144
+IWATCH t=34.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=2252
+IWATCH t=36.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=2373
+IWATCH t=38.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=2494
+IWATCH t=40.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=2615
+IWATCH t=42.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=2736
+IWATCH t=44.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=2857
+IWATCH t=46.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=2978
+IWATCH t=48.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=3099
+IWATCH t=50.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=3220
+IWATCH t=52.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=3341
+IWATCH t=54.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=3462
+IWATCH t=56.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=3583
+IWATCH t=58.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=3704
+IWATCH t=60.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=3825
+IWATCH t=62.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=3946
+IWATCH t=64.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=4067
+IWATCH t=66.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=4188
+IWATCH t=68.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=True runOver=False netActive=False runState=Finished frame=4309
+HOST pid 3005 stopped at +32s
+== c5v_after (51 s) exc=0
+ICARDS t=0.1 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.4 gameOver=False runOver=False netActive=True runState=Running frame=233
+IWATCH t=2.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.4 gameOver=False runOver=False netActive=True runState=Running frame=352
+IWATCH t=4.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=22.9 gameOver=False runOver=False netActive=True runState=Running frame=468
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=33.1 gameOver=False runOver=False netActive=True runState=Running frame=589
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=45.6 gameOver=False runOver=False netActive=True runState=Running frame=710
+IEV 10:rhp:1 role=JOIN kmh=18 dist=55 hp=30/50 legacyI=False
+IWATCH t=10.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=831
+IEV 11:jdown:0 role=JOIN kmh=18 dist=59 hp=10/50 legacyI=False
+[NET][CHOICE] choice UI closed (local player ELIMINATED) uiWasOpen=False bossReward=False bossQueued=False droppedLevelUps=0 keptLevelUps=0
+IWATCH t=12.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.3 gameOver=False runOver=False netActive=True runState=Running frame=951
+IWATCH t=14.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.3 gameOver=False runOver=False netActive=True runState=Running frame=1072
+IWATCH t=16.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.3 gameOver=False runOver=False netActive=True runState=Running frame=1193
+IWATCH t=18.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.3 gameOver=False runOver=False netActive=True runState=Running frame=1314
+IWATCH t=20.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.3 gameOver=False runOver=False netActive=True runState=Running frame=1435
+IWATCH t=22.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.3 gameOver=False runOver=False netActive=True runState=Running frame=1556
+IWATCH t=24.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.3 gameOver=False runOver=False netActive=True runState=Running frame=1677
+IWATCH t=26.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.3 gameOver=False runOver=False netActive=True runState=Running frame=1798
+IWATCH t=28.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.3 gameOver=False runOver=False netActive=True runState=Running frame=1919
+IWATCH t=30.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=False runOver=False netActive=False runState=Running frame=2030
+IWATCH t=32.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=2148
+IWATCH t=34.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=2256
+IWATCH t=36.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=2377
+IWATCH t=38.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=2498
+IWATCH t=40.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=2619
+IWATCH t=42.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=2739
+IWATCH t=44.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=2860
+IWATCH t=46.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=2981
+IWATCH t=48.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=3102
+IWATCH t=50.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=3223
+IWATCH t=52.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=3344
+IWATCH t=54.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=3465
+IWATCH t=56.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=3586
+IWATCH t=58.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=3707
+IWATCH t=60.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=3828
+IWATCH t=62.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=3949
+IWATCH t=64.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=4070
+IWATCH t=66.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=4191
+IWATCH t=68.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.3 gameOver=True runOver=False netActive=False runState=Finished frame=4312
+== c1_beforeH (72 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IWATCH t=0.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=343
+IWATCH t=2.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=462
+IWATCH t=4.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=22.5 gameOver=False runOver=False netActive=True runState=Running frame=573
+IWATCH t=6.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=32.7 gameOver=False runOver=False netActive=True runState=Running frame=694
+IWATCH t=8.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=45.3 gameOver=False runOver=False netActive=True runState=Running frame=815
+[NET][CHOICE] choice UI closed (local player DOWN) uiWasOpen=False bossReward=False bossQueued=False droppedLevelUps=0 keptLevelUps=0
+IEV 10:downhost:0 role=HOST kmh=18 dist=55 hp=0/50 legacyI=False
+IWATCH t=10.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=931
+IWATCH t=12.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=1047
+IWATCH t=14.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=1168
+IWATCH t=16.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=1286
+IWATCH t=18.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=1407
+IWATCH t=20.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=1528
+IWATCH t=22.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=1649
+IWATCH t=24.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=1770
+IWATCH t=26.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=1891
+IWATCH t=28.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=2012
+IWATCH t=30.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=2131
+IWATCH t=32.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=2252
+IWATCH t=34.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=2373
+IWATCH t=36.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=2494
+IWATCH t=38.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=2612
+IWATCH t=40.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=2733
+IWATCH t=42.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=2854
+IWATCH t=44.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=2975
+IWATCH t=46.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=3096
+IWATCH t=48.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=3217
+IWATCH t=50.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=3338
+IWATCH t=52.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=3459
+IWATCH t=54.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=3580
+IWATCH t=56.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=3701
+IWATCH t=58.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=55.0 gameOver=False runOver=False netActive=True runState=Running frame=3822
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=233
+IWATCH t=2.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=351
+IWATCH t=4.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=22.7 gameOver=False runOver=False netActive=True runState=Running frame=468
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=32.9 gameOver=False runOver=False netActive=True runState=Running frame=589
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=45.5 gameOver=False runOver=False netActive=True runState=Running frame=710
+IEV 10:downhost:0 role=JOIN kmh=18 dist=55 hp=30/50 legacyI=False
+IWATCH t=10.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=55.5 gameOver=False runOver=False netActive=True runState=Running frame=831
+IWATCH t=12.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=64.7 gameOver=False runOver=False netActive=True runState=Running frame=952
+IWATCH t=14.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=77.9 gameOver=False runOver=False netActive=True runState=Running frame=1072
+IWATCH t=16.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=86.1 gameOver=False runOver=False netActive=True runState=Running frame=1191
+IWATCH t=18.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=92.8 gameOver=False runOver=False netActive=True runState=Running frame=1310
+IWATCH t=20.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=99.8 gameOver=False runOver=False netActive=True runState=Running frame=1431
+IWATCH t=22.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=105.7 gameOver=False runOver=False netActive=True runState=Running frame=1552
+IWATCH t=24.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=108.7 gameOver=False runOver=False netActive=True runState=Running frame=1673
+IWATCH t=26.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=110.4 gameOver=False runOver=False netActive=True runState=Running frame=1794
+IWATCH t=28.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=111.1 gameOver=False runOver=False netActive=True runState=Running frame=1915
+IWATCH t=30.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=111.3 gameOver=False runOver=False netActive=True runState=Running frame=2036
+IWATCH t=32.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=111.4 gameOver=False runOver=False netActive=True runState=Running frame=2157
+IWATCH t=34.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=111.4 gameOver=False runOver=False netActive=True runState=Running frame=2278
+IWATCH t=36.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=111.5 gameOver=False runOver=False netActive=True runState=Running frame=2399
+IWATCH t=38.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=111.5 gameOver=False runOver=False netActive=True runState=Running frame=2517
+IWATCH t=40.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=110.6 gameOver=False runOver=False netActive=True runState=Running frame=2638
+IWATCH t=42.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=109.5 gameOver=False runOver=False netActive=True runState=Running frame=2759
+IWATCH t=44.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=108.9 gameOver=False runOver=False netActive=True runState=Running frame=2880
+IWATCH t=46.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=110.5 gameOver=False runOver=False netActive=True runState=Running frame=3001
+IWATCH t=48.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=110.4 gameOver=False runOver=False netActive=True runState=Running frame=3119
+IWATCH t=50.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=108.0 gameOver=False runOver=False netActive=True runState=Running frame=3240
+IWATCH t=52.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=107.5 gameOver=False runOver=False netActive=True runState=Running frame=3361
+IWATCH t=54.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=106.7 gameOver=False runOver=False netActive=True runState=Running frame=3482
+IWATCH t=56.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=108.1 gameOver=False runOver=False netActive=True runState=Running frame=3602
+IWATCH t=58.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=107.4 gameOver=False runOver=False netActive=True runState=Running frame=3723
+== c2_beforeH (72 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IWATCH t=0.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=324
+IWATCH t=2.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=10.3 gameOver=False runOver=False netActive=True runState=Running frame=442
+IWATCH t=4.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=22.4 gameOver=False runOver=False netActive=True runState=Running frame=550
+IWATCH t=6.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=32.6 gameOver=False runOver=False netActive=True runState=Running frame=671
+IWATCH t=8.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=45.2 gameOver=False runOver=False netActive=True runState=Running frame=792
+IWATCH t=10.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=55.3 gameOver=False runOver=False netActive=True runState=Running frame=912
+IWATCH t=12.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=66.4 gameOver=False runOver=False netActive=True runState=Running frame=1030
+IWATCH t=14.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=77.0 gameOver=False runOver=False netActive=True runState=Running frame=1151
+IWATCH t=16.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=88.5 gameOver=False runOver=False netActive=True runState=Running frame=1271
+IWATCH t=18.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=99.8 gameOver=False runOver=False netActive=True runState=Running frame=1392
+IWATCH t=20.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=111.1 gameOver=False runOver=False netActive=True runState=Running frame=1513
+IWATCH t=22.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=123.1 gameOver=False runOver=False netActive=True runState=Running frame=1634
+IWATCH t=24.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=134.0 gameOver=False runOver=False netActive=True runState=Running frame=1755
+IWATCH t=26.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=146.8 gameOver=False runOver=False netActive=True runState=Running frame=1876
+IWATCH t=28.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=157.1 gameOver=False runOver=False netActive=True runState=Running frame=1997
+IWATCH t=30.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=170.0 gameOver=False runOver=False netActive=True runState=Running frame=2118
+IWATCH t=32.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=181.0 gameOver=False runOver=False netActive=True runState=Running frame=2239
+IWATCH t=34.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=193.5 gameOver=False runOver=False netActive=True runState=Running frame=2360
+IWATCH t=36.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=205.3 gameOver=False runOver=False netActive=True runState=Running frame=2480
+IWATCH t=38.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=217.1 gameOver=False runOver=False netActive=True runState=Running frame=2601
+IWATCH t=40.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=228.5 gameOver=False runOver=False netActive=True runState=Running frame=2722
+IWATCH t=42.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=239.8 gameOver=False runOver=False netActive=True runState=Running frame=2843
+IWATCH t=44.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=250.9 gameOver=False runOver=False netActive=True runState=Running frame=2964
+IWATCH t=46.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=262.0 gameOver=False runOver=False netActive=True runState=Running frame=3085
+IWATCH t=48.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=274.7 gameOver=False runOver=False netActive=True runState=Running frame=3206
+IWATCH t=50.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=285.2 gameOver=False runOver=False netActive=True runState=Running frame=3327
+IWATCH t=52.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=297.7 gameOver=False runOver=False netActive=True runState=Running frame=3448
+IWATCH t=54.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=309.8 gameOver=False runOver=False netActive=True runState=Running frame=3569
+IWATCH t=56.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=322.5 gameOver=False runOver=False netActive=True runState=Running frame=3689
+IWATCH t=58.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=335.0 gameOver=False runOver=False netActive=True runState=Running frame=3810
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=229
+IWATCH t=2.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.5 gameOver=False runOver=False netActive=True runState=Running frame=346
+IWATCH t=4.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=23.0 gameOver=False runOver=False netActive=True runState=Running frame=461
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=33.1 gameOver=False runOver=False netActive=True runState=Running frame=582
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=45.7 gameOver=False runOver=False netActive=True runState=Running frame=703
+ICHOICE open t=10.0 role=JOIN cards=0 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+IWATCH t=10.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=False bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=821
+IWATCH t=12.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=937
+IWATCH t=14.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=1058
+IWATCH t=16.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=1179
+IWATCH t=18.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=1300
+IWATCH t=20.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=1421
+IWATCH t=22.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=1542
+IWATCH t=24.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=1663
+IWATCH t=26.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=1784
+IWATCH t=28.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=1905
+IWATCH t=30.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=2026
+IWATCH t=32.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=2147
+IWATCH t=34.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=2267
+IWATCH t=36.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=2387
+IWATCH t=38.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=55.2 gameOver=False runOver=False netActive=True runState=Running frame=2508
+[BossReward] Pending choice (LevelUp) stuck for 30s - forcing recovery so gameplay/distance/spawning don't stay frozen.
+ICHOICE close t=40.0 role=JOIN cards=0 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+IWATCH t=40.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=221.2 gameOver=False runOver=False netActive=True runState=Running frame=2626
+IWATCH t=42.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=232.8 gameOver=False runOver=False netActive=True runState=Running frame=2747
+IWATCH t=44.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=246.1 gameOver=False runOver=False netActive=True runState=Running frame=2868
+IWATCH t=46.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=257.0 gameOver=False runOver=False netActive=True runState=Running frame=2989
+IWATCH t=48.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=270.0 gameOver=False runOver=False netActive=True runState=Running frame=3109
+IWATCH t=50.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=281.3 gameOver=False runOver=False netActive=True runState=Running frame=3230
+IWATCH t=52.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=294.0 gameOver=False runOver=False netActive=True runState=Running frame=3351
+IWATCH t=54.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=306.4 gameOver=False runOver=False netActive=True runState=Running frame=3472
+IWATCH t=56.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=318.8 gameOver=False runOver=False netActive=True runState=Running frame=3590
+IWATCH t=58.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=331.3 gameOver=False runOver=False netActive=True runState=Running frame=3711
+== c3_beforeH (84 s) exc=0
+ICARDS t=0.0 role=HOST -1->0 open=False state=Alive
+IWATCH t=0.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=281
+IWATCH t=2.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=990 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=400
+IWATCH t=4.0 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=18.8 gameOver=False runOver=False netActive=True runState=Running frame=511
+IWATCH t=6.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=28.9 gameOver=False runOver=False netActive=True runState=Running frame=632
+IWATCH t=8.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=41.5 gameOver=False runOver=False netActive=True runState=Running frame=753
+IWATCH t=10.1 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=51.6 gameOver=False runOver=False netActive=True runState=Running frame=874
+IWATCH t=12.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=63.1 gameOver=False runOver=False netActive=True runState=Running frame=989
+IWATCH t=14.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=73.2 gameOver=False runOver=False netActive=True runState=Running frame=1109
+IWATCH t=16.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=80.7 gameOver=False runOver=False netActive=True runState=Running frame=1227
+IWATCH t=18.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=87.5 gameOver=False runOver=False netActive=True runState=Running frame=1347
+IWATCH t=20.2 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=94.8 gameOver=False runOver=False netActive=True runState=Running frame=1468
+IWATCH t=22.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=98.4 gameOver=False runOver=False netActive=True runState=Running frame=1589
+IWATCH t=24.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=98.8 gameOver=False runOver=False netActive=True runState=Running frame=1706
+IWATCH t=26.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=100.1 gameOver=False runOver=False netActive=True runState=Running frame=1823
+IWATCH t=28.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=101.2 gameOver=False runOver=False netActive=True runState=Running frame=1944
+IWATCH t=30.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=101.7 gameOver=False runOver=False netActive=True runState=Running frame=2065
+IWATCH t=32.3 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=101.9 gameOver=False runOver=False netActive=True runState=Running frame=2186
+IWATCH t=34.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=101.9 gameOver=False runOver=False netActive=True runState=Running frame=2307
+IWATCH t=36.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=102.0 gameOver=False runOver=False netActive=True runState=Running frame=2425
+IWATCH t=38.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=101.0 gameOver=False runOver=False netActive=True runState=Running frame=2546
+IWATCH t=40.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=100.0 gameOver=False runOver=False netActive=True runState=Running frame=2667
+IWATCH t=42.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=98.3 gameOver=False runOver=False netActive=True runState=Running frame=2788
+IWATCH t=44.4 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=98.1 gameOver=False runOver=False netActive=True runState=Running frame=2909
+IWATCH t=46.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=98.6 gameOver=False runOver=False netActive=True runState=Running frame=3029
+IWATCH t=48.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=100.3 gameOver=False runOver=False netActive=True runState=Running frame=3140
+IWATCH t=50.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=100.3 gameOver=False runOver=False netActive=True runState=Running frame=3261
+IWATCH t=52.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=100.7 gameOver=False runOver=False netActive=True runState=Running frame=3382
+IWATCH t=54.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=99.4 gameOver=False runOver=False netActive=True runState=Running frame=3503
+IWATCH t=56.5 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=101.1 gameOver=False runOver=False netActive=True runState=Running frame=3624
+IWATCH t=58.6 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=99.4 gameOver=False runOver=False netActive=True runState=Running frame=3745
+IWATCH t=60.6 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=99.9 gameOver=False runOver=False netActive=True runState=Running frame=3864
+IWATCH t=62.6 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=True state=Alive hp=980 dist=111.8 gameOver=False runOver=False netActive=True runState=Running frame=3985
+IWATCH t=64.6 role=HOST cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=True state=Alive hp=980 dist=122.4 gameOver=False runOver=False netActive=True runState=Running frame=4104
+ICHOICE open t=65.5 role=HOST cards=0 pendingLv=0 bossQ=False kind=BossReward state=Alive
+IWATCH t=66.6 role=HOST cards=0 pendingLv=0 open=True seq=True waiting=False bossQ=False state=Alive hp=980 dist=128.0 gameOver=False runOver=False netActive=True runState=Running frame=4216
+ICHOICE close t=67.6 role=HOST cards=1 pendingLv=0 bossQ=False kind=BossReward state=Alive
+ICARDS t=67.6 role=HOST 0->1 open=False state=Alive
+IWATCH t=68.6 role=HOST cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=980 dist=133.4 gameOver=False runOver=False netActive=True runState=Running frame=4337
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=233
+IWATCH t=2.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=350
+IWATCH t=4.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=19.0 gameOver=False runOver=False netActive=True runState=Running frame=467
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=29.1 gameOver=False runOver=False netActive=True runState=Running frame=588
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=41.6 gameOver=False runOver=False netActive=True runState=Running frame=709
+IWATCH t=10.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=51.7 gameOver=False runOver=False netActive=True runState=Running frame=830
+IWATCH t=12.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=20 dist=63.9 gameOver=False runOver=False netActive=True runState=Running frame=949
+ICHOICE open t=13.0 role=JOIN cards=0 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+IWATCH t=14.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=False bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=1061
+IWATCH t=16.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=1182
+IWATCH t=18.2 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=1303
+IWATCH t=20.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=1424
+IWATCH t=22.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=1545
+IWATCH t=24.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=1666
+IWATCH t=26.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=1786
+IWATCH t=28.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=1907
+IWATCH t=30.3 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=2028
+IWATCH t=32.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=2149
+IWATCH t=34.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=2270
+IWATCH t=36.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=2391
+IWATCH t=38.4 role=JOIN cards=0 pendingLv=0 open=True seq=True waiting=True bossQ=False state=Alive hp=50 dist=70.6 gameOver=False runOver=False netActive=True runState=Running frame=2512
+ICHOICE close t=39.9 role=JOIN cards=1 pendingLv=0 bossQ=False kind=LevelUp state=Alive
+ICARDS t=39.9 role=JOIN 0->1 open=False state=Alive
+IWATCH t=40.4 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=71.4 gameOver=False runOver=False netActive=True runState=Running frame=2632
+IWATCH t=42.4 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=74.0 gameOver=False runOver=False netActive=True runState=Running frame=2753
+IWATCH t=44.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=80.3 gameOver=False runOver=False netActive=True runState=Running frame=2871
+IWATCH t=46.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=80.3 gameOver=False runOver=False netActive=True runState=Running frame=2990
+IWATCH t=48.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=90.8 gameOver=False runOver=False netActive=True runState=Running frame=3100
+IWATCH t=50.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=95.4 gameOver=False runOver=False netActive=True runState=Running frame=3220
+IWATCH t=52.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=94.8 gameOver=False runOver=False netActive=True runState=Running frame=3341
+IWATCH t=54.5 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=94.6 gameOver=False runOver=False netActive=True runState=Running frame=3462
+IWATCH t=56.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=97.9 gameOver=False runOver=False netActive=True runState=Running frame=3583
+IWATCH t=58.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=97.6 gameOver=False runOver=False netActive=True runState=Running frame=3704
+IWATCH t=60.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=99.2 gameOver=False runOver=False netActive=True runState=Running frame=3823
+IWATCH t=62.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=111.0 gameOver=False runOver=False netActive=True runState=Running frame=3944
+IWATCH t=64.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=121.6 gameOver=False runOver=False netActive=True runState=Running frame=4065
+IWATCH t=66.6 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=134.3 gameOver=False runOver=False netActive=True runState=Running frame=4186
+IWATCH t=68.7 role=JOIN cards=1 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=50 dist=144.6 gameOver=False runOver=False netActive=True runState=Running frame=4307
+HOST pid 3432 stopped at +32s
+== c5_beforeH (51 s) exc=0
+ICARDS t=0.0 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.2 gameOver=False runOver=False netActive=True runState=Running frame=231
+IWATCH t=2.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.2 gameOver=False runOver=False netActive=True runState=Running frame=349
+IWATCH t=4.0 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=22.7 gameOver=False runOver=False netActive=True runState=Running frame=466
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=32.9 gameOver=False runOver=False netActive=True runState=Running frame=587
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=45.5 gameOver=False runOver=False netActive=True runState=Running frame=708
+IEV 10:rhp:1 role=JOIN kmh=18 dist=55 hp=30/50 legacyI=False
+IWATCH t=10.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.5 gameOver=False runOver=False netActive=True runState=Running frame=829
+IEV 11:jdown:0 role=JOIN kmh=18 dist=59 hp=10/50 legacyI=False
+[NET][CHOICE] choice UI closed (local player DOWN) uiWasOpen=False bossReward=False bossQueued=False droppedLevelUps=0 keptLevelUps=0
+IWATCH t=12.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=59.1 gameOver=False runOver=False netActive=True runState=Running frame=947
+IWATCH t=14.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=59.1 gameOver=False runOver=False netActive=True runState=Running frame=1068
+IWATCH t=16.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=59.1 gameOver=False runOver=False netActive=True runState=Running frame=1189
+IWATCH t=18.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=59.1 gameOver=False runOver=False netActive=True runState=Running frame=1308
+IWATCH t=20.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=59.1 gameOver=False runOver=False netActive=True runState=Running frame=1429
+IWATCH t=22.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=59.1 gameOver=False runOver=False netActive=True runState=Running frame=1550
+IWATCH t=24.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=59.1 gameOver=False runOver=False netActive=True runState=Running frame=1671
+IWATCH t=26.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=59.1 gameOver=False runOver=False netActive=True runState=Running frame=1792
+IWATCH t=28.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Down hp=0 dist=59.1 gameOver=False runOver=False netActive=True runState=Running frame=1913
+IWATCH t=30.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=2025
+IWATCH t=32.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=2146
+IWATCH t=34.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=2267
+IWATCH t=36.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=2388
+IWATCH t=38.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=2509
+IWATCH t=40.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=2630
+IWATCH t=42.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=2751
+IWATCH t=44.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=2872
+IWATCH t=46.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=2993
+IWATCH t=48.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=3114
+IWATCH t=50.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=3235
+IWATCH t=52.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=3356
+IWATCH t=54.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=3477
+IWATCH t=56.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=3598
+IWATCH t=58.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=3719
+IWATCH t=60.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=3840
+IWATCH t=62.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=3961
+IWATCH t=64.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=4082
+IWATCH t=66.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=4203
+IWATCH t=68.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=59.1 gameOver=False runOver=False netActive=False runState=Running frame=4324
+HOST pid 3500 stopped at +32s
+== c5v_beforeH (51 s) exc=0
+ICARDS t=0.1 role=JOIN -1->0 open=False state=Alive
+IWATCH t=0.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=0.4 gameOver=False runOver=False netActive=True runState=Running frame=231
+IWATCH t=2.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=10.4 gameOver=False runOver=False netActive=True runState=Running frame=350
+IWATCH t=4.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=23.0 gameOver=False runOver=False netActive=True runState=Running frame=466
+IWATCH t=6.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=33.1 gameOver=False runOver=False netActive=True runState=Running frame=587
+IWATCH t=8.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=45.7 gameOver=False runOver=False netActive=True runState=Running frame=708
+IEV 10:rhp:1 role=JOIN kmh=18 dist=55 hp=30/50 legacyI=False
+IWATCH t=10.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=10 dist=55.8 gameOver=False runOver=False netActive=True runState=Running frame=829
+IEV 11:jdown:0 role=JOIN kmh=18 dist=59 hp=10/50 legacyI=False
+[NET][CHOICE] choice UI closed (local player ELIMINATED) uiWasOpen=False bossReward=False bossQueued=False droppedLevelUps=0 keptLevelUps=0
+IWATCH t=12.1 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.2 gameOver=False runOver=False netActive=True runState=Running frame=950
+IWATCH t=14.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.2 gameOver=False runOver=False netActive=True runState=Running frame=1071
+IWATCH t=16.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.2 gameOver=False runOver=False netActive=True runState=Running frame=1192
+IWATCH t=18.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.2 gameOver=False runOver=False netActive=True runState=Running frame=1313
+IWATCH t=20.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.2 gameOver=False runOver=False netActive=True runState=Running frame=1434
+IWATCH t=22.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.2 gameOver=False runOver=False netActive=True runState=Running frame=1555
+IWATCH t=24.2 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.2 gameOver=False runOver=False netActive=True runState=Running frame=1676
+IWATCH t=26.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.2 gameOver=False runOver=False netActive=True runState=Running frame=1797
+IWATCH t=28.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Eliminated hp=0 dist=59.2 gameOver=False runOver=False netActive=True runState=Running frame=1918
+IWATCH t=30.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=2027
+IWATCH t=32.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=2148
+IWATCH t=34.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=2269
+IWATCH t=36.3 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=2390
+IWATCH t=38.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=2511
+IWATCH t=40.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=2632
+IWATCH t=42.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=2753
+IWATCH t=44.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=2874
+IWATCH t=46.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=2995
+IWATCH t=48.4 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=3116
+IWATCH t=50.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=3237
+IWATCH t=52.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=3358
+IWATCH t=54.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=3479
+IWATCH t=56.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=3600
+IWATCH t=58.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=3721
+IWATCH t=60.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=3841
+IWATCH t=62.5 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=3962
+IWATCH t=64.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=4083
+IWATCH t=66.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=4204
+IWATCH t=68.6 role=JOIN cards=0 pendingLv=0 open=False seq=False waiting=False bossQ=False state=Alive hp=30 dist=59.2 gameOver=False runOver=False netActive=False runState=Running frame=4325
+part1c.sh: line 19: unexpected EOF while looking for matching `"'

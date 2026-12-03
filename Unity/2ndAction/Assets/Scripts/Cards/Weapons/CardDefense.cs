@@ -33,7 +33,12 @@ public static class CardDefense
     }
 
     // 2026-12-02 マルチ(JOIN): 自分のカードの倍率を被弾の申告に付けて HOST へ送る(HOST は ClampClaimMul で正しい範囲に抑えてから掛ける)
-    public static float ClaimMul(string reason) => string.IsNullOrEmpty(reason) || IsFall(reason) ? 1f : MulFor(reason, out _);
+    public static float ClaimMul(string reason)
+    {
+        if (string.IsNullOrEmpty(reason) || IsFall(reason)) return 1f;
+        if (NetAttackSync.TouchSoloReason != null) reason = "HPZero:" + NetAttackSync.TouchSoloReason; // 2026-12-05 依頼I: HOST の攻撃は 1人用と同じ出どころで種類を決める
+        return MulFor(reason, out _);
+    }
     public static float ClampClaimMul(float m) => float.IsNaN(m) ? 1f : Mathf.Clamp(m, 1f - NewCards.ReduceCap, NewCards.DeflectContactMul);
     public static int JoinClaimsReduced; // 確認用(HOST で数える)
     public static int ApplyHostClaim(int dmg, float claimMul, string reason)
@@ -59,7 +64,14 @@ public static class CardDefense
     }
 
     // 新しいカードの倍率(軽減を足して上限 60% → 1 - 軽減。DEFLECT PACT の体当たりの代償を掛ける)。1回きりの物(AEGIS / 装甲)はここで使う
-    static float MulFor(string reason, out float red)
+    // 2026-12-05 依頼I: マルチの JOIN。HOST が直接決める被弾(落石/死神の大鎌)の軽減を前もって知らせる(使い切りの物は見るだけ)。
+    //  HOST の確定(seq -1 の被弾の結果)が届いたら ConsumeForHostJudged で使い切りの物を使う(1人用と同じく 1回で消える)
+    public static float PeekMul(string reason) => string.IsNullOrEmpty(reason) || IsFall(reason) ? 1f : MulFor(reason, out _, false);
+    public static int HostJudgedConsumed; // 確認用
+    public static void ConsumeForHostJudged(string reason) { if (!string.IsNullOrEmpty(reason) && !IsFall(reason)) { MulFor(reason, out _, true); HostJudgedConsumed++; } }
+
+    static float MulFor(string reason, out float red) => MulFor(reason, out red, true);
+    static float MulFor(string reason, out float red, bool consume)
     {
         var pc = PlayerController.Instance;
         red = 0f; int lv;
@@ -72,8 +84,8 @@ public static class CardDefense
         {
             if ((lv = Lv(EffectType.DiveGuardLevel)) > 0 && (pc.IsDiveAttacking || (Fe("dive_ward") && Time.time - lastDiveAt < 0.5f))) red += NewCards.DiveWard(lv);
             if ((contact || IsMelee(reason)) && (lv = Lv(EffectType.VanguardCharmLevel)) > 0 && CardWeapons.VanguardNear(pc)) red += NewCards.VanguardReduce(lv);
-            if ((lv = Lv(EffectType.WardingWingsLevel)) > 0 && CardWeapons.ConsumeAegis(pc)) red += NewCards.AegisWings(lv);
-            if (CardWeapons.ConsumeArmor(out float ar)) red += ar;
+            if ((lv = Lv(EffectType.WardingWingsLevel)) > 0 && (consume ? CardWeapons.ConsumeAegis(pc) : CardWeapons.AegisReady(pc))) red += NewCards.AegisWings(lv);
+            if (consume ? CardWeapons.ConsumeArmor(out float ar) : CardWeapons.ArmorReady(out ar)) red += ar;
         }
         red = Mathf.Clamp(red, 0f, NewCards.ReduceCap);
         float mul = 1f - red;

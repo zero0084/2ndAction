@@ -1,0 +1,16 @@
+devices: [1, 2]  HOST=P1  mode=Versus
+
+P1 (p1_host.log) rows=107 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 1000.0 -> 1052.9m: own +52.8m (position +52.8m) in 8.5s
+
+P2 (p2_join.log) rows=107 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 794.2 -> 853.3m: own +59.1m (position +59.1m) in 8.5s
+   HOST table vs own: 102 within latency (max 0.50m), 0 beyond
+
+JOIN P2 received table vs owners: 103 samples, max diff +8.77m, beyond 0, during a position-sync stall 0, while stopped max |diff| 1.77m
+
+result table identical on all devices: True
+   #1 P1: table 1220.04m / own at timeup 1220.04m (diff +0.00) / HUD after result 1220.04m
+   #2 P2: table 1040.15m / own at timeup 1040.15m (diff +0.00) / HUD after result 1040.15m
+
+VDIST OK

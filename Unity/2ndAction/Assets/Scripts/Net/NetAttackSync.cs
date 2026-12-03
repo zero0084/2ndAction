@@ -79,6 +79,8 @@ public class NetAttackSync : MonoBehaviour
         public byte Activation;
         public bool WasColOn;
         public float LastActiveTime = -99f;
+        public NetHitSource.Info HitInfo; // 2026-12-05 依頼I: 1人用と同じ量/出どころ(判定が出ている間の最後の値。消えた後の申告にも使う)
+        public bool HitInfoSet;
         public int SentHash;
         public float SentTime = -99f;
         // 送り先(プレイヤー番号)ごとの最後の送信(2026-10-11 Interest Range)
@@ -119,6 +121,9 @@ public class NetAttackSync : MonoBehaviour
     public int TrackedCount => tracked.Count; // 同期中の飛び道具/攻撃(負荷の目安)
     readonly Dictionary<GameObject, int> byGoInstance = new Dictionary<GameObject, int>();
     readonly Dictionary<int, float> recentlyRemoved = new Dictionary<int, float>();
+    readonly Dictionary<int, NetHitSource.Info> removedHitInfo = new Dictionary<int, NetHitSource.Info>(); // 2026-12-05 依頼I
+    readonly Dictionary<int, float> removedSlow = new Dictionary<int, float>(); // 依頼I: 消えた攻撃の減速(factor)。duration は removedSlowD
+    readonly Dictionary<int, float> removedSlowD = new Dictionary<int, float>();
     public IReadOnlyDictionary<int, Tracked> Tracks => tracked;
     int nextId = 1;
     float stateTimer;
@@ -157,7 +162,7 @@ public class NetAttackSync : MonoBehaviour
     {
         tracked.Clear(); eraseAsked.Clear();
         byGoInstance.Clear();
-        recentlyRemoved.Clear();
+        recentlyRemoved.Clear(); removedHitInfo.Clear(); removedSlow.Clear(); removedSlowD.Clear();
         container = null;
         StatRegistered = StatSpawnsSent = StatSpawnsReceived = StatTouches = StatConsumed = 0;
         RegisteredByType.Clear();
@@ -299,19 +304,24 @@ public class NetAttackSync : MonoBehaviour
     }
 
     // HOST: JOINの被弾申告の検証用。claimId = AttackId*64 + 発動回数(0〜63)。
-    public static bool IsValidAttack(int claimId)
+    public static bool IsValidAttack(int claimId) => IsValidAttack(claimId, 0f);
+    // 2026-12-05 依頼I: extraGrace = 申告した人との往復の時間。遅延 250ms(往復 500ms)だと、短いボスの攻撃(帯 0.45 秒)を JOIN が受けた申告が
+    //  消えてから 0.6 秒を過ぎて届き「unknown/expired」で捨てられ、JOIN だけ無傷だった。猶予を往復ぶん延ばす(上限 1 秒。本物の攻撃の申告しか通らない)
+    public static bool IsValidAttack(int claimId, float extraGrace)
     {
         if (Instance == null) return false;
+        extraGrace = Mathf.Clamp(extraGrace, 0f, 1f);
+        float rg = RemovedGrace + extraGrace, ag = ActiveGrace + extraGrace;
         int id = claimId / 64;
         float now = Time.realtimeSinceStartup;
         if (Instance.tracked.TryGetValue(id, out Tracked t))
         {
             if (t.NoDamage || !IsDamaging(t.Type)) return false;
-            if (t.Go == null) return now - t.RemovedTime < RemovedGrace;
+            if (t.Go == null) return now - t.RemovedTime < rg;
             bool on = t.Go.activeInHierarchy && (t.Col == null || t.Col.enabled);
-            return on || now - t.LastActiveTime < ActiveGrace;
+            return on || now - t.LastActiveTime < ag;
         }
-        return Instance.recentlyRemoved.TryGetValue(id, out float when) && now - when < RemovedGrace;
+        return Instance.recentlyRemoved.TryGetValue(id, out float when) && now - when < rg;
     }
 
     public static string DescribeAttack(int claimId)
@@ -327,30 +337,59 @@ public class NetAttackSync : MonoBehaviour
     // 以前: JOIN の被弾は常にハート1つ分、減速は JOIN が自分で掛けていた(HOST の確定を通らない)、突進が当たったことをボスが知らない。
     // いま: HOST が本物の攻撃の部品からダメージ量(必殺技の強い一撃を含む)・減速を読み、確定の返事で JOIN へ渡す。
     //       当たったことは攻撃の持ち主へ知らせる(BossHitbox.onHitPlayer: 突進が当たったらボスの「チャンス」を出さない)。
-    public struct HitInfo { public bool Known; public int Damage; public float SlowF, SlowD; }
+    public struct HitInfo { public bool Known; public int Damage; public float SlowF, SlowD; public string Reason; public float HpMul; public int ExtraHearts; public bool Reaper; }
+    public static int HitInfoFromRemoved, HitInfoUnknown; // 確認用(依頼I)
     public static HitInfo HostHitInfo(int claimId)
     {
-        var hi = new HitInfo { Damage = CombatScale.PlayerHit, SlowF = 1f };
-        if (Instance == null || !Instance.tracked.TryGetValue(claimId / 64, out Tracked t)) return hi;
-        hi.Known = true; hi.SlowF = t.SlowFactor; hi.SlowD = t.SlowDuration;
-        GameObject go = t.Go;
-        int amount = CombatScale.PlayerHit;
-        if (go != null)
+        var hi = new HitInfo { Damage = CombatScale.PlayerHit, SlowF = 1f, HpMul = -1f };
+        if (Instance == null) return hi;
+        int id = claimId / 64;
+        if (GameManager.QaLegacyI)
         {
-            if (go.TryGetComponent(out BossHitbox hb)) amount = hb.damageAmount;
-            else if (go.TryGetComponent(out BossProjectile bp)) amount = bp.damageAmount;
-            else if (go.TryGetComponent(out FireballController fb)) amount = fb.damageAmount;
-            else if (go.TryGetComponent(out TrackedHazard th)) amount = th.damageAmount;
-            else if (go.TryGetComponent(out CaveHazard ch)) { amount = ch.DamageAmount; hi.SlowF = ch.SlowFactor; hi.SlowD = ch.SlowDuration; }
+            // 依頼I の前の動き(比較用): 部品が消えていたらハート1つ・出どころは申告の文字
+            if (!Instance.tracked.TryGetValue(id, out Tracked lt)) { HitInfoUnknown++; return hi; }
+            hi.Known = true; hi.SlowF = lt.SlowFactor; hi.SlowD = lt.SlowDuration;
+            int amount = CombatScale.PlayerHit; GameObject lgo = lt.Go;
+            if (lgo != null)
+            {
+                if (lgo.TryGetComponent(out BossHitbox hb)) amount = hb.damageAmount;
+                else if (lgo.TryGetComponent(out BossProjectile bp)) amount = bp.damageAmount;
+                else if (lgo.TryGetComponent(out FireballController fb)) amount = fb.damageAmount;
+                else if (lgo.TryGetComponent(out TrackedHazard th)) amount = th.damageAmount;
+                else if (lgo.TryGetComponent(out CaveHazard ch)) { amount = ch.DamageAmount; hi.SlowF = ch.SlowFactor; hi.SlowD = ch.SlowDuration; }
+            }
+            hi.Damage = BossManager.ScaleDamage(amount);
+            return hi;
         }
-        hi.Damage = BossManager.ScaleDamage(amount);
+        NetHitSource.Info info;
+        if (Instance.tracked.TryGetValue(id, out Tracked t))
+        {
+            hi.SlowF = t.SlowFactor; hi.SlowD = t.SlowDuration;
+            if (t.Go != null && t.Go.TryGetComponent(out CaveHazard ch)) { hi.SlowF = ch.SlowFactor; hi.SlowD = ch.SlowDuration; }
+            // 判定が出ている時は今の値、出ていない(終わった直後)は出ていた時の最後の値
+            bool on = t.Go != null && t.Go.activeInHierarchy && t.Col != null && t.Col.enabled;
+            info = on || !t.HitInfoSet ? NetHitSource.OfAttack(t.Go) : t.HitInfo;
+        }
+        else if (Instance.removedHitInfo.TryGetValue(id, out info))
+        {
+            HitInfoFromRemoved++;
+            hi.SlowF = Instance.removedSlow.TryGetValue(id, out float sf) ? sf : 1f;
+            hi.SlowD = Instance.removedSlowD.TryGetValue(id, out float sd) ? sd : 0f;
+        }
+        else { HitInfoUnknown++; return hi; }
+        hi.Known = true;
+        hi.Damage = Mathf.Max(1, info.Damage);
+        hi.Reason = info.Known ? info.Reason : null;
+        hi.HpMul = info.HpMul; hi.ExtraHearts = info.ExtraHearts; hi.Reaper = info.Reaper;
         return hi;
     }
 
     // 2026-11-28 依頼③: HOST: 申告された攻撃の持ち主が死神か(本物の攻撃の部品から。消えた/分からない攻撃は false)
     public static bool HostIsReaperAttack(int claimId)
     {
-        if (Instance == null || !Instance.tracked.TryGetValue(claimId / 64, out Tracked t)) return false;
+        if (Instance == null) return false;
+        if (!Instance.tracked.TryGetValue(claimId / 64, out Tracked t))
+            return !GameManager.QaLegacyI && Instance.removedHitInfo.TryGetValue(claimId / 64, out var ri) && ri.Reaper; // 2026-12-05 依頼I: 消えた後の申告でも死神の攻撃と分かる
         if (t.Go != null && t.Go.GetComponentInParent<ReaperBase>() != null) return true;
         return t.OwnerT != null && t.OwnerT.GetComponentInParent<ReaperBase>() != null;
     }
@@ -439,6 +478,7 @@ public class NetAttackSync : MonoBehaviour
             bool colOn = t.Go.activeInHierarchy && t.Col != null && t.Col.enabled;
             if (colOn && !t.WasColOn) t.Activation++;
             if (colOn) t.LastActiveTime = now;
+            if (colOn || !t.HitInfoSet) { t.HitInfo = NetHitSource.OfAttack(t.Go); t.HitInfoSet = true; } // 2026-12-05 依頼I
             t.WasColOn = colOn;
             if (!t.SpawnSent) { SendSpawn(t); t.SpawnSent = true; }
         }
@@ -448,12 +488,14 @@ public class NetAttackSync : MonoBehaviour
             if (t.SpawnSent) SendDespawn(t);
             tracked.Remove(id);
             recentlyRemoved[id] = now;
+            if (t.HitInfoSet) { removedHitInfo[id] = t.HitInfo; removedSlow[id] = t.SlowFactor; removedSlowD[id] = t.SlowDuration; } // 2026-12-05 依頼I: 消えた後に届いた申告にも同じ量
+
         }
         if (recentlyRemoved.Count > 256)
         {
             var old = new List<int>();
             foreach (var kv in recentlyRemoved) if (now - kv.Value > 5f) old.Add(kv.Key);
-            foreach (int k in old) recentlyRemoved.Remove(k);
+            foreach (int k in old) { recentlyRemoved.Remove(k); removedHitInfo.Remove(k); removedSlow.Remove(k); removedSlowD.Remove(k); }
         }
         // byGoInstanceの掃除(消えたGOのinstanceIdは再利用され得るため)
         if (goneBuf.Count > 0)
@@ -483,7 +525,11 @@ public class NetAttackSync : MonoBehaviour
             w.WriteValueSafe(t.DestroyOnHit); w.WriteValueSafe(t.NoDamage); w.WriteValueSafe(t.SlowFactor); w.WriteValueSafe(t.SlowDuration);
             w.WriteValueSafe(t.Layer); w.WriteValueSafe(t.ColKind);
             w.WriteValueSafe(t.ColSize.x); w.WriteValueSafe(t.ColSize.y); w.WriteValueSafe(t.ColOffset.x); w.WriteValueSafe(t.ColOffset.y);
-            w.WriteValueSafe(new FixedString32Bytes(t.Source.Length > 28 ? t.Source.Substring(0, 28) : t.Source));
+            // 2026-12-05 依頼I(版 24): 1人用の出どころ(WildBoss:… / CaveBoss:… 等)が分かる攻撃はそれを送る。JOIN はこの文字で自分の守りのカードの種類
+            //  (体当たり/飛び道具/近接)を 1人用と同じに決める(以前は「NetTrackedHazard#」で、ボスの帯に ARCANE ARMOR / VANGUARD 等が効かなかった)。量は HOST が決める
+            string src = t.Source;
+            if (!GameManager.QaLegacyI && t.Go != null) { var hi = NetHitSource.OfAttack(t.Go); if (hi.Known && !string.IsNullOrEmpty(hi.Reason)) src = hi.Reason; }
+            w.WriteValueSafe(new FixedString32Bytes(Fit29(src)));
             w.WriteValueSafe((byte)t.NVis);
             for (int i = 0; i < t.NVis; i++) w.WriteValueSafe(t.VisSortingLayer[i]);
             SendToClients(MsgReliable, w, NetworkDelivery.ReliableSequenced);
@@ -793,6 +839,18 @@ public class NetAttackSync : MonoBehaviour
         return container;
     }
 
+    // FixedString32Bytes に入る長さ(UTF-8 で 29 バイトまで)
+    static string Fit29(string s)
+    {
+        if (string.IsNullOrEmpty(s)) return "";
+        if (s.Length > 28) s = s.Substring(0, 28);
+        while (s.Length > 0 && System.Text.Encoding.UTF8.GetByteCount(s) > 29) s = s.Substring(0, s.Length - 1);
+        return s;
+    }
+
+    // JOIN: いま触れた HOST の攻撃の 1人用の出どころ(守りのカードの種類を決める間だけ。CardDefense.ClaimMul が読む)
+    public static string TouchSoloReason { get; private set; }
+
     void HandleSpawn(FastBufferReader r)
     {
         var t = new Tracked();
@@ -961,8 +1019,9 @@ public class NetAttackSync : MonoBehaviour
         if (t.NoDamage) { if (t.SlowFactor < 1f) pc.ApplyMoveSlow(t.SlowFactor, t.SlowDuration); return; }
         int sentBefore = NetMatch.Instance != null ? NetMatch.Instance.StatClaimsSent : 0;
         NetMatch.SetClaimContext(NetMatch.ClaimKind.Attack, id * 64 + act);
+        TouchSoloReason = !GameManager.QaLegacyI && t.Source != null && t.Source.IndexOf(':') > 0 ? t.Source : null;
         try { pc.TakeDamage(source: $"Net{t.Type}#{id}"); }
-        finally { NetMatch.ClearClaimContext(); }
+        finally { NetMatch.ClearClaimContext(); TouchSoloReason = null; }
         bool sent = NetMatch.Instance != null && NetMatch.Instance.StatClaimsSent > sentBefore;
         if (!sent) Log($"touch attackId={id} no claim (local: invincible={pc.IsHitInvincible} reacting={pc.IsReacting} shield/lock/pending) - same as single player; why={pc.NetNoClaimReason()}");
     }

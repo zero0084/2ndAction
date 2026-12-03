@@ -14,6 +14,8 @@ public class NetPing : MonoBehaviour
     public static bool HasSamples => latest.Count > 0;
     public static float AvgMs { get { if (latest.Count == 0) return 0f; float s = 0f; foreach (var v in latest.Values) s += v; return s / latest.Count; } }
     public static float MaxMs { get { float m = 0f; foreach (var v in latest.Values) m = Mathf.Max(m, v); return m; } }
+    // HOST: その人との往復の時間(ms)。まだ測れていなければ -1(2026-12-05 依頼I: 被弾の申告の猶予を往復ぶん延ばす)
+    public static float RttMsOf(ulong clientId) => latest.TryGetValue(clientId, out float v) ? v : -1f;
 
     bool registered; NetworkManager registeredManager;
     float nextAt;

@@ -1,0 +1,10 @@
+s1 [-ttExpectBg blue] 1280x720 took=12.4915 fails=0 exc=0
+s2 [-ttExpectBg blue -ttDepart wasteland_road -ttEnd fail] 1280x720 took=21.5533 fails=0 exc=0
+s3 [-ttExpectBg wasteland_road -ttDepart natural_cave -ttEnd escape] 1280x720 took=26.0857 fails=0 exc=0
+s4 [-ttExpectBg natural_cave -ttDepart sky_corridor -ttEnd interrupt] 1280x720 took=22.5964 fails=0 exc=0
+s5 [-ttExpectBg sky_corridor -ttDepart last_corridor -ttEnd fail] 1280x720 took=21.5393 fails=0 exc=0
+s6 [-ttExpectBg last_corridor -ttSelectStage wasteland_road] 1280x720 took=12.5464 fails=0 exc=0
+s7 [-ttExpectBg last_corridor -ttSetLastMap bogus_map] 1280x720 took=11.9731 fails=0 exc=0
+s8 [-ttExpectBg blue -ttSetLastMap arena] 1280x720 took=11.989 fails=0 exc=0
+s9 [-ttExpectBg blue] 1280x720 took=12.0501 fails=0 exc=0
+ALL DONE

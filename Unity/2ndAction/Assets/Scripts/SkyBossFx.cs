@@ -329,6 +329,7 @@ public class SkyStrike : MonoBehaviour
     // 拳/落石が落ち始める高さ(地面から)。浮遊岩のように「上空で待機→落下」する攻撃では低くする。
     public float incomingHeight = 12f;
     Look look;
+    public Look NetLook => look; // 2026-12-05 依頼I: HOST が JOIN の被弾の出どころを 1人用と同じ文字にする(NetHitSource)
     Color color;
     // 天空回廊Enemy(2026-09-28): trueならその場に固定(雷精霊の真下への落雷)。既定false=従来どおり走行速度で流れる。
     public bool fixedInWorld;

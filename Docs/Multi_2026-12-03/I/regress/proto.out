@@ -1,0 +1,30 @@
+== new24_host__apk466_join
+t=6.1 FOUND 8ee76aa7 ROOM 8EE7 Versus 1/8 OPEN 192.168.1.200:7780 joinable=True after 0.88s
+t=13.2 FORCE JOIN 8ee76aa7 OPEN -> 192.168.1.200:7780
+t=13.8 JOIN RESULT failed: VERSION MISMATCH
+t=33.2 SUMMARY rooms=1 sent=76 received=92 multicastLock=True exceptions=0 lastError=''
+[NET] Rejected clientId=1: version 'OMM-NET-23' != 'OMM-NET-24'
+== apk466_host__new24_join
+t=4.9 FOUND da73bc13 ROOM DA73 Versus 1/8 VERSION MISMATCH 192.168.1.200:7780 joinable=False after 0.25s
+t=12.7 FORCE JOIN da73bc13 VERSION MISMATCH -> 192.168.1.200:7780
+t=13.2 JOIN RESULT failed: VERSION MISMATCH
+t=32.6 SUMMARY rooms=1 sent=76 received=94 multicastLock=True exceptions=0 lastError=''
+[NET] Rejected clientId=1: version 'OMM-NET-24' != 'OMM-NET-23'
+== new24_host__new24_join
+t=4.8 FOUND 0d5b18bd ROOM 0D5B Versus 1/8 OPEN 192.168.1.200:7780 joinable=True after 0.35s
+t=12.4 FORCE JOIN 0d5b18bd OPEN -> 192.168.1.200:7780
+t=13.2 JOIN RESULT connected
+t=32.4 SUMMARY rooms=0 sent=24 received=30 multicastLock=False exceptions=0 lastError=''
+[LANWATCH] utc=14:19:56.746 t=19.4 ROOM a player joined=True after 8.5s
+== new24_host__F463_join
+t=6.6 FOUND 77da3dd3 ROOM 77DA Versus 1/8 VERSION MISMATCH 192.168.1.200:7780 joinable=False after 1.23s
+t=13.4 FORCE JOIN 77da3dd3 VERSION MISMATCH -> 192.168.1.200:7780
+t=14.1 JOIN RESULT failed: VERSION MISMATCH
+[NET] Rejected clientId=1: version 'OMM-NET-21' != 'OMM-NET-24'
+== F463_host__new24_join
+t=4.9 FOUND 7281dc5f ROOM 7281 Versus 1/8 VERSION MISMATCH 192.168.1.200:7780 joinable=False after 0.58s
+t=12.3 FORCE JOIN 7281dc5f VERSION MISMATCH -> 192.168.1.200:7780
+t=13.0 JOIN RESULT failed: VERSION MISMATCH
+t=32.3 SUMMARY rooms=1 sent=76 received=94 multicastLock=True exceptions=0 lastError=''
+[NET] Rejected clientId=1: version 'OMM-NET-24' != 'OMM-NET-21'
+ALL DONE

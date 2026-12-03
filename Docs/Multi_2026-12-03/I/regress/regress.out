@@ -1,0 +1,36 @@
+start c2_local 23:36:56
+done c2_local 23:42:43: 
+start v2_local 23:42:43
+done v2_local 23:47:43: VDIST OK
+start c4_local 23:47:44
+done c4_local 23:53:39: 
+start v4_local 23:53:39
+done v4_local 23:58:54: VDIST NG
+start c8_local 23:58:54
+done c8_local 00:05:10: 
+start v8_local 00:05:10
+done v8_local 00:10:53: VDIST OK
+start c2_online 00:10:54
+done c2_online 00:16:59: 
+start v2_online 00:16:59
+done v2_online 00:22:10: VDIST OK
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=198 maxStepErr=0.429 maxStep=1.282 backSteps=15 | Exception 1
+start c4_online 00:22:10
+done c4_online 00:28:28: 
+start v4_online 00:28:28
+done v4_online 00:34:06: VDIST OK
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=198 maxStepErr=0.317 maxStep=1.436 backSteps=9/ | Exception 1
+p3_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=198 maxStepErr=0.317 maxStep=1.271 backSteps=9/ | Exception 1
+p4_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=198 maxStepErr=0.340 maxStep=1.242 backSteps=9/ | Exception 1
+start c8_online 00:34:06
+done c8_online 00:41:08: 
+start v8_online 00:41:08
+done v8_online 00:47:31: VDIST OK
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=194 maxStepErr=0.711 maxStep=2.380 backSteps=18 | Exception 1
+p3_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=195 maxStepErr=0.643 maxStep=2.653 backSteps=16 | Exception 1
+p4_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=196 maxStepErr=0.504 maxStep=3.406 backSteps=16 | Exception 1
+p5_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=195 maxStepErr=0.551 maxStep=3.675 backSteps=15 | Exception 1
+p6_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=195 maxStepErr=0.673 maxStep=1.664 backSteps=16 | Exception 1
+p7_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=195 maxStepErr=0.540 maxStep=1.936 backSteps=15 | Exception 1
+p8_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=195 maxStepErr=0.789 maxStep=1.553 backSteps=15 | Exception 1
+ALL DONE

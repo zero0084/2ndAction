@@ -1,0 +1,34 @@
+devices: [1, 2, 3, 4]  HOST=P1  mode=Versus
+
+P1 (p1_host.log) rows=158 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 919.9 -> 1052.8m: own +132.9m (position +132.9m) in 17.5s
+   boss 2000.0 -> 2020.1m: own +20.0m (position +18.1m) in 7.8s
+
+P2 (p2_join.log) rows=156 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.5m
+   boss 833.0 -> 833.0m: own +0.0m (position +0.0m) in 17.5s
+   boss 833.0 -> 833.0m: own +0.0m (position +0.0m) in 7.6s
+   HOST table vs own: 76 within latency (max 0.83m), 0 beyond
+
+P3 (p3_join.log) rows=160 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   boss 900.1 -> 1026.5m: own +126.4m (position +126.4m) in 17.5s
+   boss 1899.2 -> 1985.6m: own +86.4m (position +86.4m) in 7.6s
+   HOST table vs own: 153 within latency (max 1.92m), 0 beyond
+
+P4 (p4_join.log) rows=162 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.9m
+   boss 1002.7 -> 1100.0m: own +97.2m (position +97.2m) in 17.5s
+   boss 1567.0 -> 1567.0m: own +0.0m (position +0.0m) in 7.6s
+   HOST table vs own: 117 within latency (max 3.49m), 0 beyond; while stopped max |diff| 0.00m (4)
+
+JOIN P2 received table vs owners: 420 samples, max diff +12.80m, beyond 0, during a position-sync stall 0, while stopped max |diff| 1.63m
+
+JOIN P3 received table vs owners: 346 samples, max diff +13.53m, beyond 0, during a position-sync stall 0, while stopped max |diff| 1.67m
+
+JOIN P4 received table vs owners: 382 samples, max diff +12.80m, beyond 0, during a position-sync stall 0, while stopped max |diff| 1.67m
+
+result table identical on all devices: True
+   #1 P1: table 2052.86m / own at timeup 2052.86m (diff +0.00) / HUD after result 2052.86m
+   #4 P2: table 832.98m / own at elimination 832.98m (diff +0.00) / HUD after result 832.98m
+   #2 P3: table 2047.90m / own at timeup 2047.90m (diff +0.00) / HUD after result 2047.90m
+   #3 P4: table 1567.02m / own at elimination 1567.02m (diff +0.00) / HUD after result 1567.02m
+
+VDIST OK

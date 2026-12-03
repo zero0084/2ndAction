@@ -359,7 +359,9 @@ public partial class NetMatch : MonoBehaviour
                 if (r.Position + sizeof(float) <= r.Length) r.ReadValueSafe(out defMul); // 2026-12-02 版 19
                 byte heartFlags = 0, stakes = 0;
                 if (r.Position + 2 <= r.Length) { r.ReadValueSafe(out heartFlags); r.ReadValueSafe(out stakes); } // 2026-12-04 依頼H 版 23
-                HostResolveClaim(rec, seq, (ClaimKind)kind, id, isFall, invuln, slowF, slowD, src.ToString(), defMul, heartFlags, stakes);
+                float claimKmh = 0f;
+                if (r.Position + sizeof(float) <= r.Length) r.ReadValueSafe(out claimKmh); // 2026-12-05 依頼I 版 24: 本人の走行速度(事故の段階。HOST が見た速さより下げられない)
+                HostResolveClaim(rec, seq, (ClaimKind)kind, id, isFall, invuln, slowF, slowD, src.ToString(), defMul, heartFlags, stakes, claimKmh);
                 break;
             }
             case ReqHeal:
@@ -424,7 +426,7 @@ public partial class NetMatch : MonoBehaviour
         }
     }
 
-    void HostResolveClaim(Rec rec, int seq, ClaimKind kind, int id, bool isFall, float invuln, float slowF, float slowD, string source, float defMul = 1f, byte heartFlags = 0, byte stakes = 0)
+    void HostResolveClaim(Rec rec, int seq, ClaimKind kind, int id, bool isFall, float invuln, float slowF, float slowD, string source, float defMul = 1f, byte heartFlags = 0, byte stakes = 0, float claimKmh = 0f)
     {
         float now = Time.realtimeSinceStartup;
         string reject = null;
@@ -440,7 +442,7 @@ public partial class NetMatch : MonoBehaviour
             var e = NetCombat.Find(id);
             if (e == null || e.Dead || e.Go == null) reject = $"enemy {id} not alive";
         }
-        else if (kind == ClaimKind.Attack && !NetAttackSync.IsValidAttack(id)) reject = $"attack {id} unknown/expired";
+        else if (kind == ClaimKind.Attack && !NetAttackSync.IsValidAttack(id, GameManager.QaLegacyI ? 0f : NetPing.RttMsOf(rec.ClientId) / 1000f)) reject = $"attack {id} unknown/expired";
 
         if (reject != null)
         {
@@ -459,36 +461,87 @@ public partial class NetMatch : MonoBehaviour
         // 2026-11-28 依頼③: 死神の攻撃か(JOIN の申告の文字ではなく、HOST の本物の攻撃の持ち主で決める)
         var ce = kind == ClaimKind.EnemyContact ? NetCombat.Find(id) : null;
         bool fromReaper = !isFall && (kind == ClaimKind.Attack ? NetAttackSync.HostIsReaperAttack(id) : ce != null && ce.Reaper != null);
-        ApplyHostDamage(rec, isFall, invuln, source, dmg, fromReaper, defMul, heartFlags, stakes);
+        // 2026-12-05 依頼I(版 24): 量・出どころ・大型の雑魚・高火力敵を 1人用と同じに(NetHitSource)。申告の文字は使わない
+        float hpMul = -1f; int extra = 0; string reason = source;
+        if (!GameManager.QaLegacyI && !isFall)
+        {
+            if (kind == ClaimKind.Attack && hi.Known && hi.Reason != null) { reason = "HPZero:" + hi.Reason; hpMul = hi.HpMul; extra = hi.ExtraHearts; }
+            else if (kind == ClaimKind.EnemyContact && ce != null && ce.Go != null)
+            {
+                var ci = NetHitSource.OfContact(ce.Go);
+                if (ci.Known) { reason = "HPZero:" + ci.Reason; dmg = ci.Damage; hpMul = ci.HpMul; extra = ci.ExtraHearts; }
+            }
+        }
+        float kmh = -1f;
+        if (!GameManager.QaLegacyI)
+        {
+            var np = NetPlayer.OfNumber(rec.Pn);
+            float seen = np != null ? GameManager.SpeedKmh(np.RemoteRunSpeed) : 0f;
+            kmh = Mathf.Max(seen, float.IsNaN(claimKmh) ? 0f : Mathf.Clamp(claimKmh, 0f, GameManager.SpeedKmh(NetSecurity.MaxRunSpeedMps)));
+        }
+        ApplyHostDamage(rec, isFall, invuln, reason, dmg, fromReaper, defMul, heartFlags, stakes, hpMul, extra, kmh);
         StatClaimsAccepted++;
         SendHitResult(rec, seq, true, isFall, sf, sd, source);
     }
 
-    void ApplyHostDamage(Rec rec, bool isFall, float invuln, string source, int amount = CombatScale.PlayerHit, bool fromReaper = false, float defMul = 1f, byte heartFlags = 0, byte stakes = 0)
+    public static int JoinAccidentApplied, JoinFallTiered; // 確認用(依頼I)
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    // 2026-12-05 依頼I 試験用(開発版だけ): HOST が他の人の HP を決めた(番号, 出どころ, 量, 前, 後)/ 全員の HP を揃える
+    public static System.Action<int, string, int, int, int> QaHostDamageEvent;
+    public static void QaSetRemoteHp(int hp)
+    {
+        if (Instance == null || !NetCombat.Authority) return;
+        foreach (var r in Instance.recs.Values)
+        {
+            if (r.Pn == NetCombat.LocalPlayerNumber || r.State != PState.Alive) continue;
+            r.Hp = hp <= 0 ? r.MaxHp : Mathf.Clamp(hp, 1, r.MaxHp);
+            r.InvulnUntil = -99f; r.HitKeys.Clear();
+        }
+        Instance.dirty = true; Instance.SendTable(); Instance.dirty = false;
+    }
+#endif
+    void ApplyHostDamage(Rec rec, bool isFall, float invuln, string source, int amount = CombatScale.PlayerHit, bool fromReaper = false, float defMul = 1f, byte heartFlags = 0, byte stakes = 0,
+        float hpMul = -1f, int extraHearts = 0, float accidentKmh = -1f)
     {
         float now = Time.realtimeSinceStartup;
         int before = rec.Hp;
-        if (!isFall) amount = DifficultyTuning.Adjust(amount, source, GameManager.Instance != null ? GameManager.Instance.MaxDistance : 0f); // 2026-11-03: 通常マップの距離の帯の被ダメージ(1人用と同じ)
+        bool legacyI = GameManager.QaLegacyI;
+        // 2026-12-05 依頼I: 距離の帯は「被弾した人の距離」で(1人用は自分の距離。以前は HOST の距離で、VERSUS で離れていると違った)
+        float bandDist = legacyI ? (GameManager.Instance != null ? GameManager.Instance.MaxDistance : 0f) : Mathf.Max(0f, (float)rec.Distance);
+        if (!legacyI && !isFall) { DifficultyTuning.NextAttackerHpMul = hpMul; DifficultyTuning.NextAttackerExtraHearts = extraHearts; } // 大型の雑魚/高火力敵(1人用は敵が TakeDamage の直前に書く)
+        if (!isFall) amount = DifficultyTuning.Adjust(amount, source, bandDist); // 2026-11-03: 通常マップの距離の帯の被ダメージ(1人用と同じ)
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
         // 開発版の試験だけ(-netAutoHFix): JOIN の申告は量を持たない(HOST が出どころと距離で決める)ので、出どころ "QaHFixN<ハート>" で量を決める
         if (!isFall && source != null) { int qi = source.IndexOf("QaHFixN", System.StringComparison.Ordinal); if (qi >= 0 && qi + 7 < source.Length && char.IsDigit(source[qi + 7])) amount = (source[qi + 7] - '0') * CombatScale.HpPerHeart; }
 #endif
         // 2026-12-04 依頼H(版 23): JOIN のハート単位のカード。1人用の TryDamagePlayer と同じ順(HIGH STAKES → HEAVY ARMOR → REVENGE ARMOR)。
         //  以前は HOST が掛けず、JOIN の HEAVY ARMOR / REVENGE ARMOR は効かず、HIGH STAKES は代償なしだった
-        if (!isFall && !GameManager.QaLegacyH)
+        //  2026-12-05 依頼I: 落下も 1人用と同じく事故の段階と HEAVY ARMOR を通す(以前の HOST は落下を常にハート1つ)。REVENGE ARMOR は 1人用と同じく落下を外す
+        if (!GameManager.QaLegacyH && (!isFall || !legacyI))
         {
             int per = CombatScale.HpPerHeart, raw = amount;
-            if (stakes > 0) amount = CardRewards.ApplyBossRiskLv(amount, source, Mathf.Min(stakes, 9));
+            if (!isFall && stakes > 0) amount = CardRewards.ApplyBossRiskLv(amount, source, Mathf.Min(stakes, 9));
+            // 2026-12-05 依頼I: 高速時の事故(接触/障害物/壁/落下)。1人用と同じく HEAVY ARMOR の前。速さはその人の速さ
+            if (!legacyI && accidentKmh >= 0f)
+            {
+                int a0 = amount;
+                amount = AccidentDamage.Apply(amount, isFall ? "DeathY" : source, accidentKmh, bandDist);
+                if (amount != a0) { JoinAccidentApplied++; if (isFall) JoinFallTiered++; Log($"P{rec.Pn} accident {(isFall ? "fall" : source)} {accidentKmh:F0}km/h {a0} -> {amount}"); }
+                if (amount <= 0) { Log($"P{rec.Pn} accident -> 0 (dev -qaNoTerrain)"); return; }
+            }
             if ((heartFlags & 1) != 0 && amount >= 2 * per) amount = Mathf.Max(CombatScale.PlayerHit, amount - per);
-            if ((heartFlags & 2) != 0 && amount > CombatScale.PlayerHit) amount = Mathf.Max(CombatScale.PlayerHit, amount - per);
+            if (!isFall && (heartFlags & 2) != 0 && amount > CombatScale.PlayerHit) amount = Mathf.Max(CombatScale.PlayerHit, amount - per);
             if (amount != raw) { JoinHeartCardsApplied++; Log($"P{rec.Pn} heart cards flags={heartFlags} stakes={stakes} {raw} -> {amount}"); }
         }
         if (!isFall) amount = CardDefense.ApplyHostClaim(amount, defMul, source); // 2026-12-02: JOIN の新しいカードの軽減(範囲は HOST が抑える: 最大 -60% / 代償 +20%)
         if (!isFall) amount = LastDungeonDamage.Apply(amount, source); // 2026-12-01: ラスダンの敵の攻撃(1人用の TryDamagePlayer と同じ。JOIN の被弾はここだけを通る)
         // 2026-12-04 依頼H: 1人用/HOST と同じく「満タンからの強い一撃(ハート2つ分以上)だけでは倒れない」(以前は JOIN だけ 1発で倒れ得た)
-        if (!isFall && !GameManager.QaLegacyH && amount > CombatScale.PlayerHit && rec.Hp >= rec.MaxHp && amount >= rec.Hp) amount = Mathf.Max(CombatScale.PlayerHit, rec.Hp - CombatScale.PlayerHit);
+        if ((!isFall || !legacyI) && !GameManager.QaLegacyH && amount > CombatScale.PlayerHit && rec.Hp >= rec.MaxHp && amount >= rec.Hp) amount = Mathf.Max(CombatScale.PlayerHit, rec.Hp - CombatScale.PlayerHit);
         rec.Hp = Mathf.Max(0, rec.Hp - Mathf.Max(1, amount)); // 2026-10-11: 攻撃ごとの量(必殺技の強い一撃を含む)。以前は常にハート1つ分
         rec.HitsTaken++;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        QaHostDamageEvent?.Invoke(rec.Pn, source, amount, before, rec.Hp); // 2026-12-05 依頼I 確認用(開発版だけ。挙動は変えない)
+#endif
         rec.InvulnUntil = now + Mathf.Clamp(invuln, 0.2f, 4f);
         Log($"Damage P{rec.Pn} src={source} fall={isFall} amount={amount} hp {before} -> {rec.Hp} (authority=HOST){(rec.Choosing ? " [while choosing card]" : "")}");
         if (rec.Hp <= 0 && fromReaper && ReaperNoReviveApplies) rec.ReaperFatal = true; // HP が残る被弾では付けない
@@ -536,6 +589,16 @@ public partial class NetMatch : MonoBehaviour
         return false;
     }
 
+    // 2026-12-05 依頼I(版 24): HOST が直接決める被弾に、その人の防御のカード(NetPlayer.DefenseVar)。以前は何も掛からなかった
+    public static int HostJudgedDefenseApplied; // 確認用
+    static void HostJudgedDefense(NetPlayer p, string source, out float defMul, out byte heartFlags, out byte stakes)
+    {
+        defMul = 1f; heartFlags = 0; stakes = 0;
+        if (GameManager.QaLegacyI || p == null) return;
+        GameManager.DecodeDefenseWord(p.DefenseVar.Value, source, out defMul, out heartFlags, out stakes);
+        if (!Mathf.Approximately(defMul, 1f) || heartFlags != 0 || stakes != 0) HostJudgedDefenseApplied++;
+    }
+
     void SendHitResult(Rec rec, int seq, bool accepted, bool isFall, float slowF, float slowD, string source)
     {
         SendToClients(w =>
@@ -551,7 +614,7 @@ public partial class NetMatch : MonoBehaviour
     public static int NewHostAttackKey() => ++hostAttackKeySeq;
 
     // HOST上でしか判定できない範囲攻撃(落石など): 相手の分身の位置で判定し、HOSTが直接確定する。
-    public static void HostDamageRemoteInRange(float sceneX0, float sceneX1, float sceneYMin, float sceneYMax, string source, int attackKey = 0)
+    public static void HostDamageRemoteInRange(float sceneX0, float sceneX1, float sceneYMin, float sceneYMax, string source, int attackKey = 0, int amount = CombatScale.PlayerHit)
     {
         if (Instance == null || !NetCombat.Authority) return;
         foreach (NetPlayer p in NetPlayer.All)
@@ -570,7 +633,8 @@ public partial class NetMatch : MonoBehaviour
             if (attackKey != 0) rec.HitKeys.Add(key);
             if (HostJudgedProtected(rec, p, source)) continue;
             Instance.StatHostRemoteHits++;
-            Instance.ApplyHostDamage(rec, false, 1.5f, source + "(host-judged)");
+            HostJudgedDefense(p, source, out float dm, out byte hf, out byte st);
+            Instance.ApplyHostDamage(rec, false, 1.5f, source + "(host-judged)", GameManager.QaLegacyI ? CombatScale.PlayerHit : Mathf.Max(1, amount), false, dm, hf, st);
             Instance.SendHitResult(rec, -1, true, false, 1f, 0f, source);
         }
     }
@@ -610,6 +674,7 @@ public partial class NetMatch : MonoBehaviour
                     Log($"Damage P{pn} confirmed by HOST src={src} fall={isFall} hp={hp}");
                     if (gm != null) gm.NetApplyAuthoritativeLives(hp, Get(local) != null ? Get(local).MaxHp : gm.MaxLives, fromHit: true);
                     if (pc != null && hp > 0) pc.NetConfirmHit(isFall, slowF, slowD);
+                    if (seq < 0 && !isFall && !GameManager.QaLegacyI) CardDefense.ConsumeForHostJudged("HPZero:" + src.ToString()); // 2026-12-05 依頼I: HOST 判定の被弾で使い切りの軽減(AEGIS/装甲)を使う
                 }
                 else
                 {
@@ -713,6 +778,7 @@ public partial class NetMatch : MonoBehaviour
             byte hf = 0, hs = 0;
             if (!isFall && GameManager.Instance != null) GameManager.Instance.NetClaimHeartCards(out hf, out hs);
             w.WriteValueSafe(hf); w.WriteValueSafe(hs); // 2026-12-04 依頼H 版 23: ハート単位のカード
+            w.WriteValueSafe(PlayerController.Instance != null ? PlayerController.Instance.CurrentRunKmh : 0f); // 2026-12-05 依頼I 版 24: 事故の段階の速さ
         });
         return seq;
     }

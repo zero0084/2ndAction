@@ -405,7 +405,7 @@ public class CeilingFallRock : MonoBehaviour
             PlayerController.Instance.TakeDamage(source: "CaveBossFallRock", amount: BossManager.ScaleDamage(CombatScale.PlayerHit));
         }
         // マルチプレイPhase 2.5: HOSTだけにある範囲攻撃なので、相手(JOIN)への当たりもHOSTが分身の位置で確定する。
-        NetMatch.HostDamageRemoteInRange(targetWorldX - width * 0.5f, targetWorldX + width * 0.5f, float.MinValue, float.MaxValue, "CaveBossFallRock", netKey);
+        NetMatch.HostDamageRemoteInRange(targetWorldX - width * 0.5f, targetWorldX + width * 0.5f, float.MinValue, float.MaxValue, "CaveBossFallRock", netKey, BossManager.ScaleDamage(CombatScale.PlayerHit)); // 2026-12-05 依頼I: 1人用と同じ量(再戦の倍率)
         ExplosionEffect.Create(CaveBossFx.RockChunk(), landPos, tint, count: 10, duration: 0.6f, sizeScale: 0.6f, sortingOrder: RenderOrder.CombatFx);
         onLand?.Invoke(landPos);
         Destroy(gameObject);

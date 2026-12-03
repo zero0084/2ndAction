@@ -1,0 +1,37 @@
+devices: [1, 2, 3, 4]  HOST=P1  mode=Versus
+
+P1 (p1_host.log) rows=82 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+
+P2 (p2_join.log) rows=29 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   HOST table vs own: 28 within latency (max 49.38m), 0 beyond
+
+P3 (p3_join.log) rows=44 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   HOST table vs own: 43 within latency (max 45.83m), 0 beyond
+
+P4 (p4_join.log) rows=86 HUD!=own:0 decreases:0 jumps:0(max +0.0m) bossSegments=0 warps=0 raw-own(at time up)=0.0m
+   HOST table vs own: 77 within latency (max 21.94m), 0 beyond
+
+JOIN P2 received table vs owners: 84 samples, max diff +56.45m, beyond 8, during a position-sync stall 0
+   t=48.8 P1 diff=+23.76m (HOST age 0ms)
+   t=48.8 P4 diff=+28.34m (HOST age 19ms)
+   t=50.8 P1 diff=+34.54m (HOST age 0ms)
+   t=50.8 P3 diff=+15.15m (HOST age 170ms)
+   t=50.8 P4 diff=+41.68m (HOST age 19ms)
+   t=52.8 P1 diff=+45.40m (HOST age 0ms)
+
+JOIN P3 received table vs owners: 114 samples, max diff +60.68m, beyond 4, during a position-sync stall 2 (max +49.3m, HOST saw it 7767ms old)
+   t=80.9 P1 diff=+34.19m (HOST age 0ms)
+   t=80.9 P4 diff=+44.45m (HOST age 20ms)
+   t=82.9 P1 diff=+45.77m (HOST age 0ms)
+   t=82.9 P4 diff=+60.68m (HOST age 20ms)
+
+JOIN P4 received table vs owners: 146 samples, max diff +37.16m, beyond 1, during a position-sync stall 4 (max +37.2m, HOST saw it 7952ms old)
+   t=103.1 P1 diff=+24.30m (HOST age 0ms)
+
+result table identical on all devices: True
+   #2 P1: table 830.01m / own at timeup 830.01m (diff +0.00) / HUD after result 830.01m
+   #4 P2: table 219.27m / own at last 268.87m (diff -49.60) / HUD after result nanm
+   #3 P3: table 359.63m / own at last 405.46m (diff -45.83) / HUD after result nanm
+   #1 P4: table 927.75m / own at timeup 927.75m (diff +0.00) / HUD after result 927.75m
+
+VDIST NG

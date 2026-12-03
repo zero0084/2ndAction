@@ -1,0 +1,42 @@
+== elem_after (57 s) exc=0
+IFIX init role=HOST scenario=elem events=0 legacyI=False legacyH=False cards=
+IELEM HOST added gain=0.120 f=0.000->0.120 brokenBefore=False broken=False legacyH=False
+IELEM JOIN arrived n=1 gain=0.120 f=0.000->0.120 brokenBefore=False broken=False legacyH=False
+IELEM HOST added gain=0.120 f=0.000->0.120 brokenBefore=False broken=False legacyH=False
+IELEM JOIN arrived n=2 gain=0.120 f=0.000->0.120 brokenBefore=False broken=False legacyH=False
+IFIX_SUMMARY role=HOST scenario=elem legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=2 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=elem events=0 legacyI=False legacyH=False cards=
+IELEM JOIN added (puppet view f=0.000->0.000) sent=1 legacyH=False
+IELEM JOIN added (puppet view f=0.000->0.000) sent=2 legacyH=False
+IFIX_SUMMARY role=JOIN scenario=elem legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=2 hostStag=0 pushSent=0 hostPush=0
+== elem_beforeH (57 s) exc=0
+IFIX init role=HOST scenario=elem events=0 legacyI=False legacyH=True cards=
+IELEM HOST added gain=0.120 f=0.000->0.120 brokenBefore=False broken=False legacyH=True
+IELEM HOST added gain=0.120 f=0.000->0.120 brokenBefore=False broken=False legacyH=True
+IFIX_SUMMARY role=HOST scenario=elem legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX init role=JOIN scenario=elem events=0 legacyI=False legacyH=True cards=
+IELEM JOIN added (puppet view f=0.000->0.120) sent=0 legacyH=True
+IELEM JOIN added (puppet view f=0.120->0.240) sent=0 legacyH=True
+IFIX_SUMMARY role=JOIN scenario=elem legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== after_after (63 s) exc=0
+IFIX after: pits off
+IFIX init role=HOST scenario=after events=12 legacyI=False legacyH=False cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IDMG ev=6:band:20 host=20(1) join=20(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=13:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=31:band:10 host=10(1) join=0(0) noise=1 hostShield=0 same=False kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=41:band:10 host=0(0) join=10(1) noise=1 hostShield=0 same=False kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IFIX_SUMMARY role=HOST scenario=after legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=6 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX after: pits off
+IFIX init role=JOIN scenario=after events=12 legacyI=False legacyH=False cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IFIX_SUMMARY role=JOIN scenario=after legacyI=False legacyH=False fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+== after_beforeH (63 s) exc=0
+IFIX after: pits off
+IFIX init role=HOST scenario=after events=12 legacyI=False legacyH=True cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IDMG ev=6:band:20 host=20(1) join=20(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=13:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=18 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=31:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IDMG ev=41:band:10 host=10(1) join=10(1) noise=0 hostShield=0 same=True kmh=19 legacyI=False fromRemoved=0 unknown=0 accJoin=0 hjDef=0 joinClaimsReduced=0
+IFIX_SUMMARY role=HOST scenario=after legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0
+IFIX after: pits off
+IFIX init role=JOIN scenario=after events=12 legacyI=False legacyH=True cards=revenge_armor:3,last_bastion:3,second_wind:3,second_rise:3,last_chance:3
+IFIX_SUMMARY role=JOIN scenario=after legacyI=False legacyH=True fromRemoved=0 unknown=0 joinAccident=0 joinFallTiered=0 hjDefense=0 hjConsumed=0 joinHeart=0 joinPhoenix=0 hjShield=0 cards=0 remoteKb=0 stagSent=0 hostStag=0 pushSent=0 hostPush=0

@@ -2860,8 +2860,11 @@ public partial class GameManager : MonoBehaviour
     // 2026-12-04 依頼H: 直す前の動きと比べる試験用(開発版の起動引数 -qaLegacyH)。製品は常に false
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
     public static bool QaLegacyH = System.Array.IndexOf(System.Environment.GetCommandLineArgs(), "-qaLegacyH") >= 0;
+    // 2026-12-05 依頼I: 同じく直す前の動き(-qaLegacyI)。JOIN の被ダメージの決め方の比較用
+    public static bool QaLegacyI = System.Array.IndexOf(System.Environment.GetCommandLineArgs(), "-qaLegacyI") >= 0;
 #else
     public const bool QaLegacyH = false;
+    public const bool QaLegacyI = false;
 #endif
 
     // ===== 停止の安全ネット(2026-10-01「たまにカード選出後に止まる」) =====

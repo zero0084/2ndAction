@@ -1,0 +1,23 @@
+start phase=1 legacyContinue=False debugBuild=True devGate=True product=One More Mile Test version=2026-12-03 2254 platform=WindowsPlayer
+[PASS] fresh save (MILE 0, best 0m, suspended False)
+run to 990m: first zako at 15m, zako placed 52, level 6, picks 5, HP 60/60
+[PASS] normal enemies appear before 1,000m (first at 15m, 52 placed)
+[PASS] the first boss appears at 1000m (WolfBoss)
+boss defeated in 3.2s: bossKills 1, escape True, checkpoint 1000m runAtCheckpoint True cp HP 60/60 cards=[road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] -
+[PASS] the boss is defeated, escape opens and the checkpoint moves to the boss
+bonus: roll at -1m (now 1000m, state Idle)
+bonus zone: started 1 type exp_fever enemies 10 MILE +70 (38.1s, now 1273m)
+[PASS] bonus zone enemies appear after the boss (10)
+  hit (1): HP 60 -> 50/60
+  hit (2): HP 50 -> 40/60
+interrupt (return home) at 1291m: HP 40/60 cards=[road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up,hunt_training,attack_speed_up,attack_range_up,jump_count_up] atk=20 jumps=4 shield=0 sealed=0 lv=10 | saved checkpoint HP 60/60 cards=[road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] - at 1000m
+at home: equipped heart_up Lv1 as a character card = True (heart_up:1,-,-) 
+[PASS] home offers CONTINUE
+after CONTINUE at 1000m: HP 40/60 cards=[road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] atk=20 jumps=3 shield=0 sealed=0 lv=6
+[PASS] A CONTINUE keeps the HP of the interruption (interrupted 40/60, checkpoint 60/60 -> 40, want 40)
+[PASS] A CONTINUE uses the checkpoint's max HP even if character cards changed at home (60 -> 60)
+[PASS] A CONTINUE restores the checkpoint's cards and abilities ([road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] atk=20 jumps=3 shield=0 sealed=0 lv=6 -> [road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] atk=20 jumps=3 shield=0 sealed=0 lv=6)
+  hit (3): HP 40 -> 30/60
+app backgrounded at 1022m: HP 30/60 cards=[road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] atk=20 jumps=3 shield=0 sealed=0 lv=6 -> waiting for the forced kill
+failures=0
+DONE

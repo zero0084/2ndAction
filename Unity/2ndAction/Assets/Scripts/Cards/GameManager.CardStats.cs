@@ -390,6 +390,26 @@ public partial class GameManager
         return (byte)b;
     }
 
+    // 2026-12-05 依頼I(版 24): HOST が直接決める被弾(落石/死神の大鎌)にも、この人の防御のカードを掛けるための知らせ(NetPlayer.DefenseVar)。
+    //  bit0〜7 = 落石の軽減の倍率×200 / bit8〜15 = 大鎌(ボスの近接)の倍率×200 / bit16 HEAVY ARMOR / bit17 REVENGE ARMOR の軽減中 / bit20〜23 HIGH STAKES の Lv / bit31 = 有効
+    public const string HostJudgedRockReason = "HPZero:CaveBossFallRock", HostJudgedMeleeReason = "HPZero:BossCombatPart:Scythe";
+    public uint NetDefenseWord()
+    {
+        NetClaimHeartCards(out byte f, out byte st);
+        uint rock = (uint)Mathf.Clamp(Mathf.RoundToInt(CardDefense.PeekMul(HostJudgedRockReason) * 200f), 0, 255);
+        uint melee = (uint)Mathf.Clamp(Mathf.RoundToInt(CardDefense.PeekMul(HostJudgedMeleeReason) * 200f), 0, 255);
+        return rock | (melee << 8) | ((uint)(f & 3) << 16) | ((uint)Mathf.Min((int)st, 15) << 20) | 0x80000000u;
+    }
+    public static void DecodeDefenseWord(uint w, string source, out float defMul, out byte heartFlags, out byte stakes)
+    {
+        defMul = 1f; heartFlags = 0; stakes = 0;
+        if ((w & 0x80000000u) == 0) return;
+        bool melee = source != null && source.StartsWith("BossCombatPart:");
+        defMul = ((melee ? (w >> 8) : w) & 0xFF) / 200f;
+        heartFlags = (byte)((w >> 16) & 3);
+        stakes = (byte)((w >> 20) & 15);
+    }
+
     // 2026-12-04 依頼H: JOIN の被弾の申告に付ける「ハート単位のカード」(HOST が 1人用の TryDamagePlayer と同じ順で掛ける)。
     //  bit0 = HEAVY ARMOR / bit1 = REVENGE ARMOR の軽減中。stakes = HIGH STAKES の Lv(ボスの被弾が重くなる代償)
     public void NetClaimHeartCards(out byte flags, out byte stakes)

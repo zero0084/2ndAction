@@ -48,6 +48,8 @@ public class NetPlayer : NetworkBehaviour
     // 2026-12-04 依頼H(版 23): この人のカードの状態。HOST が直接決める被弾(落石/死神の大鎌)と HP 0 の判定で使う。
     //  bit0 = カードの短い無敵(LAST CHANCE/PERFECT GUARD 等)の間 / bit1 = Shield がある / bit2〜7 = PHOENIX の回復のハート数(持っている時だけ)
     public readonly NetworkVariable<byte> CardStateVar = new NetworkVariable<byte>(0, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
+    // 2026-12-05 依頼I(版 24): HOST が直接決める被弾に掛ける、この人の防御のカード(GameManager.NetDefenseWord)。HOST は範囲を抑えて使う
+    public readonly NetworkVariable<uint> DefenseVar = new NetworkVariable<uint>(0, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
     public static NetPlayer OfNumber(int pn) { foreach (var p in All) if (p != null && p.IsSpawned && p.PlayerNumber == pn) return p; return null; }
     public static int MaxRemoteWantedLevel() { int m = 0; foreach (var p in All) if (p != null && p.IsSpawned) m = Mathf.Max(m, p.WantedLevelVar.Value); return m; }
     public readonly NetworkVariable<FixedString64Bytes> ParticipantKey = new NetworkVariable<FixedString64Bytes>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
@@ -217,6 +219,8 @@ public class NetPlayer : NetworkBehaviour
         if (WantedLevelVar.Value != wl) WantedLevelVar.Value = wl;
         byte cs = gm != null && gm.HasStarted && NetRunLauncher.IsMultiplayerRun ? gm.NetCardStateByte() : (byte)0;
         if (CardStateVar.Value != cs) CardStateVar.Value = cs;
+        uint dw = gm != null && gm.HasStarted && NetRunLauncher.IsMultiplayerRun ? gm.NetDefenseWord() : 0u;
+        if (DefenseVar.Value != dw) DefenseVar.Value = dw;
         if (IsServer)
         {
             bool vs = NetRunLauncher.SelectedMode == MultiplayerGameMode.Versus;

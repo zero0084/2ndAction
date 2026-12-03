@@ -909,7 +909,8 @@ public class CardWeapons : MonoBehaviour
         if (v == null || Lv(EffectType.HordePathLevel) <= 0 || !(v is EnemyController)) return;
         // 2026-12-04 依頼H: 主攻撃で倒した時も(1人用と同じ)。JOIN では次のフレームの「倒れたか」の確かめの時に写しがまだ生きているので、
         //  主攻撃の撃破はそちらで落ちていた(カードの弾の撃破だけで出ていた)
-        bool card = lastCardHitOn.TryGetValue(v, out float t) && Time.time - t <= 1.0f;
+        // 2026-12-05 依頼I: 説明・1人用(OnMainHitLanded だけが数える)どおり「主攻撃で倒した時だけ」。以前は JOIN だけカードの弾の撃破でも押していた(HOST/1人用との差)
+        bool card = (GameManager.QaLegacyH || GameManager.QaLegacyI) && lastCardHitOn.TryGetValue(v, out float t) && Time.time - t <= 1.0f;
         bool main = !GameManager.QaLegacyH && lastMainHitOn.TryGetValue(v, out float mt) && Time.time - mt <= 1.0f;
         if (!card && !main) return;
         Herd(CardProcs.CenterOf(v));
@@ -988,6 +989,16 @@ public class CardWeapons : MonoBehaviour
         return true;
     }
     public static bool ArmorCharged => armorCharged;
+    // 2026-12-05 依頼I: 使わずに見るだけ(マルチの JOIN が HOST 判定の被弾の軽減を前もって知らせる NetPlayer.DefenseVar)
+    public static bool ArmorReady(out float reduce)
+    {
+        reduce = 0f;
+        int lv = Lv(EffectType.ArcaneArmorLevel);
+        if (lv <= 0 || !armorCharged) return false;
+        reduce = NewCards.ArmorReduce(lv) + (Fe("arcane_armor") ? 0.1f : 0f);
+        return true;
+    }
+    public static bool AegisReady(PlayerController pc) => pc != null && !pc.IsGrounded && aegisArmed;
     public static bool ConsumeAegis(PlayerController pc)
     {
         if (pc == null || pc.IsGrounded || !aegisArmed) return false;

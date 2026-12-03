@@ -1,0 +1,9 @@
+== natn NP=8 (online coop) after 270s
+p1_host: SUMMARY reason=NAT time limit 5 min (not a natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=287 maxStepErr=2.809 maxStep=3.60 | Exception 0
+p2_join: SUMMARY reason=NAT time limit 5 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=294 maxStepErr=1.544 maxStep=2.45 | Exception 0
+p3_join: SUMMARY reason=NAT time limit 5 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=292 maxStepErr=4.192 maxStep=4.53 | Exception 0
+p4_join: SUMMARY reason=NAT time limit 5 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=293 maxStepErr=4.439 maxStep=3.91 | Exception 0
+p5_join: SUMMARY reason=NAT time limit 5 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=295 maxStepErr=2.783 maxStep=2.32 | Exception 0
+p6_join: SUMMARY reason=NAT time limit 5 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=295 maxStepErr=1.446 maxStep=2.76 | Exception 0
+p7_join: SUMMARY reason=NAT time limit 5 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=294 maxStepErr=2.801 maxStep=2.43 | Exception 0
+p8_join: SUMMARY reason=NAT time limit 5 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=295 maxStepErr=1.476 maxStep=2.83 | Exception 0

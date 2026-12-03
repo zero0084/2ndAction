@@ -210,6 +210,9 @@ public partial class GameManager
         netLastAuthHp = hp;
         if (before < 0 || hp >= before || hp <= 0) return;
         JoinAfterDamageCalls++;
+        // 2026-12-05 依頼I: 1人用(TryDamagePlayer)と同じ順 = LAST CHANCE / SECOND WIND が先、LAST BASTION / REVENGE / SECOND RISE が後。
+        //  逆だと SECOND WIND で 30% の線より上へ戻る被弾で、JOIN だけ LAST BASTION が出ていた
+        if (!QaLegacyH && !QaLegacyI) { AfterPlayerDamaged(); MapCardsAfterDamage(before, before - hp); return; }
         MapCardsAfterDamage(before, before - hp);
         // 2026-12-04 依頼H: LAST CHANCE / SECOND WIND(v3)も JOIN の被弾の後に(以前は 1人用/HOST の TryDamagePlayer からだけで、JOIN では一度も出なかった)。
         //  無敵は JOIN の申告の前の確かめ(NetPrecheckDamage の CardInvincibleActive)で効き、回復は AddLife → HOST への回復の要求で届く

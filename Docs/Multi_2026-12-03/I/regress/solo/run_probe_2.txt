@@ -1,0 +1,17 @@
+start phase=2 legacyContinue=False debugBuild=True devGate=True product=One More Mile Test version=2026-12-03 2254 platform=WindowsPlayer
+[PASS] phase 1 values found
+after restart: suspended True checkpoint 1000m HP 60/60 cards=[road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] - interruptLives 30 MILE 80
+at home: removed the character card = True (-,-,-)
+[PASS] home offers CONTINUE
+after CONTINUE (after the kill) at 1000m: HP 30/60 cards=[road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] atk=20 jumps=3 shield=0 sealed=0 lv=6
+[PASS] B CONTINUE after a forced kill keeps the HP (30 -> 30)
+[PASS] B CONTINUE after a forced kill keeps the max HP (60 -> 60)
+[PASS] B CONTINUE after a forced kill keeps the cards and abilities ([road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] atk=20 jumps=3 shield=0 sealed=0 lv=6 -> [road_pay,attack_speed_up,jump_count_up,air_attack_up,hunt_training,air_attack_up] atk=20 jumps=3 shield=0 sealed=0 lv=6)
+escape: confirmed True over True win True reason  d 1161m hud 1161m RESULT MILE 382 (take-home) owned 80 -> 462 best 1161m suspended False
+[PASS] the result is an escape success
+[PASS] the take-home MILE is added once (80 + 382 = 462)
+[PASS] the suspended run is cleared after the escape
+[PASS] the escape is recorded (best 1161m)
+[PASS] returning home does not add it again (462)
+failures=0
+DONE

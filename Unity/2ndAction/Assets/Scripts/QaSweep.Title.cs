@@ -110,7 +110,20 @@ public partial class QaSweep
             yield return new WaitForSecondsRealtime(3f);
             string end = Arg("-ttEnd", "fail");
             if (end == "fail") { gmD.ReapPlayer("QaTitle"); w = 0f; while (!gmD.IsGameOver && w < 10f) { yield return null; w += Time.unscaledDeltaTime; } Check(gmD.IsGameOver && !gmD.IsWin, "K: the run failed"); }
-            else if (end == "escape") { bool esc = gmD.TryConfirmEscape("QaTitle"); w = 0f; while (!gmD.IsGameOver && w < 45f) { yield return null; w += Time.unscaledDeltaTime; } Check(esc && gmD.IsGameOver && gmD.IsWin, $"K: the run escaped (confirmed={esc} over={gmD.IsGameOver} win={gmD.IsWin} after {w:F1}s)"); /* 脱出の終わりの演出(着地/到着のポーズ)は 15 秒を超えることがある */ }
+            else if (end == "escape")
+            {
+                // 2026-12-05 依頼I: 以前は TryConfirmEscape を直接呼んでいた。ゲームでは長押しの完了で確定した呼び手が終わりの演出(DoFinishSequence → Win)も始めるため、
+                //  確定だけでは結果画面へ進まず 45 秒で FAIL していた(試験の操作の抜け。ゲームは止まっていない)。本物の長押しの経路(-qaEscape / RankRoute と同じ)で脱出する
+                SetPrivate(gmD, "escapeUnlocked", true);
+                // 長押しの間も自動で走るので、洞窟の壁(WallHazard)や穴で倒れて「失敗」になることがあった(I の再試験 s03)。
+                //  確かめたいのは脱出の流れなので、長押しの間だけ無敵 + これから作る地形の穴を無くす(開発版の試験の中だけ)
+                SetPrivate(gmD, "<InvincibleMode>k__BackingField", true);
+                var tmE = TerrainManager.Instance; if (tmE != null) { tmE.pitChanceBase = 0f; tmE.pitChanceMax = 0f; tmE.pitChanceRampPer1000m = 0f; }
+                PlayerController.QaEscapeHold = true;
+                w = 0f; while (!gmD.IsGameOver && w < 45f) { yield return null; w += Time.unscaledDeltaTime; }
+                PlayerController.QaEscapeHold = false;
+                Check(gmD.EscapeConfirmed && gmD.IsGameOver && gmD.IsWin, $"K: the run escaped (confirmed={gmD.EscapeConfirmed} over={gmD.IsGameOver} win={gmD.IsWin} after {w:F1}s)");
+            }
             else { gmD.ReturnToHome(); w = 0f; yield return new WaitForSecondsRealtime(1f); while ((GameManager.Instance == null || GameManager.Instance == gmD || GameManager.Instance.HasStarted) && w < 15f) { yield return null; w += Time.unscaledDeltaTime; } Check(GameManager.Instance != null && !GameManager.Instance.HasStarted, $"K: the run was interrupted (back home, a run to continue saved={RunCheckpoint.HasActiveRun})"); }
             yield return new WaitForSecondsRealtime(2.5f);
             Check(GameManager.GachaLastMapStageId == depart, $"K: the last map is still {depart} after '{end}' ('{GameManager.GachaLastMapStageId}')");
