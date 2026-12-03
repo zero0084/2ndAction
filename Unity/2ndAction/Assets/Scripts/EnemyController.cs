@@ -1372,7 +1372,7 @@ public partial class EnemyController : MonoBehaviour
         PlayerAttackKind kind = PlayerAttackKind.Normal;
         var info = other.GetComponent<PlayerAttackInfo>();
         if (info != null) kind = info.kind;
-        NetCombat.RequestHit(NetId, Mathf.Max(1, damage), kind, contactPoint);
+        NetCombat.RequestHit(NetId, Mathf.Max(1, damage), kind, contactPoint, kbCode: NetCombat.KbCode(info));
 
         if (PlayerController.Instance != null && !PlayerController.Instance.IsGrounded && (info == null || !info.elementProc)) PlayerController.Instance.NotifyAerialHit(); // 2026-12-02: カードの弾は空中の手動の命中に数えない
         if (ComboCounterUI.Instance != null) ComboCounterUI.Instance.RegisterHit();
@@ -1388,7 +1388,7 @@ public partial class EnemyController : MonoBehaviour
 
     // HOST: JOINのプレイヤーの攻撃を、この端末の攻撃と全く同じ被弾処理へ流す
     // (ノックバック/打ち上げ/叩き落としの基準だけ攻撃したプレイヤーにする)。
-    public void NetApplyRemoteHit(int attacker, int damage, PlayerAttackKind kind, Vector3 contactPoint)
+    public void NetApplyRemoteHit(int attacker, int damage, PlayerAttackKind kind, Vector3 contactPoint, float kbScale = 1f, bool noKb = false, bool noStop = false)
     {
         if (dying || NetReplica) return;
         // 2026-11-27(4人の通し試験): HOST で片付けた直後(同じフレーム)に届いた参加者の命中は捨てる(止まった敵に HP/演出を出さない。以前はコルーチンのエラー)
@@ -1397,7 +1397,8 @@ public partial class EnemyController : MonoBehaviour
         int hpBefore = hp;
         hp -= Mathf.Max(1, damage);
         bool killed = hp <= 0;
-        hitKnockbackScale = 1f; hitExtraStop = 0f; hitNoStop = false; hitNoKnockback = false;
+        // 2026-12-04 依頼H(版 23): JOIN の周回の刃/カードの弾は、1人用/CPU の仲間と同じく押さない・弱く押す・止めない(以前は全部ふつうに押し、敵が届かない所へ飛んだ)
+        hitKnockbackScale = kbScale; hitExtraStop = 0f; hitNoStop = noStop; hitNoKnockback = noKb;
         netReactionAttacker = attacker;
         if (killed) DecideFinishRemote(kind, Mathf.Max(1, damage), hpBefore, noStop: true); // (HOST の画面は他の人の撃破で止めない)
         NetCombat.AuthorityDamaged(NetId, attacker, Mathf.Max(1, damage), hp, (byte)kind, contactPoint, killed);

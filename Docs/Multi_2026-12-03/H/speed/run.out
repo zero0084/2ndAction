@@ -1,0 +1,19 @@
+start k100 16:57:24
+done k100: VDIST OK sec=0
+start k200 17:00:56
+done k200: VDIST OK sec=0
+start k300 17:04:17
+done k300: VDIST OK sec=0
+start k500 17:07:38
+done k500: VDIST OK sec=0
+start k900 17:11:00
+done k900: VDIST OK sec=0
+start k300_lat 17:14:18
+done k300_lat: VDIST OK sec=0
+start k900_lat 17:17:36
+done k900_lat: VDIST OK sec=0
+start k500_loss 17:20:58
+done k500_loss: VDIST OK sec=0
+start k900_online 17:24:19
+done k900_online: VDIST OK sec=0
+ALL DONE

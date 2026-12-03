@@ -1,0 +1,5 @@
+[FAIL] K: the run escaped (confirmed=True over=False win=False after 45.0s)
+
+failures=1 warnings=0
+1 CHECK(S) FAILED
+NO EXCEPTIONS LOGGED

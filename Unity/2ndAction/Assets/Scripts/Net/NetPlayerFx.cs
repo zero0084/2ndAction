@@ -12,7 +12,7 @@ using UnityEngine;
 //  シングルプレイ: 自分へそのまま掛ける(従来どおり)。LOCAL / ONLINE で同じ。
 public static class NetPlayerFx
 {
-    public enum Kind : byte { Slow = 1, Knockback = 2 }
+    public enum Kind : byte { Slow = 1, Knockback = 2, Phoenix = 3, ShieldHit = 4 } // 3/4: 2026-12-04 依頼H(版 23)
 
     // 効果の範囲にいる参加中の ALIVE のプレイヤー番号(シングルは 0 = 自分)。center: シーン座標X、halfWidth: 範囲の半分(m)
     public static List<int> PlayersNear(float centerSceneX, float halfWidth)
@@ -50,6 +50,8 @@ public static class NetPlayerFx
         {
             case Kind.Slow: pc.ApplyMoveSlow(a, b); break;
             case Kind.Knockback: pc.ApplyKnockback(a, b); break;
+            case Kind.Phoenix: if (GameManager.Instance != null) GameManager.Instance.NetPhoenixUsedByHost(); break;
+            case Kind.ShieldHit: if (GameManager.Instance != null) GameManager.Instance.NetShieldUsedByHost(); break;
         }
         LastLocalKind = kind; LastLocalTime = Time.time; LocalCount++;
     }

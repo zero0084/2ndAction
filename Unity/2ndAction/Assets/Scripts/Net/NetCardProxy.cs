@@ -23,9 +23,17 @@ public static class NetCardProxy
     public static bool JoinSide => NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority && NetCombat.Replica;
     public static bool Active => Enabled && JoinSide;
 
-    public enum Control : byte { Chill = 1, Freeze = 2, Shock = 3 }
+    public enum Control : byte { Chill = 1, Freeze = 2, Shock = 3, Stagger = 4 } // 4: 2026-12-04 依頼H(版 23)カードの BREAK
 
     // HOST の上限(JOIN が送る値は信じない)
+    public const float MaxCardStagger = 0.5f; // 1回のカードの BREAK(ゲージの割合。SHATTER STRIKE / JUDGMENT BOLT の Lv9 より少し上)
+    public static int StaggerSent, HostStagger; // 確認用
+    public static void SendStagger(Component puppet, float fraction)
+    {
+        int id = NetIdOf(puppet);
+        if (id == 0 || fraction <= 0f) return;
+        if (NetCombat.RequestControl(id, (byte)Control.Stagger, fraction, 0f)) StaggerSent++; else SkippedDead++;
+    }
     public const float MaxChillSlow = 0.85f, MaxChillSeconds = 8f, MaxFreezeSeconds = 5f, MaxShockSeconds = 0.6f;
     public const float MaxPushPerRequest = 1.6f;   // 竜巻の引き寄せ(Lv9 0.61m)・HORDE PATH(1.2m)より少し上
     public const float EraseReachSlack = 3.0f;     // WARD ORBIT の届く距離(2.4m)+ 分身の位置の遅れ
@@ -148,6 +156,12 @@ public static class NetCardProxy
     public static void HostApplyControl(Component real, byte kind, float slow, float seconds)
     {
         if (real == null || !ElementSystem.IsAlive(real) || !NetSecurity.Finite(slow) || !NetSecurity.Finite(seconds)) { HostRejected++; return; }
+        if ((Control)kind == Control.Stagger)
+        {
+            if (real is EnemyController) { HostRejected++; return; }
+            ElementSystem.AddCardStagger(real, Mathf.Clamp(slow, 0f, MaxCardStagger)); HostStagger++; HostControl++;
+            return;
+        }
         var st = ElementStatus.For(real);
         if (st == null) { HostRejected++; return; }
         switch ((Control)kind)

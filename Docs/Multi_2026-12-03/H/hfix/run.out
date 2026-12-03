@@ -1,0 +1,74 @@
+== heavy_after (39 s) exc=0
+HFIX_SUMMARY role=HOST scenario=heavy legacy=False joinPhoenix=0 joinHeart=1 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=3 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=27 maxStepErr=0.242 maxStep=0.881 backSteps=4/1531 sigA= sigB= sigC= ping avg=44 max=179 sim=0
+HFIX heavy hit role=JOIN lives0=50 heavyLv=1 legacy=False
+HFIX heavy role=JOIN lost=10 expect=10 (2 hearts claimed) pass=True tableHp=40 lives=40/60
+HFIX_SUMMARY role=JOIN scenario=heavy legacy=False joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=27 maxStepErr=0.115 maxStep=0.643 backSteps=1/1546 sigA= sigB= sigC= ping avg=36 max=81 sim=0
+== phoenix_after (42 s) exc=0
+[NET][PLAYER] P2 PHOENIX (JOIN's card) revived hp=10/50 src=HPZero:QaHFixN2
+HFIX_SUMMARY role=HOST scenario=phoenix legacy=False joinPhoenix=1 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=3 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=26 maxStepErr=0.304 maxStep=0.938 backSteps=11/1577 sigA= sigB= sigC= ping avg=36 max=98 sim=0
+HFIX phoenix first hit role=JOIN charges=1 state=4 legacy=False
+HFIX phoenix fatal hit role=JOIN tableHp0=20
+HFIX phoenix role=JOIN alive=True tableHp=10 lives=10/50 netPhoenix=1 charges=0 pass=True
+HFIX_SUMMARY role=JOIN scenario=phoenix legacy=False joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=1 netShield=0 heavySaves=0 phoenixRevives=1 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=27 maxStepErr=0.300 maxStep=0.778 backSteps=5/1622 sigA= sigB= sigC= ping avg=38 max=74 sim=0
+== shield_after (42 s) exc=0
+HFIX shield host hit#1 hp0=30 hpNow=30 blocks 0->1 invSkips 0->0
+HFIX shield role=HOST lost=0 blocks=1 invSkips=0 pass=True
+HFIX shield host hit#2 hp0=30 hpNow=30 blocks 1->1 invSkips 0->1
+HFIX shield_invincible role=HOST lost=0 blocks=1 invSkips=1 pass=True
+HFIX_SUMMARY role=HOST scenario=shield legacy=False joinPhoenix=0 joinHeart=0 shieldBlocks=1 invSkips=1 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=3 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=27 maxStepErr=0.397 maxStep=1.219 backSteps=6/1626 sigA= sigB= sigC= ping avg=37 max=95 sim=0
+HFIX shield join role=JOIN shield=1 state=2 legacy=False
+HFIX shield join invincible role=JOIN state=1
+HFIX shield join end role=JOIN netShield=1 lives=30/50
+HFIX_SUMMARY role=JOIN scenario=shield legacy=False joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=1 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=27 maxStepErr=0.163 maxStep=0.562 backSteps=5/1629 sigA= sigB= sigC= ping avg=36 max=146 sim=0
+== stagger_after (57 s) exc=0
+STG start role=HOST me=P1 char=swordsman boss=WildBoss_Wolf puppet=False netId=9
+STG_SUMMARY role=HOST hostChar=swordsman hits=8 baseSum=18.600 x1.5=27.900 byHOST=18.600 byP2=18.600 remoteCharStagger=0 players=[P1=swordsman P2=swordsman] fraction=1.0000 broken=True
+HFIX_SUMMARY role=HOST scenario=stagger legacy=False joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=2 cardStaggerSent=0 hostCardStagger=0 breakBonus=0.5
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=44 maxStepErr=0.361 maxStep=1.149 backSteps=2/2651 sigA= sigB= sigC= ping avg=40 max=139 sim=0
+STG start role=JOIN me=P2 char=swordsman boss=WildBoss_Wolf puppet=True netId=9
+STG_SUMMARY role=JOIN me=P2 char=swordsman sent=8 hitRequestsSent=42 localStaggerAdded=0.000 fraction=1.0000 broken=True(HOST から届いた値)
+HFIX_SUMMARY role=JOIN scenario=stagger legacy=False joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0.5
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=44 maxStepErr=0.201 maxStep=1.147 backSteps=0/2661 sigA= sigB= sigC= ping avg=39 max=78 sim=0
+== heavy_before (42 s) exc=0
+HFIX_SUMMARY role=HOST scenario=heavy legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=26 maxStepErr=0.407 maxStep=1.118 backSteps=6/1598 sigA= sigB= sigC= ping avg=35 max=66 sim=0
+HFIX heavy hit role=JOIN lives0=60 heavyLv=1 legacy=True
+HFIX heavy role=JOIN lost=20 expect=10 (2 hearts claimed) pass=False tableHp=40 lives=40/60
+HFIX_SUMMARY role=JOIN scenario=heavy legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=27 maxStepErr=0.135 maxStep=0.651 backSteps=5/1587 sigA= sigB= sigC= ping avg=42 max=148 sim=0
+== phoenix_before (42 s) exc=0
+HFIX_SUMMARY role=HOST scenario=phoenix legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=26 maxStepErr=0.350 maxStep=1.096 backSteps=9/1601 sigA= sigB= sigC= ping avg=46 max=273 sim=0
+HFIX phoenix first hit role=JOIN charges=1 state=4 legacy=True
+HFIX phoenix fatal hit role=JOIN tableHp0=20
+HFIX phoenix role=JOIN alive=False tableHp=0 lives=0/50 netPhoenix=0 charges=1 pass=False
+HFIX_SUMMARY role=JOIN scenario=phoenix legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=27 maxStepErr=0.145 maxStep=0.680 backSteps=5/1634 sigA= sigB= sigC= ping avg=35 max=75 sim=0
+== shield_before (42 s) exc=0
+HFIX shield host hit#1 hp0=30 hpNow=20 blocks 0->0 invSkips 0->0
+HFIX shield role=HOST lost=10 blocks=0 invSkips=0 pass=False
+HFIX shield host hit#2 hp0=20 hpNow=10 blocks 0->0 invSkips 0->0
+HFIX shield_invincible role=HOST lost=10 blocks=0 invSkips=0 pass=False
+HFIX_SUMMARY role=HOST scenario=shield legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=27 maxStepErr=0.380 maxStep=1.152 backSteps=9/1568 sigA= sigB= sigC= ping avg=40 max=85 sim=0
+HFIX shield join role=JOIN shield=1 state=2 legacy=True
+HFIX shield join invincible role=JOIN state=3
+HFIX shield join end role=JOIN netShield=0 lives=10/50
+HFIX_SUMMARY role=JOIN scenario=shield legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=27 maxStepErr=0.229 maxStep=0.732 backSteps=5/1627 sigA= sigB= sigC= ping avg=38 max=98 sim=0
+== stagger_before (57 s) exc=0
+STG start role=HOST me=P1 char=swordsman boss=WildBoss_Wolf puppet=False netId=9
+STG_SUMMARY role=HOST hostChar=swordsman hits=8 baseSum=18.600 x1.5=27.900 byHOST=18.600 byP2=18.600 remoteCharStagger=0 players=[P1=swordsman P2=swordsman] fraction=0.0000 broken=False
+HFIX_SUMMARY role=HOST scenario=stagger legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0.5
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=44 maxStepErr=0.383 maxStep=1.174 backSteps=0/2658 sigA= sigB= sigC= ping avg=44 max=487 sim=0
+STG start role=JOIN me=P2 char=swordsman boss=WildBoss_Wolf puppet=True netId=9
+STG_SUMMARY role=JOIN me=P2 char=swordsman sent=8 hitRequestsSent=40 localStaggerAdded=0.000 fraction=0.0000 broken=False(HOST から届いた値)
+HFIX_SUMMARY role=JOIN scenario=stagger legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0.5
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=44 maxStepErr=0.773 maxStep=1.773 backSteps=0/2665 sigA= sigB= sigC= ping avg=35 max=84 sim=0
+ALL DONE

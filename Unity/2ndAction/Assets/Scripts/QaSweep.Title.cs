@@ -8,6 +8,16 @@ using UnityEngine;
 //  ttInput none = 入力は外から(本物のキー/クリック/タップ)。結果を待って確かめるだけ
 public partial class QaSweep
 {
+    // 試験用の保存ファイルの中だけで、そのマップを正式に解放する(ラスダンは解放の記録も)
+    static void TtUnlockStage(string id)
+    {
+        if (StageDatabase.IsAvailable(StageDatabase.FindById(id))) return;
+        string cur = SaveStore.GetString(UnlockRules.StagesKey, "");
+        SaveStore.SetString(UnlockRules.StagesKey, string.IsNullOrEmpty(cur) ? id : cur + "," + id);
+        if (id == BossManager.LastStageId) SaveStore.SetInt(SaveKeys.FinalDungeonUnlocked, 1);
+        SaveStore.Save(); UnlockRules.Reload(); ProgressStats.Reload();
+    }
+
     IEnumerator TitleModeQa()
     {
         float t0 = Time.realtimeSinceStartup;
@@ -45,6 +55,17 @@ public partial class QaSweep
             while ((!TitleScreen.InputReady || (ori == "portrait" && Screen.width > Screen.height) || (ori == "landscape" && Screen.width < Screen.height)) && w < 40f) { yield return null; w += Time.unscaledDeltaTime; }
             yield return new WaitForSecondsRealtime(1.5f);
         }
+        // 2026-12-04 依頼H 背景: -ttExpectBg <stageId|blue> = 出ているはずの背景(最後に実際に走ったマップ。無ければ青)
+        string expectBg = Arg("-ttExpectBg", "");
+        if (expectBg != "")
+        {
+            w = 0f;
+            while ((!TitleScreen.InputReady || (Arg("-qaOrient", "") == "portrait" && Screen.width > Screen.height)) && w < 40f) { yield return null; w += Time.unscaledDeltaTime; }
+            yield return new WaitForSecondsRealtime(1.5f);
+            string shown = TitleScreen.ShownBgStageId == "" ? "blue" : TitleScreen.ShownBgStageId;
+            Check(shown == expectBg, $"H: the title background is {expectBg} (shown {shown}, saved last map '{GameManager.GachaLastMapStageId}')");
+            Shot($"titlebg_{Screen.width}x{Screen.height}_{shown}");
+        }
         Shot($"title_{Screen.width}x{Screen.height}_{TitleScreen.ShownCharacterId}");
         float pressAt = Time.realtimeSinceStartup;
         TitleScreen.DebugPress = true;
@@ -63,6 +84,38 @@ public partial class QaSweep
         yield return ReloadHome();
         yield return new WaitForSecondsRealtime(0.6f);
         Check(!TitleScreen.Showing && TitleScreen.Starts == 1, "E: reloading the home scene does not show the title again");
+        // 2026-12-04 依頼H 背景: -ttSetLastMap <値> = 保存の値を直接書く(壊れた値の確かめ)/ -ttSelectStage <id> = マップを選ぶだけ(出発しない)/
+        //  -ttDepart <id> -ttEnd fail|escape|interrupt = 本物の出発(ステージ選択の出発と同じ処理)をして、失敗/脱出/中断で終える
+        string setLast = Arg("-ttSetLastMap", "");
+        if (setLast != "") { SaveStore.SetString(GameManager.GachaLastMapKey, setLast == "none" ? "" : setLast); SaveStore.Save(); L($"[title] wrote the last map value '{setLast}'"); }
+        string selOnly = Arg("-ttSelectStage", "");
+        if (selOnly != "")
+        {
+            string before = GameManager.GachaLastMapStageId;
+            TtUnlockStage(selOnly);
+            GameManager.Instance.SetSelectedStage(selOnly);
+            yield return new WaitForSecondsRealtime(0.5f);
+            Check(GameManager.Instance.SelectedStageId == selOnly && GameManager.GachaLastMapStageId == before, $"I: selecting {selOnly} without departing does not change the last map (still '{GameManager.GachaLastMapStageId}')");
+        }
+        string depart = Arg("-ttDepart", "");
+        if (depart != "")
+        {
+            var gmD = GameManager.Instance;
+            TtUnlockStage(depart);
+            gmD.DepartFromStageSelect(depart);
+            w = 0f;
+            while (!(gmD.HasStarted && !gmD.CountdownActive) && w < 25f) { yield return null; w += Time.unscaledDeltaTime; }
+            Check(gmD.HasStarted && gmD.ActiveRunStageId == depart, $"J: departed on {depart} (active '{gmD.ActiveRunStageId}')");
+            Check(GameManager.GachaLastMapStageId == depart, $"J: the last map is saved at departure ('{GameManager.GachaLastMapStageId}')");
+            yield return new WaitForSecondsRealtime(3f);
+            string end = Arg("-ttEnd", "fail");
+            if (end == "fail") { gmD.ReapPlayer("QaTitle"); w = 0f; while (!gmD.IsGameOver && w < 10f) { yield return null; w += Time.unscaledDeltaTime; } Check(gmD.IsGameOver && !gmD.IsWin, "K: the run failed"); }
+            else if (end == "escape") { bool esc = gmD.TryConfirmEscape("QaTitle"); w = 0f; while (!gmD.IsGameOver && w < 45f) { yield return null; w += Time.unscaledDeltaTime; } Check(esc && gmD.IsGameOver && gmD.IsWin, $"K: the run escaped (confirmed={esc} over={gmD.IsGameOver} win={gmD.IsWin} after {w:F1}s)"); /* 脱出の終わりの演出(着地/到着のポーズ)は 15 秒を超えることがある */ }
+            else { gmD.ReturnToHome(); w = 0f; yield return new WaitForSecondsRealtime(1f); while ((GameManager.Instance == null || GameManager.Instance == gmD || GameManager.Instance.HasStarted) && w < 15f) { yield return null; w += Time.unscaledDeltaTime; } Check(GameManager.Instance != null && !GameManager.Instance.HasStarted, $"K: the run was interrupted (back home, a run to continue saved={RunCheckpoint.HasActiveRun})"); }
+            yield return new WaitForSecondsRealtime(2.5f);
+            Check(GameManager.GachaLastMapStageId == depart, $"K: the last map is still {depart} after '{end}' ('{GameManager.GachaLastMapStageId}')");
+            Shot($"titlebg_after_{depart}_{end}");
+        }
         // -ttSelect <id>: キャラ選択でそのキャラを決定して終わる(次の起動の -ttExpect で確かめる)。
         //  試験用の保存ファイルの中だけで、そのキャラを正式に解放しておく(開発版の全解放は使わない = 製品と同じ判定で保存/読み込み)
         string pick = Arg("-ttSelect", "");

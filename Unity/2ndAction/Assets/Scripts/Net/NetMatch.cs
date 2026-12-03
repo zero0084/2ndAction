@@ -47,7 +47,8 @@ public partial class NetMatch : MonoBehaviour
         public double DownDistance, DownX; public float DownY;
         public double FinalDistance;
         public int Kills, BossLastHits;
-        public float InvulnUntil = -99f;      // HOSTの実時間
+        public float InvulnUntil = -99f;
+        public float PhoenixBlockUntil = -99f; // 2026-12-04 依頼H: JOIN の PHOENIX を HOST が使った直後(二重に使わない)      // HOSTの実時間
         public float ChoiceEndedAt = -99f;    // 2026-10-16: カード選択を閉じた時刻(HOSTの実時間)。閉じた直後 ChoiceExitGrace 秒は被弾しない(協力)
         public readonly Dictionary<int, float> ChoiceStartX = new Dictionary<int, float>(); // 2026-10-16 第6弾: 選び始めた時の各プレイヤーの論理 X(復帰の判断)
         public readonly HashSet<long> HitKeys = new HashSet<long>();
@@ -356,7 +357,9 @@ public partial class NetMatch : MonoBehaviour
                 r.ReadValueSafe(out FixedString64Bytes src);
                 float defMul = 1f;
                 if (r.Position + sizeof(float) <= r.Length) r.ReadValueSafe(out defMul); // 2026-12-02 版 19
-                HostResolveClaim(rec, seq, (ClaimKind)kind, id, isFall, invuln, slowF, slowD, src.ToString(), defMul);
+                byte heartFlags = 0, stakes = 0;
+                if (r.Position + 2 <= r.Length) { r.ReadValueSafe(out heartFlags); r.ReadValueSafe(out stakes); } // 2026-12-04 依頼H 版 23
+                HostResolveClaim(rec, seq, (ClaimKind)kind, id, isFall, invuln, slowF, slowD, src.ToString(), defMul, heartFlags, stakes);
                 break;
             }
             case ReqHeal:
@@ -421,7 +424,7 @@ public partial class NetMatch : MonoBehaviour
         }
     }
 
-    void HostResolveClaim(Rec rec, int seq, ClaimKind kind, int id, bool isFall, float invuln, float slowF, float slowD, string source, float defMul = 1f)
+    void HostResolveClaim(Rec rec, int seq, ClaimKind kind, int id, bool isFall, float invuln, float slowF, float slowD, string source, float defMul = 1f, byte heartFlags = 0, byte stakes = 0)
     {
         float now = Time.realtimeSinceStartup;
         string reject = null;
@@ -456,27 +459,81 @@ public partial class NetMatch : MonoBehaviour
         // 2026-11-28 依頼③: 死神の攻撃か(JOIN の申告の文字ではなく、HOST の本物の攻撃の持ち主で決める)
         var ce = kind == ClaimKind.EnemyContact ? NetCombat.Find(id) : null;
         bool fromReaper = !isFall && (kind == ClaimKind.Attack ? NetAttackSync.HostIsReaperAttack(id) : ce != null && ce.Reaper != null);
-        ApplyHostDamage(rec, isFall, invuln, source, dmg, fromReaper, defMul);
+        ApplyHostDamage(rec, isFall, invuln, source, dmg, fromReaper, defMul, heartFlags, stakes);
         StatClaimsAccepted++;
         SendHitResult(rec, seq, true, isFall, sf, sd, source);
     }
 
-    void ApplyHostDamage(Rec rec, bool isFall, float invuln, string source, int amount = CombatScale.PlayerHit, bool fromReaper = false, float defMul = 1f)
+    void ApplyHostDamage(Rec rec, bool isFall, float invuln, string source, int amount = CombatScale.PlayerHit, bool fromReaper = false, float defMul = 1f, byte heartFlags = 0, byte stakes = 0)
     {
         float now = Time.realtimeSinceStartup;
         int before = rec.Hp;
         if (!isFall) amount = DifficultyTuning.Adjust(amount, source, GameManager.Instance != null ? GameManager.Instance.MaxDistance : 0f); // 2026-11-03: 通常マップの距離の帯の被ダメージ(1人用と同じ)
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        // 開発版の試験だけ(-netAutoHFix): JOIN の申告は量を持たない(HOST が出どころと距離で決める)ので、出どころ "QaHFixN<ハート>" で量を決める
+        if (!isFall && source != null) { int qi = source.IndexOf("QaHFixN", System.StringComparison.Ordinal); if (qi >= 0 && qi + 7 < source.Length && char.IsDigit(source[qi + 7])) amount = (source[qi + 7] - '0') * CombatScale.HpPerHeart; }
+#endif
+        // 2026-12-04 依頼H(版 23): JOIN のハート単位のカード。1人用の TryDamagePlayer と同じ順(HIGH STAKES → HEAVY ARMOR → REVENGE ARMOR)。
+        //  以前は HOST が掛けず、JOIN の HEAVY ARMOR / REVENGE ARMOR は効かず、HIGH STAKES は代償なしだった
+        if (!isFall && !GameManager.QaLegacyH)
+        {
+            int per = CombatScale.HpPerHeart, raw = amount;
+            if (stakes > 0) amount = CardRewards.ApplyBossRiskLv(amount, source, Mathf.Min(stakes, 9));
+            if ((heartFlags & 1) != 0 && amount >= 2 * per) amount = Mathf.Max(CombatScale.PlayerHit, amount - per);
+            if ((heartFlags & 2) != 0 && amount > CombatScale.PlayerHit) amount = Mathf.Max(CombatScale.PlayerHit, amount - per);
+            if (amount != raw) { JoinHeartCardsApplied++; Log($"P{rec.Pn} heart cards flags={heartFlags} stakes={stakes} {raw} -> {amount}"); }
+        }
         if (!isFall) amount = CardDefense.ApplyHostClaim(amount, defMul, source); // 2026-12-02: JOIN の新しいカードの軽減(範囲は HOST が抑える: 最大 -60% / 代償 +20%)
         if (!isFall) amount = LastDungeonDamage.Apply(amount, source); // 2026-12-01: ラスダンの敵の攻撃(1人用の TryDamagePlayer と同じ。JOIN の被弾はここだけを通る)
+        // 2026-12-04 依頼H: 1人用/HOST と同じく「満タンからの強い一撃(ハート2つ分以上)だけでは倒れない」(以前は JOIN だけ 1発で倒れ得た)
+        if (!isFall && !GameManager.QaLegacyH && amount > CombatScale.PlayerHit && rec.Hp >= rec.MaxHp && amount >= rec.Hp) amount = Mathf.Max(CombatScale.PlayerHit, rec.Hp - CombatScale.PlayerHit);
         rec.Hp = Mathf.Max(0, rec.Hp - Mathf.Max(1, amount)); // 2026-10-11: 攻撃ごとの量(必殺技の強い一撃を含む)。以前は常にハート1つ分
         rec.HitsTaken++;
         rec.InvulnUntil = now + Mathf.Clamp(invuln, 0.2f, 4f);
         Log($"Damage P{rec.Pn} src={source} fall={isFall} amount={amount} hp {before} -> {rec.Hp} (authority=HOST){(rec.Choosing ? " [while choosing card]" : "")}");
         if (rec.Hp <= 0 && fromReaper && ReaperNoReviveApplies) rec.ReaperFatal = true; // HP が残る被弾では付けない
+        if (rec.Hp <= 0 && !rec.ReaperFatal && HostRemotePhoenix(rec, source)) { dirty = true; SendTable(); dirty = false; return; }
         if (rec.Hp <= 0) OnPlayerHpZero(rec, rec.ReaperFatal ? source + "(reaper)" : source);
         dirty = true;
         SendTable();
         dirty = false;
+    }
+
+    // 2026-12-04 依頼H(版 23): JOIN の PHOENIX。以前は HOST 自身の被弾だけ TryPhoenix を通り、JOIN は PHOENIX を持っていても DOWN/脱落した。
+    //  JOIN の持っている数は NetPlayer.CardStateVar(本人が書く)。HOST が HP を戻し、本人の端末へ「使った」と知らせる(数を 0 へ・無敵・演出)
+    public static int JoinPhoenixRevives, JoinHeartCardsApplied, HostJudgedShieldBlocks, HostJudgedInvincibleSkips; // 確認用
+    bool HostRemotePhoenix(Rec rec, string source)
+    {
+        if (GameManager.QaLegacyH || rec.Pn == NetCombat.LocalPlayerNumber) return false;
+        var p = NetPlayer.OfNumber(rec.Pn);
+        if (p == null) return false;
+        int hearts = p.CardStateVar.Value >> 2;
+        float now = Time.realtimeSinceStartup;
+        if (hearts <= 0 || now < rec.PhoenixBlockUntil) return false;
+        rec.PhoenixBlockUntil = now + 3f; // 本人の端末が数を 0 にした知らせ(CardStateVar)が届くまでの間に二重に使わない
+        rec.Hp = Mathf.Clamp(hearts * CombatScale.HpPerHeart, 1, Mathf.Max(1, rec.MaxHp));
+        rec.InvulnUntil = Mathf.Max(rec.InvulnUntil, now + CardRules.PhoenixInvincibleSeconds);
+        JoinPhoenixRevives++;
+        Log($"P{rec.Pn} PHOENIX (JOIN's card) revived hp={rec.Hp}/{rec.MaxHp} src={source}");
+        SendPlayerFx(rec.Pn, NetPlayerFx.Kind.Phoenix, hearts, 0f, source);
+        return true;
+    }
+
+    // 2026-12-04 依頼H(版 23): HOST が直接決める被弾(落石 / 死神の大鎌)でも、その人のカードの無敵と Shield を守る(1人用/HOST 自身と同じ)。
+    //  true = 当てない(Shield を使った時は本人の端末へ知らせ、短い無敵を付ける)
+    static bool HostJudgedProtected(Rec rec, NetPlayer p, string source)
+    {
+        if (GameManager.QaLegacyH || p == null) return false;
+        byte s = p.CardStateVar.Value;
+        if ((s & 1) != 0) { HostJudgedInvincibleSkips++; return true; }
+        if ((s & 2) != 0)
+        {
+            rec.InvulnUntil = Time.realtimeSinceStartup + 1.0f;
+            HostJudgedShieldBlocks++;
+            SendPlayerFx(rec.Pn, NetPlayerFx.Kind.ShieldHit, 0f, 0f, source);
+            return true;
+        }
+        return false;
     }
 
     void SendHitResult(Rec rec, int seq, bool accepted, bool isFall, float slowF, float slowD, string source)
@@ -511,6 +568,7 @@ public partial class NetMatch : MonoBehaviour
             long key = (3L << 32) | (uint)attackKey; // HOST判定の範囲攻撃専用の番号空間
             if (attackKey != 0 && rec.HitKeys.Contains(key)) continue;
             if (attackKey != 0) rec.HitKeys.Add(key);
+            if (HostJudgedProtected(rec, p, source)) continue;
             Instance.StatHostRemoteHits++;
             Instance.ApplyHostDamage(rec, false, 1.5f, source + "(host-judged)");
             Instance.SendHitResult(rec, -1, true, false, 1f, 0f, source);
@@ -652,6 +710,9 @@ public partial class NetMatch : MonoBehaviour
             w.WriteValueSafe(invulnSeconds); w.WriteValueSafe(slowFactor); w.WriteValueSafe(slowDuration);
             w.WriteValueSafe(new FixedString64Bytes(source ?? ""));
             w.WriteValueSafe(defMul); // 2026-12-02 版 19: JOIN の新しいカードの被ダメージの倍率(HOST が範囲を抑える)
+            byte hf = 0, hs = 0;
+            if (!isFall && GameManager.Instance != null) GameManager.Instance.NetClaimHeartCards(out hf, out hs);
+            w.WriteValueSafe(hf); w.WriteValueSafe(hs); // 2026-12-04 依頼H 版 23: ハート単位のカード
         });
         return seq;
     }

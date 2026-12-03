@@ -211,7 +211,8 @@ public class NetSnapshotInterpolator
             float jumpY = ty - lastTargetY;
             double renderedX = lastTargetX + renderOffsetX;
             float renderedY = lastTargetY + renderOffsetY;
-            bool teleport = System.Math.Abs(jumpX) > TeleportDistance || Mathf.Abs(jumpY) > TeleportDistance;
+            // 依頼H: 横は「速さで進む分」を差し引いた段差で判定(以前は一律 6m。高速/処理落ちで毎フレーム瞬間移動扱いになり、なめらかさが消えていた)
+            bool teleport = System.Math.Abs(jumpX - a.VX * dt) > TeleportDistance || Mathf.Abs(jumpY) > TeleportDistance;
             if (teleport)
             {
                 renderOffsetX = 0.0; renderOffsetY = 0f;

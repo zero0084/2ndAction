@@ -837,6 +837,17 @@ public class NetDebugUI : MonoBehaviour
     {
         if (NetSession.Instance != null) NetSession.Instance.ClearConnectionLost();
         var gm = GameManager.Instance;
+        // 2026-12-04 依頼H: DOWN(CO-OP)/脱落(VERSUS)の間に HOST が切れた。復活させる HOST も結果を配る HOST も居ないので、
+        //  そのまま走らせると倒れた姿勢のまま(被弾もしない・ランが終わらない)になっていた → 倒れた時と同じくランを終えて結果を出す
+        var pcDown = PlayerController.Instance;
+        if (!GameManager.QaLegacyH && gm != null && gm.HasStarted && !gm.IsGameOver && pcDown != null && pcDown.NetIsDowned)
+        {
+            Debug.Log("[NET] connection lost while DOWN/eliminated -> the run ends here (no HOST to revive or to send the result)");
+            TimeControl.Resume(ConnLostPauseOwner);
+            if (instance != null) instance.connLostCountdown = -1f;
+            gm.NetForceGameOver("HostLostWhileDown");
+            return;
+        }
         if (instance != null && gm != null && gm.HasStarted && !gm.IsGameOver) { instance.connLostCountdown = 3f; Debug.Log("[NET] connection lost: continue solo after 3-2-1"); }
         else TimeControl.Resume(ConnLostPauseOwner);
     }

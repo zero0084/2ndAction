@@ -1,0 +1,5 @@
+[title] wrote the last map value 'bogus_map'
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

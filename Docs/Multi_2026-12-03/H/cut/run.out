@@ -1,0 +1,9 @@
+start v4_local 18:28:06
+done v4_local: NO VDIST lines cuts=0 sec=0
+start v4_online 18:31:43
+done v4_online: VDIST NG cuts=3 sec=0
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=147 maxStepErr=0.278 maxStep=1.304 backSteps=28 | Exception 1
+p4_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=146 maxStepErr=0.526 maxStep=1.188 backSteps=28 | Exception 1
+start c4_local 18:37:00
+done c4_local:  cuts=3 sec=0
+ALL DONE

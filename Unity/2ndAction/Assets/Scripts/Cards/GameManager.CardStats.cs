@@ -379,6 +379,56 @@ public partial class GameManager
     }
 
     // PHOENIX: 倒れる被弾を取り消す。Charge を使い、PHOENIX はこのランの取得状態から外れる(候補に再び出る。取り直しは Lv1 から)
+    // 2026-12-04 依頼H: JOIN のカードの状態(NetPlayer.CardStateVar)
+    public byte NetCardStateByte()
+    {
+        int b = 0;
+        if (CardInvincibleActive) b |= 1;
+        var pc = PlayerController.Instance;
+        if (pc != null && (pc.ShieldCharges > 0 || pc.TempShieldCount > 0)) b |= 2;
+        if (phoenixCharges > 0) b |= Mathf.Clamp(Mathf.RoundToInt(Card.Get(EffectType.PhoenixLevel)), 1, 63) << 2;
+        return (byte)b;
+    }
+
+    // 2026-12-04 依頼H: JOIN の被弾の申告に付ける「ハート単位のカード」(HOST が 1人用の TryDamagePlayer と同じ順で掛ける)。
+    //  bit0 = HEAVY ARMOR / bit1 = REVENGE ARMOR の軽減中。stakes = HIGH STAKES の Lv(ボスの被弾が重くなる代償)
+    public void NetClaimHeartCards(out byte flags, out byte stakes)
+    {
+        int f = 0;
+        if (Card.Get(EffectType.HeavyArmorLevel) > 0f) f |= 1;
+        var pc = PlayerController.Instance;
+        if (pc != null && pc.RevengeActive && MLv(EffectType.RevengeArmorLevel) > 0) f |= 2;
+        flags = (byte)f;
+        stakes = (byte)Mathf.Clamp(Mathf.RoundToInt(Card.Get(EffectType.HighStakesLevel)), 0, 255);
+    }
+
+    // 2026-12-04 依頼H: HOST が この JOIN の倒れる被弾を PHOENIX で取り消した(HP は HOST の表で届く)。1人用の TryPhoenix の HP 以外の後始末
+    public static int NetPhoenixByHost, NetShieldByHost; // 確認用
+    public void NetPhoenixUsedByHost()
+    {
+        if (phoenixCharges <= 0) { Debug.LogWarning("[Phoenix] HOST used PHOENIX but this device has no charge (ignored)"); return; }
+        phoenixCharges = 0;
+        phoenixConsumed++;
+        phoenixResetHistoryIndex = upgradeHistory.Count;
+        ResetPhoenixLevels();
+        NetMatch.RequestSetMax(maxLives, false);
+        GrantCardInvincible(CardRules.PhoenixInvincibleSeconds);
+        PhoenixRevives++; NetPhoenixByHost++;
+        FreezeDiagnostics.LogEvent("[Phoenix] revived by HOST (JOIN)");
+        BossBattleHud.Banner("PHOENIX", new Color(1f, 0.55f, 0.2f), 1.6f);
+        if (PlayerController.Instance != null) CardProcs.PhoenixBurst(PlayerController.Instance.transform.position);
+    }
+
+    // 2026-12-04 依頼H: HOST が決める被弾(落石/死神の大鎌)を、この JOIN の Shield で防いだ
+    public void NetShieldUsedByHost()
+    {
+        var pc = PlayerController.Instance;
+        if (pc == null || !pc.TryConsumeShield()) return;
+        NetShieldByHost++;
+        FreezeDiagnostics.LogEvent("[Damage] Shielded (host-judged hit)");
+        OnShieldBlocked();
+    }
+
     bool TryPhoenix(string reason)
     {
         if (phoenixCharges <= 0) return false;

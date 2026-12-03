@@ -54,7 +54,7 @@ public partial class NetAutoTest
             else if (boss.NetPuppet)
             {
                 if (stgLagMs > 0) StartCoroutine(StgLate(boss, StgKinds[i], StgAir[i], (stgLagMs + Random.Range(0f, stgLagMs)) / 1000f));
-                else NetCombat.RequestHit(boss.NetId, 1, StgKinds[i], boss.CenterWorld, true, StgAir[i]);
+                else NetCombat.RequestHit(boss.NetId, 1, StgKinds[i], boss.CenterWorld, true, StgAir[i], MapCardRules.BreakGainMul); // 依頼H: 本物の命中(WildBossBase)と同じく BREAK の倍率も送る
             }
             stgDone++;
             stgNext = runTime + 0.6f;
@@ -70,7 +70,7 @@ public partial class NetAutoTest
     System.Collections.IEnumerator StgLate(WildBossBase boss, PlayerAttackKind kind, bool air, float delay)
     {
         yield return new WaitForSecondsRealtime(delay);
-        if (boss != null) NetCombat.RequestHit(boss.NetId, 1, kind, boss.CenterWorld, true, air);
+        if (boss != null) NetCombat.RequestHit(boss.NetId, 1, kind, boss.CenterWorld, true, air, MapCardRules.BreakGainMul);
     }
 
     void StaggerSummary(WildBossBase boss)

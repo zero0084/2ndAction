@@ -34,6 +34,7 @@ public partial class NetMatch
             Rec rec = Get(p.PlayerNumber);
             if (rec == null || rec.State != PState.Alive || rec.Choosing) return false;
             if (Time.realtimeSinceStartup < rec.InvulnUntil) return false;
+            if (HostJudgedProtected(rec, p, source)) return false; // 2026-12-04 依頼H: カードの無敵/Shield(Shield は使う)
             ReaperRemoteStrikes++;
             Instance.ApplyHostDamage(rec, false, 1.5f, source + "(host-judged)", Mathf.Max(1, amount), fromReaper: true);
             Instance.SendHitResult(rec, -1, true, false, 1f, 0f, source);

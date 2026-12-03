@@ -19,6 +19,8 @@ public partial class NetAutoTest
     float condFeAt = -1f; string condFeId; bool condFeDone;
     bool condOn, condNoRevive; float condLogNext; string condLastState = "";
     float condSpeedAt = -1f, condSpeed = 1f; bool condSpeedDone;
+    float condCutAt = -1f, condCutFor; bool condCutDone; // 2026-12-04 依頼H(通信の途切れ): t 秒目からこの端末の通信を N 秒止める(Network Simulator の切断→再接続。往復とも)
+    float condHoldKmhAt = -1f, condHoldKmh; // 2026-12-04 依頼H: t 秒目から走る速さをこの km/h に保つ(DebugRunOnlyScale。地形の間隔は変えない)
     int condSisterHp; string condLdChoice = ""; string condLdLast = ""; float condLdAtkNext; int condLdAtks;
     float condFireAt = -1f, condFireEvery = 2f, condFireNext; int condFired;
     int condHpKeep = -1; float condHpKeepFrom, condKeepNext; bool condPhoenixKeep, condFeKeep; int condPhoenixReapplied, condFeReactivated;
@@ -34,6 +36,8 @@ public partial class NetAutoTest
             case "-netAutoCondCards": { int i = next.IndexOf(':'); if (i > 0) { float.TryParse(next.Substring(0, i), out condCardsAt); condCards = next.Substring(i + 1); } condOn = true; return true; }
             case "-netAutoCondNoRevive": condNoRevive = next != "0"; condOn = true; return true;
             case "-netAutoCondHpKeep": { var p = next.Split(':'); if (p.Length == 2) { float.TryParse(p[0], out condHpKeepFrom); int.TryParse(p[1], out condHpKeep); } condOn = true; return true; } // t:hp … t 秒目から、生きている間は HP をこの値に保つ(上回ったら戻す)
+            case "-netAutoCondCutAt": { var p = next.Split(':'); if (p.Length == 2) { float.TryParse(p[0], out condCutAt); float.TryParse(p[1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out condCutFor); } condOn = true; return true; }
+            case "-netAutoCondHoldKmh": { var p = next.Split(':'); if (p.Length == 2) { float.TryParse(p[0], out condHoldKmhAt); float.TryParse(p[1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out condHoldKmh); } condOn = true; return true; }
             case "-netAutoCondSpeedAt": { var p = next.Split(':'); if (p.Length == 2) { float.TryParse(p[0], out condSpeedAt); float.TryParse(p[1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out condSpeed); } condOn = true; return true; } // t:倍率 … 遅く走って死神に狙われる
             case "-netAutoCondSisterHp": int.TryParse(next, out condSisterHp); condOn = true; return true; // HOST: 三姉妹の HP(短くする)
             case "-netAutoCondLdChoice": condLdChoice = next.ToLowerInvariant(); condOn = true; return true; // HOST: ONE MORE MILE? の答え(yes/no)
@@ -67,6 +71,19 @@ public partial class NetAutoTest
                 condFired++;
             }
             if (condFired % 10 == 1) L($"COND fire at remote players t={t:F1} fired={condFired}");
+        }
+        if (condCutAt >= 0f && !condCutDone && t >= condCutAt)
+        {
+            condCutDone = true;
+            var sim = Unity.Netcode.NetworkManager.Singleton != null ? Unity.Netcode.NetworkManager.Singleton.GetComponent<Unity.Multiplayer.Tools.NetworkSimulator.Runtime.NetworkSimulator>() : null;
+            if (sim == null) L("COND cut: no NetworkSimulator (start with -netAutoCondCutAt so NetLatencySim adds it)");
+            else { L($"COND cut start t={t:F1} for={condCutFor:F1}s dist={(pc != null ? NetMatch.OwnDistance(pc) : 0):F1}"); sim.TriggerLagSpike(System.TimeSpan.FromSeconds(condCutFor)); }
+        }
+        if (condHoldKmhAt >= 0f && t >= condHoldKmhAt && pc != null)
+        {
+            float cur = pc.AbilityRunSpeed / Mathf.Max(0.0001f, PlayerController.DebugRunOnlyScale);
+            if (cur > 0.5f) PlayerController.DebugRunOnlyScale = Mathf.Clamp(condHoldKmh / GameManager.KmhPerMps / cur, 0.05f, 100f);
+            if (Time.frameCount % 600 == 0) L($"COND hold {condHoldKmh:F0}km/h t={t:F1} now={pc.AbilityRunSpeed * GameManager.KmhPerMps:F0}km/h scale={PlayerController.DebugRunOnlyScale:F2}");
         }
         if (condSpeedAt >= 0f && !condSpeedDone && t >= condSpeedAt) { condSpeedDone = true; PlayerController.DebugSpeedScale = condSpeed; L($"COND speed scale {condSpeed:F2} at t={t:F1}"); }
         if (condCardsAt >= 0f && !condCardsDone && t >= condCardsAt && !gm.IsGameOver)

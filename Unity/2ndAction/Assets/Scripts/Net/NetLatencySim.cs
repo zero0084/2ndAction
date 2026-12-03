@@ -11,7 +11,8 @@ public static class NetLatencySim
     public static int DelayMs { get; private set; } = -1;
     public static int JitterMs { get; private set; }
     public static int LossPercent { get; private set; }
-    public static bool Enabled => DelayMs > 0 || LossPercent > 0;
+    public static bool Enabled => DelayMs > 0 || LossPercent > 0 || CutTest;
+    static bool CutTest; // 依頼H: -netAutoCondCutAt(通信を途中で止める試験)は Network Simulator が要る
 
     static void ReadArgs()
     {
@@ -23,6 +24,7 @@ public static class NetLatencySim
         {
             if (a[i] == "-netLatency" && int.TryParse(a[i + 1], out int d)) DelayMs = Mathf.Max(0, d);
             if (a[i] == "-netJitter" && int.TryParse(a[i + 1], out int j)) JitterMs = Mathf.Max(0, j);
+            if (a[i] == "-netAutoCondCutAt") CutTest = true;
             if (a[i] == "-netLoss" && int.TryParse(a[i + 1], out int l)) LossPercent = Mathf.Clamp(l, 0, 100);
         }
 #endif

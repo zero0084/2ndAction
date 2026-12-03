@@ -65,7 +65,7 @@ public partial class NetAutoTest
         {
             mapCheckAt = -1f;
             var me = NetMatch.Get(NetCombat.LocalPlayerNumber);
-            bool match = me == null || me.Hp == gm.Lives;
+            bool match = me != null && me.Hp == gm.Lives; // 2026-12-04 依頼H: 表が無い時は一致にしない(以前は表が無くても合格)
             mapChecks++;
             if (!match) mapMismatch++;
             L($"MAPNET check role={role} match={match} {MapState(gm)}");

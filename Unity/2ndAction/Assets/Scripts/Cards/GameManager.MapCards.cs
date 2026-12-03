@@ -211,6 +211,9 @@ public partial class GameManager
         if (before < 0 || hp >= before || hp <= 0) return;
         JoinAfterDamageCalls++;
         MapCardsAfterDamage(before, before - hp);
+        // 2026-12-04 依頼H: LAST CHANCE / SECOND WIND(v3)も JOIN の被弾の後に(以前は 1人用/HOST の TryDamagePlayer からだけで、JOIN では一度も出なかった)。
+        //  無敵は JOIN の申告の前の確かめ(NetPrecheckDamage の CardInvincibleActive)で効き、回復は AddLife → HOST への回復の要求で届く
+        if (!QaLegacyH) AfterPlayerDamaged();
     }
 
     // ===================================================================== BREAK / 撃破

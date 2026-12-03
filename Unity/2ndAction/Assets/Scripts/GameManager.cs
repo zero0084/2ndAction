@@ -2802,7 +2802,11 @@ public partial class GameManager : MonoBehaviour
         if (IsBossPresentationActive() || levelUpPending || ChoiceUiBusy || UltimateArt.DefersChoices)
         {
             bossRewardDeferredTimer = -1f;
-            bossRewardStuckTimer += Time.unscaledDeltaTime;
+            // 2026-12-04 依頼H: レベルアップの選択が開いている間(levelUpPending / 閉じる演出 ChoiceUiBusy)は数えない。以前は 12 秒で
+            //  ボス報酬を割り込ませ、開いていたレベルアップの画面を畳んでそのカードを失わせていた(JOIN はボス戦中でもレベルアップが出る)。
+            //  選択そのものが詰まった時は 30 秒の安全網(UpdatePendingChoiceWatchdog)と StallGuard が戻す
+            if (QaLegacyH || !(levelUpPending || ChoiceUiBusy)) bossRewardStuckTimer += Time.unscaledDeltaTime;
+            else bossRewardStuckTimer = 0f;
             // Bug #001 診断フェーズ, 項目11 - DisableSafetyTimersが立って
             // いる間は、この安全弁自体は「詰まった」まま維持する(強制解決
             // しない) - 原因がタイムアウトで隠れてしまうのを防ぐための
@@ -2853,6 +2857,12 @@ public partial class GameManager : MonoBehaviour
     // have left them.
     float pendingChoiceStuckTimer;
     const float PendingChoiceStuckTimeoutSeconds = 30f;
+    // 2026-12-04 依頼H: 直す前の動きと比べる試験用(開発版の起動引数 -qaLegacyH)。製品は常に false
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    public static bool QaLegacyH = System.Array.IndexOf(System.Environment.GetCommandLineArgs(), "-qaLegacyH") >= 0;
+#else
+    public const bool QaLegacyH = false;
+#endif
 
     // ===== 停止の安全ネット(2026-10-01「たまにカード選出後に止まる」) =====
     // 30秒のwatchdogより手前で、「止まっている理由が実際にはもう無い」状態を約1秒で見つけて戻す。
@@ -2967,7 +2977,9 @@ public partial class GameManager : MonoBehaviour
             return;
         }
 
-        pendingChoiceStuckTimer += Time.unscaledDeltaTime;
+        // 2026-12-04 依頼H: カードが出て選べる間(IsWaitingForSelection)は数えない。選択画面には自分の 30 秒の自動選択があるが、
+        //  こちらは開く演出(1〜2秒)の分だけ先に 30 秒に届き、カードを付けずに閉じていた(放っておくとカードが消えた)
+        if (QaLegacyH || !IsRewardSequenceWaitingForSelection) pendingChoiceStuckTimer += Time.unscaledDeltaTime;
         // Bug #001 診断フェーズ, 項目11 - DisableSafetyTimers中はこの最終
         // 安全弁も発動させず、詰まった状態をそのまま保持する。
         if (BossDiagnostics.DisableSafetyTimers) return;
@@ -3701,7 +3713,7 @@ public partial class GameManager : MonoBehaviour
     {
         dropQueued = false;
         if (!NetMatch.Active || !HasStarted) return false;
-        if (IsGameOver || NetRunLauncher.RunState == NetRunState.Finished || (NetMatch.Instance != null && NetMatch.Instance.RunOver))
+        if (IsGameOver || NetRunLauncher.RunState == NetRunState.Finished || (NetMatch.Instance != null && NetMatch.Instance.RunOver) || (!QaLegacyH && NetMatch.TimeUpFrozen)) // 2026-12-04 依頼H: 時間切れの後も
         {
             dropQueued = true;
             return true;
@@ -3731,6 +3743,11 @@ public partial class GameManager : MonoBehaviour
         if (!IsNetChoiceBlocked(out bool dropQueued)) return;
         // 2026-10-16: ラッシュの完走報酬は DOWN の間も選べる(開いている/待っているのがその報酬の時は閉じない)
         if (RushRewardAllowedWhileDown() && ((levelUpPending && pendingChoiceKind == PendingChoiceKind.BossReward) || (!levelUpPending && bossRewardDeferredPending))) return;
+        // 2026-12-04 依頼H: HOST が DOWN/脱落の間に仲間がボスを倒した時、待っているボス報酬は「誰へ渡すか」を HOST が決める物。
+        //  ここで消すと、倒した JOIN へ報酬が届かず、ラッシュの完走報酬も全員分が消えていた。ランが終わっていなければ待たせたままにして、
+        //  演出の後の振り分け(RunBossRewardChoice)へ進める(HOST 自身が受け取る番なら、そこで今まで通り出さずに後始末だけする)
+        if (NetCombat.Authority && !levelUpPending && bossRewardDeferredPending && !(rewardCardSequence != null && rewardCardSequence.IsRunning)
+            && !IsGameOver && !(NetMatch.Instance != null && NetMatch.Instance.RunOver) && NetRunLauncher.RunState != NetRunState.Finished && !NetMatch.TimeUpFrozen && !QaLegacyH) return;
         NetCloseAllChoices(NetChoiceBlockReason(), dropQueued);
     }
 

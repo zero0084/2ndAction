@@ -1432,7 +1432,7 @@ public partial class DragonController : MonoBehaviour, IBossBattleDebug
         var info = other.GetComponent<PlayerAttackInfo>();
         if (info != null) kind = info.kind;
         bool manual = info == null || (!info.elementProc && !info.suppressHitStop);
-        NetCombat.RequestHit(NetId, damage, kind, transform.position, manual, PlayerController.Instance != null && !PlayerController.Instance.IsGrounded);
+        NetCombat.RequestHit(NetId, damage, kind, transform.position, manual, PlayerController.Instance != null && !PlayerController.Instance.IsGrounded, MapCardRules.BreakGainMul);
         if (manual && juggle != null) juggle.NoteReplicaLocalHit(); // 2026-10-21: 空中の補助の相手として覚える
         var camFollow = Camera.main != null ? Camera.main.GetComponent<CameraFollow>() : null;
         if (camFollow != null) camFollow.Shake(0.08f, 0.1f);

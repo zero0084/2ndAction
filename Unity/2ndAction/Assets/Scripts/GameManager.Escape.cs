@@ -31,6 +31,8 @@ public partial class GameManager
     {
         if (QaLegacyEscape) { EscapeLog($"hold complete via={via} (legacy: not confirmed)"); return !IsGameOver; }
         if (EscapeConfirmed) return false;
+        // 2026-12-04 依頼H: VERSUS の時間切れの後(結果まで)は脱出を確定しない(以前は HOST の脱出がここで決まると全員が「脱出」になり、時間切れの順位を置き換えた)
+        if (!QaLegacyH && NetMatch.TimeUpFrozen) { EscapeLog($"hold complete via={via} after VERSUS time up -> no success (results pending)"); return false; }
         if (!HasStarted || IsGameOver)
         {
             EscapeLog($"hold complete via={via} but the run already ended (win={IsWin} reason={DeathReason}) -> no success");

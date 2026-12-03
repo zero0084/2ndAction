@@ -1055,7 +1055,10 @@ public class NetCombat : MonoBehaviour
         // 2026-11-07: 参加者のキャラの崩しの倍率(双剣士 ×1.5)は HOST がここで掛ける(JOIN は足さない)
         float charStagger = e.Enemy != null ? 1f : BalanceTuning.CharStaggerScaleFor(CharIdOfClient(senderClientId));
         if (charStagger != 1f) StatRemoteCharStagger++;
-        if (e.Enemy != null) e.Enemy.NetApplyRemoteHit(attacker, damage, hk, contact);
+        // 2026-12-04 依頼H(版 23): JOIN のカードの BREAK の倍率(以前は HOST の端末の AddStagger が「他の人の命中」には掛けず、JOIN の BREAK のカードは効かなかった)
+        if (e.Enemy == null && vx > 1f) { charStagger *= Mathf.Min(vx, NetSecurity.MaxBreakGainMul); StatRemoteBreakMul++; }
+        if (e.Enemy != null && DecodeKb(vy, out float kbs, out bool noKb, out bool noStop)) { StatRemoteKbFlags++; e.Enemy.NetApplyRemoteHit(attacker, damage, hk, contact, kbs, noKb, noStop); }
+        else if (e.Enemy != null) e.Enemy.NetApplyRemoteHit(attacker, damage, hk, contact);
         else if (e.Wild != null) e.Wild.NetApplyRemoteHit(attacker, damage, contact, hk, manual, air, charStagger);
         else if (e.Dragon != null) e.Dragon.NetApplyRemoteHit(attacker, damage, hk, manual, air, charStagger);
         else if (e.Majin != null) e.Majin.NetApplyRemoteHit(attacker, damage, hk, manual, air, charStagger);
@@ -1632,8 +1635,25 @@ public class NetCombat : MonoBehaviour
     // 2026-11-07: 空中の攻撃(HOST の自分の攻撃と同じく、崩しの空中の上乗せを掛けるため)。種類は下位 6 ビット
     public const byte KindAir = 0x40;
     public static int StatRemoteCharStagger; // 確認用: JOIN の攻撃にキャラの崩しの倍率(双剣士など)を掛けた回数
-    public static void RequestHit(int netId, int damage, PlayerAttackKind kind, Vector3 contactScene, bool manual = true, bool air = false)
-        => SendHitRequest(HitDamage, netId, damage, (byte)((byte)kind | (manual ? 0 : KindNotManual) | (air ? KindAir : 0)), contactScene, Vector2.zero, 0f);
+    // 2026-12-04 依頼H(版 23): 命中の要求の空いていた欄(v)に、ボスへの BREAK の倍率(v.x = MapCardRules.BreakGainMul。SKY BREAKER / SONIC EDGE /
+    //  FINAL DRIVE / BREAK SEAL 等)と、雑魚へのノックバックの扱い(v.y = KbCode。周回の刃/カードの弾は押さない・弱く押す)を載せる。0 = 以前の版(使わない)
+    public static void RequestHit(int netId, int damage, PlayerAttackKind kind, Vector3 contactScene, bool manual = true, bool air = false, float breakMul = 0f, float kbCode = 0f)
+        => SendHitRequest(HitDamage, netId, damage, (byte)((byte)kind | (manual ? 0 : KindNotManual) | (air ? KindAir : 0)), contactScene, GameManager.QaLegacyH ? Vector2.zero : new Vector2(breakMul, kbCode), 0f);
+    public static float KbCode(PlayerAttackInfo info)
+    {
+        if (info == null) return 0f;
+        int flags = (info.suppressKnockback ? 1 : 0) | (info.suppressHitStop ? 2 : 0);
+        return 100f + flags * 10f + Mathf.Clamp(info.knockbackScale, 0f, 5f);
+    }
+    static bool DecodeKb(float code, out float scale, out bool noKb, out bool noStop)
+    {
+        scale = 1f; noKb = false; noStop = false;
+        if (code < 100f || code > 140f) return false;
+        float x = code - 100f; int flags = Mathf.Clamp(Mathf.FloorToInt(x / 10f + 0.0001f), 0, 3);
+        scale = Mathf.Clamp(x - flags * 10f, 0f, 5f); noKb = (flags & 1) != 0; noStop = (flags & 2) != 0;
+        return true;
+    }
+    public static int StatRemoteBreakMul, StatRemoteKbFlags; // 確認用(HOST)
 
     // HOST: 接続ごとのキャラ(NetPlayer.CharacterId)。不明なら空
     public static string CharIdOfClient(ulong clientId)

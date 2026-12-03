@@ -202,6 +202,8 @@ public static partial class ElementSystem
     // ボスの BREAK を「ゲージの割合」で足す(既存の AddStagger を通る = BREAK 直後は溜まりにくい・冷えていれば少し多い)
     public static void AddCardStagger(Component boss, float fraction)
     {
+        // 2026-12-04 依頼H(版 23): JOIN の写しのボスへは足さずに HOST へ送る(以前は写しにだけ溜まり、HOST へ届かず、写しで偽の BREAK も出得た)
+        if (!GameManager.QaLegacyH && NetCardProxy.Routes(boss)) { NetCardProxy.SendStagger(boss, fraction); return; }
         switch (boss)
         {
             case WildBossBase b: b.AddCardStagger(fraction); break;

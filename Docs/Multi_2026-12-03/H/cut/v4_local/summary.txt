@@ -1,0 +1,8 @@
+== natn NP=4 (local versus) after 250s
+p1_host: SUMMARY reason=NAT run over (natural end) role=HOST exceptions=0 errors=0 remoteShownSeconds=147 maxStepErr=0.301 maxStep=0.845 backSteps=29 | Exception 0
+NATRESULT run=0 me=P1 kind=versus-pay(take home) shownMile=30 walletShown=50 savedMile=50 runMile=23 dist=821.6 hud=821.6 lv=4 up=3 kills=3 bkills=0 reason= share=1 vs=#1/3 base=23 rank=7 reaper=0 rows=[P1:Alive:821.6/821.6:k3:b0 P2:Alive:811.1/811.1:k14:b0 P3:Out:369.0/369.0:k4:b0 P4:Eliminated:214.8/214.8:k8:b0] ops=33/34/miss
+p2_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=148 maxStepErr=0.227 maxStep=0.740 backSteps=37 | Exception 0
+NATRESULT run=0 me=P2 kind=versus-pay(take home) shownMile=93 walletShown=113 savedMile=113 runMile=79 dist=811.1 hud=811.1 lv=5 up=4 kills=14 bkills=0 reason= share=1 vs=#2/3 base=79 rank=14 reaper=0 rows=[P1:Alive:821.6/821.6:k3:b0 P2:Alive:811.1/811.1:k14:b0 P3:Out:369.0/369.0:k4:b0 P4:Eliminated:214.8/214.8:k8:b0] ops=52/54/
+p3_join: SUMMARY reason=NAT time limit 4 min (not a natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=80 maxStepErr=0.230 maxStep=0.823 | Exception 0
+p4_join: SUMMARY reason=NAT run over (natural end) role=JOIN exceptions=0 errors=0 remoteShownSeconds=147 maxStepErr=0.369 maxStep=0.836 backSteps=34 | Exception 0
+NATRESULT run=0 me=P4 kind=versus-pay(take home) shownMile=44 walletShown=44 savedMile=44 runMile=42 dist=214.8 hud=214.8 lv=2 up=1 kills=8 bkills=0 reason= share=1 vs=#4/3 base=42 rank=2 reaper=0 rows=[P1:Alive:821.6/821.6:k3:b0 P2:Alive:811.1/811.1:k14:b0 P3:Out:369.0/369.0:k4:b0 P4:Eliminated:214.8/214.8:k8:b0] ops=21/22/miss

@@ -144,10 +144,16 @@ public partial class PlayerController
     public float MapCardsSpeedMulNow => MapCardsSpeedMul; // 確認用
 
     // ===================================================================== BREAK の溜まり(MapCardRules.BreakGainMul が読む)
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    public static float QaBreakBonus;
+#endif
     public float MapBreakBonus
     {
         get
         {
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            if (cardT == null) return QaBreakBonus;
+#endif
             if (cardT == null) return 0f;
             float b = 0f;
             int lv;
@@ -155,6 +161,9 @@ public partial class PlayerController
             if ((lv = MLv(EffectType.SonicEdgeLevel)) > 0 && CurrentRunKmh >= MapCardRules.SonicEdgeKmh) b += MapCardRules.SonicBreak(lv);
             if ((lv = MLv(EffectType.FinalDriveLevel)) > 0 && FinalDriveOn) b += MapCardRules.FinalBreak(lv);
             if ((lv = MLv(EffectType.OneMoreChanceLevel)) > 0 && OneMoreActive) b += MapCardRules.OneMoreBreak(lv);
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            b += QaBreakBonus; // 開発版の試験だけ(-netAutoBreakBonus。JOIN の BREAK の倍率が HOST へ届くかの確かめ)
+#endif
             b += CardWeapons.MainBreakBonus; // 2026-12-01 BREAK SEAL / LANDING WINGS / INTERCEPT SEAL・SYNERGY BLADE の FE(主攻撃の命中のフレームだけ)
             return b;
         }

@@ -907,7 +907,11 @@ public class CardWeapons : MonoBehaviour
     public static void OnJoinKill(Component v)
     {
         if (v == null || Lv(EffectType.HordePathLevel) <= 0 || !(v is EnemyController)) return;
-        if (!lastCardHitOn.TryGetValue(v, out float t) || Time.time - t > 1.0f) return;
+        // 2026-12-04 依頼H: 主攻撃で倒した時も(1人用と同じ)。JOIN では次のフレームの「倒れたか」の確かめの時に写しがまだ生きているので、
+        //  主攻撃の撃破はそちらで落ちていた(カードの弾の撃破だけで出ていた)
+        bool card = lastCardHitOn.TryGetValue(v, out float t) && Time.time - t <= 1.0f;
+        bool main = !GameManager.QaLegacyH && lastMainHitOn.TryGetValue(v, out float mt) && Time.time - mt <= 1.0f;
+        if (!card && !main) return;
         Herd(CardProcs.CenterOf(v));
     }
 

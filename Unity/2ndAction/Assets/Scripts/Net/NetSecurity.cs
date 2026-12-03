@@ -6,7 +6,10 @@ using UnityEngine;
 public static class NetSecurity
 {
     public const int MaxHp = (99 + 20) * CombatScale.HpPerHeart; // ハート99個(CardRules.MaxHeartsCap)+余裕
-    public const float MaxRunSpeedMps = 90f;     // 324 km/h(自然上限100km/h・補助/設定の上乗せより十分上)
+    // 2026-12-04 依頼H(高速走行の監査): ゲームの安全上限 PlayerController.absoluteMaxKmh = 900km/h(250m/s)より下だと、正常な高速走行の
+    //  速さ/距離が通信側で削られる(以前は 90m/s = 324km/h、速さの受信は 60m/s)→ ゲームの上限 + 余裕。不正な値(NaN/負/これ以上)は今まで通り捨てる
+    public const float MaxRunSpeedMps = 260f;
+    public const float MaxBreakGainMul = 4f; // 2026-12-04 依頼H: JOIN の BREAK のカードの倍率(全部 Lv9 でも 3 未満)    // 936 km/h
     public const double DistanceSlack = 60.0;    // 距離の増え方の余裕(m)
     public const double EscapeSlack = 200.0;     // 脱出の申告: HOST が知っている距離 + これ以上は認めない
     public const int MaxHitsPerSecond = 90;      // 1人の攻撃の要求(多段/属性の追加攻撃を含めた実測より十分上)

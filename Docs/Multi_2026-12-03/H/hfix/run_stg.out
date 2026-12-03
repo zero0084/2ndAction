@@ -1,0 +1,19 @@
+== stagger_after (57 s) exc=0
+STG start role=HOST me=P1 char=swordsman boss=WildBoss_Wolf puppet=False netId=8
+STG_SUMMARY role=HOST hostChar=swordsman hits=8 baseSum=18.600 x1.5=27.900 byHOST=18.600 byP2=27.900 remoteCharStagger=0 players=[P1=swordsman P2=swordsman] fraction=0.0000 broken=False
+HFIX_SUMMARY role=HOST scenario=stagger legacy=False joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=63 remoteKbFlags=2 cardStaggerSent=0 hostCardStagger=0 breakBonus=0.5
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=44 maxStepErr=0.281 maxStep=1.170 backSteps=1/2659 sigA= sigB= sigC= ping avg=33 max=34 sim=0
+STG start role=JOIN me=P2 char=swordsman boss=WildBoss_Wolf puppet=True netId=8
+STG_SUMMARY role=JOIN me=P2 char=swordsman sent=8 hitRequestsSent=34 localStaggerAdded=0.000 fraction=0.0000 broken=False(HOST から届いた値)
+HFIX_SUMMARY role=JOIN scenario=stagger legacy=False joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0.5
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=44 maxStepErr=0.666 maxStep=1.635 backSteps=0/2657 sigA= sigB= sigC= ping avg=39 max=123 sim=0
+== stagger_before (57 s) exc=0
+STG start role=HOST me=P1 char=swordsman boss=WildBoss_Wolf puppet=False netId=8
+STG_SUMMARY role=HOST hostChar=swordsman hits=8 baseSum=18.600 x1.5=27.900 byHOST=18.600 byP2=18.600 remoteCharStagger=0 players=[P1=swordsman P2=swordsman] fraction=1.0000 broken=True
+HFIX_SUMMARY role=HOST scenario=stagger legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0.5
+SUMMARY reason=run time elapsed role=HOST exceptions=0 errors=0 remoteShownSeconds=44 maxStepErr=0.279 maxStep=0.770 backSteps=3/2615 sigA= sigB= sigC= ping avg=34 max=49 sim=0
+STG start role=JOIN me=P2 char=swordsman boss=WildBoss_Wolf puppet=True netId=8
+STG_SUMMARY role=JOIN me=P2 char=swordsman sent=8 hitRequestsSent=37 localStaggerAdded=0.000 fraction=0.0000 broken=False(HOST から届いた値)
+HFIX_SUMMARY role=JOIN scenario=stagger legacy=True joinPhoenix=0 joinHeart=0 shieldBlocks=0 invSkips=0 netPhoenix=0 netShield=0 heavySaves=0 phoenixRevives=0 remoteBreakMul=0 remoteKbFlags=0 cardStaggerSent=0 hostCardStagger=0 breakBonus=0.5
+SUMMARY reason=run time elapsed role=JOIN exceptions=0 errors=0 remoteShownSeconds=44 maxStepErr=0.719 maxStep=1.640 backSteps=3/2621 sigA= sigB= sigC= ping avg=37 max=79 sim=0
+ALL DONE

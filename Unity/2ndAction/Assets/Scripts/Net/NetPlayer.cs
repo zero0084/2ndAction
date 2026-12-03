@@ -45,6 +45,10 @@ public class NetPlayer : NetworkBehaviour
     // 番号を詰め直すことはしない(途中で抜けても残った人の番号/色は変わらない)。ラン中の途中参加は今までどおり受け付けない
     // 2026-10-15 第4弾: この人の WANTED のカードの有効 Lv(協力マルチで HOST が一番高い Lv を使う)
     public readonly NetworkVariable<byte> WantedLevelVar = new NetworkVariable<byte>(0, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
+    // 2026-12-04 依頼H(版 23): この人のカードの状態。HOST が直接決める被弾(落石/死神の大鎌)と HP 0 の判定で使う。
+    //  bit0 = カードの短い無敵(LAST CHANCE/PERFECT GUARD 等)の間 / bit1 = Shield がある / bit2〜7 = PHOENIX の回復のハート数(持っている時だけ)
+    public readonly NetworkVariable<byte> CardStateVar = new NetworkVariable<byte>(0, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
+    public static NetPlayer OfNumber(int pn) { foreach (var p in All) if (p != null && p.IsSpawned && p.PlayerNumber == pn) return p; return null; }
     public static int MaxRemoteWantedLevel() { int m = 0; foreach (var p in All) if (p != null && p.IsSpawned) m = Mathf.Max(m, p.WantedLevelVar.Value); return m; }
     public readonly NetworkVariable<FixedString64Bytes> ParticipantKey = new NetworkVariable<FixedString64Bytes>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
     // 2026-11-05(版12): 部屋の設定。HOST の NetPlayer だけが書く(bit7 = VERSUS、下位7bit = 死神の乱入時間の分、0 = なし)。
@@ -211,6 +215,8 @@ public class NetPlayer : NetworkBehaviour
         if (!CodenameVar.Value.Equals(cn)) CodenameVar.Value = cn;
         byte wl = (byte)(gm != null && gm.HasStarted && NetRunLauncher.IsMultiplayerRun ? Mathf.Clamp(Mathf.RoundToInt(gm.Card.Get(EffectType.WantedLevel)), 0, 255) : 0);
         if (WantedLevelVar.Value != wl) WantedLevelVar.Value = wl;
+        byte cs = gm != null && gm.HasStarted && NetRunLauncher.IsMultiplayerRun ? gm.NetCardStateByte() : (byte)0;
+        if (CardStateVar.Value != cs) CardStateVar.Value = cs;
         if (IsServer)
         {
             bool vs = NetRunLauncher.SelectedMode == MultiplayerGameMode.Versus;
@@ -383,9 +389,11 @@ public class NetPlayer : NetworkBehaviour
         {
             float dt = (float)(now - lastSampleTime);
             double dx = x - lastSampleX;
-            s.VX = Mathf.Clamp((float)(dx / dt), -60f, 60f);
+            s.VX = Mathf.Clamp((float)(dx / dt), -NetSecurity.MaxRunSpeedMps, NetSecurity.MaxRunSpeedMps); // 依頼H: 以前は ±60(216km/h を超えると外挿が遅れる)
             s.VY = Mathf.Clamp((y - lastSampleY) / dt, -60f, 60f);
-            if (System.Math.Abs(dx) > 6.0 || Mathf.Abs(y - lastSampleY) > 6f) s.Flags |= NetPlayerSnapshot.FlagTeleported;
+            // 瞬間移動の印: 走る速さで進む分を超えた段差だけ(依頼H: 以前は一律 6m = 約650km/h や処理落ちで毎回「瞬間移動」になり、相手の表示が飛んでいた)
+            double runStep = System.Math.Max(0.0, pc.CurrentAutoRunSpeed) * dt * 1.5;
+            if (System.Math.Abs(dx) > 6.0 + runStep || Mathf.Abs(y - lastSampleY) > 6f) s.Flags |= NetPlayerSnapshot.FlagTeleported;
         }
         haveLastSample = true;
         lastSampleTime = now;
@@ -436,10 +444,13 @@ public class NetPlayer : NetworkBehaviour
     {
         snapshotsReceived++;
         if (count) NetStats.Received("snapshot", RpcHeaderBytes + snapshot.WireSize);
-        // 2026-11-25 セキュリティ監査: 速さは有限・0〜60(送る側と同じ範囲)。HOST では距離の増え方を時間で抑える(VERSUS の順位/距離の水増し)
+        // 2026-11-25 セキュリティ監査: 速さは有限・0〜上限。HOST では距離の増え方を時間で抑える(VERSUS の順位/距離の水増し)
+        // 2026-12-04 依頼H: 上限 60 → MaxRunSpeedMps(ゲームの安全上限 900km/h + 余裕。60 = 216km/h を超える正常な走りの速さが削られ、敵の狙い/出現範囲/TIME UP の幅が遅れていた)
         float rs = snapshot.RunSpeed;
         if (float.IsNaN(rs) || float.IsInfinity(rs)) { rs = 0f; NetSecurity.Reject("Snapshot", "non-finite speed"); }
-        snapshot.RunSpeed = Mathf.Clamp(rs, 0f, 60f);
+        snapshot.RunSpeed = Mathf.Clamp(rs, 0f, NetSecurity.MaxRunSpeedMps);
+        if (!NetSecurity.Finite(snapshot.VX)) snapshot.VX = 0f;
+        snapshot.VX = Mathf.Clamp(snapshot.VX, -NetSecurity.MaxRunSpeedMps, NetSecurity.MaxRunSpeedMps);
         interpolator.Add(snapshot);
         remoteRunSpeed = snapshot.RunSpeed;
         double nd = snapshot.Distance;

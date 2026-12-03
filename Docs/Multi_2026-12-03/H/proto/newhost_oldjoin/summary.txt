@@ -1,0 +1,10 @@
+[LANWATCH] utc=09:29:04.656 t=9.0 discovery started
+[LANWATCH] utc=09:29:05.194 t=9.5 FOUND f019f2f4 ROOM F019 Versus 3/8 VERSION MISMATCH 192.168.1.200:7777 joinable=False after 1.48s
+[LANWATCH] utc=09:29:05.427 t=9.8 FOUND 04674d0b ROOM 0467 Versus 1/8 VERSION MISMATCH 192.168.1.200:7780 joinable=False after 1.72s
+[LANWATCH] utc=09:29:13.725 t=18.1 FORCE JOIN f019f2f4 VERSION MISMATCH -> 192.168.1.200:7777
+[LAN] Join failed 192.168.1.200:7777 (CONNECTION FAILED)
+[LANWATCH] utc=09:29:14.495 t=18.8 JOIN RESULT failed: CONNECTION FAILED
+[LANWATCH] utc=09:28:21.454 t=6.9 ROOM mode=versus reaperMin=10 timeLimit='TIME LIMIT: 12 MIN'
+[LANWATCH] utc=09:28:23.187 t=8.7 ROOM SHOT host choose_buttons screen=Choose active=False host=False connected=False players=-1
+[LANWATCH] utc=09:28:27.129 t=12.6 ROOM host started=True port=7780
+[LANWATCH] utc=09:28:27.930 t=13.4 ROOM SHOT host room_created screen=Room active=True host=True connected=True players=1

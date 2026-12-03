@@ -2202,7 +2202,7 @@ public abstract partial class WildBossBase : MonoBehaviour, IBossBattleDebug
         if (info != null) kind = info.kind;
         Vector3 hitPos = other.bounds.center;
         bool manual = info == null || (!info.elementProc && !info.suppressHitStop);
-        NetCombat.RequestHit(NetId, dmg, kind, hitPos, manual, PlayerController.Instance != null && !PlayerController.Instance.IsGrounded);
+        NetCombat.RequestHit(NetId, dmg, kind, hitPos, manual, PlayerController.Instance != null && !PlayerController.Instance.IsGrounded, MapCardRules.BreakGainMul);
         if (manual && juggle != null) juggle.NoteReplicaLocalHit(); // 2026-10-21: 空中の補助(再上昇/狙い)の相手として覚える
         if (PlayerController.Instance != null) PlayerController.Instance.NotifyAerialHit();
         if (ComboCounterUI.Instance != null) ComboCounterUI.Instance.RegisterHit();

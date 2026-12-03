@@ -63,9 +63,10 @@ public static class CardRewards
         return ChainBountyPct(lv);
     }
     // ボスから受けるダメージ(HIGH STAKES)。ハート単位で、端数は確率で切り上げ(期待値どおり)
-    public static int ApplyBossRisk(int dmg, string reason)
+    public static int ApplyBossRisk(int dmg, string reason) => ApplyBossRiskLv(dmg, reason, L(EffectType.HighStakesLevel));
+    // 2026-12-04 依頼H: HOST が JOIN の被弾に掛ける時は、その人の Lv(申告に付いて届く)
+    public static int ApplyBossRiskLv(int dmg, string reason, float lv)
     {
-        float lv = L(EffectType.HighStakesLevel);
         if (lv <= 0f || dmg <= 0 || !IsBossHit(reason)) return dmg;
         int per = CombatScale.HpPerHeart;
         float hearts = dmg / (float)per * (1f + HighStakesPct(lv));

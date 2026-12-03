@@ -28,7 +28,11 @@ public static class NetInterest
         public int Pn;          // 1〜8
         public bool HasPos;
         public float SceneX;
+        public float RunSpeed;  // 2026-12-04 依頼H: 前方の範囲を速さで広げる(HOST の画面の JOIN は通信と補間の遅れの分だけ後ろにいる)
     }
+    // 依頼H: 高速では、JOIN の本当の位置が HOST の画面の位置より「速さ × 遅れ(補間 0.1〜0.15 秒 + 通信)」前にある。
+    //  900km/h(250m/s)・遅れ 0.45 秒で約 112m = Front(120m)をほぼ使い切り、画面の先の敵が「遠い物(2秒ごと)」になっていた → 速さ × この秒を足す
+    public const float FrontLagSeconds = 0.6f;
 
     static readonly List<Viewer> viewers = new List<Viewer>(MaxPlayers);
     static int builtFrame = -1;
@@ -59,14 +63,14 @@ public static class NetInterest
             foreach (var p in NetPlayer.All)
                 if (p != null && p.OwnerClientId == cid) { v.Pn = p.PlayerNumber; break; }
             foreach (var q in WorldRange.GetActivePlayers())
-                if (q.Pn == v.Pn && v.Pn > 0) { v.HasPos = true; v.SceneX = q.SceneX; break; }
+                if (q.Pn == v.Pn && v.Pn > 0) { v.HasPos = true; v.SceneX = q.SceneX; v.RunSpeed = Mathf.Clamp(q.RunSpeed, 0f, NetSecurity.MaxRunSpeedMps); break; }
             if (!v.HasPos && haveFront) { v.HasPos = true; v.SceneX = frontX; } // 観戦中/位置が古い: 最前の人の位置
             viewers.Add(v);
         }
         return viewers;
     }
 
-    public static bool InRange(in Viewer v, float sceneX) => !v.HasPos || (sceneX > v.SceneX - Back && sceneX < v.SceneX + Front);
+    public static bool InRange(in Viewer v, float sceneX) => !v.HasPos || (sceneX > v.SceneX - Back && sceneX < v.SceneX + Front + v.RunSpeed * FrontLagSeconds);
 
     // 送る判断: 近い物は変化で毎回/0.5秒、遠い物は2秒ごと
     public static bool ShouldSend(bool near, bool changed, float since) => near ? (changed || since >= NearResend) : since >= FarKeepalive;

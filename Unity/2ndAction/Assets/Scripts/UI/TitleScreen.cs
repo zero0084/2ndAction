@@ -13,6 +13,10 @@ using UnityEngine;
 //  ・ロゴ: ホームと同じ「ONE MORE MILE」のロゴ(GameManager.titleLogo)を空の中央に。無い時はエンディングの問いと同じ金の文字(GlyphFont)
 //  ・入力: Android = タップ。Windows = キー/クリック/パッドのどれでも(Esc = Android の戻る は数えない)。案内の文は機器で切り替える(Loc)
 //  ・入力の後 0.35 秒で消えてホームへ。押した指/キーはホームへ持ち越さない(UiInputGate のラッチ / GameInput.LatchHeld)
+//  ・背景(2026-12-04 依頼H): 最後に実際に走ったマップ(荒野街道/自然洞窟/天空回廊/終焉ノ路)の背景の絵。記録はガチャと同じ
+//    GameManager.GachaLastMapKey(出発した時点で記録。マップの選択だけ・チュートリアル・闘技場・DEBUG RUN は数えない。マルチも数える)。
+//    絵はそのマップの走行中の背景(TerrainManager のテーマの絵。シーンに既にある物 = 新しい読み込み/容量なし)。暗い幕を重ねて文字を読みやすく。
+//    記録が無い/知らない値/絵が無い時は今までの青い背景(とキャラの影)。マップの絵の時も、前の青い背景と同じ黒い地面(title_ground)とキャラの影を重ねる = 空の部分だけがマップの絵(2026-12-04 マスター)
 public class TitleScreen : MonoBehaviour
 {
     public const string BgResource = "Title/title_bg";
@@ -54,6 +58,20 @@ public class TitleScreen : MonoBehaviour
     };
     Texture2D sil;
     float silT = -1f; // 影を出し始めた時刻(t)
+
+    // ---- 最後に走ったマップの背景(2026-12-04 依頼H)
+    public static string ShownBgStageId { get; private set; } = ""; // 確認用: "" = 青い背景
+    public static float MapBgDim = 0.30f, MapBgBottomDim = 0.45f;   // 全体の幕 / 下(案内の所)へ向けて足す幕。開発版の -titleBgDim / -titleBgBottom で比べる
+    // 縦画面で横を切る時に画面の中央へ来る絵の位置(横の割合)。荒野街道は城と湖、ほかは中央
+    static readonly System.Collections.Generic.Dictionary<string, float> MapFocusX = new System.Collections.Generic.Dictionary<string, float>
+    { { "wasteland_road", 0.66f }, { "natural_cave", 0.5f }, { "sky_corridor", 0.5f }, { "last_corridor", 0.5f } };
+    // 黒い地面だけの絵(title_bg の下の黒い部分を切り出した透過の絵。title_bg の上から GroundTop の高さ以降・幅は同じ)
+    public const string GroundResource = "Title/title_ground";
+    const float GroundTop = 640f / 1080f;
+    Texture2D ground;
+    Sprite mapBg;
+    float bgT = -1f; // 背景を決めて出し始めた時刻(t)
+    static Texture2D dimGradient;
     float t, outT = -1f, outStart;
     bool ready;
 
@@ -72,7 +90,9 @@ public class TitleScreen : MonoBehaviour
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
         { var a = Args; int i = Array.IndexOf(a, "-titleLogoScale"); if (i >= 0 && i + 1 < a.Length) float.TryParse(a[i + 1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out LogoScale);
           i = Array.IndexOf(a, "-titlePromptScale"); if (i >= 0 && i + 1 < a.Length) float.TryParse(a[i + 1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out PromptScale);
-          i = Array.IndexOf(a, "-titlePromptBand"); if (i >= 0 && i + 1 < a.Length) PromptBand = a[i + 1] == "1"; }
+          i = Array.IndexOf(a, "-titlePromptBand"); if (i >= 0 && i + 1 < a.Length) PromptBand = a[i + 1] == "1";
+          i = Array.IndexOf(a, "-titleBgDim"); if (i >= 0 && i + 1 < a.Length) float.TryParse(a[i + 1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out MapBgDim);
+          i = Array.IndexOf(a, "-titleBgBottom"); if (i >= 0 && i + 1 < a.Length) float.TryParse(a[i + 1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out MapBgBottomDim); }
 #endif
         var go = new GameObject("[TitleScreen]");
         DontDestroyOnLoad(go);
@@ -91,7 +111,7 @@ public class TitleScreen : MonoBehaviour
         return false;
     }
 
-    void Awake() { bg = Resources.Load<Texture2D>(BgResource); }
+    void Awake() { bg = Resources.Load<Texture2D>(BgResource); ground = Resources.Load<Texture2D>(GroundResource); }
 
     // 案内の文: タッチの機器(Android など)は「タップして開始」。PC は「キー / クリック / パッドで開始」
     public static string PromptText => !DevTapText && (PlatformCaps.SupportsMouse || PlatformCaps.SupportsKeyRebind) ? PressToStart : TapToStart;
@@ -139,6 +159,7 @@ public class TitleScreen : MonoBehaviour
         float dt = Mathf.Min(Time.unscaledDeltaTime, 0.1f);
         t += dt;
         if (!ready && HomeReady()) { ready = true; InputReady = true; Debug.Log($"[Title] home ready t={Time.realtimeSinceStartup:F2}s (shown {t:F2}s)"); }
+        if (bgT < 0f) PickBackground();
         if (silT < 0f) PickSilhouette();
         if (outT < 0f)
         {
@@ -166,6 +187,49 @@ public class TitleScreen : MonoBehaviour
         }
     }
     string pending;
+
+    // 保存が読まれたら(ホームの準備の途中。キャラの影と同じ時点)、背景を決める。最後に走ったマップの絵、無ければ青
+    void PickBackground()
+    {
+        var gm = GameManager.Instance;
+        if (gm == null || (string.IsNullOrEmpty(gm.SelectedCharacterId) && !ready)) return;
+        string id = GameManager.GachaLastMapStageId ?? "";
+        Sprite sp = GameManager.GachaCategoryOfStage(id) != null ? MapBackground(id) : null; // 4つのマップ以外の値(壊れた/古い値)は青
+        mapBg = sp != null && sp.texture != null ? sp : null;
+        ShownBgStageId = mapBg != null ? id : "";
+        bgT = t;
+        Debug.Log($"[Title] background {(mapBg != null ? id + " (" + mapBg.name + ")" : "blue (last map '" + id + "')")} t={t:F2}s");
+    }
+
+    // そのマップの走行中の背景(TerrainManager のテーマの絵。天空回廊はテーマを持たずシーンの既定の背景)
+    static Sprite MapBackground(string stageId)
+    {
+        var tm = TerrainManager.Instance;
+        if (tm == null) return null;
+        if (tm.stageThemes != null) foreach (var th in tm.stageThemes) if (th.stageId == stageId && th.backgroundSprite != null) return th.backgroundSprite;
+        return stageId == "sky_corridor" ? tm.DefaultBackgroundSprite : null;
+    }
+
+    // マップの絵を置く範囲: 横 = 画面を覆う(中央)/ 縦 = 高さに合わせ、そのマップの見せ所が画面の中央に来るように横をずらす(縦横比はそのまま)
+    Rect MapRect(float W, float H)
+    {
+        Rect r = mapBg.rect;
+        float bw = Mathf.Max(1f, r.width), bh = Mathf.Max(1f, r.height);
+        float k = Mathf.Max(W / bw, H / bh);
+        float fx = H > W && MapFocusX.TryGetValue(ShownBgStageId, out float f) ? f : 0.5f;
+        float x = Mathf.Clamp(W * 0.5f - fx * bw * k, W - bw * k, 0f);
+        return new Rect(x, (H - bh * k) * 0.5f, bw * k, bh * k);
+    }
+
+    // 下へ向けて濃くなる幕(1×64、上 0 → 下 1)
+    static Texture2D DimGradient()
+    {
+        if (dimGradient != null) return dimGradient;
+        dimGradient = new Texture2D(1, 64, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, filterMode = FilterMode.Bilinear, hideFlags = HideFlags.HideAndDontSave };
+        for (int y = 0; y < 64; y++) { float v = y / 63f; float a = Mathf.Clamp01((0.55f - v) / 0.55f); dimGradient.SetPixel(0, y, new Color(0f, 0f, 0f, a * a)); } // y=0 が下
+        dimGradient.Apply(false, true);
+        return dimGradient;
+    }
 
     // 選択中のキャラが読まれたら(ホームの準備の途中)、その影を決める。GameManager が初回/無効な保存値/未解放を
     //  既定のキャラ(黒剣士)へ戻した後の値を使う。絵が無いキャラも黒剣士にする
@@ -215,13 +279,33 @@ public class TitleScreen : MonoBehaviour
         GUI.color = new Color(0.024f, 0.031f, 0.063f, a);
         GUI.DrawTexture(new Rect(0f, 0f, W, H), Texture2D.whiteTexture);
         Rect br = BgRect(W, H);
-        if (bg != null)
+        float bgA = bgT < 0f ? 0f : Smooth(Mathf.Clamp01((t - bgT) / FadeIn)); // 背景が決まるまで(保存の読み込みの前)は暗い色だけ
+        if (mapBg != null)
         {
-            GUI.color = new Color(1f, 1f, 1f, a * Smooth(Mathf.Clamp01(t / FadeIn)));
+            // 最後に走ったマップの絵(2026-12-04 依頼H)+ 暗い幕(全体 + 下へ向けて濃く: ロゴ/案内/ボタンを読みやすく)
+            Texture tex = mapBg.texture; Rect tr = mapBg.textureRect;
+            GUI.color = new Color(1f, 1f, 1f, a * bgA);
+            GUI.DrawTextureWithTexCoords(MapRect(W, H), tex, new Rect(tr.x / tex.width, tr.y / tex.height, tr.width / tex.width, tr.height / tex.height), true);
+            GUI.color = new Color(0f, 0f, 0f, a * bgA * MapBgDim);
+            GUI.DrawTexture(new Rect(0f, 0f, W, H), Texture2D.whiteTexture);
+            GUI.color = new Color(1f, 1f, 1f, a * bgA * MapBgBottomDim);
+            GUI.DrawTexture(new Rect(0f, 0f, W, H), DimGradient(), ScaleMode.StretchToFill, true);
+            // 前の青い背景と同じ黒い地面(空の部分だけがマップの絵になる)。キャラの影はこの地面の上に前と同じ位置で立つ
+            if (ground != null)
+            {
+                GUI.color = new Color(1f, 1f, 1f, a * bgA);
+                float gy0 = br.y + GroundTop * br.height;
+                GUI.DrawTexture(new Rect(br.x, gy0, br.width, br.yMax - gy0 + 1f), ground, ScaleMode.StretchToFill, true);
+                if (br.yMax < H) { GUI.color = new Color(0f, 0f, 0f, a * bgA); GUI.DrawTexture(new Rect(0f, br.yMax, W, H - br.yMax), Texture2D.whiteTexture); }
+            }
+        }
+        else if (bg != null)
+        {
+            GUI.color = new Color(1f, 1f, 1f, a * bgA);
             GUI.DrawTexture(br, bg);
         }
         bool portrait = H > W;
-        // キャラの影(黒一色、透過のまま。絵の横の中心 = 足もと)
+        // キャラの影(黒一色、透過のまま。絵の横の中心 = 足もと)。マップの絵の時も同じ位置(黒い地面の上。2026-12-04 マスター)
         if (sil != null && SilhouetteFit.TryGetValue(ShownCharacterId, out var fit))
         {
             float sh = fit.x * br.height, sw = sh * sil.width / Mathf.Max(1f, sil.height);
@@ -249,6 +333,7 @@ public class TitleScreen : MonoBehaviour
         }
         // 案内(ゆっくり明滅)。準備が終わるまでは薄く
         float pulse = DevFreezePulse ? 1f : 0.78f + 0.22f * Mathf.Sin(t * 2.4f); // 2026-11-14(エステル): 一番暗い瞬間でも読める明るさを残す(以前は 0.1 まで下がった)
+        if (mapBg != null && !DevFreezePulse) pulse = 0.875f + 0.125f * Mathf.Sin(t * 2.4f); // 2026-12-04(エステル): マップの絵の上では 75〜100% で明滅(明るい草原/雲の上でも読める)
         float pa = a * Smooth(Mathf.Clamp01((t - 0.35f) / 0.4f)) * (ready ? pulse : 0.25f);
         if (promptStyle == null) promptStyle = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontStyle = FontStyle.Bold, wordWrap = true };
         float k = UiScalePref.Menu(Mathf.Clamp(Mathf.Min(W, H) / 720f, 1f, 2.6f));
@@ -257,7 +342,17 @@ public class TitleScreen : MonoBehaviour
         Rect pr = new Rect(W * 0.06f, br.y + br.height * 0.80f - 30f * pk, W * 0.88f, 60f * pk); // 地面(黒)の上。キャラの足もとより下
         if (portrait) pr.y = Mathf.Min(pr.y, H - (Screen.height - StableSafeArea.Rect.yMax) - 54f * k - 18f * k - pr.height - 10f * k); // 右下の終了ボタンと重ならない
         LastPromptRect = pr;
-        if (PromptBand && pa > 0.01f)
+        if (mapBg != null && pa > 0.01f)
+        {
+            // 2026-12-04(エステル): マップの絵の時は案内の後ろに黒 35% の帯(余白 左右 24・上下 10。縦画面の 2 行にも合わせる)。青い背景は今までどおり
+            var bandText = new GUIContent(Loc.Auto(PromptText));
+            float tw = Mathf.Min(pr.width, promptStyle.CalcSize(bandText).x + 48f * pk);
+            float th = Mathf.Min(promptStyle.CalcHeight(bandText, pr.width), pr.height * 1.6f) + 20f * pk;
+            GUI.color = new Color(0f, 0f, 0f, 0.35f * a * Smooth(Mathf.Clamp01((t - 0.35f) / 0.4f)));
+            GUI.DrawTexture(new Rect(W * 0.5f - tw * 0.5f, pr.center.y - th * 0.5f, tw, th), Texture2D.whiteTexture);
+            GUI.color = keep;
+        }
+        else if (PromptBand && pa > 0.01f)
         {
             float tw = Mathf.Min(pr.width, promptStyle.CalcSize(new GUIContent(Loc.Auto(PromptText))).x + 60f * pk);
             GUI.color = new Color(0f, 0f, 0f, 0.35f * a);
