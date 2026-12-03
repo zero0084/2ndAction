@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.Text;
 using UnityEngine;
 
@@ -331,7 +331,7 @@ public class NetDebugUI : MonoBehaviour
         GUILayout.Label((online ? "ONLINE PLAY · " : "LOCAL PLAY · ") + m, titleStyle);
         GUILayout.Space(10f);
         bool busy = online && OnlineServices.Busy;
-        if (NetRunLauncher.SelectedMode == MultiplayerGameMode.Versus) DrawReaperTimeButton(busy); // 2026-11-05: 部屋を作る前に選ぶ(作った後も出発まで変えられる)
+        if (NetRunLauncher.SelectedMode == MultiplayerGameMode.Versus) { DrawTimeLimitLabel(); DrawReaperTimeButton(busy); } // 2026-11-05: 部屋を作る前に選ぶ(作った後も出発まで変えられる)。2026-12-03: 試合時間の上限も出す
         GUI.enabled = !busy;
         // 2026-11-24(マスター依頼): ボタンの文言を動作に合わせる(CREATE GAME → 部屋を作成 / FIND GAME → 部屋に参加)。訳は LocRoomUi(エステルの確認の前は前の文)
         if (PadNav.LayoutButton(GUILayout.Button(L(LocRoomUi.T(LocRoomUi.CreateRoom)), buttonStyle, GUILayout.Height(70f)))) { if (online) CreateOnlineGame(); else CreateGame(); }
@@ -349,8 +349,16 @@ public class NetDebugUI : MonoBehaviour
         GUI.enabled = true;
     }
 
-    // VERSUS の死神の乱入時間(2026-11-05)。押すたびに 5 → 10 → 20 → 30 → なし → 5 …(値は MultiplayerRules)
+    // VERSUS の死神の乱入時間(2026-11-05)。押すたびに 5 → 10 → なし → 5 …(2026-12-03 から。20/30 は削除)(値は MultiplayerRules)
     public static string ReaperTimeLabel(int minutes) => minutes > 0 ? $"REAPER TIME: {minutes} MIN" : "REAPER TIME: " + Loc.T("なし");
+    // 2026-12-03: VERSUS の試合時間の上限(英語の表記で統一。12分 = 720秒、開発版の試験の上書きは秒で出す)
+    public static string TimeLimitLabel()
+    {
+        int s = NetMatch.ConfiguredVersusLimitSeconds();
+        if (s <= 0) return null;
+        return s % 60 == 0 ? $"TIME LIMIT: {s / 60} MIN" : $"TIME LIMIT: {s} SEC";
+    }
+    void DrawTimeLimitLabel() { string t = TimeLimitLabel(); if (t != null) GUILayout.Label(t, labelStyle); }
     void DrawReaperTimeButton(bool disabled)
     {
         bool was = GUI.enabled;
@@ -361,7 +369,8 @@ public class NetDebugUI : MonoBehaviour
             if (AudioManager.Instance != null) AudioManager.Instance.PlaySe(SeId.Decide);
         }
         GUI.enabled = was;
-        string help = LocPendingReview.Pend(LocPendingReview.ReaperTimeHelp);
+        // 2026-12-03: 「なし」の時は「この時間になると…乱入します」が当てはまらないので出さない(新しい文言は足さない。上に TIME LIMIT が出る)
+        string help = NetRunLauncher.SelectedReaperMinutes > 0 ? LocPendingReview.Pend(LocPendingReview.ReaperTimeHelp) : null;
         if (help != null) GUILayout.Label(L(help), smallStyle);
     }
 
@@ -536,11 +545,11 @@ public class NetDebugUI : MonoBehaviour
         GUILayout.Label(roomName, titleStyle);
         GUILayout.Label((onl ? "ONLINE  " : "LOCAL  ") + (host ? $"MODE: {m}" + L("(HOSTが決めます)") : L("MODE: HOSTが決めます(Run開始時に自動で揃います)")), smallStyle);
         // 2026-11-05: VERSUS の死神の乱入時間。HOST は出発前まで変えられる / JOIN は見るだけ(HOST の NetPlayer の部屋の設定)
-        if (host) { if (NetRunLauncher.SelectedMode == MultiplayerGameMode.Versus) DrawReaperTimeButton(false); }
+        if (host) { if (NetRunLauncher.SelectedMode == MultiplayerGameMode.Versus) { DrawTimeLimitLabel(); DrawReaperTimeButton(false); } }
         else if (NetPlayer.TryGetRoomRules(out bool rv, out int rmin))
         {
             GUILayout.Label($"MODE: {(rv ? "VERSUS" : "CO-OP")}", smallStyle);
-            if (rv) GUILayout.Label(ReaperTimeLabel(rmin), labelStyle);
+            if (rv) { DrawTimeLimitLabel(); GUILayout.Label(ReaperTimeLabel(rmin), labelStyle); }
         }
         GUILayout.Space(8f);
         GUILayout.Label($"WAITING FOR PLAYERS {NetSession.ConnectedPlayerCount}/{NetSession.MaxPlayers}", titleStyle);

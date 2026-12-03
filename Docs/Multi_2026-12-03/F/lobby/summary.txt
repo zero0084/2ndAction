@@ -1,0 +1,39 @@
+== lobby/C_port/
+ROOM mode=default reaperMin=10 timeLimit='TIME LIMIT: 12 MIN'
+[NET] REAPER TIME setting migrated 30 min -> 10 min (options 5/10/none)
+ROOM mode=default reaperMin=10 timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=False reaperMin=0 label='REAPER TIME: なし' timeLimit='TIME LIMIT: 12 MIN'
+== lobby/L0_port/
+ROOM mode=versus reaperMin=0 timeLimit='TIME LIMIT: 12 MIN'
+ROOM HOST reaper cycled -> 5 ('REAPER TIME: 5 MIN')
+ROOM HOST reaper cycled -> 10 ('REAPER TIME: 10 MIN')
+ROOM HOST reaper cycled -> 0 ('REAPER TIME: なし')
+[NET] REAPER TIME setting migrated 30 min -> 10 min (options 5/10/none)
+ROOM mode=versus reaperMin=10 timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=0 label='REAPER TIME: なし' timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=5 label='REAPER TIME: 5 MIN' timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=10 label='REAPER TIME: 10 MIN' timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=0 label='REAPER TIME: なし' timeLimit='TIME LIMIT: 12 MIN'
+== lobby/L20_land/
+[NET] REAPER TIME setting migrated 20 min -> 10 min (options 5/10/none)
+ROOM mode=versus reaperMin=10 timeLimit='TIME LIMIT: 12 MIN'
+ROOM HOST reaper cycled -> 0 ('REAPER TIME: なし')
+ROOM HOST reaper cycled -> 5 ('REAPER TIME: 5 MIN')
+ROOM HOST reaper cycled -> 10 ('REAPER TIME: 10 MIN')
+[NET] REAPER TIME setting migrated 30 min -> 10 min (options 5/10/none)
+ROOM mode=versus reaperMin=10 timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=10 label='REAPER TIME: 10 MIN' timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=0 label='REAPER TIME: なし' timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=5 label='REAPER TIME: 5 MIN' timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=10 label='REAPER TIME: 10 MIN' timeLimit='TIME LIMIT: 12 MIN'
+== lobby/L5_land/
+ROOM mode=versus reaperMin=5 timeLimit='TIME LIMIT: 12 MIN'
+ROOM HOST reaper cycled -> 10 ('REAPER TIME: 10 MIN')
+ROOM HOST reaper cycled -> 0 ('REAPER TIME: なし')
+ROOM HOST reaper cycled -> 5 ('REAPER TIME: 5 MIN')
+[NET] REAPER TIME setting migrated 30 min -> 10 min (options 5/10/none)
+ROOM mode=versus reaperMin=10 timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=5 label='REAPER TIME: 5 MIN' timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=10 label='REAPER TIME: 10 MIN' timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=0 label='REAPER TIME: なし' timeLimit='TIME LIMIT: 12 MIN'
+ROOM JOIN sees versus=True reaperMin=5 label='REAPER TIME: 5 MIN' timeLimit='TIME LIMIT: 12 MIN'

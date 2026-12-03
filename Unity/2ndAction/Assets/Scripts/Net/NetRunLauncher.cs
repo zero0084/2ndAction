@@ -93,15 +93,26 @@ public class NetRunLauncher : MonoBehaviour
     static MultiplayerGameMode pendingMode;
 
     // 2026-11-05 VERSUS の死神の乱入時間(分、0 = なし)。HOST が部屋を作る時に選ぶ(保存される)。Run 開始の通知に載せて全員へ = この Run の正解
-    const string ReaperPrefKey = "net.reaperMin";
+    public const string ReaperPrefKey = "net.reaperMin";
+    // 2026-12-03: 選択肢が 5/10/なし になった。旧版で保存した 20/30 分(と選択肢に無い値)は読んだ時に 10分へ直して保存し直す(「なし」=0 はそのまま)
     public static int SelectedReaperMinutes
     {
-        get => SaveStore.GetInt(ReaperPrefKey, MultiplayerRules.I.reaperDefaultMinutes);
-        set { SaveStore.SetInt(ReaperPrefKey, Mathf.Max(0, value)); SaveStore.Save(); }
+        get
+        {
+            int raw = SaveStore.GetInt(ReaperPrefKey, MultiplayerRules.I.reaperDefaultMinutes);
+            int v = MultiplayerRules.NormalizeReaperMinutes(raw);
+            if (v != raw && SaveStore.HasKey(ReaperPrefKey))
+            {
+                SaveStore.SetInt(ReaperPrefKey, v); SaveStore.Save();
+                Debug.Log($"[NET] REAPER TIME setting migrated {raw} min -> {(v > 0 ? v + " min" : "none")} (options 5/10/none)");
+            }
+            return v;
+        }
+        set { SaveStore.SetInt(ReaperPrefKey, MultiplayerRules.NormalizeReaperMinutes(value)); SaveStore.Save(); }
     }
     public static int ActiveReaperMinutes { get; private set; }
     static int pendingReaperMinutes;
-    // 選べる時間を順に回す(部屋の画面のボタン)
+    // 選べる時間を順に回す(部屋の画面のボタン): 5 → 10 → なし → 5 …
     public static void CycleReaperMinutes()
     {
         var opts = MultiplayerRules.I.reaperMinuteOptions;

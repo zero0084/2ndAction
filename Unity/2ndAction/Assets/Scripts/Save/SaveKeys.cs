@@ -136,6 +136,7 @@ public static class SaveKeys
         new Entry("net.lastHostIp", SaveCategory.Settings, SaveType.String, "マルチ: 最後に接続したHOSTのIP"),
         new Entry("net.lastPort", SaveCategory.Settings, SaveType.Int, "マルチ: 最後のポート"),
         new Entry("net.mode", SaveCategory.Settings, SaveType.Int, "マルチ: CO-OP/VERSUS"),
+        new Entry(NetRunLauncher.ReaperPrefKey, SaveCategory.Settings, SaveType.Int, "マルチ: VERSUS の死神の時間(分、0=なし。2026-11-05、2026-12-03 から 5/10/なし。旧版の 20/30 は読んだ時に 10 へ)"),
         new Entry(NoAdsPass.Key, SaveCategory.Settings, SaveType.String, "広告なしパス: ストアで持っていると最後に確認した控え(JSON。権利はストアのアカウントの物。初期化でも消さない、2026-10-10)"),
         new Entry(AdManager.LastAdEndUtcKey, SaveCategory.Settings, SaveType.String, "最後に広告が終わった時刻(UTC ticks。次の広告までの間隔)"),
         new Entry(TrustedClock.LastSeenKey, SaveCategory.Settings, SaveType.String, "見た一番新しい時刻(UTC ticks。時計を戻して広告ガチャの回数を復活させない)"),

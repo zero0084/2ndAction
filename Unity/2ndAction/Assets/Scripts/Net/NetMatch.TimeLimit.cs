@@ -37,9 +37,11 @@ public partial class NetMatch
     // 被弾の入口(GameManager / PlayerController / HOST の判定)が見る: VERSUS で時間切れになった後は誰も被弾しない
     public static bool TimeUpFrozen => Instance != null && Active && Mode == MultiplayerGameMode.Versus && (Instance.timeUpLocal || Instance.timeUpHost);
 
-    int ActiveTimeLimitSeconds()
+    int ActiveTimeLimitSeconds() => Mode != MultiplayerGameMode.Versus ? -1 : ConfiguredVersusLimitSeconds();
+
+    // VERSUS の上限の秒(部屋の画面の表示にも使う。-1 = なし)
+    public static int ConfiguredVersusLimitSeconds()
     {
-        if (Mode != MultiplayerGameMode.Versus) return -1;
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
         int qa = MultiplayerRules.QaVersusLimitSeconds;
         if (qa > 0) return qa;

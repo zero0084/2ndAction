@@ -3,6 +3,15 @@
 ここに書いた項目は、次の製品版 APK を作った時に実機(Android)で確かめる。確かめたら「結果」を書き、終わった項目は日付付きで下の「済み」へ移す。
 
 ## 未確認
+### VERSUS の死神 5分/10分/なし・時間表示(2026-12-03 依頼F、確認用 APK 463・表示 2026-12-03 1209。Google Play へは提出しない)
+APK: Unity/2ndAction/Builds/Android/2ndAction.apk(控え 2ndAction_463_20261203-1209.apk)。APK 462 の上にそのまま入る(エミュレーターで確認済み)。通信の版が 21 になったので、**2台とも APK 463 にする**(462 とは同じ部屋に入れない)。詳しくは Docs/Multi_2026-12-03/F/REPORT.md
+- [ ] VERSUS の部屋: HOST・JOIN の両方に「TIME LIMIT: 12 MIN」。REAPER TIME のボタンが 5 MIN → 10 MIN → なし と回り、JOIN の表示も同じに変わる
+- [ ] 以前 20分/30分を選んでいた端末(APK 462 以前で VERSUS の部屋を作った端末)→ 463 にすると 10 MIN になっている。なし を選んでいた端末は なし のまま
+- [ ] REAPER TIME なし で VERSUS 2台: 死神が出ない。12分で TIME UP → RESULT、2台の順位・MILE が同じ
+- [ ] REAPER TIME 5 MIN: 5分で死神が乱入(上の欄に残り時間)、HOST/JOIN とも大鎌で脱落する
+- [ ] 縦画面・横画面で、部屋の画面・走行中の TIME / TIME LIMIT / TIME UP・RESULT の文字が切れない
+- [ ] 片方だけ APK 462 のまま → 部屋の一覧で VERSION MISMATCH、参加できない
+- 判断待ち: RESULT の大きな距離と順位表の距離が、ボス戦が入ると違う(REPORT §3-1)/ 短辺 720px 未満の小さな画面で部屋の画面の右端が切れる(§3-2)
 ### VERSUS の試合時間 12分・JOIN のカードの効果(2026-12-03、確認用 APK 462・表示 2026-12-03 1007・コミット 96df6876。Google Play へは提出しない)
 APK: Unity/2ndAction/Builds/Android/2ndAction.apk(控え 2ndAction_462_20261203-1007.apk)。APK 461 の上にそのまま入る(エミュレーターで確認済み)。下の「マルチ総合テスト」の死神の修正 f62944a7 もこの APK に入っています。詳しくは Docs/Multi_2026-12-03/REPORT.md
 - [ ] VERSUS 2台: 上の欄に試合の残り時間(TIME)が出る。残り 60/30/10 秒で TIME LIMIT の予告、12分で TIME UP → RESULT。2台の順位・距離・MILE が同じ
@@ -13,7 +22,7 @@ APK: Unity/2ndAction/Builds/Android/2ndAction.apk(控え 2ndAction_462_20261203-
 - [ ] JOIN が HERD SPLITTER / TORNADO → 雑魚が押される/引かれるのが両方の画面で同じ
 - [ ] JOIN が VAMPIRE / BLOOD BLADE で HP が減っている時、命中・出血で少しずつ回復する
 - [ ] 実機でアプリを裏へ回して戻した時の VERSUS の残り時間(実時間で進んでいる)
-- 判断待ち: 死神の時間 20分/30分/なし は 12分の上限より後なので、死神が出ない(REPORT §2-4)
+- ~~判断待ち: 死神の時間 20分/30分~~ → 依頼F で 5分/10分/なし の3択に変更(APK 463)
 ### マルチ総合テスト(2026-12-02〜03、死神の修正 f62944a7 は APK 461 に入っていない → 次の確認用 APK)
 - [ ] VERSUS 2台・REAPER TIME 5分: 死神が出たら JOIN の端末にも大鎌が当たり、死神で脱落する(修正前は JOIN に当たらず HOST だけが倒れた)。HOST/JOIN を入れ替えてもう1回
 - [ ] CO-OP 2台: 両方カードを持ち、自動攻撃・追尾・回る刃が出て当たる。JOIN が普通に後ろを走っていても回る刃が当たる

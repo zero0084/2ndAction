@@ -1,4 +1,4 @@
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+﻿#if UNITY_EDITOR || DEVELOPMENT_BUILD
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -92,6 +92,10 @@ public class LanAutoTest : MonoBehaviour
             yield return new WaitForSecondsRealtime(0.4f);
         }
         yield return new WaitForSecondsRealtime(4f);
+        // 2026-12-03: -lanMode versus で VERSUS の部屋(試合時間の上限・死神の時間の表示と HOST/JOIN の同期の確認)
+        bool versusRoom = Arg("-lanMode", "") == "versus";
+        if (role == "host") NetRunLauncher.SelectedMode = versusRoom ? MultiplayerGameMode.Versus : MultiplayerGameMode.Coop;
+        L($"ROOM mode={(versusRoom ? "versus" : "default")} reaperMin={NetRunLauncher.SelectedReaperMinutes} timeLimit='{NetDebugUI.TimeLimitLabel()}'");
         var f = typeof(NetDebugUI).GetField("screen", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
         var ui = FindFirstObjectByType<NetDebugUI>();
         NetDebugUI.OpenPanel();
@@ -117,6 +121,18 @@ public class LanAutoTest : MonoBehaviour
             float w = 0f; while (w < 60f && (NetSession.Manager == null || NetSession.Manager.ConnectedClientsIds.Count < 2)) { yield return null; w += Time.unscaledDeltaTime; }
             L($"ROOM a player joined={(NetSession.Manager != null && NetSession.Manager.ConnectedClientsIds.Count >= 2)} after {w:F1}s");
             yield return Shot("room_with_join");
+            if (versusRoom)
+            {
+                // 死神の時間のボタンを押すのと同じ(5 → 10 → なし → …)。JOIN の画面が HOST の設定に揃うかは JOIN の記録で見る
+                yield return new WaitForSecondsRealtime(4f); // JOIN が部屋の画面を撮り終えるまで待つ(最初の設定から JOIN に見せる)
+                for (int k = 0; k < 3; k++)
+                {
+                    NetRunLauncher.CycleReaperMinutes();
+                    L($"ROOM HOST reaper cycled -> {NetRunLauncher.SelectedReaperMinutes} ('{NetDebugUI.ReaperTimeLabel(NetRunLauncher.SelectedReaperMinutes)}')");
+                    yield return new WaitForSecondsRealtime(2.5f);
+                    yield return Shot($"room_reaper_{NetRunLauncher.SelectedReaperMinutes}");
+                }
+            }
             SetConfirm("Disband", true);
             yield return Shot("disband_confirm");
             SetConfirm("None", true);
@@ -160,7 +176,14 @@ public class LanAutoTest : MonoBehaviour
                 SetConfirm("Leave", false);
                 yield return Shot("leave_confirm");
                 SetConfirm("None", false);
-                yield return new WaitForSecondsRealtime(14f); // HOST が「閉じる」「ゲーム開始」を試す間は部屋に残る
+                // HOST が「閉じる」「ゲーム開始」(VERSUS は死神の時間の切り替え)を試す間は部屋に残る。部屋の設定を1秒ごとに記録
+                int joinShotMin = -999;
+                for (int s2 = 0; s2 < 20; s2++)
+                {
+                    if (NetPlayer.TryGetRoomRules(out bool rv2, out int rm2)) L($"ROOM JOIN sees versus={rv2} reaperMin={rm2} label='{NetDebugUI.ReaperTimeLabel(rm2)}' timeLimit='{NetDebugUI.TimeLimitLabel()}'");
+                    if (versusRoom && NetPlayer.TryGetRoomRules(out bool rv3, out int rm3) && rv3 && rm3 != joinShotMin) { joinShotMin = rm3; yield return Shot($"room_joined_reaper_{rm3}"); }
+                    yield return new WaitForSecondsRealtime(1f);
+                }
                 ConfirmLeave(false);
                 yield return new WaitForSecondsRealtime(0.3f);
                 yield return Shot("after_leave");

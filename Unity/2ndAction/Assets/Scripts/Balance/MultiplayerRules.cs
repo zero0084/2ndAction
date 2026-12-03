@@ -19,7 +19,9 @@ public class MultiplayerRules : ScriptableObject
 
     [Header("VERSUS: 死神の乱入時間")]
     [Tooltip("部屋を作る時に選べる時間(分)。0 = なし(100,000m の死神だけ)")]
-    public int[] reaperMinuteOptions = { 5, 10, 20, 30, 0 };
+    // 2026-12-03(マスター依頼): 試合時間の上限 12分に合わせて 5分 / 10分 / なし の3択(20分・30分は上限より後で死神が出ないので削除)。
+    //  「なし」は死神が出ないだけで、12分の上限はそのまま。保存済みの 20/30 は 10分へ移す(NormalizeReaperMinutes)
+    public int[] reaperMinuteOptions = { 5, 10, 0 };
     [Tooltip("初めて部屋を作る時の時間(分)")]
     public int reaperDefaultMinutes = 10;
     [Tooltip("予告を出す残り秒数(大きい順)")]
@@ -75,6 +77,14 @@ public class MultiplayerRules : ScriptableObject
 
     public int ReviveHp => Mathf.Max(1, reviveHearts) * CombatScale.PlayerHit;
     public int DonorMinHp => Mathf.Max(reviveHearts + 1, donorMinHearts) * CombatScale.PlayerHit;
+
+    // 保存/選択の死神の時間を今の選択肢へ揃える。選択肢にある値はそのまま、それ以外(旧版の 20/30 分など)は既定(10分)
+    public static int NormalizeReaperMinutes(int minutes)
+    {
+        var r = I;
+        if (r.reaperMinuteOptions != null && System.Array.IndexOf(r.reaperMinuteOptions, minutes) >= 0) return minutes;
+        return r.reaperDefaultMinutes;
+    }
 
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
     // 試験用: -netReaperSeconds 60 で死神の乱入時間を秒で上書き(部屋の設定より優先。HOST だけが使う)
