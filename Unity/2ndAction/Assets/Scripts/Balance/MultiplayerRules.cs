@@ -27,6 +27,12 @@ public class MultiplayerRules : ScriptableObject
     [Tooltip("予告を出しておく秒数")]
     public float reaperWarnShowSeconds = 3f;
 
+    [Header("VERSUS: 試合時間の上限(2026-12-03)")]
+    [Tooltip("走り始めからこの秒数で、生存者がいても試合を終える(0 = 上限なし)。順位は最終距離(既存と同じ)")]
+    public int versusTimeLimitSeconds = 720;
+    [Tooltip("時間切れの予告を出す残り秒数(大きい順)")]
+    public int[] versusLimitWarnSeconds = { 60, 30, 10 };
+
     [Header("VERSUS: MILE ボーナス(試合が終わった時に、脱落までに稼いだ MILE に足す割合)")]
     [Tooltip("参加した全員(切断/途中退出を除く)")]
     public float participationBonus = 0.05f;
@@ -78,6 +84,16 @@ public class MultiplayerRules : ScriptableObject
         {
             var a = System.Environment.GetCommandLineArgs();
             int i = System.Array.IndexOf(a, "-netReaperSeconds");
+            return i >= 0 && i + 1 < a.Length && int.TryParse(a[i + 1], out int v) ? v : -1;
+        }
+    }
+    // 試験用: -netVersusLimitSeconds 90 で VERSUS の試合時間の上限を秒で上書き(HOST だけが使い、表で JOIN へ配る)
+    public static int QaVersusLimitSeconds
+    {
+        get
+        {
+            var a = System.Environment.GetCommandLineArgs();
+            int i = System.Array.IndexOf(a, "-netVersusLimitSeconds");
             return i >= 0 && i + 1 < a.Length && int.TryParse(a[i + 1], out int v) ? v : -1;
         }
     }

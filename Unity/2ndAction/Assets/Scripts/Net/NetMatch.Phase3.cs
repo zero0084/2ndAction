@@ -186,7 +186,7 @@ public partial class NetMatch
         if (runOver && !gm.IsGameOver && runOverAt > 0f && Time.realtimeSinceStartup >= runOverAt)
         {
             if (LocalPay != null && LocalPay.Eligible) gm.NetSetVersusPay(LocalPay.Rank, LocalPay.Players, LocalPay.RankBonus, LocalPay.ReaperBonus); // 試合の完了: 脱落までの MILE を持ち帰る + ボーナス
-            gm.NetForceGameOver(Mode == MultiplayerGameMode.Versus ? "VERSUS RUN OVER (last player out)" : "CO-OP RUN OVER (all players down)");
+            gm.NetForceGameOver(Mode == MultiplayerGameMode.Versus ? (EndedByTimeLimit || timeUpLocal ? "VERSUS TIME UP" : "VERSUS RUN OVER (last player out)") : "CO-OP RUN OVER (all players down)");
         }
         return true;
     }
@@ -195,11 +195,11 @@ public partial class NetMatch
     // Run終了と結果(HOSTが決めて配る)
     // ===================================================================== //
 
-    void HostEndRun()
+    void HostEndRun(string reason = "HOST: all players out")
     {
         runOver = true;
         runOverAt = Time.realtimeSinceStartup + 1.5f; // 最後の被弾の演出を少し見せてから結果へ
-        OnRunFinished("HOST: all players out");
+        OnRunFinished(reason);
         BuildResults();
         ComputeVersusPay();
         TakeLocalPay();
@@ -289,6 +289,7 @@ public partial class NetMatch
         w.WriteValueSafe(WorldProgress.FrontHigh);
         w.WriteValueSafe(reaperLeft);        // 2026-11-05 VERSUS: 死神の乱入までの残り秒(-1 = なし/乱入済み)
         w.WriteValueSafe((short)reaperSecondsCached);
+        w.WriteValueSafe((short)timeLimitSec); // 2026-12-03 版 20: VERSUS の試合時間の上限(秒。-1 = なし)
         var ev = WorldProgress.Triggered;
         w.WriteValueSafe((byte)Mathf.Min(255, ev.Count));
         int n = 0;
@@ -304,6 +305,7 @@ public partial class NetMatch
         TeamDistance.NoteFromHost(frontHigh, over); // 2026-11-24: 協力の画面の距離(チーム走行距離)。2026-11-25: ランの終わりは HOST の値にそろえる
         r.ReadValueSafe(out reaperLeft);
         r.ReadValueSafe(out short rsec); reaperSecondsCached = rsec;
+        r.ReadValueSafe(out short tl); timeLimitSec = tl;
         r.ReadValueSafe(out byte evn);
         for (int i = 0; i < evn; i++) { r.ReadValueSafe(out FixedString32Bytes id); WorldProgress.NoteFromHost(id.ToString()); }
         if ((MultiplayerGameMode)mode != Mode) Log($"WARNING mode mismatch: HOST={(MultiplayerGameMode)mode} local={Mode} (HOST wins)");

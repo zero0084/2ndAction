@@ -175,6 +175,7 @@ public class CardWeapons : MonoBehaviour
                 $"def={CardDefense.Reduced} shieldBlocks={GameManager.ShieldBlocks} reflects={Reflects} erased={BulletsErased} armorUses={ArmorUses} moon={MoonCharges} synergy={SynergyCharges} " +
                 $"copies={Copies} converge={Converges} marks={Marks} spikes={Spikes} weave={WeaveApplied} recast={RecastHelps} pushes={Pushes} " +
                 $"burn={ElementSystem.BurnProcs} chill={ElementSystem.ChillProcs} bolt={ElementSystem.LightningProcs} bleed={ElementSystem.BleedProcs} lifesteal={ElementTelemetry.LifestealHeals} " +
+                $"proxy[{NetCardProxy.Summary()}] freeze={ElementSystem.FreezeProcs} wind={ElementSystem.WindBlades} elemDmg={ElementSystem.ElementDamage} " +
                 $"net[{(nc != null ? $"spawns={nc.StatSpawns} dmgEvents={nc.StatDamageEvents} deaths={nc.StatDeaths} reqSent={nc.StatHitRequestsSent} reqApplied={nc.StatHitRequestsApplied} reqIgnored={nc.StatHitRequestsIgnored} dup={nc.StatDuplicateHits} sig={nc.DebugSignature()}" : "-")}] " +
                 $"fps={(devDtSum > 0f ? devFrames / devDtSum : 0f):0.0} worstMs={devDtMax * 1000f:0} slow50={devSlow} monoMB={System.GC.GetTotalMemory(false) / 1048576} unityMB={UnityEngine.Profiling.Profiler.GetTotalAllocatedMemoryLong() / 1048576} lives={gm.Lives}/{gm.maxLives}");
             devFrames = 0; devDtSum = 0f; devDtMax = 0f; devSlow = 0;
@@ -509,7 +510,7 @@ public class CardWeapons : MonoBehaviour
 
     static void BloodFrost(Component v, int lv)
     {
-        if (JoinSide || v == null || !ElementSystem.IsAlive(v)) return;
+        if ((JoinSide && !NetCardProxy.Active) || v == null || !ElementSystem.IsAlive(v)) return; // 2026-12-03: JOIN も(状態は NetCardProxy で HOST へ)
         var st = ElementStatus.For(v);
         if (st == null) return;
         float scale = ElementSystem.DamageScale;
@@ -589,8 +590,23 @@ public class CardWeapons : MonoBehaviour
         if (lv <= 0) { wardTimer = 0f; return; }
         float iv = Fe("ward_orbit") ? 3f : NewCards.WardOrbitInterval(lv);
         wardTimer = Mathf.Min(iv, wardTimer + dt);
-        if (wardTimer < iv || JoinSide) return; // 敵の弾は HOST/ソロの物(JOIN では消さない)
+        if (wardTimer < iv) return;
         Vector3 c = pc.transform.position + Vector3.up * 0.9f;
+        if (JoinSide)
+        {
+            // 2026-12-03: 敵の弾は HOST の物。JOIN は写しの中から一番近い消せる弾を選んで HOST へ頼む(HOST が種類と距離を確かめて消す)
+            if (!NetCardProxy.Active) return;
+            Vector3 at0;
+            if (!NetAttackSync.JoinRequestErase(c, NewCards.WardOrbitReach, out at0)) return;
+            wardTimer = 0f; BulletsErased++; NetCardProxy.EraseSent++;
+            if (TakeFx()) OneShotSpriteEffect.CreateTweened(Art.Ring, at0, Dim(new Color(0.6f, 0.9f, 1f, 0.95f)), 0.25f, 0.2f, 1.1f, -1f, 0f);
+            if (Fe("ward_orbit"))
+            {
+                var t0 = FindTarget(at0, NewCards.HomingRange, pc.FacingSign, null, true);
+                if (t0 != null) Homing("ward_orbit", at0, Vector2.up, 0.3f, t0, Art.Crystal, new Color(0.6f, 0.9f, 1f), false, false, true);
+            }
+            return;
+        }
         FireballController best = null; float bd = NewCards.WardOrbitReach;
         foreach (var f in FindObjectsByType<FireballController>(FindObjectsSortMode.None))
         {
@@ -733,7 +749,7 @@ public class CardWeapons : MonoBehaviour
     static void TryWeave(Component v)
     {
         int lv = Lv(EffectType.ElementWeaveLevel);
-        if (lv <= 0 || JoinSide || v == null || !ElementSystem.IsAlive(v)) return;
+        if (lv <= 0 || (JoinSide && !NetCardProxy.Active) || v == null || !ElementSystem.IsAlive(v)) return; // 2026-12-03: JOIN も
         var el = WeaveElement();
         if (el == ElementType.None) return;
         float ch = NewCards.WeaveChance(lv) + (Fe("element_weave") ? 0.15f : 0f);
@@ -868,7 +884,7 @@ public class CardWeapons : MonoBehaviour
     static void Herd(Vector3 at)
     {
         int lv = Lv(EffectType.HordePathLevel);
-        if (lv <= 0 || JoinSide) return; // 雑魚の位置は HOST/ソロの物
+        if (lv <= 0 || (JoinSide && !NetCardProxy.Active)) return; // 雑魚の位置は HOST/ソロの物(2026-12-03: JOIN は押す量を HOST へ送る)
         float r = NewCards.HerdRadius(lv) * (Fe("herd_splitter") ? 1.2f : 1f);
         int max = NewCards.HerdCount(lv) + (Fe("herd_splitter") ? 1 : 0);
         areaBuf.Clear();
@@ -881,10 +897,18 @@ public class CardWeapons : MonoBehaviour
             if (e.bonus != null || e.WantedBounty > 0 || !e.hitKnockbackEnabled || e.GetComponent<DecisionEnemy>() != null) continue; // イベント/押されない敵
             float dx = e.transform.position.x - at.x;
             float sgn = Mathf.Abs(dx) < 0.05f ? 1f : Mathf.Sign(dx);
-            e.transform.position += new Vector3(sgn * NewCards.HerdPush, 0f, 0f);
+            if (NetCardProxy.Routes(e)) NetCardProxy.Push(e, sgn * NewCards.HerdPush); else e.transform.position += new Vector3(sgn * NewCards.HerdPush, 0f, 0f);
             n++; Pushes++;
         }
         if (n > 0 && TakeFx()) OneShotSpriteEffect.CreateTweened(Art.Ring, at, new Color(1f, 0.85f, 0.5f, 0.7f), 0.25f, 0.3f, r, -1f, 0f);
+    }
+
+    // 2026-12-03 JOIN: HOST がこの人の撃破を確定した(写し)。カードの弾で倒した時の HORDE PATH(1人用は次のフレームで倒れたかを見る)
+    public static void OnJoinKill(Component v)
+    {
+        if (v == null || Lv(EffectType.HordePathLevel) <= 0 || !(v is EnemyController)) return;
+        if (!lastCardHitOn.TryGetValue(v, out float t) || Time.time - t > 1.0f) return;
+        Herd(CardProcs.CenterOf(v));
     }
 
     // ---------------------------------------------------------------- 空中/着地(AEGIS WINGS / LANDING WINGS)

@@ -1342,7 +1342,7 @@ public partial class EnemyController : MonoBehaviour
         int hpBefore = hp;
         hp -= dmg;
         bool killed = hp <= 0;
-        netReactionAttacker = 0;
+        netReactionAttacker = NetCombat.QuietAttackerNow; // 2026-12-03: JOIN のカードの静かなダメージ(NetCardProxy)はその人の攻撃(HOST のカードの撃破時の効果を出さない)
         if (killed) DecideFinishRemote(PlayerAttackKind.Normal, dmg, hpBefore, noStop: true);
         NetCombat.AuthorityDamaged(NetId, 0, dmg, hp, (byte)PlayerAttackKind.Normal, at, killed);
         if (bonus != null) bonus.OnLocalHit(PlayerAttackKind.Normal, isLaunched, killed, at);

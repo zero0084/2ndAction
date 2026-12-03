@@ -50,7 +50,7 @@ public partial class NetAutoTest
         {
             rulesLogNext = runTime + 1f;
             var f = NetMatch.FrontAlive();
-            L($"[RULES] t={runTime:F1} mode={NetRunLauncher.ActiveMode} reaperMin={NetRunLauncher.ActiveReaperMinutes} reaperSec={nm.ReaperSeconds} left={nm.ReaperLeft:F1} triggered={nm.ReaperTriggered}({nm.ReaperTriggerSource}) world100k={WorldProgress.IsTriggered("death_100k")} warns={nm.ReaperWarningsShown} front=P{(f != null ? f.Pn : 0)} holds={nm.ReviveHoldsStarted}/{nm.ReviveHoldsCancelled}/{nm.ReviveHoldsCompleted} reviveCount={nm.ReviveCount} rejected={nm.ReviveRejected} mile={(GameManager.Instance != null ? GameManager.Instance.TotalOwnedMile : -1)} runMile={(GameManager.Instance != null ? GameManager.Instance.RunMile : -1)}");
+            L($"[RULES] t={runTime:F1} mode={NetRunLauncher.ActiveMode} reaperMin={NetRunLauncher.ActiveReaperMinutes} reaperSec={nm.ReaperSeconds} left={nm.ReaperLeft:F1} triggered={nm.ReaperTriggered}({nm.ReaperTriggerSource}) world100k={WorldProgress.IsTriggered("death_100k")} warns={nm.ReaperWarningsShown} front=P{(f != null ? f.Pn : 0)} holds={nm.ReviveHoldsStarted}/{nm.ReviveHoldsCancelled}/{nm.ReviveHoldsCompleted} reviveCount={nm.ReviveCount} rejected={nm.ReviveRejected} mile={(GameManager.Instance != null ? GameManager.Instance.TotalOwnedMile : -1)} runMile={(GameManager.Instance != null ? GameManager.Instance.RunMile : -1)} tl={nm.TimeLimitSeconds} tleft={nm.MatchLeft:F1} timeUp={nm.TimeUp} byTime={nm.EndedByTimeLimit}");
         }
         if (hudShotIndex < hudShotTimes.Count && runTime >= hudShotTimes[hudShotIndex])
         {

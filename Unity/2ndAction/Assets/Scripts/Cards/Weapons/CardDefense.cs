@@ -12,7 +12,9 @@ public static class CardDefense
 {
     public static int Reduced, PenaltyApplied; public static long PointsSaved; public static string Last = ""; // 確認用
 
-    public static bool IsProjectile(string r) => r != null && (Has(r, "Fireball:") || Has(r, "BossProjectile:") || Has(r, "ReaperBullet:"));
+    // 2026-12-03: JOIN の被弾は HOST の攻撃の写し(NetAttackSync)から「Net<種類>#番号」で来る。写しの弾も弾として扱う(以前は JOIN で ARROW WARD/DEFLECT PACT/MIRROR SHIELD が弾に効かなかった)
+    public static bool IsProjectile(string r) => r != null && (Has(r, "Fireball:") || Has(r, "BossProjectile:") || Has(r, "ReaperBullet:") || Has(r, "NetFireball#") || Has(r, "NetBossProjectile#"));
+    static bool IsMelee(string r) => r != null && (Has(r, "EnemyMelee:") || Has(r, "BossCombatPart:") || Has(r, "NetEnemyMelee#") || Has(r, "NetBossHitbox#"));
     public static bool IsContact(string r) => r != null && (Has(r, "Enemy:") || Has(r, "WildBoss:")) && !Has(r, "Enemy:LaneSweep");
     public static bool IsWall(string r) => r != null && (Has(r, "Obstacle:") || Has(r, "TerrainWall:") || Has(r, "CeilingSpike"));
     static bool IsFall(string r) => r != null && (r.StartsWith("DeathY") || r.Contains("Fall"));
@@ -69,7 +71,7 @@ public static class CardDefense
         if (enemy && pc != null)
         {
             if ((lv = Lv(EffectType.DiveGuardLevel)) > 0 && (pc.IsDiveAttacking || (Fe("dive_ward") && Time.time - lastDiveAt < 0.5f))) red += NewCards.DiveWard(lv);
-            if ((contact || Has(reason, "EnemyMelee:") || Has(reason, "BossCombatPart:")) && (lv = Lv(EffectType.VanguardCharmLevel)) > 0 && CardWeapons.VanguardNear(pc)) red += NewCards.VanguardReduce(lv);
+            if ((contact || IsMelee(reason)) && (lv = Lv(EffectType.VanguardCharmLevel)) > 0 && CardWeapons.VanguardNear(pc)) red += NewCards.VanguardReduce(lv);
             if ((lv = Lv(EffectType.WardingWingsLevel)) > 0 && CardWeapons.ConsumeAegis(pc)) red += NewCards.AegisWings(lv);
             if (CardWeapons.ConsumeArmor(out float ar)) red += ar;
         }

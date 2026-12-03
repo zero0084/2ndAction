@@ -7,6 +7,7 @@ using UnityEngine;
 //  -netAutoCondKillAt t          … t 秒目に、死神ではない致命傷(HP をハート1つにしてから被弾 "AutoTestKill")
 //  -netAutoCondCards t:id:lv[,…] … t 秒目にカードを持たせる(PHOENIX など)
 //  -netAutoCondFeAt t:id         … t 秒目に最終進化を発動して長く続ける(PHOENIX の緊急復活の確認)
+//  -netAutoCondFireAt t:間隔     … HOST: t 秒目から 間隔 秒ごとに、生きている他の端末の人(分身)へ前から敵の弾を撃つ(2026-12-03 MIRROR SHIELD/WARD ORBIT の確認)
 //  記録: COND 行(状態の変化・HP・PHOENIX の残り・最終進化・死神の段階)を 1 秒ごと + 変化した時
 public partial class NetAutoTest
 {
@@ -19,6 +20,7 @@ public partial class NetAutoTest
     bool condOn, condNoRevive; float condLogNext; string condLastState = "";
     float condSpeedAt = -1f, condSpeed = 1f; bool condSpeedDone;
     int condSisterHp; string condLdChoice = ""; string condLdLast = ""; float condLdAtkNext; int condLdAtks;
+    float condFireAt = -1f, condFireEvery = 2f, condFireNext; int condFired;
     int condHpKeep = -1; float condHpKeepFrom, condKeepNext; bool condPhoenixKeep, condFeKeep; int condPhoenixReapplied, condFeReactivated;
 
     bool ParseCondArg(string a, string next)
@@ -37,6 +39,7 @@ public partial class NetAutoTest
             case "-netAutoCondLdChoice": condLdChoice = next.ToLowerInvariant(); condOn = true; return true; // HOST: ONE MORE MILE? の答え(yes/no)
             case "-netAutoCondPhoenixKeep": condPhoenixKeep = next != "0"; condOn = true; return true; // PHOENIX が無くなったら持ち直す(死神の時に必ず持っている)
             case "-netAutoCondFeKeep": condFeKeep = next != "0"; condOn = true; return true;       // 最終進化 PHOENIX の緊急復活が使われたら発動し直す
+            case "-netAutoCondFireAt": { var p = next.Split(':'); if (p.Length == 2) { float.TryParse(p[0], out condFireAt); float.TryParse(p[1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out condFireEvery); } condOn = true; return true; }
             case "-netAutoCondFeAt": { var p = next.Split(':'); if (p.Length == 2) { float.TryParse(p[0], out condFeAt); condFeId = p[1]; } condOn = true; return true; }
         }
         return false;
@@ -51,6 +54,20 @@ public partial class NetAutoTest
         var me = NetMatch.Get(NetCombat.LocalPlayerNumber);
         bool alive = me == null || me.State == NetMatch.PState.Alive;
         if (condWarpAt >= 0f && !condWarpDone && t >= condWarpAt && !gm.IsGameOver) { condWarpDone = true; gm.DebugWarpToDistance(condWarpTo); L($"COND warp to {condWarpTo:F0} at t={t:F1}"); }
+        if (condFireAt >= 0f && NetCombat.Authority && t >= condFireAt && t >= condFireNext && !gm.IsGameOver && TerrainManager.Instance != null)
+        {
+            condFireNext = t + Mathf.Max(0.3f, condFireEvery);
+            foreach (NetPlayer np in NetPlayer.All)
+            {
+                if (np == null || np.IsOwner || np.Avatar == null) continue;
+                var r = NetMatch.Get(np.PlayerNumber);
+                if (r == null || r.State != NetMatch.PState.Alive) continue;
+                Vector3 at = np.Avatar.transform.position + new Vector3(7f, 0.9f, 0f);
+                FireballController.Create(TerrainManager.Instance.squareSprite, at, new Vector2(-9f, 0f));
+                condFired++;
+            }
+            if (condFired % 10 == 1) L($"COND fire at remote players t={t:F1} fired={condFired}");
+        }
         if (condSpeedAt >= 0f && !condSpeedDone && t >= condSpeedAt) { condSpeedDone = true; PlayerController.DebugSpeedScale = condSpeed; L($"COND speed scale {condSpeed:F2} at t={t:F1}"); }
         if (condCardsAt >= 0f && !condCardsDone && t >= condCardsAt && !gm.IsGameOver)
         {

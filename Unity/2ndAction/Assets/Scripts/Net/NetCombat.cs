@@ -31,6 +31,7 @@ public class NetCombat : MonoBehaviour
 
     const byte OpEnemySpawn = 1, OpBossSpawn = 2, OpDamage = 3, OpDeath = 4, OpDespawn = 5, OpReject = 6, OpBanner = 7, OpWanted = 8, OpBossHold = 9, OpEarlyTele = 10, OpEarlyCancel = 11, OpElemFx = 12;
     const byte HitDamage = 1, HitVacuum = 2;
+    const byte HitQuiet = 3, HitControl = 4, HitPush = 5; // 2026-12-03 版 20: JOIN のカードの効果の結果(NetCardProxy)
 
     public const float StateSendRate = 20f;
     // 補間の遅延。敵はプレイヤーの走行速度で動くことが多い(打ち上げ中など)ため遅延を置かず、最新の値から
@@ -172,6 +173,7 @@ public class NetCombat : MonoBehaviour
         // シーンを読み込み直した = 前のRunの敵/ボスは全て消えている。
         entities.Clear();
         processedHits.Clear();
+        NetCardProxy.ResetCounters(); // 2026-12-03
         puppetRoot = null;
         LastBossRewardRecipient = 0;
         currentSceneSeed = NetRunLauncher.IsMultiplayerRun ? NetRunLauncher.ActiveRunSeed : 0;
@@ -548,6 +550,7 @@ public class NetCombat : MonoBehaviour
     void LateUpdate()
     {
         if (Authority) NetElementFx.Tick(); // 2026-10-30: 属性の見た目の知らせ(0.1秒ごとに1通)
+        else if (Replica) NetCardProxy.Tick(); // 2026-12-03: JOIN のカードの静かなダメージ(0.1秒ごとにまとめて)
         if (Authority) AuthorityLateUpdate();
         else if (Replica) ReplicaLateUpdate();
     }
@@ -886,7 +889,12 @@ public class NetCombat : MonoBehaviour
     // ===================================================================== //
 
     // 攻撃者の番号: 0 = この端末のプレイヤー(HOST自身)。それ以外はプレイヤー番号。
-    public static int ResolveAttacker(int attacker) => attacker <= 0 ? LocalPlayerNumber : attacker;
+    public static int ResolveAttacker(int attacker) => attacker <= 0 ? (quietAttacker > 0 ? quietAttacker : LocalPlayerNumber) : attacker;
+    // 2026-12-03: HOST が JOIN のカードの静かなダメージを掛けている間だけ、「この端末の攻撃(0)」をその JOIN の人として数える(撃破/ラストヒット)
+    static int quietAttacker;
+    public static int QuietAttackerNow => quietAttacker;
+    public static void BeginQuietAttacker(int pn) { quietAttacker = pn; }
+    public static void EndQuietAttacker() { quietAttacker = 0; }
 
     // 既存の被弾処理がHPを減らした直後に呼ばれる(敵/ボス共通)。
     public static void AuthorityDamaged(int netId, int attacker, int damage, int hpAfter, byte attackKind, Vector3 contactScene, bool killed)
@@ -1008,23 +1016,33 @@ public class NetCombat : MonoBehaviour
         if (attacker <= 0) { StatHitRequestsIgnored++; Log("HIT", $"request id={id} from unknown client {senderClientId} ignored"); return; }
         // 2026-11-25 セキュリティ監査: 有限でない座標/吸い寄せ、1秒の数の上限、倒れて/脱落している人の攻撃は受けない
         if (!NetSecurity.Finite(cx) || !NetSecurity.Finite(cy) || !NetSecurity.Finite(vx) || !NetSecurity.Finite(vy) || !NetSecurity.Finite(vdur)) { StatHitRequestsIgnored++; NetSecurity.Reject("Hit", "non-finite"); return; }
-        if (!NetSecurity.RateOk("hit", senderClientId, NetSecurity.MaxHitsPerSecond)) { StatHitRequestsIgnored++; return; }
+        bool proxyOp = op == HitQuiet || op == HitControl || op == HitPush; // 2026-12-03: カードの効果の結果は命中とは別に数える
+        if (proxyOp ? !NetSecurity.RateOk("proxy", senderClientId, NetCardProxy.MaxProxyPerSecond) : !NetSecurity.RateOk("hit", senderClientId, NetSecurity.MaxHitsPerSecond)) { StatHitRequestsIgnored++; if (proxyOp) NetCardProxy.HostRejected++; return; }
         var arec = NetMatch.Get(attacker);
-        if (arec != null && arec.State != NetMatch.PState.Alive) { StatHitRequestsIgnored++; NetSecurity.Reject("Hit", $"attacker P{attacker} is {arec.State}"); return; }
+        if (arec != null && arec.State != NetMatch.PState.Alive) { StatHitRequestsIgnored++; if (proxyOp) NetCardProxy.HostFromDown++; NetSecurity.Reject("Hit", $"attacker P{attacker} is {arec.State}"); return; }
         if (seed != NetRunLauncher.ActiveRunSeed || !entities.TryGetValue(id, out Entity e) || e.Go == null)
         {
-            StatHitRequestsIgnored++;
+            StatHitRequestsIgnored++; if (proxyOp) NetCardProxy.HostStale++;
             Log("HIT", $"request id={id} from {P(attacker)} ignored (unknown/old target)");
             return;
         }
         if (e.Dead)
         {
-            StatHitRequestsIgnored++;
+            StatHitRequestsIgnored++; if (proxyOp) NetCardProxy.HostStale++;
             Log(KindTag(e.Kind), $"Damage id={id} from {P(attacker)} ignored - already dead (LastHit={P(e.LastHitPlayer)} locked)");
             return;
         }
         Vector3 contact = new Vector3((float)(cx - FloatingOrigin.Offset), cy, 0f);
         StatHitRequestsApplied++;
+        if (proxyOp)
+        {
+            if (!NetCardProxy.Enabled) { NetCardProxy.HostRejected++; return; }
+            Component real = e.Enemy != null ? (Component)e.Enemy : e.Wild != null ? e.Wild : e.Dragon != null ? e.Dragon : (Component)e.Majin;
+            if (op == HitQuiet) NetCardProxy.HostApplyQuiet(real, attacker, Mathf.Clamp(damage, 1, 999999), (ElementType)Mathf.Clamp(attackKind, 0, 5));
+            else if (op == HitControl) NetCardProxy.HostApplyControl(real, attackKind, vx, vdur);
+            else NetCardProxy.HostApplyPush(real, vx);
+            return;
+        }
         if (op == HitVacuum)
         {
             if (e.Enemy != null) e.Enemy.NetRemoteVacuum(attacker, new Vector2(Mathf.Clamp(vx, -NetSecurity.MaxVacuum, NetSecurity.MaxVacuum), Mathf.Clamp(vy, -NetSecurity.MaxVacuum, NetSecurity.MaxVacuum)), Mathf.Clamp(vdur, 0f, NetSecurity.MaxVacuumSeconds));
@@ -1449,6 +1467,8 @@ public class NetCombat : MonoBehaviour
         KillLog.Add(line);
         Log(KindTag(e.Kind), $"Death id={id} type={e.TypeKey} cause={(cause == 0 ? "hit" : cause == 1 ? "fall" : "other")} share=1/{shareN} (from HOST)");
         Log(KindTag(e.Kind), $"LastHit={P(lastHit)} id={id} lastDamagedBy={P(lastDamagedBy)}");
+        // 2026-12-03: この端末の人の撃破なら、この人のカードの撃破時の効果(CHAIN EXPLOSION / INFERNO / HORDE PATH)を写しの位置で出す(結果は NetCardProxy で HOST へ)
+        if (NetCardProxy.Active && lastHit == LocalPlayerNumber && cause == 0 && e.Enemy != null) { CardProcs.OnEnemyKilled(e.Enemy); CardWeapons.OnJoinKill(e.Enemy); }
         if (e.Enemy != null) e.Enemy.NetMarkDead();
         else if (e.Wild != null) e.Wild.NetPuppetDie();
         else if (e.Dragon != null) e.Dragon.NetPuppetDie();
@@ -1622,13 +1642,19 @@ public class NetCombat : MonoBehaviour
         return "";
     }
 
+    // 2026-12-03 JOIN のカードの効果の結果(NetCardProxy)。命中と同じ封筒(送り手/重複/ランの番号の確認は同じ)
+    // 戻り値: 送った(false = この端末で HOST の撃破の確定をもう受けた敵 = 送らない)
+    public static bool RequestQuiet(int netId, int damage, byte element) => SendHitRequest(HitQuiet, netId, damage, element, Vector3.zero, Vector2.zero, 0f);
+    public static bool RequestControl(int netId, byte kind, float slow, float seconds) => SendHitRequest(HitControl, netId, 0, kind, Vector3.zero, new Vector2(slow, 0f), seconds);
+    public static bool RequestPush(int netId, float dx) => SendHitRequest(HitPush, netId, 0, 0, Vector3.zero, new Vector2(dx, 0f), 0f);
+
     public static void RequestVacuum(int netId, Vector2 offset, float duration)
         => SendHitRequest(HitVacuum, netId, 0, 0, Vector3.zero, offset, duration);
 
-    static void SendHitRequest(byte op, int netId, int damage, byte kind, Vector3 contactScene, Vector2 v, float vdur)
+    static bool SendHitRequest(byte op, int netId, int damage, byte kind, Vector3 contactScene, Vector2 v, float vdur)
     {
-        if (!Replica || Instance == null) return;
-        if (!Instance.entities.TryGetValue(netId, out Entity e) || e.Dead) return;
+        if (!Replica || Instance == null) return false;
+        if (!Instance.entities.TryGetValue(netId, out Entity e) || e.Dead) return false;
         NetworkManager nm = NetSession.Manager;
         int seq = ++Instance.localHitSeq;
         using (var w = new FastBufferWriter(64, Allocator.Temp))
@@ -1645,6 +1671,7 @@ public class NetCombat : MonoBehaviour
             Instance.StatHitRequestsSent++;
             Log(KindTag(e.Kind), $"Damage request id={netId} attacker={P(LocalPlayerNumber)} dmg={damage} kind={(PlayerAttackKind)kind} hitSeq={seq} -> HOST");
         }
+        return true;
     }
 
     // ===================================================================== //

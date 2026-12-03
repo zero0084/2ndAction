@@ -2415,6 +2415,7 @@ public partial class GameManager : MonoBehaviour
         // 開発用の闘技場(2026-10-04): 距離は「距離条件」のまま止める(敵の強さにだけ使う。距離のイベント/EXP/解放/保存を起こさない)
         if (ArenaMode.Active || TutorialMode.Active) return; // 操作の練習(2026-10-07)も同じ
         if (EscapeFrozen) return; // 脱出の成功の確定後: 演出の減速で進んだ分は数えない(2026-10-24)
+        if (NetMatch.TimeUpFrozen) return; // 2026-12-03 VERSUS の時間切れ: 結果(HOST の順位)が出るまでの数秒に走った分は数えない = 順位表・RESULT・MILE が同じ距離
         MpSegmentTick(); // 2026-11-27: マルチのボス戦の区間(関門〜止まる所)は誰の距離にも数えない(GameManager.BossSegments.cs)
         float distance = rawDistance - distanceExclusionOffset;
 
@@ -3536,6 +3537,7 @@ public partial class GameManager : MonoBehaviour
         CardWeapons.IncomingReason = reason; // 2026-12-01 MIRROR SHIELD(防いだのが弾か)/ DEFLECT PACT(のけぞり)
         Vector3 dmgPos = PlayerController.Instance != null ? PlayerController.Instance.transform.position : Vector3.zero;
         if (IsGameOver) { DamageAfterDeathIgnored++; return DamageResult.Ignored; } // 死亡済み: 以後のダメージ/死亡要求は無視
+        if (NetMatch.TimeUpFrozen) { FreezeDiagnostics.LogEvent($"[Damage] Ignored(VERSUS time up) reason={reason}"); return DamageResult.Ignored; } // 2026-12-03: 時間切れの後(結果まで)は被弾しない
         if (IgnoreAfterEscape($"damage reason={reason} amount={amount}")) return DamageResult.Ignored; // 脱出の成功が確定した後は敗北にしない(2026-10-24)
         if (PresentationDamageLock) { FreezeDiagnostics.LogEvent($"[Damage] Ignored(PresentationDamageLock) reason={reason} pos=({dmgPos.x:F2},{dmgPos.y:F2})"); return DamageResult.Ignored; }
         if (TutorialMode.Active) return DamageResult.Ignored; // 操作の練習はダメージなし(2026-10-07)
@@ -3654,7 +3656,9 @@ public partial class GameManager : MonoBehaviour
     // trueなら「HPを減らす被弾」としてHOSTへ申告してよい(ここではHPを減らさない)。
     public bool NetPrecheckDamage(bool bypassInvincibleMode, string reason)
     {
+        CardWeapons.IncomingReason = reason; // 2026-12-03: JOIN でも MIRROR SHIELD(防いだのが弾か)/ DEFLECT PACT(のけぞり)が被弾の元を見る(以前は TryDamagePlayer だけが入れていた)
         if (IsGameOver) return false;
+        if (NetMatch.TimeUpFrozen) return false; // 2026-12-03: VERSUS の時間切れの後(結果まで)は申告しない
         if (PresentationDamageLock) { FreezeDiagnostics.LogEvent($"[Damage] Ignored(PresentationDamageLock) reason={reason} (net claim)"); return false; }
         if (!bypassInvincibleMode && InvincibleMode) return false;
         if (CardInvincibleActive && !IsFallReason(reason)) return false;

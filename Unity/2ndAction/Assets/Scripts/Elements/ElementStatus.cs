@@ -57,10 +57,10 @@ public class ElementStatus : MonoBehaviour
     {
         switch (kind)
         {
-            case NetElementFx.StateKind.Burn: bool fresh = burnLeft <= 0f; burnLeft = Mathf.Max(burnLeft, seconds); if (fresh) ElementVfx.BurnApplied(target); break;
+            case NetElementFx.StateKind.Burn: if (burnLeft > 0f && burnDps > 0f) break; bool fresh = burnLeft <= 0f; burnLeft = Mathf.Max(burnLeft, seconds); if (fresh) ElementVfx.BurnApplied(target); break; // 2026-12-03: 自分(JOIN)の炎上の継続中は延ばさない
             case NetElementFx.StateKind.Chill: chillLeft = Mathf.Max(chillLeft, seconds); chillSlow = Mathf.Max(chillSlow, 0.01f); ElementVfx.ChillApplied(target, false); break;
             case NetElementFx.StateKind.Freeze: freezeLeft = Mathf.Max(freezeLeft, seconds); ElementVfx.ChillApplied(target, true); break;
-            case NetElementFx.StateKind.Bleed: bool fb = bleedLeft <= 0f; bleedLeft = Mathf.Max(bleedLeft, seconds); if (fb) ElementVfx.BleedApplied(target); break;
+            case NetElementFx.StateKind.Bleed: if (bleedLeft > 0f && bleedDps > 0f) break; bool fb = bleedLeft <= 0f; bleedLeft = Mathf.Max(bleedLeft, seconds); if (fb) ElementVfx.BleedApplied(target); break;
             case NetElementFx.StateKind.Charged: MarkCharged(seconds); ElementVfx.StrikeImpact(target, Mathf.Max(1, tier)); break;
             case NetElementFx.StateKind.Wind: MarkWind(seconds); ElementVfx.WindHit(target); break;
         }
@@ -121,7 +121,23 @@ public class ElementStatus : MonoBehaviour
         Notify(NetElementFx.StateKind.Burn, burnLeft, ElementType.Fire);
     }
 
-    public void AddShock(float seconds) { shockLeft = Mathf.Max(shockLeft, seconds); }
+    public void AddShock(float seconds) { shockLeft = Mathf.Max(shockLeft, seconds); if (Proxy) NetCardProxy.SendControl(target, NetCardProxy.Control.Shock, 0f, seconds); }
+
+    // 2026-12-03: JOIN の端末で、自分のカードの状態を敵の写しに付けた = 行動を遅く/止める分を HOST の本物へ送る
+    bool Proxy => target != null && NetCardProxy.Routes(target);
+    // HOST: JOIN が決めた冷気/凍結(重ねの数え・凍結するかは JOIN の端末で決めた。HOST は範囲を抑えて入れるだけ)
+    public void ApplyRemoteChill(float slow, float seconds)
+    {
+        chillSlow = Mathf.Max(chillLeft > 0f ? chillSlow : 0f, slow);
+        chillLeft = Mathf.Max(chillLeft, seconds);
+        Notify(NetElementFx.StateKind.Chill, chillLeft, ElementType.Ice);
+    }
+    public void ApplyRemoteFreeze(float seconds)
+    {
+        if (seconds <= freezeLeft) return;
+        freezeLeft = seconds;
+        Notify(NetElementFx.StateKind.Freeze, freezeLeft, ElementType.Ice);
+    }
 
     // 2026-10-30(視認性): 見た目だけの状態。落雷を受けた直後の「帯電」/ 風刃・竜巻を受けた直後の「風」(性能には関係しない)
     float chargedLeft, windLeft;
@@ -146,12 +162,14 @@ public class ElementStatus : MonoBehaviour
         chillSlow = Mathf.Max(chillLeft > 0f ? chillSlow : 0f, slow);
         chillLeft = Mathf.Max(chillLeft, duration);
         Notify(NetElementFx.StateKind.Chill, chillLeft, ElementType.Ice);
+        if (Proxy) NetCardProxy.SendControl(target, NetCardProxy.Control.Chill, SlowNow, chillLeft);
         if (freezeLeft > 0f || freezeStacks <= 0) return false;
         chillStacks++;
         if (chillStacks < freezeStacks) return false;
         chillStacks = 0;
         freezeLeft = freezeDuration;
         Notify(NetElementFx.StateKind.Freeze, freezeLeft, ElementType.Ice);
+        if (Proxy) NetCardProxy.SendControl(target, NetCardProxy.Control.Freeze, 0f, freezeLeft);
         return true;
     }
 
@@ -196,8 +214,9 @@ public class ElementStatus : MonoBehaviour
                 if (target == null || !ElementSystem.IsAlive(target)) { if (burnLeft > 0f) DiedBurning = true; Clear(); return; }
             }
             burnLeft = Mathf.Max(0f, burnLeft - dt);
-            if (burnLeft <= 0f) burnStacks = 0;
+            if (burnLeft <= 0f) { burnStacks = 0; burnDps = 0f; }
             bleedLeft = Mathf.Max(0f, bleedLeft - dt);
+            if (bleedLeft <= 0f) bleedDps = 0f;
         }
         else tick = 0f;
         UpdateMarker();

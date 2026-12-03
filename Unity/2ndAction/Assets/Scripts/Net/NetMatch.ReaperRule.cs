@@ -27,7 +27,7 @@ public partial class NetMatch
     public static int ReaperRemoteStrikes { get; private set; } // 確認用
     public static bool HostReaperStrikeRemote(Transform target, int amount, string source)
     {
-        if (Instance == null || !NetCombat.Authority || target == null) return false;
+        if (Instance == null || !NetCombat.Authority || target == null || TimeUpFrozen) return false;
         foreach (NetPlayer p in NetPlayer.All)
         {
             if (p == null || p.IsOwner || p.Avatar == null || p.Avatar.transform != target) continue;

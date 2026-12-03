@@ -72,7 +72,7 @@ public static partial class CardProcs
     {
         var gm = GM; var pc = PlayerController.Instance;
         if (gm == null || pc == null || gm.IsGameOver || info == null) return;
-        if (NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority) return; // HP を持つ端末だけ
+        if (NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority && !NetCardProxy.Active) return; // HP を持つ端末だけ(2026-12-03: JOIN も判定し、結果を NetCardProxy で HOST へ)
         victim = Normalize(victim);
         if (victim == null || !ElementSystem.IsAlive(victim)) return;
         ComboOnHit(victim, info, attack, damage); // COMBO(2026-10-06): 発生源を見て、COMBO 由来からは出さない
@@ -279,7 +279,7 @@ public static partial class CardProcs
                 {
                     float dx = at.x - pe.transform.position.x;
                     float step = Mathf.Sign(dx) * Mathf.Min(Mathf.Abs(dx), TornadoPull(lv));
-                    if (Mathf.Abs(step) > 0.02f) { pe.transform.position += new Vector3(step, 0f, 0f); TornadoPulls++; }
+                    if (Mathf.Abs(step) > 0.02f) { if (NetCardProxy.Routes(pe)) NetCardProxy.Push(pe, step); else pe.transform.position += new Vector3(step, 0f, 0f); TornadoPulls++; } // 2026-12-03: JOIN は HOST へ
                 }
             }
             yield return new WaitForSeconds(0.4f);
@@ -322,7 +322,7 @@ public static partial class CardProcs
     public static void TrySonicSlash(PlayerController pc, int lv)
     {
         if (pc == null || lv <= 0 || !Ready("sonic", 0.35f)) return;
-        if (NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority) return;
+        if (NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority && !NetCardProxy.Active) return; // 2026-12-03: JOIN の斬撃は写しに当たって命中の要求になる
         float sf = pc.SpeedFactor01(60f, 150f);
         float reach = 3f + 5f * sf + 0.2f * lv;
         const float speed = 22f;

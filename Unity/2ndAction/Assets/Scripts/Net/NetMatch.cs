@@ -135,6 +135,7 @@ public partial class NetMatch : MonoBehaviour
         StatClaimsSent = StatClaimsAccepted = StatClaimsRejected = StatHitsConfirmed = StatHostRemoteHits = 0;
         OnSceneResetPhase3();
         OnSceneResetRules2();
+        OnSceneResetTimeLimit();
     }
 
     void Log(string msg)
@@ -158,6 +159,7 @@ public partial class NetMatch : MonoBehaviour
 
         int local = NetCombat.LocalPlayerNumber;
         UpdateRules2(gm); // 2026-11-05: 脱出の通知・死神の乱入時間・予告
+        UpdateTimeLimit(gm, pc); // 2026-12-03: VERSUS の試合時間の上限(12分)
         TickCoopShare(gm);   // 2026-11-28: 退出/切断が確定した人を分配の人数から外す
         UpdateCoopCatchup(); // 2026-11-28: 大きく遅れた人の合流補助(HOST)
         if (NetCombat.Authority)
@@ -168,11 +170,11 @@ public partial class NetMatch : MonoBehaviour
             if (me.State == PState.Alive && (me.Hp != gm.Lives || me.MaxHp != gm.MaxLives)) { me.Hp = gm.Lives; me.MaxHp = gm.MaxLives; dirty = true; }
             bool choosing = gm.IsLocalNetHoldOpen; // 2026-11-24: 一時停止のメニューの間も「選択中」と同じ(自分だけ止まり、狙われない)
             if (me.Choosing != choosing) { if (!choosing) me.ChoiceEndedAt = Time.realtimeSinceStartup; me.Choosing = choosing; dirty = true; Log($"P{local} IsChoosingCard={choosing}"); HostOnChoosingChanged(me, choosing); }
-            if (me.State == PState.Alive) me.Distance = pc.DistanceExact;
+            if (me.State == PState.Alive && !DistanceFrozenByTime) me.Distance = pc.DistanceExact; // 2026-12-03: 時間切れの後は動かさない
             foreach (NetPlayer p in NetPlayer.All)
             {
                 if (p == null || p.IsOwner) continue;
-                if (recs.TryGetValue(p.PlayerNumber, out Rec r) && r.State == PState.Alive) r.Distance = p.RemoteDistance;
+                if (recs.TryGetValue(p.PlayerNumber, out Rec r) && r.State == PState.Alive && !DistanceFrozenByTime) r.Distance = p.RemoteDistance;
             }
             UpdatePhase3Host(gm, pc);
             syncTimer += Time.unscaledDeltaTime;
@@ -407,6 +409,9 @@ public partial class NetMatch : MonoBehaviour
                 HostHandleReviveRequest(pn, downPn);
                 break;
             }
+            case ReqTimeUp: // 2026-12-03 版 20
+                OnTimeUpReport(rec, r);
+                break;
             case ReqEscaped:
             {
                 r.ReadValueSafe(out double ed);
@@ -422,6 +427,7 @@ public partial class NetMatch : MonoBehaviour
         string reject = null;
         long key = ((long)kind << 32) | (uint)id;
         if (rec.State != PState.Alive) reject = $"not alive ({rec.State})";
+        else if (TimeUpFrozen) reject = "VERSUS time up (results pending)"; // 2026-12-03
         else if (!isFall && rec.Choosing) reject = "choosing card (paused in place)";
         else if (!isFall && Mode == MultiplayerGameMode.Coop && now < rec.ChoiceEndedAt + ChoiceExitGrace) { reject = $"just closed the card choice ({now - rec.ChoiceEndedAt:F2}s ago)"; ChoiceExitGraceRejects++; }
         else if (!isFall && now < rec.InvulnUntil) reject = $"invulnerable {rec.InvulnUntil - now:F2}s";
@@ -497,6 +503,7 @@ public partial class NetMatch : MonoBehaviour
             Rec rec = Get(p.PlayerNumber);
             if (rec == null || rec.State != PState.Alive) continue;
             if (rec.Choosing) continue; // カード選択中の人は被弾しない(2026-09-28)
+            if (TimeUpFrozen) continue;  // 2026-12-03: VERSUS の時間切れの後
             Vector3 pos = p.Avatar.transform.position;
             if (pos.x < sceneX0 || pos.x > sceneX1 || pos.y < sceneYMin || pos.y > sceneYMax) continue;
             float now = Time.realtimeSinceStartup;

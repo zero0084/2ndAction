@@ -454,6 +454,7 @@ public partial class NetAutoTest
             var rows = new System.Text.StringBuilder();
             if (NetMatch.Instance != null) foreach (var r in NetMatch.Instance.Records.Values) rows.Append($" P{r.Pn}:{r.State}:{r.FinalDistance:F1}/{r.Distance:F1}:k{r.Kills}:b{r.BossLastHits}");
             L($"NATRESULT run={natRunIndex} me=P{NetCombat.LocalPlayerNumber} kind={kind} shownMile={shown} walletShown={gm.TotalOwnedMile} savedMile={SaveStore.GetInt(GameManager.TotalMileKey, -1)} runMile={gm.RunMile} dist={gm.MaxDistanceExact:F1} hud={gm.HudDistanceExact:F1} lv={gm.Level} up={gm.UpgradeCount} kills={gm.EnemyKillCount} bkills={gm.BossKillCount} reason={gm.DeathReason} share={gm.MileShareCount} vs={(vsPay ? $"#{gm.VersusRank}/{gm.VersusPlayers} base={gm.VersusBaseMile} rank={gm.VersusRankMile} reaper={gm.VersusReaperMile}" : "-")} rows=[{rows.ToString().Trim()}] ops={natPressed}/{natDecisions}/miss{natMissed}");
+            LogTimeLimitAndProxy(role, "result");
             L($"REWARD mode={NetMatch.Mode} {RewardState(gm)}");
             NatSnap("result");
         }

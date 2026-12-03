@@ -32,7 +32,7 @@ public class NetAttackSync : MonoBehaviour
     const string MsgRequest = "OMM.AttackReq";    // JOIN→HOST: 弾がプレイヤーに当たって消えた
 
     const byte OpSpawn = 1, OpDespawn = 2;
-    const byte ReqConsume = 1;
+    const byte ReqConsume = 1, ReqErase = 2; // 2026-12-03 版 20: ReqErase = JOIN の WARD ORBIT が敵の弾を消す(HOST が確かめる)
     const int MaxVisuals = 6;
     const float StateSendRate = 20f;
     const float ActiveGrace = 0.6f;     // 判定が消えた直後の申告も有効とみなす猶予(通信遅延ぶん)
@@ -155,7 +155,7 @@ public class NetAttackSync : MonoBehaviour
 
     void OnSceneLoaded(UnityEngine.SceneManagement.Scene s, UnityEngine.SceneManagement.LoadSceneMode m)
     {
-        tracked.Clear();
+        tracked.Clear(); eraseAsked.Clear();
         byGoInstance.Clear();
         recentlyRemoved.Clear();
         container = null;
@@ -679,6 +679,53 @@ public class NetAttackSync : MonoBehaviour
         r.ReadValueSafe(out int id);
         if (seed != NetRunLauncher.ActiveRunSeed) return;
         if (op == ReqConsume) { Log($"consume request attackId={id} from JOIN (alive on host={(tracked.TryGetValue(id, out Tracked t) && t.Go != null)})"); ConsumeById(id, "touched JOIN player"); }
+        else if (op == ReqErase) HostErase(sender, id);
+    }
+
+    // 2026-12-03 HOST: JOIN の WARD ORBIT の弾消し。消せる弾(敵の火球、跳ね返った物は除く = 1人用と同じ)で、その人の分身の近くの物だけ
+    void HostErase(ulong sender, int id)
+    {
+        if (!NetSecurity.RateOk("erase", sender, 6)) { NetCardProxy.HostRejected++; Log($"erase attackId={id} from client {sender} rejected (rate)"); return; }
+        if (!NetCardProxy.Enabled || !tracked.TryGetValue(id, out Tracked t) || t.Go == null || t.ConsumedOnHost || t.Type != AType.Fireball) { NetCardProxy.HostRejected++; Log($"erase attackId={id} from client {sender} rejected (gone/not erasable)"); return; }
+        var fb = t.Go.GetComponent<FireballController>();
+        if (fb == null || fb.reflected) { NetCardProxy.HostRejected++; Log($"erase attackId={id} from client {sender} rejected (already reflected)"); return; }
+        Vector3 avatar = Vector3.zero; bool found = false;
+        foreach (NetPlayer p in NetPlayer.All) if (p != null && !p.IsOwner && p.OwnerClientId == sender && p.Avatar != null) { avatar = p.Avatar.transform.position + Vector3.up * 0.9f; found = true; break; }
+        float d = found ? Vector2.Distance(avatar, t.Go.transform.position) : float.MaxValue;
+        if (d > NewCards.WardOrbitReach + NetCardProxy.EraseReachSlack) { NetCardProxy.HostRejected++; Log($"erase attackId={id} rejected: {d:F1}m from the sender's avatar"); return; }
+        t.ConsumedOnHost = true;
+        NetCardProxy.HostErase++;
+        Log($"erase attackId={id} by WARD ORBIT of client {sender} ({d:F1}m)");
+        Destroy(t.Go);
+    }
+
+    // 2026-12-03 JOIN: WARD ORBIT が消す弾を写しから選んで HOST へ頼む(消えるのは HOST の確定 = 消滅の知らせで。断られたら弾は残る)
+    readonly HashSet<int> eraseAsked = new HashSet<int>();
+    public static bool JoinRequestErase(Vector3 center, float reach, out Vector3 at)
+    {
+        at = center;
+        var s = Instance;
+        if (s == null || !NetCombat.Replica || NetSession.Manager == null) return false;
+        Tracked best = null; float bd = reach;
+        foreach (var t in s.tracked.Values)
+        {
+            if (t.Type != AType.Fireball || t.Puppet == null || !t.Puppet.activeInHierarchy || t.LocallyConsumed || s.eraseAsked.Contains(t.Id)) continue;
+            float d = Vector2.Distance(t.Puppet.transform.position, center);
+            if (d < bd) { bd = d; best = t; }
+        }
+        if (best == null) return false;
+        if (s.eraseAsked.Count > 256) s.eraseAsked.Clear();
+        s.eraseAsked.Add(best.Id);
+        at = best.Puppet.transform.position;
+        using (var w = new FastBufferWriter(16, Allocator.Temp))
+        {
+            w.WriteValueSafe(NetRunLauncher.ActiveRunSeed);
+            w.WriteValueSafe(ReqErase);
+            w.WriteValueSafe(best.Id);
+            NetStats.SendNamed(NetSession.Manager.CustomMessagingManager, MsgRequest, NetworkManager.ServerClientId, w, NetworkDelivery.ReliableSequenced);
+        }
+        Log($"erase request attackId={best.Id} ({bd:F1}m) -> HOST");
+        return true;
     }
 
     // ---------------- JOIN ----------------

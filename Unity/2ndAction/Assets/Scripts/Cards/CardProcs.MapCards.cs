@@ -12,7 +12,7 @@ public static partial class CardProcs
     {
         int lv = Lv(EffectType.ShieldBurstLevel);
         if (lv <= 0 || pc == null) return;
-        if (NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority) return; // HP を持つ端末だけ
+        if (NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority && !NetCardProxy.Active) return; // HP を持つ端末だけ(2026-12-03: JOIN も。ダメージは NetCardProxy で HOST へ)
         lv = Mathf.Min(lv, 9);
         if (Time.time - shieldBurstAt < MapCardRules.ShieldBurstInterval(lv)) return;
         shieldBurstAt = Time.time;

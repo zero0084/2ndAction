@@ -23,17 +23,18 @@ public static partial class ElementSystem
     // 判定の乱数(テストで固定できるように分けておく)
     public static System.Func<float> Roll = () => Random.value;
 
-    static bool Authoritative => !(NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority);
+    // 2026-12-03: JOIN も自分のカードの判定をする(敵の写しに対して。結果は NetCardProxy が HOST へ送る)
+    static bool Authoritative => !(NetRunLauncher.IsMultiplayerRun && NetSession.IsActive && !NetCombat.Authority) || NetCardProxy.Active;
 
     public static bool IsAlive(Component c)
     {
         if (c == null || !c.gameObject.activeInHierarchy) return false;
         switch (c)
         {
-            case EnemyController e: return !e.IsDyingOrReplica;
-            case WildBossBase b: return !b.IsDead && !b.NetPuppet;
-            case DragonController d: return !d.IsDead && !d.NetPuppet;
-            case MajinController m: return !m.IsDead && !m.NetPuppet;
+            case EnemyController e: return !e.IsDyingOrReplica || (NetCardProxy.Active && NetCardProxy.PuppetAlive(e));
+            case WildBossBase b: return !b.IsDead && (!b.NetPuppet || NetCardProxy.Active);
+            case DragonController d: return !d.IsDead && (!d.NetPuppet || NetCardProxy.Active);
+            case MajinController m: return !m.IsDead && (!m.NetPuppet || NetCardProxy.Active);
         }
         return false;
     }
@@ -283,6 +284,15 @@ public static partial class ElementSystem
         if (victim == null || dmg <= 0 || !IsAlive(victim)) return;
         dmg = MapCardRules.ElementDamageOnBroken(victim, dmg, element); // 2026-11-06 BREAK DOMINION: BREAK 中の敵へ属性の威力
         MapCardRules.NoteHit(victim); // BREAK 中に倒したか(撃破の報酬)
+        // 2026-12-03: JOIN の端末の敵の写しへのダメージは HOST へ送る(HOST が本物へ掛け、撃破はこの人。この端末の倍率は掛け終えた値)
+        if (NetCardProxy.Routes(victim)) { NetCardProxy.Quiet(victim, dmg, element); ElementDamage += dmg; ElementTelemetry.OnDamage(element, dmg, false); return; }
+        DealQuietCore(victim, dmg, element);
+    }
+
+    // 本物の敵へ静かなダメージ(シングル/HOST。HOST は JOIN から届いた分もここ = JOIN の端末で倍率を掛け終えた値)
+    public static void DealQuietCore(Component victim, int dmg, ElementType element)
+    {
+        if (victim == null || dmg <= 0 || !IsAlive(victim)) return;
         Vector3 at = CenterOf(victim);
         bool dealt = false;
         switch (victim)

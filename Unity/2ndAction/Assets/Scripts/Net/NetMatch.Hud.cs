@@ -88,6 +88,9 @@ public partial class NetMatch
             if (me != null && me.State == PState.Eliminated) DrawCenterNote("ELIMINATED", ReaperOutSub(me), k, 0.62f, new Color(1f, 0.55f, 0.5f));
             DrawReaperBanner(k);
         }
+        // 2026-12-03: VERSUS の時間切れ(結果が出るまで)。生存者は時間切れの瞬間の距離を出す
+        if (Mode == MultiplayerGameMode.Versus && timeUpLocal && me != null && me.State == PState.Alive)
+            DrawCenterNote("TIME UP", $"{System.Math.Floor(timeUpLocalDistance):N0} m", k, 0.62f, UiTheme.Mile);
         PadNav.EndLayer(padLayer);
     }
 
@@ -112,6 +115,9 @@ public partial class NetMatch
         string head = (Mode == MultiplayerGameMode.Coop ? "CO-OP " : "VERSUS ") + recs.Count + "P" + (all ? "" : "  · " + rows.Count);
         if (Mode == MultiplayerGameMode.Versus && reaperLeft >= 0f) head += $"   REAPER {Mathf.FloorToInt(reaperLeft / 60f)}:{Mathf.FloorToInt(reaperLeft % 60f):00}";
         else if (Mode == MultiplayerGameMode.Versus && WorldProgress.IsTriggered("death_100k")) head += "   REAPER!";
+        float tleft = MatchLeft; // 2026-12-03: VERSUS の試合時間の上限の残り
+        if (Mode == MultiplayerGameMode.Versus && tleft >= 0f) { int ts = Mathf.CeilToInt(tleft); head += $"   TIME {ts / 60}:{ts % 60:00}"; }
+        HudStyle.Fit(hs, head, w - pad * 2f, Mathf.RoundToInt(8f * k));
         HudStyle.Text(new Rect(panel.x + pad + 2f * k, panel.y + pad, w - pad * 2f, headH), head, hs, HudStyle.Label);
 
         float y = panel.y + pad + headH;
@@ -270,6 +276,7 @@ public partial class NetMatch
             int sec = Mathf.CeilToInt(reaperLeft);
             sub = Loc.Ready(LocPendingReview.ReaperInSeconds) ? Loc.F(LocPendingReview.ReaperInSeconds, sec) : $"{sec}s";
         }
+        if (head == null && TimeLimitWarnActive(now, out int tsec)) { head = "TIME LIMIT"; sub = $"{tsec}s"; } // 2026-12-03: 試合時間の上限の予告
         if (head == null) return;
         Rect safe = StableSafeArea.Rect;
         float top = Screen.height - (safe.y + safe.height);
@@ -288,5 +295,24 @@ public partial class NetMatch
         var ss = HudStyle.LabelStyle(Mathf.RoundToInt(15f * k), TextAnchor.MiddleCenter);
         HudStyle.Fit(ss, sub, w - 20f * k, Mathf.RoundToInt(9f * k));
         HudStyle.Text(new Rect(r.x + 10f * k, r.y + 38f * k, w - 20f * k, 26f * k), sub, ss, Color.white);
+    }
+
+    // 2026-12-03: 試合時間の上限の予告(残り 60/30/10 秒になった時に数秒だけ。死神の予告と同じ欄)
+    int timeWarnLast = int.MaxValue; float timeWarnAt = -99f;
+    bool TimeLimitWarnActive(float now, out int sec)
+    {
+        sec = 0;
+        float left = MatchLeft;
+        if (left < 0f || timeUpLocal) return false;
+        int[] marks = MultiplayerRules.I.versusLimitWarnSeconds;
+        if (marks != null)
+            foreach (int m in marks)
+            {
+                if (timeLimitSec > 0 && m >= timeLimitSec) continue;
+                if (left <= m && m < timeWarnLast) { timeWarnLast = m; timeWarnAt = now; Log($"TIME LIMIT warning {m}s (left {left:F1}s)"); if (AudioManager.Instance != null) AudioManager.Instance.PlaySe(SeId.EnemyTelegraph); break; }
+            }
+        if (now - timeWarnAt >= MultiplayerRules.I.reaperWarnShowSeconds) return false;
+        sec = Mathf.CeilToInt(left);
+        return true;
     }
 }

@@ -1379,6 +1379,7 @@ public partial class NetAutoTest : MonoBehaviour
         { var g = GameManager.Instance; if (g != null) L($"REWARD mode={NetMatch.Mode} {RewardState(g)}"); } // 2026-10-15: 協力の MILE の分配
         L($"SUMMARY reason={reason} role={role} exceptions={exceptions} errors={errors} remoteShownSeconds={remoteShownSeconds} maxStepErr={totalMaxStepErr:F3} maxStep={totalMaxStep:F3} backSteps={totalBackSteps}/{totalFrames} sigA={sigA} sigB={sigB} sigC={sigC} ping avg={NetStats.SessionAvgPingMs:F0} max={NetStats.SessionMaxPingMs:F0} sim={NetLatencySim.DelayMs}");
         L($"SISDMG role={role} {SisterDamageAudit.Summary()} moves={ReaperSisterBoss.TotalMoves} sisAlive={ReaperSisterBoss.StatAliveSeconds:F1} sisBroken={ReaperSisterBoss.StatBrokenSeconds:F1} shieldBlocksAll={GameManager.ShieldBlocks}"); // 2026-11-29 ②
+        LogTimeLimitAndProxy(role, "end");
         L($"PRESSAUDIT role={role} swingCycle={PlayerAttackInfo.SwingCycle} cycled={PlayerAttackInfo.SwingCycled} {PlayerAttackInfo.PressAuditSummary()}"); // 2026-11-29 ③
         Invoke(nameof(Quit), 1f);
     }
@@ -1420,6 +1421,12 @@ public partial class NetAutoTest : MonoBehaviour
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #endif
+    }
+    // 2026-12-03: 時間切れ/カードの代理の確認。ランの終わり(NATRESULT)と試験の終わり(ホームへ戻った後は数が戻っている)の両方で出す
+    public void LogTimeLimitAndProxy(string role, string at)
+    {
+        { var tm = NetMatch.Instance; if (tm != null) { var sb2 = new System.Text.StringBuilder(); foreach (var rr in tm.Results) sb2.Append($"#{rr.Rank}:P{rr.Pn}:{rr.Distance:F1}:{rr.State}:{rr.RankBonus + rr.ReaperBonus:F3} "); var gmx = GameManager.Instance; L($"TIMELIMIT at={at} role={role} me=P{NetCombat.LocalPlayerNumber} mode={NetMatch.Mode} limit={tm.TimeLimitSeconds} timeUp={tm.TimeUp} byTime={tm.EndedByTimeLimit} reports={tm.TimeUpReportsAccepted} clamped={tm.TimeUpReportsClamped} rejected={tm.TimeUpReportsRejected} fallbacks={tm.TimeUpFallbacks} reason={(gmx != null ? gmx.DeathReason : "?")} versusPaid={(gmx != null && gmx.VersusPaySet)} versusTotal={(gmx != null ? gmx.VersusTotalMile : -1)} results=[{sb2.ToString().Trim()}]"); } } // 2026-12-03 VERSUS の試合時間の上限
+        L($"CARDPROXY at={at} role={role} me=P{NetCombat.LocalPlayerNumber} {NetCardProxy.Summary()} burn={ElementSystem.BurnProcs} chill={ElementSystem.ChillProcs} freeze={ElementSystem.FreezeProcs} bolt={ElementSystem.LightningProcs} wind={ElementSystem.WindBlades} bleed={ElementSystem.BleedProcs} elemDmg={ElementSystem.ElementDamage} bulletsErased={CardWeapons.BulletsErased} reflects={CardWeapons.Reflects} pushes={CardWeapons.Pushes} tornadoPulls={CardProcs.TornadoPulls} shieldBlocks={GameManager.ShieldBlocks}"); // 2026-12-03 JOIN のカードの効果
     }
 }
 #endif
