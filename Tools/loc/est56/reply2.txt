@@ -1,0 +1,54 @@
+11450	[fa]	50 کارت جدید اضافه کردیم و تعداد کل کارت‌ها به 200 رسید. امکان FINAL EVOLUTION برای همهٔ کارت‌ها وجود دارد (فقط در حالت تک‌نفره).
+11451	[fa]	در حالت چندنفره، اکنون مقادیر Lv کارت‌هایی که دشمنان را قوی‌تر می‌کنند (مانند TOUGH ENEMIES) از همهٔ بازیکنان با هم جمع می‌شوند. شکست دادن دشمنان قوی‌تر نیز پاداش بیشتری دارد.
+11452	[fa]	برای VERSUS محدودیت زمانی 12 دقیقه‌ای در نظر گرفتیم. اکنون می‌توانید انتخاب کنید که دروگر مرگ پس از 5 یا 10 دقیقه ظاهر شود یا اصلاً ظاهر نشود. مسافت طی‌شده برای هر بازیکن جداگانه ثبت می‌شود.
+11453	[fa]	در CO-OP، بازیکنانی که از هم‌تیمی‌های خود خیلی عقب می‌مانند، اکنون به‌طور خودکار به نزدیکی آن‌ها منتقل می‌شوند. پایداری حالت چندنفره نیز بهبود یافته است.
+11454	[fa]	مقدار MILE دریافتی از شکست دادن دشمنان و باس‌ها را افزایش دادیم.
+11455	[fa]	نام سیاه‌چال نهایی را به «راه پایان» تغییر دادیم و فاصلهٔ بین رویارویی با باس‌ها و پاداش‌ها را تنظیم کردیم.
+11456	[fa]	با تکمیل آموزش اکنون 5,000 MILE دریافت می‌کنید که برای 10 بار قرعه‌کشی گاچا کافی است. بازیکنانی که قبلاً آموزش را تکمیل کرده‌اند نیز این پاداش را دریافت خواهند کرد.
+11457	[fa]	اکنون منظرهٔ آخرین نقشه‌ای که در آن دویده‌اید، به‌عنوان پس‌زمینهٔ صفحهٔ عنوان نمایش داده می‌شود.
+11458	[fa]	رابط کاربری و کنترل‌های بازی را بهبود دادیم و خطاهای مختلفی را برطرف کردیم.
+11450	[fil]	Nagdagdag kami ng 50 bagong kard, kaya 200 na ang kabuuang bilang. Maaaring gamitin ang FINAL EVOLUTION sa lahat ng kard (sa solo play lamang).
+11451	[fil]	Sa multiplayer, pinagsasama na ngayon ang Lv ng mga kard ng lahat ng manlalaro na nagpapalakas sa mga kalaban (tulad ng TOUGH ENEMIES). Mas malaki rin ang gantimpala sa pagtalo sa mas malalakas na kalaban.
+11452	[fil]	May 12 minutong time limit na ang VERSUS. Maaari nang piliin kung darating ang Reaper pagkalipas ng 5 o 10 minuto, o hindi na ito darating. Hiwalay na itinatala ang distansyang natakbo ng bawat manlalaro.
+11453	[fil]	Sa CO-OP, awtomatikong inililipat na ngayon sa tabi ng mga teammate ang mga manlalarong napag-iiwanan nang malayo. Pinahusay din ang stability ng multiplayer.
+11454	[fil]	Dinagdagan ang MILE na nakukuha sa pagtalo sa mga kalaban at boss.
+11455	[fil]	Pinalitan ang pangalan ng huling dungeon ng “Daan sa Wakas”. Inayos din ang pagitan ng paglitaw ng mga boss at ang mga gantimpala.
+11456	[fil]	Makakakuha na ngayon ng 5,000 MILE sa pagtapos ng tutorial, sapat para sa 10 Gacha pull. Matatanggap din ang gantimpalang ito ng mga manlalarong nakatapos na ng tutorial.
+11457	[fil]	Ang tanawin mula sa huling mapang tinakbuhan mo ang ipinapakita na ngayong background ng title screen.
+11458	[fil]	Pinahusay ang interface at controls ng laro, at inayos ang iba't ibang bug.
+11450	[fr]	50 nouvelles cartes ont été ajoutées, portant leur nombre total à 200. Toutes les cartes peuvent bénéficier de FINAL EVOLUTION (en solo uniquement).
+11451	[fr]	En multijoueur, les valeurs de Lv des cartes qui renforcent les ennemis (comme TOUGH ENEMIES) sont désormais cumulées entre tous les joueurs. Vaincre des ennemis plus puissants rapporte également de meilleures récompenses.
+11452	[fr]	VERSUS dispose désormais d'une limite de temps de 12 minutes. Vous pouvez choisir que la Faucheuse apparaisse après 5 ou 10 minutes, ou désactiver son apparition. La distance parcourue est enregistrée séparément pour chaque joueur.
+11453	[fr]	En CO-OP, les joueurs qui prennent beaucoup de retard sont désormais automatiquement replacés près de leurs coéquipiers. La stabilité du mode multijoueur a également été améliorée.
+11454	[fr]	La quantité de MILE obtenue en battant les ennemis et les boss a été augmentée.
+11455	[fr]	Le donjon final a été renommé « Route vers la fin ». Les intervalles entre les apparitions des boss et les récompenses ont également été ajustés.
+11456	[fr]	Terminer le tutoriel rapporte désormais 5,000 MILE, de quoi effectuer 10 tirages de gacha. Les joueurs ayant déjà terminé le tutoriel recevront également cette récompense.
+11457	[fr]	L'écran titre affiche désormais en arrière-plan le paysage de la dernière zone que vous avez parcourue.
+11458	[fr]	L'interface et les commandes ont été améliorées, et divers bugs ont été corrigés.
+11450	[hi]	50 नए कार्ड जोड़े गए हैं, जिससे अब कुल 200 कार्ड हो गए हैं। सभी कार्डों पर FINAL EVOLUTION का उपयोग किया जा सकता है (केवल एकल खिलाड़ी मोड में)।
+11451	[hi]	मल्टीप्लेयर में अब दुश्मनों को ताकतवर बनाने वाले कार्डों (जैसे TOUGH ENEMIES) के Lv सभी खिलाड़ियों के लिए जोड़ दिए जाते हैं। अधिक ताकतवर दुश्मनों को हराने पर इनाम भी बढ़ जाता है।
+11452	[hi]	VERSUS में अब 12 मिनट की समय सीमा है। आप चुन सकते हैं कि यमदूत 5 या 10 मिनट बाद आए, या बिल्कुल न आए। हर खिलाड़ी की तय की गई दूरी अलग से दर्ज होती है।
+11453	[hi]	CO-OP में साथियों से बहुत पीछे रह जाने वाले खिलाड़ियों को अब अपने आप उनके पास पहुँचा दिया जाता है। मल्टीप्लेयर की स्थिरता भी बेहतर की गई है।
+11454	[hi]	दुश्मनों और बॉस को हराने पर मिलने वाले MILE की मात्रा बढ़ाई गई है।
+11455	[hi]	अंतिम कालकोठरी का नाम बदलकर «अंत की राह» कर दिया गया है। बॉस के आने के बीच का अंतराल और इनाम भी बदले गए हैं।
+11456	[hi]	ट्यूटोरियल पूरा करने पर अब 5,000 MILE मिलेंगे, जो 10 गाचा ड्रॉ के लिए पर्याप्त हैं। पहले ही ट्यूटोरियल पूरा कर चुके खिलाड़ियों को भी यह इनाम मिलेगा।
+11457	[hi]	अब शीर्षक स्क्रीन की पृष्ठभूमि में उस मैप का दृश्य दिखाई देगा जिसमें आपने पिछली बार दौड़ लगाई थी।
+11458	[hi]	गेम के इंटरफ़ेस और नियंत्रण को बेहतर बनाया गया है तथा विभिन्न त्रुटियाँ ठीक की गई हैं।
+11450	[id]	50 kartu baru telah ditambahkan, sehingga totalnya kini menjadi 200 kartu. Semua kartu mendukung FINAL EVOLUTION (hanya dalam mode solo).
+11451	[id]	Dalam mode multipemain, Lv kartu yang memperkuat musuh (seperti TOUGH ENEMIES) dari semua pemain kini dijumlahkan. Mengalahkan musuh yang lebih kuat juga memberikan hadiah yang lebih besar.
+11452	[id]	VERSUS kini memiliki batas waktu 12 menit. Kamu dapat memilih agar Malaikat Maut muncul setelah 5 atau 10 menit, atau tidak muncul sama sekali. Jarak lari setiap pemain dicatat secara terpisah.
+11453	[id]	Dalam CO-OP, pemain yang tertinggal jauh kini otomatis dipindahkan ke dekat rekan satu tim. Stabilitas mode multipemain juga telah ditingkatkan.
+11454	[id]	Jumlah MILE yang diperoleh dengan mengalahkan musuh dan bos telah ditingkatkan.
+11455	[id]	Nama dungeon terakhir telah diubah menjadi “Jalan Menuju Akhir”. Jarak antar kemunculan bos dan hadiahnya juga telah disesuaikan.
+11456	[id]	Menyelesaikan tutorial kini memberikan 5,000 MILE, cukup untuk 10 kali gacha. Pemain yang sudah menyelesaikan tutorial sebelumnya juga akan menerima hadiah ini.
+11457	[id]	Layar judul kini menampilkan pemandangan dari peta tempat kamu terakhir berlari sebagai latar belakang.
+11458	[id]	Tampilan dan kontrol permainan telah ditingkatkan, serta berbagai bug telah diperbaiki.
+11450	[it]	Abbiamo aggiunto 50 nuove carte, portando il totale a 200. Tutte le carte supportano FINAL EVOLUTION (solo in modalità giocatore singolo).
+11451	[it]	In multiplayer, i valori di Lv delle carte che potenziano i nemici (come TOUGH ENEMIES) vengono ora sommati tra tutti i giocatori. Sconfiggere nemici più forti garantisce anche ricompense maggiori.
+11452	[it]	VERSUS ha ora un limite di tempo di 12 minuti. Puoi scegliere se far apparire il Mietitore dopo 5 o 10 minuti, oppure disattivarne la comparsa. La distanza percorsa viene registrata separatamente per ogni giocatore.
+11453	[it]	In CO-OP, i giocatori che rimangono molto indietro vengono ora spostati automaticamente vicino ai compagni di squadra. Abbiamo inoltre migliorato la stabilità del multiplayer.
+11454	[it]	Abbiamo aumentato la quantità di MILE ottenuti sconfiggendo nemici e boss.
+11455	[it]	Abbiamo rinominato il dungeon finale «Strada della Fine» e rivisto gli intervalli tra le apparizioni dei boss e le ricompense.
+11456	[it]	Completare il tutorial ora garantisce 5,000 MILE, sufficienti per 10 estrazioni gacha. Anche i giocatori che hanno già completato il tutorial riceveranno questa ricompensa.
+11457	[it]	La schermata del titolo mostra ora come sfondo il paesaggio dell'ultima mappa in cui hai corso.
+11458	[it]	Abbiamo migliorato l'interfaccia e i comandi e corretto vari bug.

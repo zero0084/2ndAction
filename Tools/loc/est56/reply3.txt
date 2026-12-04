@@ -1,0 +1,54 @@
+11450	[km]	បានបន្ថែមកាតថ្មីចំនួន 50 សន្លឹក ដែលធ្វើឱ្យចំនួនកាតសរុបកើនដល់ 200 សន្លឹក។ កាតទាំងអស់អាចប្រើ FINAL EVOLUTION បាន (សម្រាប់ការលេងទោលប៉ុណ្ណោះ)។
+11451	[km]	ក្នុងការលេងច្រើននាក់ ឥឡូវនេះ Lv នៃកាតដែលធ្វើឱ្យសត្រូវកាន់តែខ្លាំង (ដូចជា TOUGH ENEMIES) របស់អ្នកលេងទាំងអស់ត្រូវបានបូកបញ្ចូលគ្នា។ ការកម្ចាត់សត្រូវដែលខ្លាំងជាងមុនក៏ផ្តល់រង្វាន់កាន់តែច្រើនផងដែរ។
+11452	[km]	ឥឡូវនេះ VERSUS មានពេលកំណត់ 12 នាទី។ អ្នកអាចជ្រើសរើសឱ្យមច្ចុរាជមកក្រោយ 5 ឬ 10 នាទី ឬមិនឱ្យមកទាល់តែសោះ។ ចម្ងាយរត់ត្រូវបានកត់ត្រាដាច់ដោយឡែកសម្រាប់អ្នកលេងម្នាក់ៗ។
+11453	[km]	ក្នុង CO-OP អ្នកលេងដែលរត់យឺតជាងមិត្តរួមក្រុមឆ្ងាយ នឹងត្រូវបានផ្លាស់ទីដោយស្វ័យប្រវត្តិទៅជិតមិត្តរួមក្រុម។ ស្ថិរភាពនៃការលេងច្រើននាក់ក៏ត្រូវបានកែលម្អផងដែរ។
+11454	[km]	បានបង្កើនចំនួន MILE ដែលទទួលបានពីការកម្ចាត់សត្រូវ និងបូស។
+11455	[km]	បានប្តូរឈ្មោះដុនជិនចុងក្រោយទៅជា «ផ្លូវទៅកាន់ទីបញ្ចប់» និងកែសម្រួលចន្លោះរវាងការជួបបូស និងរង្វាន់។
+11456	[km]	ឥឡូវនេះ ការបញ្ចប់ការណែនាំនឹងផ្តល់រង្វាន់ 5,000 MILE ដែលគ្រប់គ្រាន់សម្រាប់ការចាប់កាតតាមហ្គាចា 10 ដង។ អ្នកលេងដែលបានបញ្ចប់ការណែនាំរួចហើយក៏នឹងទទួលបានរង្វាន់នេះដែរ។
+11457	[km]	ឥឡូវនេះ ទេសភាពនៃផែនទីដែលអ្នកបានរត់ចុងក្រោយនឹងបង្ហាញជាផ្ទៃខាងក្រោយនៃអេក្រង់ចំណងជើង។
+11458	[km]	បានកែលម្អការបង្ហាញលើអេក្រង់ និងការគ្រប់គ្រងហ្គេម ព្រមទាំងជួសជុលបញ្ហាផ្សេងៗ។
+11450	[ko]	새로운 카드 50장을 추가하여 총 200장이 되었습니다. 모든 카드에서 FINAL EVOLUTION이 가능합니다(솔로 플레이 한정).
+11451	[ko]	멀티플레이에서 적을 강화하는 카드(TOUGH ENEMIES 등)의 Lv를 모든 플레이어의 것까지 합산하도록 변경했습니다. 더 강해진 적을 처치하면 보상도 늘어납니다.
+11452	[ko]	VERSUS에 12분의 제한 시간을 추가했으며, 사신 난입까지의 시간을 5분, 10분, 난입 없음 중에서 선택할 수 있게 되었습니다. 주행 거리는 플레이어별로 기록됩니다.
+11453	[ko]	CO-OP에서 팀원들보다 크게 뒤처지면 자동으로 팀원들 근처에 합류하도록 변경했습니다. 멀티플레이의 안정성도 개선했습니다.
+11454	[ko]	적과 보스를 처치할 때 획득하는 MILE을 늘렸습니다.
+11455	[ko]	마지막 던전의 이름을 「종언의 길」로 변경하고, 보스의 등장 간격과 보상을 조정했습니다.
+11456	[ko]	튜토리얼을 완료하면 이제 뽑기 10회분에 해당하는 5,000 MILE을 받을 수 있습니다. 이미 튜토리얼을 완료한 플레이어에게도 보상을 지급합니다.
+11457	[ko]	마지막으로 달린 맵의 풍경이 타이틀 화면의 배경에 표시되도록 변경했습니다.
+11458	[ko]	화면 표시와 조작성을 개선하고 다양한 오류를 수정했습니다.
+11450	[lo]	ໄດ້ເພີ່ມກາດໃໝ່ 50 ໃບ ເຮັດໃຫ້ມີກາດທັງໝົດ 200 ໃບ. ກາດທຸກໃບສາມາດໃຊ້ FINAL EVOLUTION ໄດ້ (ສະເພາະການຫຼິ້ນຄົນດຽວ).
+11451	[lo]	ໃນການຫຼິ້ນຫຼາຍຄົນ ຕອນນີ້ Lv ຂອງກາດທີ່ເຮັດໃຫ້ສັດຕູແຂງແກ່ງຂຶ້ນ (ເຊັ່ນ TOUGH ENEMIES) ຂອງຜູ້ຫຼິ້ນທຸກຄົນຈະຖືກລວມເຂົ້າກັນ. ການເອົາຊະນະສັດຕູທີ່ແຂງແກ່ງຂຶ້ນກໍຈະໄດ້ຮັບລາງວັນຫຼາຍຂຶ້ນ.
+11452	[lo]	ຕອນນີ້ VERSUS ມີເວລາຈຳກັດ 12 ນາທີ. ສາມາດເລືອກໃຫ້ຍົມທູດມາຫຼັງຈາກ 5 ຫຼື 10 ນາທີ ຫຼືບໍ່ໃຫ້ມາເລີຍ. ໄລຍະທາງທີ່ແລ່ນໄດ້ຈະຖືກບັນທຶກແຍກຕາມຜູ້ຫຼິ້ນແຕ່ລະຄົນ.
+11453	[lo]	ໃນ CO-OP ຜູ້ຫຼິ້ນທີ່ຕາມຫຼັງເພື່ອນຮ່ວມທີມຫຼາຍ ຈະຖືກຍ້າຍໄປໃກ້ເພື່ອນຮ່ວມທີມໂດຍອັດຕະໂນມັດ. ໄດ້ປັບປຸງຄວາມສະຖຽນຂອງການຫຼິ້ນຫຼາຍຄົນອີກດ້ວຍ.
+11454	[lo]	ໄດ້ເພີ່ມຈຳນວນ MILE ທີ່ໄດ້ຮັບຈາກການເອົາຊະນະສັດຕູ ແລະບອສ.
+11455	[lo]	ໄດ້ປ່ຽນຊື່ດັນເຈີ້ນສຸດທ້າຍເປັນ «ເສັ້ນທາງສູ່ຈຸດຈົບ» ແລະປັບໄລຍະຫ່າງລະຫວ່າງການພົບບອສ ພ້ອມທັງລາງວັນ.
+11456	[lo]	ຕອນນີ້ ເມື່ອຈົບບົດສອນຈະໄດ້ຮັບ 5,000 MILE ເຊິ່ງພຽງພໍສຳລັບການສຸ່ມກາຊາ 10 ຄັ້ງ. ຜູ້ຫຼິ້ນທີ່ຈົບບົດສອນແລ້ວກໍຈະໄດ້ຮັບລາງວັນນີ້ເຊັ່ນກັນ.
+11457	[lo]	ຕອນນີ້ ທິວທັດຂອງແຜນທີ່ທີ່ທ່ານແລ່ນຄັ້ງຫຼ້າສຸດຈະສະແດງເປັນພື້ນຫຼັງຂອງໜ້າຈໍຊື່ເກມ.
+11458	[lo]	ໄດ້ປັບປຸງການສະແດງຜົນເທິງໜ້າຈໍ ແລະການຄວບຄຸມເກມ ພ້ອມທັງແກ້ໄຂຂໍ້ຜິດພາດຕ່າງໆ.
+11450	[ms]	Sebanyak 50 kad baharu telah ditambah, menjadikan jumlah keseluruhan 200 kad. Semua kad boleh menggunakan FINAL EVOLUTION (dalam mod solo sahaja).
+11451	[ms]	Dalam mod berbilang pemain, Lv kad yang menguatkan musuh (seperti TOUGH ENEMIES) daripada semua pemain kini dijumlahkan. Menewaskan musuh yang lebih kuat juga memberikan ganjaran yang lebih besar.
+11452	[ms]	VERSUS kini mempunyai had masa 12 minit. Anda boleh memilih sama ada Malaikat Maut muncul selepas 5 atau 10 minit, atau tidak muncul langsung. Jarak larian direkodkan secara berasingan untuk setiap pemain.
+11453	[ms]	Dalam CO-OP, pemain yang ketinggalan jauh kini dipindahkan secara automatik ke tempat berhampiran rakan sepasukan. Kestabilan mod berbilang pemain juga telah dipertingkatkan.
+11454	[ms]	Jumlah MILE yang diperoleh dengan menewaskan musuh dan bos telah ditingkatkan.
+11455	[ms]	Nama dungeon terakhir telah ditukar kepada “Jalan ke Penghujung”. Jarak antara kemunculan bos dan ganjaran turut diselaraskan.
+11456	[ms]	Menyelesaikan tutorial kini memberikan 5,000 MILE, cukup untuk 10 cabutan Gacha. Pemain yang telah menyelesaikan tutorial sebelum ini juga akan menerima ganjaran tersebut.
+11457	[ms]	Skrin tajuk kini memaparkan pemandangan daripada peta tempat anda berlari kali terakhir sebagai latar belakang.
+11458	[ms]	Paparan dan kawalan permainan telah dipertingkatkan, serta pelbagai pepijat telah diperbaiki.
+11450	[my]	ကတ်အသစ် 50 ခု ထပ်ထည့်ထားသဖြင့် စုစုပေါင်း ကတ် 200 ရှိလာပါပြီ။ ကတ်အားလုံးတွင် FINAL EVOLUTION အသုံးပြုနိုင်ပါသည် (တစ်ဦးတည်းကစားရာတွင်သာ)။
+11451	[my]	အများနှင့်ကစားရာတွင် ရန်သူများကို ပိုအားကောင်းစေသော ကတ်များ (TOUGH ENEMIES စသည်) ၏ Lv ကို ကစားသူအားလုံးထံမှ ပေါင်းစပ်တွက်ချက်ပါသည်။ ပိုအားကောင်းလာသော ရန်သူများကို အနိုင်ယူလျှင် ဆုလာဘ်များလည်း ပိုရရှိပါမည်။
+11452	[my]	VERSUS တွင် 12 မိနစ် အချိန်ကန့်သတ်ချက် ထည့်သွင်းထားပါသည်။ သေမင်းကို 5 မိနစ် သို့မဟုတ် 10 မိနစ်အကြာတွင် ရောက်လာစေရန်၊ သို့မဟုတ် လုံးဝမရောက်လာစေရန် ရွေးချယ်နိုင်ပါပြီ။ ကစားသူတစ်ဦးစီ၏ ပြေးခဲ့သော အကွာအဝေးကို သီးခြားမှတ်တမ်းတင်ပါသည်။
+11453	[my]	CO-OP တွင် အသင်းဖော်များနှင့် အလွန်ဝေးကွာစွာ နောက်ကျကျန်ခဲ့ပါက အသင်းဖော်များအနီးသို့ အလိုအလျောက် ရွှေ့ပေးပါမည်။ အများနှင့်ကစားခြင်း၏ တည်ငြိမ်မှုကိုလည်း ပိုမိုကောင်းမွန်အောင် ပြုလုပ်ထားပါသည်။
+11454	[my]	ရန်သူများနှင့် ဘော့စ်များကို အနိုင်ယူသောအခါ ရရှိသည့် MILE ပမာဏကို တိုးမြှင့်ထားပါသည်။
+11455	[my]	နောက်ဆုံးဒန်ဂျင်၏ အမည်ကို «အဆုံးသို့သွားရာလမ်း» ဟု ပြောင်းလဲထားပြီး ဘော့စ်များ ပေါ်လာသည့် အကွာအဝေးနှင့် ဆုလာဘ်များကိုလည်း ပြင်ဆင်ထားပါသည်။
+11456	[my]	ကစားနည်းသင်ခန်းစာ ပြီးဆုံးပါက ဂါချာ 10 ကြိမ် ဖွင့်နိုင်မည့် 5,000 MILE ကို ရရှိပါမည်။ ကစားနည်းသင်ခန်းစာ ပြီးဆုံးထားပြီးသူများလည်း ဤဆုကို ရရှိပါမည်။
+11457	[my]	နောက်ဆုံးပြေးခဲ့သော မြေပုံ၏ ရှုခင်းကို ခေါင်းစဉ်မျက်နှာပြင်၏ နောက်ခံအဖြစ် ပြသပေးပါမည်။
+11458	[my]	မျက်နှာပြင်ပြသမှုနှင့် ဂိမ်းထိန်းချုပ်မှုကို ပိုမိုကောင်းမွန်အောင် ပြုလုပ်ထားပြီး ချို့ယွင်းချက်အမျိုးမျိုးကို ပြင်ဆင်ထားပါသည်။
+11450	[pl]	Dodano 50 nowych kart, dzięki czemu jest ich teraz łącznie 200. Wszystkie karty umożliwiają FINAL EVOLUTION (tylko w grze jednoosobowej).
+11451	[pl]	W trybie wieloosobowym Lv kart wzmacniających wrogów (takich jak TOUGH ENEMIES) są teraz sumowane ze wszystkich graczy. Pokonywanie silniejszych wrogów zapewnia również większe nagrody.
+11452	[pl]	W trybie VERSUS wprowadzono limit czasu wynoszący 12 minut. Możesz wybrać, czy Żniwiarz pojawi się po 5 lub 10 minutach, czy nie pojawi się wcale. Przebyty dystans jest rejestrowany osobno dla każdego gracza.
+11453	[pl]	W trybie CO-OP gracze, którzy zostaną daleko w tyle, są teraz automatycznie przenoszeni w pobliże członków drużyny. Poprawiono również stabilność gry wieloosobowej.
+11454	[pl]	Zwiększono ilość MILE zdobywanych za pokonywanie wrogów i bossów.
+11455	[pl]	Zmieniono nazwę ostatniego lochu na „Droga ku Końcowi” oraz dostosowano odstępy między pojawianiem się bossów i nagrody.
+11456	[pl]	Za ukończenie samouczka otrzymasz teraz 5,000 MILE, co wystarczy na 10 losowań w Gacha. Gracze, którzy już ukończyli samouczek, również otrzymają tę nagrodę.
+11457	[pl]	Tło ekranu tytułowego przedstawia teraz krajobraz z mapy, po której ostatnio biegłeś.
+11458	[pl]	Ulepszono interfejs i sterowanie oraz naprawiono różne błędy.

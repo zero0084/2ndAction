@@ -1,0 +1,6 @@
+[V] final: logo (x:320.00, y:136.00, width:640.00, height:160.00) prompt (x:76.80, y:532.50, width:1126.40, height:87.00) notice (x:18.00, y:18.00, width:200.00, height:54.00) inside=True apart=True
+[U] no mock: state idle result '' (Windows/dev APK: skipped or notplay)
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

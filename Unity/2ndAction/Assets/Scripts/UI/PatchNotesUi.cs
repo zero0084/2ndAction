@@ -25,6 +25,9 @@ public class PatchNotesUi : MonoBehaviour
         // 2026-11-15: 451〜454 は配っていない確認用の版 → Play で配る版(455)の項目にまとめ、ガチャの説明を確定版(最後に出発したマップ + 共通 30%)へ差し替え。
         //  番号は本番用の AAB の versionCode と同じにする(BuildAndroid.BuildProduction が違うと止める)
         // 2026-11-19: クローズドテストへ上げる AAB(458)の版。広告なしパスの購入・ログイン特典・クレジット。456/457 は配っていない確認用
+        // 2026-12-05: Google Play の正式公開の版(468)。459〜467 は配っていない確認用の版(Play の最後は 458)。文はエステルの確認済み
+        new Note { code = 468, date = "2026/12/05", changes = new[] {
+            LocNotes.N468a, LocNotes.N468b, LocNotes.N468c, LocNotes.N468d, LocNotes.N468e, LocNotes.N468f, LocNotes.N468g, LocNotes.N468h, LocNotes.N468i } },
         new Note { code = 458, date = "2026/11/19", changes = new[] {
             LocNotes.N458a, LocNotes.N458b, LocNotes.N458c } },
         new Note { code = 455, date = "2026/11/15", changes = new[] {
@@ -144,6 +147,16 @@ public static class LocNotes
     public const string N451c = "新しいバージョンがあるときに、更新をご案内するようになりました。更新しなくても、そのまま遊べます。"; // ID 11016
     public const string N451d = "カード合成の説明と結果を、スクロールして最後まで読めるようにしました。"; // ID 11017
     public const string N451e = "タイトル画面の文字を大きく、見やすくしました。"; // ID 11018
+    // 468(2026-12-05、Google Play の正式公開の版)。エステルの日本語の確認 56 の後の文
+    public const string N468a = "新しいカードを50枚追加し、全200枚になりました。すべてのカードで FINAL EVOLUTION が可能です（ソロプレイのみ）。"; // ID 11450
+    public const string N468b = "マルチプレイでは、敵を強くするカード（TOUGH ENEMIES など）の Lv が全員分合算されるようになりました。強くなった敵を倒すと、報酬も増えます。"; // ID 11451
+    public const string N468c = "VERSUS に12分の制限時間を設け、死神の乱入までの時間を5分・10分・乱入なしから選べるようにしました。走行距離はプレイヤーごとに記録されます。"; // ID 11452
+    public const string N468d = "CO-OP で仲間から大きく遅れると、自動で仲間の近くに合流するようになりました。マルチプレイの安定性も改善しました。"; // ID 11453
+    public const string N468e = "チュートリアルを完了すると、ガチャ10回分の5,000 MILE がもらえるようになりました。すでに完了している方にも報酬をお届けします。"; // ID 11456
+    public const string N468f = "敵やボスを倒したときにもらえる MILE を増やしました。"; // ID 11454
+    public const string N468g = "ラストダンジョンの名前を「終焉ノ路」に変更し、ボスの出現間隔と報酬を見直しました。"; // ID 11455
+    public const string N468h = "最後に走ったマップの風景が、タイトル画面の背景に表示されるようになりました。"; // ID 11457
+    public const string N468i = "画面表示や操作性を改善し、さまざまな不具合を修正しました。"; // ID 11458
     public const string N458a = "Android 版で、広告なしパス（買い切り）を購入できるようになりました。設定の「広告なしパス」から購入、または購入の復元ができます。"; // ID 11062
     public const string N458b = "Windows 版と、広告なしパスをお持ちの方は、毎日はじめてホームに入ったときに 5,000 MILE を受け取れるようになりました。"; // ID 11063
     public const string N458c = "制作クレジットを英語表記にそろえ、テストプレイヤーのお名前を追加しました。"; // ID 11064
@@ -153,5 +166,5 @@ public static class LocNotes
     public const string N450d = "95km から先の連戦の難しさを調整しました。"; // ID 11022
     public const string N450e = "中断したプレイを再開すると、撃破や BREAK の報酬が二重に加算されることがある不具合を修正しました。"; // ID 11023
     public const string ButtonNew = "NEW";
-    public static readonly string[] All = { Title, VersionLine, Changes, Known, N458a, N458b, N458c, N453a, N451a, N451b, N451c, N451d, N451e, N450a, N450b, N450c, N450d, N450e };
+    public static readonly string[] All = { Title, VersionLine, Changes, Known, N468a, N468b, N468c, N468d, N468e, N468f, N468g, N468h, N468i, N458a, N458b, N458c, N453a, N451a, N451b, N451c, N451d, N451e, N450a, N450b, N450c, N450d, N450e };
 }

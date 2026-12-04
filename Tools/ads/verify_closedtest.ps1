@@ -108,7 +108,8 @@ if ($Prefix -eq 'OneMoreMile_v') {
         $t = Get-Content $bt2 -Raw
         if ($t -match 'adsProfile=PRODUCTION') { Pass '本番広告の版(OMM_ADS_PROD はこのビルドの間だけ)' } else { Fail '本番広告の版ではありません' }
         if ($t -match 'interstitialUnit=ca-app-pub-2863190967263764/\d+ rewardedUnit=ca-app-pub-2863190967263764/\d+') { Pass '広告ユニットは本番の ID' } else { Fail '広告ユニットが本番の ID ではありません' }
-        if ($t -match 'noAdsPass=hidden') { Pass '広告なしパスの購入欄は出さない(既存の権利は保つ)' } else { Fail '広告なしパスの購入欄の設定が想定と違います' }
+        # 2026-12-05: 11-19 から広告なしパスは Play 決済へ接続済み(レシートの検証 OMM_IAP_TANGLE あり)→ 本番用は購入できる版が正しい
+        if ($t -match 'noAdsPass=purchase enabled' -and $t -match 'defines=.*OMM_IAP_TANGLE') { Pass '広告なしパスの購入・復元が有効(レシートの検証 OMM_IAP_TANGLE あり)' } else { Fail '広告なしパスの購入欄の設定が想定と違います(購入できる版・OMM_IAP_TANGLE を期待)' }
         if ($t -match 'signing=upload key') { Pass 'アップロード鍵で署名' } else { Fail 'アップロード鍵の署名ではありません' }
         if ($t -match 'developmentBuild=false debuggable=false') { Pass '開発版ではない' } else { Fail '開発版の設定です' }
     }

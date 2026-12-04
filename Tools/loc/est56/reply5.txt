@@ -1,0 +1,45 @@
+11450	[tr]	50 yeni kart eklendi ve toplam kart sayısı 200'e ulaştı. Tüm kartlarda FINAL EVOLUTION kullanılabilir (yalnızca tek oyunculu modda).
+11451	[tr]	Çok oyunculu modda, düşmanları güçlendiren kartların (TOUGH ENEMIES gibi) Lv değerleri artık tüm oyuncular için toplanıyor. Daha güçlü düşmanları yenmek daha fazla ödül kazandırıyor.
+11452	[tr]	VERSUS moduna 12 dakikalık süre sınırı eklendi. Azrail'in 5 veya 10 dakika sonra gelmesini ya da hiç gelmemesini seçebilirsiniz. Koşulan mesafe her oyuncu için ayrı ayrı kaydediliyor.
+11453	[tr]	CO-OP modunda takım arkadaşlarının çok gerisinde kalan oyuncular artık otomatik olarak takım arkadaşlarının yakınına taşınıyor. Çok oyunculu modun kararlılığı da iyileştirildi.
+11454	[tr]	Düşmanları ve boss'ları yenerek kazanılan MILE miktarı artırıldı.
+11455	[tr]	Son zindanın adı “Sona Giden Yol” olarak değiştirildi. Boss'ların ortaya çıkma aralıkları ve ödüller yeniden düzenlendi.
+11456	[tr]	Eğitimi tamamladığınızda artık 10 Gacha çekilişine yetecek 5,000 MILE kazanacaksınız. Eğitimi daha önce tamamlayan oyuncular da bu ödülü alacak.
+11457	[tr]	Artık son koştuğunuz haritanın manzarası başlık ekranının arka planında gösteriliyor.
+11458	[tr]	Arayüz ve oyun kontrolleri iyileştirildi, çeşitli hatalar giderildi.
+11450	[uk]	Додано 50 нових карток, тож їхня загальна кількість тепер становить 200. Для всіх карток доступна FINAL EVOLUTION (лише в одиночній грі).
+11451	[uk]	У багатокористувацькій грі тепер підсумовуються значення Lv карток усіх гравців, які посилюють ворогів (наприклад, TOUGH ENEMIES). За перемогу над сильнішими ворогами також нараховуються більші нагороди.
+11452	[uk]	У VERSUS запроваджено обмеження часу до 12 хвилин. Тепер можна вибрати, чи з'явиться Жнець через 5 або 10 хвилин, або повністю вимкнути його появу. Пройдена дистанція реєструється окремо для кожного гравця.
+11453	[uk]	У CO-OP гравці, які значно відстали від команди, тепер автоматично переміщуються ближче до товаришів по команді. Також покращено стабільність багатокористувацької гри.
+11454	[uk]	Збільшено кількість MILE, які можна отримати за перемогу над ворогами та босами.
+11455	[uk]	Останнє підземелля перейменовано на «Дорога до кінця». Також скориговано інтервали між появами босів і нагороди.
+11456	[uk]	За завершення навчання тепер нараховується 5,000 MILE, яких вистачить на 10 розіграшів у системі «Гача». Гравці, які вже завершили навчання, також отримають цю нагороду.
+11457	[uk]	На тлі титульного екрана тепер відображається краєвид останньої карти, якою ви бігли.
+11458	[uk]	Покращено інтерфейс і керування, виправлено різноманітні помилки.
+11450	[vi]	Đã thêm 50 thẻ mới, nâng tổng số thẻ lên 200. Tất cả các thẻ đều có thể sử dụng FINAL EVOLUTION (chỉ trong chế độ chơi đơn).
+11451	[vi]	Trong chế độ nhiều người chơi, Lv của các thẻ tăng sức mạnh cho địch (như TOUGH ENEMIES) từ tất cả người chơi giờ đây được cộng dồn. Hạ gục kẻ địch mạnh hơn cũng mang lại phần thưởng lớn hơn.
+11452	[vi]	VERSUS giờ đây có giới hạn thời gian 12 phút. Bạn có thể chọn để Tử Thần xuất hiện sau 5 hoặc 10 phút, hoặc không xuất hiện. Quãng đường chạy được ghi lại riêng cho từng người chơi.
+11453	[vi]	Trong CO-OP, người chơi bị bỏ lại quá xa giờ đây sẽ tự động được đưa đến gần đồng đội. Độ ổn định của chế độ nhiều người chơi cũng đã được cải thiện.
+11454	[vi]	Đã tăng lượng MILE nhận được khi hạ gục kẻ địch và boss.
+11455	[vi]	Đã đổi tên hầm ngục cuối thành “Đường Tới Hồi Kết”, đồng thời điều chỉnh khoảng cách giữa các lần xuất hiện của boss và phần thưởng.
+11456	[vi]	Hoàn thành hướng dẫn giờ đây sẽ nhận được 5,000 MILE, đủ cho 10 lượt quay Gacha. Những người chơi đã hoàn thành hướng dẫn trước đó cũng sẽ nhận được phần thưởng này.
+11457	[vi]	Phong cảnh của bản đồ mà bạn chạy gần đây nhất giờ đây được hiển thị làm hình nền của màn hình tiêu đề.
+11458	[vi]	Đã cải thiện giao diện và thao tác điều khiển, đồng thời sửa nhiều lỗi khác nhau.
+11450	[zh-Hans]	新增50张卡牌，卡牌总数达到200张。所有卡牌均可触发 FINAL EVOLUTION（仅限单人模式）。
+11451	[zh-Hans]	多人游戏中，所有玩家用于强化敌人的卡牌（如 TOUGH ENEMIES）的 Lv 现在会合并计算。击败强化后的敌人也能获得更多奖励。
+11452	[zh-Hans]	VERSUS 新增12分钟的时间限制，可选择死神在5分钟或10分钟后乱入，也可选择不乱入。奔跑距离按玩家分别记录。
+11453	[zh-Hans]	在 CO-OP 中，大幅落后于队友时，将自动移动到队友附近。同时改善了多人游戏的稳定性。
+11454	[zh-Hans]	提高了击败敌人和首领时获得的 MILE 数量。
+11455	[zh-Hans]	将最终地下城更名为“终焉之路”，并调整了首领的出现间隔和奖励。
+11456	[zh-Hans]	完成教程后，现在可获得5,000 MILE，相当于10次扭蛋所需的金额。已经完成教程的玩家也将获得此奖励。
+11457	[zh-Hans]	标题画面的背景现在会显示上一次奔跑的地图风景。
+11458	[zh-Hans]	优化了画面显示和操作体验，并修复了多项问题。
+11450	[zh-Hant]	新增50張卡牌，卡牌總數達到200張。所有卡牌皆可觸發 FINAL EVOLUTION（僅限單人模式）。
+11451	[zh-Hant]	多人遊戲中，所有玩家用於強化敵人的卡牌（如 TOUGH ENEMIES）的 Lv 現在會合併計算。擊敗強化後的敵人也能獲得更多獎勵。
+11452	[zh-Hant]	VERSUS 新增12分鐘的時間限制，可選擇死神在5分鐘或10分鐘後亂入，也可選擇不亂入。奔跑距離依玩家分別記錄。
+11453	[zh-Hant]	在 CO-OP 中，大幅落後於隊友時，將自動移動至隊友附近。同時改善了多人遊戲的穩定性。
+11454	[zh-Hant]	提高了擊敗敵人和首領時獲得的 MILE 數量。
+11455	[zh-Hant]	將最終地下城更名為「終焉之路」，並調整了首領的出現間隔和獎勵。
+11456	[zh-Hant]	完成教學後，現在可獲得5,000 MILE，相當於10次轉蛋所需的金額。已經完成教學的玩家也將獲得此獎勵。
+11457	[zh-Hant]	標題畫面的背景現在會顯示上一次奔跑的地圖風景。
+11458	[zh-Hant]	改善了畫面顯示與操作體驗，並修正了多項問題。

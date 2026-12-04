@@ -1,0 +1,54 @@
+11450	[pt-BR]	Adicionamos 50 novas cartas, chegando a um total de 200. Todas as cartas permitem usar FINAL EVOLUTION (apenas no modo solo).
+11451	[pt-BR]	No modo multiplayer, os valores de Lv das cartas que fortalecem os inimigos (como TOUGH ENEMIES) agora são somados entre todos os jogadores. Derrotar inimigos mais fortes também concede recompensas maiores.
+11452	[pt-BR]	VERSUS agora tem um limite de tempo de 12 minutos. Você pode escolher se o Ceifador aparece após 5 ou 10 minutos, ou se não aparece. A distância percorrida é registrada separadamente para cada jogador.
+11453	[pt-BR]	Em CO-OP, os jogadores que ficam muito para trás agora são transportados automaticamente para perto dos companheiros de equipe. Também melhoramos a estabilidade do modo multiplayer.
+11454	[pt-BR]	Aumentamos a quantidade de MILE recebidos ao derrotar inimigos e chefes.
+11455	[pt-BR]	Renomeamos a masmorra final para “Estrada para o Fim” e ajustamos os intervalos entre as aparições dos chefes e as recompensas.
+11456	[pt-BR]	Concluir o tutorial agora concede 5,000 MILE, o suficiente para 10 sorteios no Gacha. Os jogadores que já concluíram o tutorial também receberão essa recompensa.
+11457	[pt-BR]	A tela de título agora exibe como fundo a paisagem do último mapa em que você correu.
+11458	[pt-BR]	Melhoramos a interface e os controles e corrigimos diversos bugs.
+11450	[ro]	Au fost adăugate 50 de cărți noi, ajungând la un total de 200. Toate cărțile permit utilizarea FINAL EVOLUTION (doar în modul solo).
+11451	[ro]	În modul multiplayer, valorile Lv ale cărților care întăresc inamicii (precum TOUGH ENEMIES) sunt acum însumate de la toți jucătorii. Învingerea inamicilor mai puternici oferă și recompense mai mari.
+11452	[ro]	VERSUS are acum o limită de timp de 12 minute. Poți alege ca Secerătoarea să apară după 5 sau 10 minute ori să nu apară deloc. Distanța parcursă este înregistrată separat pentru fiecare jucător.
+11453	[ro]	În CO-OP, jucătorii care rămân mult în urmă sunt acum mutați automat în apropierea coechipierilor. A fost îmbunătățită și stabilitatea modului multiplayer.
+11454	[ro]	A fost mărită cantitatea de MILE obținută prin învingerea inamicilor și a boșilor.
+11455	[ro]	Temnița finală a fost redenumită „Drumul spre sfârșit”. Au fost ajustate și intervalele dintre aparițiile boșilor, precum și recompensele.
+11456	[ro]	Finalizarea tutorialului oferă acum 5,000 MILE, suficient pentru 10 extrageri Gacha. Jucătorii care au finalizat deja tutorialul vor primi și ei această recompensă.
+11457	[ro]	Fundalul ecranului de titlu afișează acum peisajul ultimei hărți pe care ai alergat.
+11458	[ro]	Au fost îmbunătățite interfața și comenzile și au fost remediate diverse erori.
+11450	[ru]	Добавлено 50 новых карт, теперь их общее количество составляет 200. Для всех карт доступна FINAL EVOLUTION (только в одиночной игре).
+11451	[ru]	В многопользовательской игре теперь суммируются значения Lv карт всех игроков, усиливающих врагов (например, TOUGH ENEMIES). За победу над более сильными врагами также начисляются повышенные награды.
+11452	[ru]	В VERSUS введено ограничение по времени в 12 минут. Теперь можно выбрать, появится ли Жнец через 5 или 10 минут, либо полностью отключить его появление. Пройденная дистанция учитывается отдельно для каждого игрока.
+11453	[ru]	В CO-OP игроки, сильно отставшие от команды, теперь автоматически перемещаются ближе к товарищам. Также повышена стабильность многопользовательской игры.
+11454	[ru]	Увеличено количество MILE, получаемых за победу над врагами и боссами.
+11455	[ru]	Последнее подземелье переименовано в «Дорога к концу». Также скорректированы интервалы между появлениями боссов и награды.
+11456	[ru]	За завершение обучения теперь начисляется 5,000 MILE, которых хватит на 10 розыгрышей в системе «Гача». Игроки, уже завершившие обучение, также получат эту награду.
+11457	[ru]	На фоне титульного экрана теперь отображается пейзаж последней карты, по которой вы бежали.
+11458	[ru]	Улучшены интерфейс и управление, исправлены различные ошибки.
+11450	[sw]	Kadi mpya 50 zimeongezwa, na kufanya jumla ya kadi kuwa 200. Kadi zote zinaweza kutumia FINAL EVOLUTION (katika hali ya mchezaji mmoja pekee).
+11451	[sw]	Katika hali ya wachezaji wengi, sasa thamani za Lv za kadi zinazoongeza nguvu za maadui (kama TOUGH ENEMIES) hujumlishwa kutoka kwa wachezaji wote. Kushinda maadui wenye nguvu zaidi pia hutoa zawadi kubwa zaidi.
+11452	[sw]	VERSUS sasa ina kikomo cha muda cha dakika 12. Unaweza kuchagua Mvunaji afike baada ya dakika 5 au 10, au asifike kabisa. Umbali uliokimbia hurekodiwa kando kwa kila mchezaji.
+11453	[sw]	Katika CO-OP, wachezaji wanaobaki nyuma sana sasa huhamishwa kiotomatiki karibu na wenzao wa timu. Uthabiti wa mchezo wa wachezaji wengi pia umeboreshwa.
+11454	[sw]	Kiasi cha MILE kinachopatikana kwa kuwashinda maadui na mabosi kimeongezwa.
+11455	[sw]	Jina la shimo la mwisho limebadilishwa kuwa “Njia hadi Mwisho”. Vipindi kati ya kutokea kwa mabosi pamoja na zawadi vimerekebishwa.
+11456	[sw]	Kukamilisha mafunzo sasa kunatoa 5,000 MILE, zinazotosha kwa droo 10 za Gacha. Wachezaji ambao tayari wamekamilisha mafunzo pia watapokea zawadi hii.
+11457	[sw]	Mandhari ya ramani uliyokimbia mara ya mwisho sasa yanaonyeshwa kama mandharinyuma ya skrini ya kuanzia.
+11458	[sw]	Mwonekano wa mchezo na vidhibiti vimeboreshwa, na hitilafu mbalimbali zimerekebishwa.
+11450	[ta]	50 புதிய அட்டைகள் சேர்க்கப்பட்டுள்ளன. இப்போது மொத்தம் 200 அட்டைகள் உள்ளன. அனைத்து அட்டைகளிலும் FINAL EVOLUTION பயன்படுத்தலாம் (தனியாக விளையாடும்போது மட்டும்).
+11451	[ta]	பலர் விளையாடும் முறையில், எதிரிகளை வலுப்படுத்தும் அட்டைகளின் (TOUGH ENEMIES போன்றவை) Lv மதிப்புகள் இப்போது அனைத்து வீரர்களிடமிருந்தும் கூட்டப்படுகின்றன. வலிமையான எதிரிகளை வீழ்த்தும்போது அதிக வெகுமதிகளும் கிடைக்கும்.
+11452	[ta]	VERSUS முறையில் இப்போது 12 நிமிட நேர வரம்பு உள்ளது. மரணதூதன் 5 அல்லது 10 நிமிடங்களுக்குப் பிறகு வர வேண்டுமா, அல்லது வரவே வேண்டாமா என்பதைத் தேர்வு செய்யலாம். ஓடிய தூரம் ஒவ்வொரு வீரருக்கும் தனித்தனியாகப் பதிவு செய்யப்படும்.
+11453	[ta]	CO-OP முறையில், குழுவினரைவிட மிகவும் பின்தங்கும் வீரர்கள் இப்போது தானாகவே குழுவினருக்கு அருகில் கொண்டு செல்லப்படுவார்கள். பலர் விளையாடும் முறையின் நிலைத்தன்மையும் மேம்படுத்தப்பட்டுள்ளது.
+11454	[ta]	எதிரிகளையும் பாஸ்களையும் வீழ்த்தும்போது கிடைக்கும் MILE அளவு அதிகரிக்கப்பட்டுள்ளது.
+11455	[ta]	இறுதி நிலவறையின் பெயர் «முடிவை நோக்கிய பாதை» என மாற்றப்பட்டுள்ளது. பாஸ்கள் தோன்றும் இடைவெளிகளும் வெகுமதிகளும் மாற்றியமைக்கப்பட்டுள்ளன.
+11456	[ta]	பயிற்சியை முடித்தால் இப்போது 10 முறை காச்சா மூலம் அட்டைகளைப் பெறப் போதுமான 5,000 MILE கிடைக்கும். ஏற்கனவே பயிற்சியை முடித்த வீரர்களுக்கும் இந்தப் பரிசு வழங்கப்படும்.
+11457	[ta]	கடைசியாக ஓடிய வரைபடத்தின் காட்சி இப்போது தலைப்புத் திரையின் பின்னணியாகக் காட்டப்படும்.
+11458	[ta]	திரைக் காட்சியும் விளையாட்டுக் கட்டுப்பாடுகளும் மேம்படுத்தப்பட்டுள்ளன. பல்வேறு பிழைகளும் சரிசெய்யப்பட்டுள்ளன.
+11450	[th]	เพิ่มการ์ดใหม่ 50 ใบ ทำให้มีการ์ดทั้งหมด 200 ใบ การ์ดทุกใบสามารถใช้ FINAL EVOLUTION ได้ (เฉพาะการเล่นคนเดียว)
+11451	[th]	ในการเล่นหลายคน ตอนนี้จะนำค่า Lv ของการ์ดที่เพิ่มความแข็งแกร่งให้ศัตรู (เช่น TOUGH ENEMIES) ของผู้เล่นทุกคนมารวมกัน เมื่อกำจัดศัตรูที่แข็งแกร่งขึ้นก็จะได้รับรางวัลมากขึ้นด้วย
+11452	[th]	VERSUS มีเวลาจำกัด 12 นาทีแล้ว สามารถเลือกให้ยมทูตปรากฏตัวหลังผ่านไป 5 หรือ 10 นาที หรือไม่ให้ปรากฏตัวเลยก็ได้ ระยะทางที่วิ่งได้จะถูกบันทึกแยกสำหรับผู้เล่นแต่ละคน
+11453	[th]	ใน CO-OP ผู้เล่นที่ตามหลังเพื่อนร่วมทีมมากจะถูกย้ายไปอยู่ใกล้เพื่อนร่วมทีมโดยอัตโนมัติ พร้อมทั้งปรับปรุงความเสถียรของการเล่นหลายคน
+11454	[th]	เพิ่มจำนวน MILE ที่ได้รับเมื่อกำจัดศัตรูและบอส
+11455	[th]	เปลี่ยนชื่อดันเจี้ยนสุดท้ายเป็น “หนทางสู่จุดจบ” พร้อมปรับระยะห่างระหว่างการปรากฏตัวของบอสและรางวัล
+11456	[th]	เมื่อจบบทสอนเล่น จะได้รับ 5,000 MILE ซึ่งเพียงพอสำหรับการสุ่มกาชา 10 ครั้ง ผู้เล่นที่จบบทสอนเล่นไปแล้วจะได้รับรางวัลนี้ด้วย
+11457	[th]	ตอนนี้หน้าจอไตเติลจะแสดงทิวทัศน์ของแผนที่ที่วิ่งล่าสุดเป็นภาพพื้นหลัง
+11458	[th]	ปรับปรุงการแสดงผลและการควบคุมเกม พร้อมแก้ไขข้อผิดพลาดต่าง ๆ

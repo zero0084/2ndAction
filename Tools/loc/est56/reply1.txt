@@ -1,0 +1,54 @@
+11450	[en]	50 new cards have been added, bringing the total to 200. All cards support FINAL EVOLUTION (solo play only).
+11451	[en]	In multiplayer, the Lv values of cards that strengthen enemies (such as TOUGH ENEMIES) are now combined across all players. Defeating stronger enemies also grants greater rewards.
+11452	[en]	VERSUS now has a 12-minute time limit. The Reaper can be set to arrive after 5 or 10 minutes, or disabled entirely. Distance is recorded separately for each player.
+11453	[en]	In CO-OP, players who fall far behind are now automatically moved closer to their teammates. Multiplayer stability has also been improved.
+11454	[en]	Increased the MILE earned by defeating enemies and bosses.
+11455	[en]	The final dungeon has been renamed “Road to the End”. Boss encounter intervals and rewards have also been adjusted.
+11456	[en]	Completing the tutorial now grants 5,000 MILE, enough for 10 Gacha draws. Players who have already completed the tutorial will also receive this reward.
+11457	[en]	The title screen now displays scenery from the map you last ran through as its background.
+11458	[en]	Improved the interface and controls, and fixed various bugs.
+11450	[ar]	تمت إضافة 50 بطاقة جديدة، ليصبح العدد الإجمالي 200 بطاقة. أصبح FINAL EVOLUTION متاحًا لجميع البطاقات (في اللعب الفردي فقط).
+11451	[ar]	في اللعب الجماعي، تُجمع الآن قيم Lv لبطاقات جميع اللاعبين التي تزيد من قوة الأعداء (مثل TOUGH ENEMIES). كما تمنح هزيمة الأعداء الأقوى مكافآت أكبر.
+11452	[ar]	أصبح الحد الزمني في VERSUS هو 12 دقيقة. يمكنك اختيار ظهور حاصد الأرواح بعد 5 أو 10 دقائق، أو تعطيل ظهوره تمامًا. تُسجّل مسافة الركض لكل لاعب على حدة.
+11453	[ar]	في CO-OP، يُنقل اللاعبون الذين يتأخرون كثيرًا تلقائيًا إلى مكان قريب من زملائهم في الفريق. كما تم تحسين استقرار اللعب الجماعي.
+11454	[ar]	تمت زيادة مقدار MILE المكتسبة عند هزيمة الأعداء والزعماء.
+11455	[ar]	تم تغيير اسم الزنزانة الأخيرة إلى «طريق النهاية»، وتعديل الفواصل بين مواجهات الزعماء والمكافآت.
+11456	[ar]	أصبح إكمال التدريب يمنحك 5,000 MILE، تكفي لإجراء 10 سحبات غاتشا. سيحصل اللاعبون الذين أكملوا التدريب سابقًا على هذه المكافأة أيضًا.
+11457	[ar]	تعرض شاشة العنوان الآن مناظر آخر خريطة ركضت فيها كخلفية لها.
+11458	[ar]	تم تحسين واجهة اللعبة والتحكم وإصلاح العديد من الأخطاء.
+11450	[bn]	নতুন 50টি কার্ড যোগ করা হয়েছে। এখন মোট কার্ডের সংখ্যা 200। সব কার্ডেই FINAL EVOLUTION করা যাবে (শুধু একক খেলায়)।
+11451	[bn]	মাল্টিপ্লেয়ারে এখন শত্রুদের শক্তিশালী করে এমন কার্ডের (যেমন TOUGH ENEMIES) Lv সব খেলোয়াড়ের জন্য একসঙ্গে যোগ করা হয়। শক্তিশালী শত্রুদের পরাজিত করলে পুরস্কারও বাড়বে।
+11452	[bn]	VERSUS-এ এখন 12 মিনিটের সময়সীমা রয়েছে। মৃত্যুদূত 5 বা 10 মিনিট পর আসবে, অথবা একেবারেই আসবে না—এমন বিকল্প বেছে নিতে পারবেন। প্রতিটি খেলোয়াড়ের দৌড়ের দূরত্ব আলাদাভাবে রেকর্ড করা হয়।
+11453	[bn]	CO-OP-এ দলের অন্যদের থেকে অনেক পিছিয়ে পড়লে স্বয়ংক্রিয়ভাবে সতীর্থদের কাছাকাছি নিয়ে যাওয়া হবে। মাল্টিপ্লেয়ারের স্থিতিশীলতাও উন্নত করা হয়েছে।
+11454	[bn]	শত্রু ও বসদের পরাজিত করে পাওয়া MILE-এর পরিমাণ বাড়ানো হয়েছে।
+11455	[bn]	শেষ অন্ধকূপের নাম পরিবর্তন করে «শেষের পথ» রাখা হয়েছে। বসদের উপস্থিতির ব্যবধান ও পুরস্কারেও পরিবর্তন আনা হয়েছে।
+11456	[bn]	টিউটোরিয়াল সম্পন্ন করলে এখন 5,000 MILE পাওয়া যাবে, যা 10 বার গাচা ড্র করার জন্য যথেষ্ট। যারা আগেই টিউটোরিয়াল সম্পন্ন করেছেন, তারাও এই পুরস্কার পাবেন।
+11457	[bn]	আপনি শেষবার যে ম্যাপে দৌড়েছিলেন, সেই ম্যাপের দৃশ্য এখন শিরোনাম পর্দার পটভূমিতে দেখা যাবে।
+11458	[bn]	গেমের ইন্টারফেস ও নিয়ন্ত্রণ উন্নত করা হয়েছে এবং বিভিন্ন ত্রুটি সংশোধন করা হয়েছে।
+11450	[cs]	Přidali jsme 50 nových karet, takže jich je nyní celkem 200. U všech karet lze využít FINAL EVOLUTION (pouze při hře pro jednoho hráče).
+11451	[cs]	Ve hře více hráčů se nyní sčítají hodnoty Lv karet všech hráčů, které posilují nepřátele (například TOUGH ENEMIES). Za porážku silnějších nepřátel získáte také větší odměny.
+11452	[cs]	VERSUS má nyní časový limit 12 minut. Můžete si zvolit, zda Smrtka přijde po 5 nebo 10 minutách, nebo zda vůbec nepřijde. Uběhnutá vzdálenost se zaznamenává pro každého hráče zvlášť.
+11453	[cs]	V CO-OP se hráči, kteří výrazně zaostanou, nyní automaticky přesunou do blízkosti spoluhráčů. Zlepšili jsme také stabilitu hry více hráčů.
+11454	[cs]	Zvýšili jsme množství MILE získaných za porážku nepřátel a bossů.
+11455	[cs]	Poslední dungeon byl přejmenován na „Cesta ke konci“. Upravili jsme také rozestupy mezi bossy a odměny.
+11456	[cs]	Za dokončení tutoriálu nyní získáte 5,000 MILE, což stačí na 10 losování v Gacha. Odměnu dostanou také hráči, kteří tutoriál již dokončili.
+11457	[cs]	Na pozadí titulní obrazovky se nyní zobrazuje krajina z mapy, ve které jste naposledy běželi.
+11458	[cs]	Vylepšili jsme uživatelské rozhraní a ovládání a opravili různé chyby.
+11450	[de]	50 neue Karten wurden hinzugefügt. Damit gibt es jetzt insgesamt 200 Karten. FINAL EVOLUTION ist bei allen Karten möglich (nur im Einzelspielermodus).
+11451	[de]	Im Mehrspielermodus werden jetzt die Lv-Werte aller Karten, die Gegner verstärken (z. B. TOUGH ENEMIES), über alle Spieler hinweg addiert. Für das Besiegen stärkerer Gegner gibt es auch höhere Belohnungen.
+11452	[de]	VERSUS hat jetzt ein Zeitlimit von 12 Minuten. Du kannst wählen, ob der Schnitter nach 5 oder 10 Minuten erscheint oder ganz deaktiviert bleibt. Die Laufstrecke wird für jeden Spieler einzeln erfasst.
+11453	[de]	In CO-OP werden Spieler, die weit zurückfallen, jetzt automatisch in die Nähe ihrer Teammitglieder versetzt. Auch die Stabilität des Mehrspielermodus wurde verbessert.
+11454	[de]	Die Menge an MILE für das Besiegen von Gegnern und Bossen wurde erhöht.
+11455	[de]	Der letzte Dungeon wurde in „Weg zum Ende“ umbenannt. Auch die Abstände zwischen den Bosskämpfen und die Belohnungen wurden angepasst.
+11456	[de]	Für den Abschluss des Tutorials erhältst du jetzt 5,000 MILE, genug für 10 Gacha-Ziehungen. Spieler, die das Tutorial bereits abgeschlossen haben, erhalten diese Belohnung ebenfalls.
+11457	[de]	Der Titelbildschirm zeigt jetzt die Landschaft des Gebiets, in dem du zuletzt gelaufen bist, als Hintergrund.
+11458	[de]	Die Benutzeroberfläche und die Steuerung wurden verbessert und verschiedene Fehler behoben.
+11450	[es]	Hemos añadido 50 cartas nuevas, con lo que ya hay un total de 200. Todas las cartas permiten usar FINAL EVOLUTION (solo en partidas individuales).
+11451	[es]	En el modo multijugador, ahora se suman los valores de Lv de las cartas de todos los jugadores que fortalecen a los enemigos (como TOUGH ENEMIES). Derrotar a enemigos más fuertes también otorga mayores recompensas.
+11452	[es]	VERSUS tiene ahora un límite de tiempo de 12 minutos. Puedes elegir que la Parca llegue después de 5 o 10 minutos, o desactivar su aparición. La distancia recorrida se registra por separado para cada jugador.
+11453	[es]	En CO-OP, los jugadores que se quedan muy atrás son trasladados automáticamente cerca de sus compañeros de equipo. También hemos mejorado la estabilidad del modo multijugador.
+11454	[es]	Hemos aumentado la cantidad de MILE que se obtiene al derrotar a enemigos y jefes.
+11455	[es]	Hemos cambiado el nombre de la última mazmorra a «Camino al Fin» y ajustado los intervalos entre los jefes y las recompensas.
+11456	[es]	Completar el tutorial ahora otorga 5,000 MILE, suficientes para 10 tiradas de Gacha. Los jugadores que ya hayan completado el tutorial también recibirán esta recompensa.
+11457	[es]	La pantalla de título muestra ahora como fondo el paisaje del último mapa en el que corriste.
+11458	[es]	Hemos mejorado la interfaz y los controles, y corregido diversos errores.
