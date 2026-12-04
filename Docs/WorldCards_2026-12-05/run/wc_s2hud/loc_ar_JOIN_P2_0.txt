@@ -1,0 +1,11 @@
+# language ar keys 2907 table 2889
+## missing translations (2)
+DANGER BOUNTY
+SKY SIEGE
+## untranslated text shown (0)
+## partially translated text shown (0)
+## English labels without a translation entry (4)
+COLLECTION
+DECK
+FRONT
+LEFT

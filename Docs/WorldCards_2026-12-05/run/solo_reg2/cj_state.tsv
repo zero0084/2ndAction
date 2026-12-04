@@ -1,0 +1,19 @@
+id	lv	state_diff
+boss_rush	1	bossMile=1.5 fx.BossRushLevel=1
+boss_rush	5	bossMile=3.5 fx.BossRushLevel=5
+boss_rush	9	bossMile=5.5 fx.BossRushLevel=9
+danger_bounty	1	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1
+danger_bounty	5	expKillMul=1.5 expKill=0.5 mile=1.75 fx.DangerBountyLevel=5
+danger_bounty	9	expKillMul=1.9 expKill=0.9 mile=2.35 fx.DangerBountyLevel=9
+sky_siege	1	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1
+sky_siege	5	expKillMul=1.75 expKill=0.75 mile=1.4 fx.SkySiegeLevel=5
+sky_siege	9	expKillMul=2.35 expKill=1.35 mile=1.72 fx.SkySiegeLevel=9
+crossroads	1	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1
+crossroads	5	exp=1.4 expKillMul=1.4 mile=1.6 fx.CrossroadsLevel=5
+crossroads	9	exp=1.72 expKillMul=1.72 mile=2.08 fx.CrossroadsLevel=9
+tough_enemies	1	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15
+tough_enemies	5	expKillMul=1.25 expKill=0.25 mile=1.75 enemyHp=1.75
+tough_enemies	9	expKillMul=1.45 expKill=0.45 mile=2.35 enemyHp=2.35
+horde	1	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15
+horde	5	expKillMul=1.25 expKill=0.25 mile=1.25 spawn=1.75
+horde	9	expKillMul=1.45 expKill=0.45 mile=1.45 spawn=2.35

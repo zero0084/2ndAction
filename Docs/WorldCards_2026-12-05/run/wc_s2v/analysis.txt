@@ -1,0 +1,23 @@
+== wc_s2v: OK
+  PASS HOST の合算 = 期待値(独立の計算): 16/16 回の記録が一致
+  PASS 第2段階の危険の値 = 世界の Lv からの計算: 33/33 回(全端末)
+  PASS P1 は Alive → 合算から外さない(tracks crossroads9)
+  PASS P2 は Alive → 合算から外さない(tracks danger_bounty9,sky_siege5)
+    最後: sum=[danger_bounty9,sky_siege5,crossroads9] eff=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 9.0, 5.0, 9.0] rew=[2.83, 1.65, 0, 0.72] contrib=2(model 2) tracks=[P1:crossroads9 P2:danger_bounty9,sky_siege5]
+  PASS 寄与している人数 2 = 2
+  PASS p2_join.log: HOST と同じ世界の値 14/14
+    受け付けた寄与: {'host': 1, 'start': 2}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(0 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(0 体)
+  PASS P1 kill 0: MILE 倍率 3.8300 = (自分 1.0 + 世界 2.83) / 1人
+  PASS P1 kill 0: 世界の報酬が付いた撃破 1 (stamp [2.83, 1.65, 0.0], 分配 1)
+  PASS P1 kill 1: MILE 倍率 3.8300 = (自分 1.0 + 世界 2.83) / 1人
+  PASS P1 kill 1: 世界の報酬が付いた撃破 1 (stamp [2.83, 1.65, 0.0], 分配 1)
+  PASS P1 kill 1: EXP 46.275 = 基本 15.000 × 曲線(0.72+1.65) 46.275
+  PASS P2 kill 0: MILE 倍率 3.8300 = (自分 1.0 + 世界 2.83) / 1人
+  PASS P2 kill 0: 世界の報酬が付いた撃破 1 (stamp [2.83, 1.65, 0.0], 分配 1)
+  PASS P2 kill 1: MILE 倍率 3.8300 = (自分 1.0 + 世界 2.83) / 1人
+  PASS P2 kill 1: 世界の報酬が付いた撃破 1 (stamp [2.83, 1.65, 0.0], 分配 1)
+  PASS P2 kill 1: EXP 46.275 = 基本 15.000 × 曲線(0.72+1.65) 46.275
+    p1_host.log: ボスのいない記録 17 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p2_join.log: ボスのいない記録 17 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)

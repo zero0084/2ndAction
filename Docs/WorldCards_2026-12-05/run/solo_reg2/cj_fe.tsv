@@ -1,0 +1,7 @@
+id	ready	activated	fe_run_secs	fe_real_secs	remaining_at_start	active_diff	after_diff	offerAllowed
+boss_rush	True	True	60.09	10.1	60.0	bossMile=10 fx.BossRushLevel=18		True
+danger_bounty	True	True	60.09	10.1	60.0	expKillMul=2.3 expKill=1.3 mile=2.95 fx.DangerBountyLevel=13		True
+sky_siege	True	True	60.09	10.1	60.0	expKillMul=2.875 expKill=1.95 mile=2.04 fx.SkySiegeLevel=13		True
+crossroads	True	True	60.09	10.1	60.0	exp=2.04 expKillMul=2.04 mile=2.56 fx.CrossroadsLevel=13		True
+tough_enemies	True	True	60.09	10.1	60.0	expKillMul=1.9 expKill=0.9 mile=3.7 enemyHp=3.7		True
+horde	True	True	60.09	10.1	60.0	expKillMul=1.81 expKill=0.81 mile=1.81 spawn=3.43		True

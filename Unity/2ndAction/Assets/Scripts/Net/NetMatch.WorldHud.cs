@@ -66,6 +66,16 @@ public partial class NetMatch
 
     public static void DebugSetWorldDetail(bool on) { WorldDetailOpen = on; }
 
+    static string RightText(string right, bool rtl) => rtl ? right.Replace("→", "←") : right;
+    // 幅に入る字の大きさ(共有の GUIStyle をその場で取って測るだけ)
+    static int FitSize(bool head, int size, string text, float width, int min, bool bold = false)
+    {
+        var st = head ? HudStyle.ValueStyle(size, TextAnchor.MiddleLeft) : HudStyle.LabelStyle(size);
+        if (bold) st.fontStyle = FontStyle.Bold;
+        HudStyle.Fit(st, text, width, min);
+        return st.fontSize;
+    }
+
     // 詳細の板。開いている時(タップ)/一時停止のメニューの間(置ける場所がある時)
     void DrawWorldDetail(float k, bool pauseOpen)
     {
@@ -135,6 +145,7 @@ public partial class NetMatch
         float x = party.width > 0f ? party.x : safe.x + HudStyle.Margin * k;
         float y = party.height > 0f ? party.yMax + 6f * k : safe.y + 60f * k;
         float w = Mathf.Min(Mathf.Max(party.width * 1.3f, 300f * k), safe.width - 2f * HudStyle.Margin * k);
+        if (Screen.height > Screen.width) w = Mathf.Max(w, safe.xMax - HudStyle.Margin * k - x); // 縦画面: 横は空いているので幅いっぱい(長い言語で字が小さくなりすぎない)
         if (pauseOpen)
         {
             float menuHalf = 145f * GameManager.HudKBase + 12f * k; // 一時停止のメニュー(幅 290、真ん中)
@@ -147,25 +158,32 @@ public partial class NetMatch
         LastWorldDetailRect = panel;
         HudStyle.Panel(panel, 0.82f);
         float ly = panel.y + pad;
+        // 字の大きさ: 見出しと本文それぞれ、一番長い行に合わせて全部の行を同じ大きさにする(行ごとに大きさが変わると読みにくい)。折り返さない
+        // HudStyle.LabelStyle / ValueStyle は 1 つの GUIStyle を使い回す(呼ぶたびに大きさ・寄せ・太さを設定し直す)→ 大きさは数で持ち、描く直前に取り直す
+        bool rtl = Loc.IsRtl;
+        float iw = w - pad * 2f, lw = iw * 0.56f, rw = iw - lw;
+        int headFs = Mathf.RoundToInt(12f * k), bodyFs = Mathf.RoundToInt(11f * k), minFs = Mathf.RoundToInt(7f * k);
         foreach (var (text, c, head, right) in lines)
         {
-            var st = head ? HudStyle.ValueStyle(Mathf.RoundToInt(12f * k), TextAnchor.MiddleLeft) : HudStyle.LabelStyle(Mathf.RoundToInt(11f * k));
-            float iw = w - pad * 2f;
+            int f = FitSize(head, head ? headFs : bodyFs, text, right == null ? iw : lw, minFs);
+            if (right != null) f = Mathf.Min(f, FitSize(false, bodyFs, RightText(right, rtl), rw, minFs, true));
+            if (head) headFs = Mathf.Min(headFs, f); else bodyFs = Mathf.Min(bodyFs, f);
+        }
+        foreach (var (text, c, head, right) in lines)
+        {
             if (right == null)
             {
-                HudStyle.Fit(st, text, iw, Mathf.RoundToInt(7f * k));
+                var st = head ? HudStyle.ValueStyle(headFs, TextAnchor.MiddleLeft) : HudStyle.LabelStyle(bodyFs);
                 HudStyle.Text(new Rect(panel.x + pad, ly, iw, lineH), text, st, c);
             }
             else
             {
-                // 左 = 項目名と合算(控えめな色)、右 = 実効(明るい色、右寄せ)。同じ大きさの字にそろえる
-                float lw = iw * 0.56f, rw = iw - lw;
-                var rs = HudStyle.LabelStyle(Mathf.RoundToInt(11f * k)); rs.alignment = TextAnchor.MiddleRight; rs.fontStyle = FontStyle.Bold;
-                HudStyle.Fit(st, text, lw, Mathf.RoundToInt(7f * k));
-                HudStyle.Fit(rs, right, rw, Mathf.RoundToInt(7f * k));
-                int fs = Mathf.Min(st.fontSize, rs.fontSize); st.fontSize = fs; rs.fontSize = fs;
-                HudStyle.Text(new Rect(panel.x + pad, ly, lw, lineH), text, st, c);
-                HudStyle.Text(new Rect(panel.x + pad + lw, ly, rw, lineH), right, rs, Color.white);
+                // 左 = 項目名と合算(控えめな色、左寄せ)、右 = 実効(明るい色、右寄せ)。同じ大きさの字
+                // 右から左の言語(ar/fa)は左右を入れ替え、矢印も ← にする(読む順 = 項目名・合算 → 実効)
+                float lx = rtl ? panel.x + pad + rw : panel.x + pad, rx = rtl ? panel.x + pad : panel.x + pad + lw;
+                HudStyle.Text(new Rect(lx, ly, lw, lineH), text, HudStyle.LabelStyle(bodyFs, rtl ? TextAnchor.MiddleRight : TextAnchor.MiddleLeft), c);
+                var rs = HudStyle.LabelStyle(bodyFs, rtl ? TextAnchor.MiddleLeft : TextAnchor.MiddleRight); rs.fontStyle = FontStyle.Bold;
+                HudStyle.Text(new Rect(rx, ly, rw, lineH), RightText(right, rtl), rs, Color.white);
             }
             ly += lineH;
         }

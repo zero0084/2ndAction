@@ -1,0 +1,21 @@
+id	lv	helpers	kmh_meas	kmh_state	dealt	hits	main_per_hit	weapon	element	counters	low_dealt	low_hits	low_main_per_hit	low_heal	low_counters	hurt	kill	kill_exp	kill_mile	kill_mile_all	kill_secs	kill_mile_exact	kill_mile_base
+(none)	0		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	15	6	6	0.37	6	6
+(none)	0		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	15	6	6	0.37	6	6
+boss_rush	1		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	15	6	6	0.37	6	6
+boss_rush	5		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	15	6	6	0.38	6	6
+boss_rush	9		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	15	6	6	0.37	6	6
+danger_bounty	1		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	16.5	6	6	0.37	6.9	6
+danger_bounty	5		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	22.5	11	11	0.37	10.5	6
+danger_bounty	9		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	28.5	14	14	0.37	14.1	6
+sky_siege	1		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	17.25	6	6	0.37	6.48	6
+sky_siege	5		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	26.25	9	9	0.37	8.4	6
+sky_siege	9		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	35.25	10	10	0.37	10.32	6
+crossroads	1		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	16.2	7	7	0.37	6.72	6
+crossroads	5		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	21	10	10	0.37	9.6	6
+crossroads	9		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	25.8	12	12	0.37	12.48	6
+tough_enemies	1		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	15.75	7	7	0.37	6.9	6
+tough_enemies	5		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	18.75	11	11	0.37	11.375	6.5
+tough_enemies	9		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	21.75	16	16	0.37	15.275	6.5
+horde	1		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	15.75	6	6	0.37	6.825	6.5
+horde	5		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	18.75	9	9	0.37	8.125	6.5
+horde	9		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	21.75	9	9	0.38	9.425	6.5

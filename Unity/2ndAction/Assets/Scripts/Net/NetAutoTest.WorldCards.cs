@@ -18,7 +18,7 @@ public partial class NetAutoTest
 {
     string wcArg = "", wcKillArg = "", wcProbeArg = "", wcBossArg = "";
     float wcCapAt = -1f, wcEnd = 90f, wcLogEvery = 2f, wcRunFor = 8f;
-    string wcShotArg = "", wcShotDir = "";
+    string wcShotArg = "", wcShotDir = "", wcLang = "";
     bool wcNatural; // -wcNatural 1: 走り続け、通常の出現(EncounterDirector)で敵が出る。前へ攻撃し続ける(高速・負荷の試験)
     int wcFrames; float wcFrameTime, wcLastFlick; int wcMaxId; // -wcShot "t,t" -wcShotDir <フォルダ>: その時の画面(1 行)と、1 秒後に詳細を開いた画面
     bool wcOn => wcArg != "";
@@ -46,6 +46,7 @@ public partial class NetAutoTest
         if (a == "-wcShot") { wcShotArg = next ?? ""; return true; }
         if (a == "-wcNatural") { wcNatural = next == "1"; return true; }
         if (a == "-wcShotDir") { wcShotDir = next ?? ""; return true; }
+        if (a == "-wcLang") { wcLang = next ?? ""; return true; } // 画面の言語(撮影の確認用。-fileSave の試験用の保存に残るだけ)
         return false;
     }
 
@@ -92,7 +93,7 @@ public partial class NetAutoTest
     {
         if (!wcOn || gm == null || !gm.HasStarted) return;
         var pc = PlayerController.Instance; if (pc == null) return;
-        if (!wcInit) { if (CjNow < 0.3f) return; wcInit = true; WcSetup(gm); }
+        if (!wcInit) { if (CjNow < 0.3f) return; wcInit = true; WcSetup(gm); if (wcLang != "") { Loc.Set(wcLang); L($"WCLANG {Loc.Current}"); } }
         bool host = NetCombat.Authority;
         int me = NetCombat.LocalPlayerNumber;
         float now = CjNow;
@@ -224,6 +225,7 @@ public partial class NetAutoTest
             {
                 L($"WCHUDD i={i} role={role} me=P{me} detail={NetMatch.LastWorldDetailRect} open={NetMatch.WorldDetailOpen}");
                 ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(wcShotDir, $"wc_{role}_P{me}_{i}_detail.png"));
+                if (wcLang != "") { LocDebug.WriteReport(System.IO.Path.Combine(wcShotDir, $"loc_{wcLang}_{role}_P{me}_{i}.txt")); L($"WCLOC lang={wcLang} untranslated={LocDebug.UntranslatedShown.Count} partial={LocDebug.JapaneseShown.Count}"); }
             }
             if (Wc(shots[i] + 1.5f, "shotClose" + i)) NetMatch.DebugSetWorldDetail(false);
         }

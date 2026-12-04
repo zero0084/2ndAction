@@ -127,6 +127,24 @@ def analyze(d):
             last_state = (k, exp_e, exp_r, c)
     chk(checked > 0 and bad == 0, f"HOST の合算 = 期待値(独立の計算): {checked - bad}/{checked} 回の記録が一致")
     # 1b) 数に入れる人: 生存/協力のダウンは残す、切断(Out)/脱落(Eliminated)/脱出(Escaped)は外す(最後の記録の表で)
+    # 1c) 第2段階: 危険の値(DANGER/SKY/CROSSROADS/BOSS RUSH)が、届いた世界の Lv から決まる(HOST と JOIN の両方。マルチは自分のカードだけで決めない)
+    s2n = s2bad = 0
+    for lg in logs:
+        for line in open(lg, encoding='utf-8', errors='replace'):
+            if 'WCSTATE' not in line or 'heavy=' not in line: continue
+            k = kv(line)
+            if k.get('pend') != '0': continue
+            e = flist(k['eff']) + [0.0] * 9
+            rush, dg, sky, cr = e[5], e[6], e[7], e[8]
+            want = {'rushLv': rush, 'heavy': min(.30, .03 * dg) if dg > 0 else 0.0, 'air': .05 * sky if sky > 0 else 0.0,
+                    'airF': 1 + .10 * sky if sky > 0 else 1.0, 'decKm': min(50.0, max(10.0, 50 - 4 * cr)) if cr > 0 else 50.0,
+                    'decGap': max(.5, 1 - .05 * cr) if cr > 0 else 1.0}
+            s2n += 1
+            bad = [(n, k.get(n), round(v, 4)) for n, v in want.items() if n in k and abs(float(k[n]) - v) > 2e-3]
+            if bad:
+                s2bad += 1
+                if s2bad <= 5: out.append(f"  stage2 mismatch {os.path.basename(lg)} t={k.get('t')} eff={e[5:9]} {bad}")
+    if s2n: chk(s2bad == 0, f"第2段階の危険の値 = 世界の Lv からの計算: {s2n - s2bad}/{s2n} 回(全端末)")
     lastH = [l for l in H if 'WCSTATE' in l and 'role=HOST' in l]
     states = {}
     if lastH:

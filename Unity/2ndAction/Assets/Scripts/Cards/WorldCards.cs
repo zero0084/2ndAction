@@ -23,7 +23,7 @@ public static class WorldCards
         "boss_rush", "danger_bounty", "sky_siege", "crossroads",                   // 第2段階(11〜14)
     };
     public const int Stage1Count = 11;
-    public static bool Stage2Enabled = false; // 第2段階の 4 枚(BOSS RUSH / DANGER BOUNTY / SKY SIEGE / CROSSROADS)
+    public static bool Stage2Enabled = true; // 第2段階の 4 枚(BOSS RUSH / DANGER BOUNTY / SKY SIEGE / CROSSROADS)。2026-12-05 第1段階の報告後に有効化
     public static int CardCount => Stage2Enabled ? Ids.Length : Stage1Count;
     public const int MaxLv = 9;
 
