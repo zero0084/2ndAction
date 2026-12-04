@@ -1,0 +1,201 @@
+id	name	category	module	kind	duration	amplify	bonuses	eligible	ready	candidate	active	effect	end	readyAgain	second	same2nd	awakened	save	repeat10	exceptions	changes
+attack_up	ATTACK UP	Attack	DamageBurst	Time	10s	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FE.AttackMul 1->1.5
+speed_up	SPEED UP	Movement	Movement	Time	8s	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FE.Speed(10) 1->1.15 | FE.Zoom 1->1.08 | FE.Sonic 0->1
+attack_range_up	ATTACK RANGE UP	Attack	RangeProjectile	Time	10s	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	RangeMult 1.27->2.032
+vampire	VAMPIRE	Heal	Lifesteal	Time	10s	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FE.Lifesteal 0->0.35
+phoenix	PHOENIX	Heal	Revive	Time	10s	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FE.Phoenix 0->1
+flame_blade	FLAME BLADE	Attack	Fire	Time	10s	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FE.Burn 0->0.35 | FE.BurnDps 1->1.5
+thunder_strike	THUNDER STRIKE	Attack	Lightning	Time	10s	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FE.Lightning 0->0.25 | FE.Chains 0->1
+exp_up	EXP UP	Growth	Exp	Distance	2000m	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ExpMultDist 2.8->3.1 | ExpMultKill 2.8->3.1 | ExpBucketDist 1.8->2.4 | FE.ExpBucket 0->0.6
+greed	GREED	Risk	Mile	Distance	2000m	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FE.MileMul 1->1.5 | FE.DamageTakenMul 1->1.3
+speed_down	SPEED DOWN	Movement	Movement	Time	9s	1.5	AttackPct+0.25 AttackSpeedPct+0.15 HurtInvincibleSeconds+0.3	True	True	True	True	True	True	True	True	True	True	True	True	0	SpeedPct -0.36->-0.54 | AttackPct 0->0.25 | AttackSpeedPct 0->0.15 | HurtInvincibleSeconds 0->0.3 | CardAttackFactor 1->1.25 | CardSpeedFactor 0.64->0.55
+jump_power_up	JUMP POWER UP	Movement	Movement	Time	8s	2.5	AirPct+0.15	True	True	True	True	True	True	True	True	True	True	True	True	0	JumpPct 0.27->0.675 | AirPct 0->0.15 | CardJumpFactor 1.27->1.488
+jump_count_up	JUMP COUNT UP	Movement	Air	Time	8s	1.6	AirPct+0.1	True	True	True	True	True	True	True	True	True	True	True	True	0	JumpCount 9->14.4 | AirPct 0->0.1
+sky_runner	SKY RUNNER	Movement	Air	Time	9s	2	JumpCount+2	True	True	True	True	True	True	True	True	True	True	True	True	0	JumpCount 0->2 | JumpPct 0.18->0.36 | AirPct 0.27->0.54 | CardJumpFactor 1.18->1.33
+momentum	MOMENTUM	Movement	Movement	Time	8s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MomentumPct 0.36->0.72
+overdrive	OVERDRIVE	Movement	Movement	Time	8s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SpeedPct 0.18->0.324 | OverdrivePct 0.27->0.486 | OverdriveAttackSpeedPct 0.18->0.324 | OverdriveLevel 9->16.2 | CardSpeedFactor 1.18->1.312
+close_call	CLOSE CALL	Movement	Movement	Time	8s	1.8	HurtInvincibleSeconds+0.4	True	True	True	True	True	True	True	True	True	True	True	True	0	SpeedPct 0.18->0.324 | HurtInvincibleSeconds 0.45->1.21 | CardSpeedFactor 1.18->1.312
+attack_speed_up	ATTACK SPEED UP	Attack	AttackSpeed	Time	10s	2.2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AttackSpeedPct 0.27->0.594
+air_attack_up	AIR ATTACK UP	Attack	Air	Time	10s	2	JumpCount+1	True	True	True	True	True	True	True	True	True	True	True	True	0	JumpCount 0->1 | AirPct 0.63->1.26
+brake_attack	BRAKE ATTACK	Attack	DamageBurst	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AttackPct 0.63->1.134 | BrakeLevel 1->1.8 | CardAttackFactor 1.63->1.967
+first_strike	FIRST STRIKE	Attack	FirstStrike	Time	10s	2.5	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FirstPct 0.9->2.25
+combo_plus	COMBO PLUS	Attack	Finisher	Time	10s	2.2	ComboMasterLevel+3	True	True	True	True	True	True	True	True	True	True	True	True	0	FinisherPct 0.63->1.386 | ComboMasterLevel 0->3
+mob_killer	MOB KILLER	Attack	DamageBurst	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MileGainMultiplier 0.9->1.8 | MobPct 0.45->0.9 | MileMult 1.9->2.8
+ground_fighter	GROUND FIGHTER	Attack	Ground	Time	10s	2.2	GroundBreakerLevel+3	True	True	True	True	True	True	True	True	True	True	True	True	0	GroundPct 0.63->1.386 | GroundBreakerLevel 0->3
+combo_edge	COMBO EDGE	Attack	Combo	Time	10s	2.2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ComboEdgePct 0.036->0.079
+piercing_blade	PIERCING BLADE	Attack	RangeProjectile	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	PierceLevel 9->16.2
+shockwave	SHOCKWAVE	Attack	RangeProjectile	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ShockwaveLevel 9->16.2
+aerial_blade	AERIAL BLADE	Attack	Air	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AerialBladeLevel 9->16.2
+boss_killer	BOSS KILLER	Attack	BossChallenge	Time	12s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BossPct 0.72->1.44
+chain_explosion	CHAIN EXPLOSION	Attack	Special	Time	10s	1.7	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ChainExplosionLevel 9->15.3
+double_attack	DOUBLE ATTACK	Attack	AttackSpeed	Time	10s	2.2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	DoubleAttackChance 0.27->0.594
+sonic_blade	SONIC BLADE	Attack	RangeProjectile	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SonicBladeLevel 9->16.2
+rapid_edge	RAPID EDGE	Attack	AttackSpeed	Time	10s	2.2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MainAttackSpeedPct 0.45->0.99
+long_blade	LONG BLADE	Attack	RangeProjectile	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	RangePct 0.45->0.81 | RangeMult 1.375->1.555
+sky_master	SKY MASTER	Attack	Air	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AirPct 0.36->0.648 | SkyMasterLevel 9->16.2
+heavy_impact	HEAVY IMPACT	Attack	Ground	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FinisherPct 0.27->0.54 | DownPct 0.9->1.8
+air_dominion	AIR DOMINION	Attack	Air	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AirPct 0.27->0.54 | AirDominionPct 0.09->0.18
+combo_master	COMBO MASTER	Attack	Finisher	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ComboMasterLevel 9->16.2
+high_voltage	HIGH VOLTAGE	Attack	Lightning	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LightningChance 0.11->0.198 | LightningPower 4.7->8.46 | LightningDamagePct 0.54->0.972 | LightningShock 0.33->0.594
+frost_edge	FROST EDGE	Attack	Ice	Time	10s	1.8	FreezeThresholdReduce+1	True	True	True	True	True	True	True	True	True	True	True	True	0	ChillChance 0.52->0.936 | ChillSlow 0.475->0.855 | ChillDuration 0.9->1.62 | FreezeThresholdReduce 0->1
+wind_cutter	WIND CUTTER	Attack	Wind	Time	10s	1.8	WindPierce+1	True	True	True	True	True	True	True	True	True	True	True	True	0	WindBladeChance 0.36->0.648 | WindBladePower 17->30.6 | WindPierce 0->1 | RangePct 0.09->0.162 | RangeMult 1.09->1.162
+ground_breaker	GROUND BREAKER	Attack	Ground	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	GroundPct 0.18->0.324 | GroundBreakerLevel 9->16.2
+combo_rush	COMBO RUSH	Attack	Combo	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MainAttackSpeedPct 0.18->0.36 | ComboPct 0.54->1.08
+air_strike	AIR STRIKE	Attack	Air	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AntiAirPct 0.72->1.44
+hunter	HUNTER	Attack	BossChallenge	Time	12s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	HunterLevel 9->18
+burning_soul	BURNING SOUL	Attack	Fire	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BurnChance 0.24->0.432 | BurnPower 8->14.4 | BurnDuration 2.25->4.05 | BurnPowerPct 0.72->1.296
+inferno	INFERNO	Attack	Fire	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BurnChance 0.24->0.432 | BurnPower 12->21.6 | InfernoLevel 9->16.2
+ice_prison	ICE PRISON	Attack	Ice	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ChillChance 0.24->0.432 | ChillSlow 0.2->0.36 | ChillDuration 1.35->2.43 | FreezeDuration 0.72->1.296 | FreezeThresholdReduce 3->5.4
+absolute_zero	ABSOLUTE ZERO	Attack	Ice	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ChillChance 0.24->0.432 | ChillSlow 0.2->0.36 | FreezeDuration 0.54->0.972 | FreezeThresholdReduce 1->1.8 | AbsoluteZeroLevel 9->16.2 | IceBreakPct 0.54->0.972
+chain_lightning	CHAIN LIGHTNING	Attack	Lightning	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LightningChance 0.13->0.234 | LightningPower 5.7->10.26 | LightningChains 3->5.4 | LightningRange 1.8->3.24
+thunder_lord	THUNDER LORD	Attack	Lightning	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LightningChance 0.13->0.234 | LightningPower 7.5->13.5 | LightningChains 3->5.4 | LightningDamagePct 0.36->0.648 | LightningSplash 1.52->2.736
+scorch	SCORCH	Attack	Fire	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BurnChance 0.24->0.432 | BurnPower 8->14.4 | ScorchLevel 9->16.2
+fire_whirl	FIRE WHIRL	Attack	Fire	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BurnChance 0.24->0.432 | BurnPower 8->14.4 | FireWhirlLevel 9->16.2
+combustion	COMBUSTION	Attack	Fire	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BurnChance 0.24->0.432 | BurnPower 8->14.4 | CombustionLevel 9->16.2
+permafrost	PERMAFROST	Attack	Ice	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ChillChance 0.24->0.432 | ChillSlow 0.2->0.36 | ChillDuration 1.35->2.43 | PermafrostLevel 9->16.2
+glacier_guard	GLACIER GUARD	Defense	Ice	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ChillChance 0.24->0.432 | ChillSlow 0.2->0.36 | ShieldGuard 1->1.8 | GlacierGuardLevel 9->16.2
+shatter_strike	SHATTER STRIKE	Attack	Ice	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ChillChance 0.24->0.432 | ChillSlow 0.2->0.36 | ShatterStrikeLevel 9->16.2
+conductor	CONDUCTOR	Attack	Lightning	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LightningChance 0.13->0.234 | LightningPower 5.7->10.26 | ConductorLevel 9->16.2
+volt_surge	VOLT SURGE	Attack	Lightning	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LightningChance 0.13->0.234 | LightningPower 5.7->10.26 | VoltSurgeLevel 9->16.2
+judgment_bolt	JUDGMENT BOLT	Attack	Lightning	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LightningChance 0.13->0.234 | LightningPower 5.7->10.26 | JudgmentLevel 9->16.2
+slipstream	SLIPSTREAM	Attack	Wind	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	WindBladeChance 0.22->0.396 | WindBladePower 14->25.2 | SlipstreamLevel 9->16.2
+updraft	UPDRAFT	Attack	Wind	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	WindBladeChance 0.22->0.396 | WindBladePower 14->25.2 | UpdraftLevel 9->16.2
+tempest	TEMPEST	Attack	Wind	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	WindBladeChance 0.22->0.396 | WindBladePower 14->25.2 | TempestLevel 9->16.2
+gale	GALE	Attack	Wind	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	WindBladeChance 0.22->0.396 | WindBladePower 14->25.2 | WindPierce 3->5.4 | WindRange 3.6->6.48 | WindSpeedPct 0.45->0.81
+tornado	TORNADO	Attack	Wind	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	WindBladeChance 0.22->0.396 | WindBladePower 14->25.2 | TornadoLevel 9->16.2
+heart_up	HEART UP	Defense	Shield	Time	10s	1.6	HealBonusHearts+1	True	True	True	True	True	True	True	True	True	True	True	True	0	MaxHpHearts 9->14.4 | HealBonusHearts 0->1 | maxLives 140->194
+shield	SHIELD	Defense	Shield	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ShieldCapacity 3->6 | ShieldRecharge 13.5->27
+counter	COUNTER	Defense	Guard	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ShieldGuard 1->2 | CounterLevel 9->18
+iron_will	IRON WILL	Defense	HighHp	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MaxHpHearts 3->6 | FullHpPct 0.45->0.9 | maxLives 80->110
+perfect_guard	PERFECT GUARD	Defense	Guard	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ShieldGuard 1->2 | PerfectGuardLevel 9->18
+flame_counter	FLAME COUNTER	Defense	Fire	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ShieldGuard 1->2 | FlameCounterLevel 9->18
+last_chance	LAST CHANCE	Defense	Guard	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LastChanceLevel 9->18
+overheal	OVERHEAL	Heal	Heal	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	HealBonusHearts 3->6 | OverhealLevel 1->2
+blood_rush	BLOOD RUSH	Heal	Blood	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LowHp50Pct 0.72->1.44 | LowHp25LifestealChance 0.45->0.9
+predator	PREDATOR	Heal	Lifesteal	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LifestealChance 0.36->0.72 | PredatorLevel 1->2
+second_wind	SECOND WIND	Heal	Heal	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SecondWindLevel 9->18
+blood_blade	BLOOD BLADE	Heal	Blood	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BleedChance 0.47->0.846 | BleedPower 13->23.4 | BleedLifesteal 0.26->0.468 | FullHpPct 0.18->0.324 | BloodBladeLevel 1->1.8
+pathfinder	PATHFINDER	Growth	Exp	Distance	2000m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	DistanceExpPct 1.8->3.6 | ExpMultDist 2.8->3.7 | ExpBucketDist 1.8->3.6
+long_haul	LONG HAUL	Growth	Exp	Distance	2000m	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ExpGain 1.35->2.43 | MaxHpHearts 3->5.4 | maxLives 80->104 | ExpMultDist 2.35->3.115 | ExpMultKill 2.35->3.115 | ExpBucketDist 1.35->2.43
+level_break	LEVEL BREAK	Growth	Exp	Distance	1500m	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ExpGain 2.7->4.86 | ExpMultDist 3.25->4.222 | ExpMultKill 3.25->4.222 | ExpBucketDist 2.7->4.86
+experience_burst	EXPERIENCE BURST	Growth	Exp	Distance	2000m	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	KillExpPct 7.2->12.96 | ExpMultKill 4.69->5.842
+the_long_road	THE LONG ROAD	Growth	Exp	Distance	2500m	1.6	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ExpGain 3.6->5.76 | MaxHpHearts 5->8 | maxLives 100->130 | ExpMultDist 3.7->4.402 | ExpMultKill 3.7->4.402 | ExpBucketDist 3.6->5.76
+treasure_hunter	TREASURE HUNTER	Growth	Mile	Distance	2000m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BossMileGainMultiplier 0.9->1.8 | TreasureMilePct 2.7->5.4 | DistanceMilePct 0.45->0.9 | BossMileMult 1.9->2.8
+berserker	BERSERKER	Risk	LowHp	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AttackPct 0.54->0.972 | AttackSpeedPct 0.09->0.162 | CardAttackFactor 1.54->1.886
+more_enemies	MORE ENEMIES	Risk	EnemyChallenge	Distance	1500m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	EnemySpawnRate 0.9->1.8 | MileGainMultiplier 0.27->0.54 | MileMult 1.27->1.54 | EnemySpawnMult 1.9->2.8
+executioner	EXECUTIONER	Risk	Mile	Distance	2000m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MileGainMultiplier 1.35->2.7 | MileMult 2.35->3.7
+tough_enemies	TOUGH ENEMIES	Risk	EnemyChallenge	Distance	1500m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	EnemyHpMultiplier 1.35->2.7 | MileGainMultiplier 1.35->2.7 | KillExpPct 0.45->0.9 | MileMult 2.35->3.7 | ExpMultKill 1.45->1.9 | EnemyHpMult 2.35->3.7
+fast_enemies	FAST ENEMIES	Risk	EnemyChallenge	Distance	1500m	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MileGainMultiplier 1.35->2.43 | EnemyActionPct 0.36->0.648 | KillExpPct 0.45->0.81 | MileMult 2.35->3.43 | ExpMultKill 1.45->1.81
+last_stand	LAST STAND	Risk	LowHp	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LowHp50Pct 0.36->0.72 | LowHp25Pct 0.36->0.72
+glass_cannon	GLASS CANNON	Risk	DamageBurst	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AttackPct 0.81->1.458 | CardAttackFactor 1.805->2.129
+adrenaline	ADRENALINE	Risk	LowHp	Time	10s	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LowHpAttackSpeedPct 0.27->0.54
+monster_rush	MONSTER RUSH	Risk	EnemyChallenge	Distance	1500m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ExpGain 1.35->2.7 | EnemySpawnRate 0.9->1.8 | ExpMultDist 2.35->3.25 | ExpMultKill 2.35->3.25 | ExpBucketDist 1.35->2.7 | EnemySpawnMult 1.9->2.8
+elite_enemies	ELITE ENEMIES	Risk	EnemyChallenge	Distance	1500m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MileGainMultiplier 2.7->5.4 | EliteChance 0.36->0.72 | MileMult 3.7->6.4
+horde	HORDE	Risk	EnemyChallenge	Distance	1500m	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	EnemySpawnRate 1.35->2.43 | MileGainMultiplier 0.45->0.81 | KillExpPct 0.45->0.81 | MileMult 1.45->1.81 | ExpMultKill 1.45->1.81 | EnemySpawnMult 2.35->3.43
+boss_challenge	BOSS CHALLENGE	Risk	BossChallenge	Distance	3000m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BossHpMultiplier 0.9->1.8 | BossMileGainMultiplier 3.6->7.2 | BossMileMult 4.6->8.2 | BossHpMult 1.9->2.8
+giant_slayer	GIANT SLAYER	Risk	DamageBurst	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AttackPct 0.81->1.458 | AttackSpeedPct -0.27->-0.486 | CardAttackFactor 1.805->2.129
+berserk_drive	BERSERK DRIVE	Risk	LowHp	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LowHp50Pct 0.45->0.81 | LowHp25Pct 0.45->0.81 | LowHpAttackSpeedPct 0.18->0.324
+reverse_gear	REVERSE GEAR	Risk	DamageBurst	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SpeedPct -0.27->-0.486 | AttackPct 0.72->1.296 | CardAttackFactor 1.72->2.048 | CardSpeedFactor 0.73->0.55
+heart_breaker	HEART BREAKER	Risk	DamageBurst	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AttackPct 0.36->0.648 | SealedHeartPct 0.054->0.097 | CardAttackFactor 1.36->1.648
+exp_converter	EXP CONVERTER	Risk	Mile	Distance	2000m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ExpGain -0.9->-1.8 | MileGainMultiplier 2.7->5.4 | MileMult 3.7->6.4 | ExpBucketDist -0.9->-1.8
+ground_zero	GROUND ZERO	Risk	Ground	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AirPct -0.45->-0.81 | GroundPct 0.99->1.782
+skybound	SKYBOUND	Risk	Air	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AirPct 0.99->1.782 | GroundPct -0.45->-0.81
+hell_mode	HELL MODE	Risk	EnemyChallenge	Distance	1500m	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	EnemySpawnRate 0.72->1.296 | EnemyHpMultiplier 1.08->1.944 | MileGainMultiplier 4.5->8.1 | BossMileGainMultiplier 2.7->4.86 | EnemyActionPct 0.36->0.648 | MileMult 5.5->9.1 | BossMileMult 3.7->5.86 | EnemyHpMult 2.08->2.944
+boss_rush	BOSS RUSH	Risk	BossChallenge	Distance	3000m	2	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BossMileGainMultiplier 4.5->9 | BossRushLevel 9->18 | BossMileMult 5.5->10
+wanted	WANTED	Risk	EnemyChallenge	Distance	2000m	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MileGainMultiplier 3.15->5.67 | WantedLevel 9->16.2 | MileMult 4.15->6.67
+deaths_contract	DEATH'S CONTRACT	Risk	DamageBurst	Time	10s	1.8	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AttackPct 1.08->1.944 | CardAttackFactor 1.94->2.372
+heavy_armor	HEAVY ARMOR	Risk	Guard	Time	10s	1.8	HurtKnockbackReduce+0.4 HurtInvincibleSeconds+0.3	True	True	True	True	True	True	True	True	True	True	True	True	0	JumpPct -0.27->-0.486 | MaxHpHearts 5->9 | HurtInvincibleSeconds 0->0.3 | HurtKnockbackReduce 0->0.4 | HeavyArmorLevel 1->1.8 | maxLives 100->140 | CardJumpFactor 0.73->0.6
+fortress	FORTRESS	Risk	HighHp	Time	10s	1.8	ShieldCapacity+1	True	True	True	True	True	True	True	True	True	True	True	True	0	SpeedPct -0.27->-0.486 | MaxHpHearts 9->16.2 | ShieldCapacity 0->1 | HurtKnockbackReduce 0.45->0.81 | maxLives 140->212 | CardSpeedFactor 0.73->0.55 | ShieldCap 0->1
+no_turning_back	NO TURNING BACK	Risk	Movement	Distance	1500m	1.6	MileGainMultiplier+0.4	True	True	True	True	True	True	True	True	True	True	True	True	0	EnemySpawnRate 0.9->1.44 | MileGainMultiplier 0->0.4 | SpeedPct 0.45->0.72 | MileMult 1->1.4 | EnemySpawnMult 1.9->2.44 | CardSpeedFactor 1.375->1.468
+pandemonium	PANDEMONIUM	Risk	EnemyChallenge	Distance	1500m	1.6	-	True	True	True	True	True	True	True	True	True	True	True	True	0	EnemySpawnRate 1.08->1.728 | EnemyHpMultiplier 1.35->2.16 | BossHpMultiplier 0.9->1.44 | MileGainMultiplier 5.4->8.64 | BossMileGainMultiplier 5.4->8.64 | EnemyActionPct 0.45->0.72 | EliteChance 0.18->0.288 | MileMult 6.4->9.64
+ultimate	ALMIGHTY	Special	Special	Time	10s	1.6	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SpeedPct 0.18->0.288 | AttackPct 0.27->0.432 | MaxHpHearts 5->8 | maxLives 100->130 | CardAttackFactor 1.27->1.432 | CardSpeedFactor 1.18->1.288
+one_more_mile	ONE MORE MILE	Special	Mile	Distance	2000m	1.6	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ExpGain 1.8->2.88 | MileGainMultiplier 4.5->7.2 | BossMileGainMultiplier 4.5->7.2 | MileMult 5.5->8.2 | BossMileMult 5.5->8.2 | ExpMultDist 2.8->3.34 | ExpMultKill 2.8->3.34 | ExpBucketDist 1.8->2.88
+follow_blade	FOLLOW BLADE	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ChaseSwordLevel 9->13
+break_seal	BREAK SEAL	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BreakSealLevel 9->13
+cruise_shot	CRUISE SHOT	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	CruiseShotLevel 9->13
+crossfire	CROSSFIRE	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	CrossFireLevel 9->13
+finish_mark	FINISH MARK	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	PursuitMarkLevel 9->13
+intercept_seal	INTERCEPT SEAL	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	InterceptMarkLevel 9->13
+crescent_gun	CRESCENT GUN	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ArcCannonLevel 9->13
+siege_pact	SIEGE PACT	Risk	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	HeavyGunPactLevel 9->13
+vanguard_charm	VANGUARD CHARM	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	VanguardCharmLevel 9->13
+herd_splitter	HERD SPLITTER	Special	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	HordePathLevel 9->13
+combo_echo	COMBO ECHO	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ComboLingerLevel 9->13
+pierce_tuning	PIERCE TUNING	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	PierceKitLevel 9->13
+guard_ring	GUARD RING	Attack	Ground	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	GuardRingLevel 9->13
+shot_ward	SHOT WARD	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ArrowWardLevel 9->13
+steel_cage	STEEL CAGE	Risk	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SteelCagePactLevel 9->13
+ward_orbit	WARD ORBIT	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	GuardOrbitLevel 9->13
+echo_crystal	ECHO CRYSTAL	Attack	Ground	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	EchoCrystalLevel 9->13
+bloodfrost	BLOODFROST	Attack	Ground	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BloodFrostLanceLevel 9->13
+ground_anchor	GROUND ANCHOR	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BraceLevel 9->13
+impact_charm	IMPACT CHARM	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ImpactCharmLevel 9->13
+sealed_armor	SEALED ARMOR	Risk	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MaxHpHearts 3->4.333 | SealedArmorPactLevel 9->13 | maxLives 80->93
+mirror_shield	MIRROR SHIELD	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ShieldCapacity 1->1.444 | MirrorShieldLevel 9->13
+crystal_moon	CRYSTAL MOON	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	CrystalSatelliteLevel 9->13
+orbit_pact	ORBIT PACT	Risk	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	TightRingPactLevel 9->13
+guiding_light	GUIDING LIGHT	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	GuidingArrowLevel 9->13
+wind_reader	WIND READER	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	WindReadingLevel 9->13
+familiar_pact	FAMILIAR PACT	Risk	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FamiliarPactLevel 9->13
+seeker_wings	SEEKER WINGS	Movement	Air	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	JumpCount 1->1.444 | GuidingWingsLevel 9->13
+range_mark	RANGE MARK	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FarStrikeLevel 9->13
+return_blade	RETURN BLADE	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ReturnBladeLevel 9->13
+star_rain	STAR RAIN	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	StardustRainLevel 9->13
+dive_ward	DIVE WARD	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	DiveGuardLevel 9->13
+aegis_wings	AEGIS WINGS	Movement	Air	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	JumpCount 1->1.444 | WardingWingsLevel 9->13
+tailwind	TAILWIND	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	TailwindRangeLevel 9->13
+landing_wings	LANDING WINGS	Movement	Air	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	JumpCount 1->1.444 | HomecomingWingsLevel 9->13
+leap_pact	LEAP PACT	Risk	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	JumpCount 3->4.333 | LeapPactLevel 9->13
+cruise_cast	CRUISE CAST	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	CruiseChantLevel 9->13
+arcane_lantern	ARCANE LANTERN	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ArcaneLampLevel 9->13
+focus_mark	FOCUS MARK	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FocusMarkLevel 9->13
+split_pact	SPLIT PACT	Risk	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SplitPactLevel 9->13
+sword_array	SWORD ARRAY	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SwordArrayLevel 9->13
+shadow_spike	SHADOW SPIKE	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ShadowStakeLevel 9->13
+convergence	CONVERGENCE	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FocusFireLevel 9->13
+synergy_blade	SYNERGY BLADE	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SynergyEdgeLevel 9->13
+deflect_pact	DEFLECT PACT	Risk	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	DeflectPactLevel 9->13
+arcane_armor	ARCANE ARMOR	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ArcaneArmorLevel 9->13
+retarget_seal	RETARGET SEAL	Attack	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	RecallMarkLevel 9->13
+casting_pact	CASTING PACT	Risk	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MainAttackSpeedPct -0.12->-0.173 | PriceChantLevel 9->13
+element_weave	ELEMENT WEAVE	Special	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ElementWeaveLevel 9->13
+recast	RECAST	Special	RangeProjectile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	RecastLevel 9->13
+combo_pay	COMBO PAY	Growth	Mile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ComboPayLevel 9->13
+hunt_pay	HUNT PAY	Growth	Mile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	HuntPayLevel 9->13
+boss_pay	BOSS PAY	Growth	Mile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BossMileGainMultiplier 1.08->1.56 | BossMileMult 2.08->2.56
+road_pay	ROAD PAY	Growth	Mile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	RoadPayLevel 9->13
+survival_pay	SURVIVAL PAY	Growth	Mile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SurvivalPayLevel 9->13
+combo_training	COMBO TRAINING	Growth	Exp	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ComboTrainingLevel 9->13
+hunt_training	HUNT TRAINING	Growth	Exp	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	HuntTrainingLevel 9->13
+boss_training	BOSS TRAINING	Growth	Exp	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BossExpPct 1.35->1.95
+road_training	ROAD TRAINING	Growth	Exp	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	RoadTrainingLevel 9->13
+survival_training	SURVIVAL TRAINING	Growth	Exp	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SurvivalTrainingLevel 9->13
+danger_bounty	DANGER BOUNTY	Risk	EnemyChallenge	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MileGainMultiplier 1.35->1.95 | KillExpPct 0.9->1.3 | DangerBountyLevel 9->13 | MileMult 2.35->2.95 | ExpMultKill 1.9->2.3
+sky_siege	SKY SIEGE	Risk	EnemyChallenge	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	MileGainMultiplier 0.72->1.04 | KillExpPct 1.35->1.95 | SkySiegeLevel 9->13 | MileMult 1.72->2.04 | ExpMultKill 2.35->2.875
+crossroads	CROSSROADS	Risk	EnemyChallenge	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ExpGain 0.72->1.04 | MileGainMultiplier 1.08->1.56 | CrossroadsLevel 9->13 | MileMult 2.08->2.56 | ExpMultDist 1.72->2.04 | ExpMultKill 1.72->2.04 | ExpBucketDist 0.72->1.04
+high_stakes	HIGH STAKES	Risk	BossChallenge	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BossMileGainMultiplier 3.15->4.55 | BossExpPct 1.35->1.95 | HighStakesLevel 9->13 | BossMileMult 4.15->5.55
+chain_bounty	CHAIN BOUNTY	Growth	Mile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ChainBountyLevel 9->13
+iron_marathon	IRON MARATHON	Growth	Mile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	IronMarathonLevel 9->13
+trophy_hunt	TROPHY HUNT	Growth	Mile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	TrophyHuntLevel 9->13
+horizon	HORIZON	Growth	Mile	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	HorizonLevel 9->13
+last_bastion	LAST BASTION	Defense	Shield	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LastBastionLevel 9->13
+overflow_ward	OVERFLOW WARD	Defense	Shield	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	OverflowWardLevel 9->13
+revenge_armor	REVENGE ARMOR	Defense	Guard	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	RevengeArmorLevel 9->13
+break_feast	BREAK FEAST	Heal	Heal	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BreakFeastLevel 9->13
+iron_heart	IRON HEART	Defense	Shield	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	IronHeartLevel 9->13
+air_combo	AIR COMBO	Attack	Air	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	AirComboLevel 9->13
+sky_breaker	SKY BREAKER	Attack	Air	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SkyBreakerLevel 9->13
+dive_boost	DIVE BOOST	Movement	Movement	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	DiveBoostLevel 9->13
+launch_master	LAUNCH MASTER	Attack	Air	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	LaunchMasterLevel 9->13
+sonic_edge	SONIC EDGE	Attack	Movement	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SonicEdgeLevel 9->13
+second_rise	SECOND RISE	Heal	Revive	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	SecondRiseLevel 9->13
+shield_burst	SHIELD BURST	Defense	Shield	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ShieldBurstLevel 9->13
+blood_armor	BLOOD ARMOR	Defense	Blood	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BloodArmorLevel 9->13
+elemental_chaos	ELEMENTAL CHAOS	Special	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ElementalChaosLevel 9->13
+elemental_focus	ELEMENTAL FOCUS	Special	Special	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ElementalFocusLevel 9->13
+break_dominion	BREAK DOMINION	Attack	DamageBurst	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	BreakDominionLevel 9->13
+endless_growth	ENDLESS GROWTH	Attack	DamageBurst	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	EndlessGrowthLevel 9->13
+final_drive	FINAL DRIVE	Special	Movement	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FinalDriveLevel 9->13
+last_gamble	LAST GAMBLE	Risk	EnemyChallenge	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	ExpGain 1.8->2.6 | EnemySpawnRate 0.15->0.217 | MileGainMultiplier 3->4.333 | BossMileGainMultiplier 3->4.333 | LastGambleLevel 1->1.444 | MileMult 4->5.333 | BossMileMult 4->5.333 | ExpMultDist 2.8->3.2
+one_more_chance	ONE MORE CHANCE	Special	Revive	Time	10s	1.44	-	True	True	True	True	True	True	True	True	True	True	True	True	0	OneMoreChanceLevel 9->13
+character_ultimate	ULTIMATE	Special	Special	Time	10s	1	-	True	True	True	True	True	True	True	True	True	True	True	True	0	FE.UltGauge 1->1.5 | FE.UltBoss 1->1.2

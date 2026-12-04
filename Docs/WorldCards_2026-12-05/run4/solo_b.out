@@ -1,0 +1,5 @@
+== solo_fe1 exit=0: 3 CHECK(S) FAILED exceptions 0
+[FAIL] G: attack back to normal (39 vs 36)
+[FAIL] H: distance-type ends -> back to Lv9, READY again (bucket 2.40)
+[FAIL] L: AWAKENED adds a small duration bonus (60.0s vs 8s)
+== solo_c2e exit=0: ALL CHECKS PASSED exceptions 0

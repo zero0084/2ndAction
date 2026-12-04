@@ -1,0 +1,12 @@
+[tuning] readyMeters=5000 usesPerRun=0 entries=200 awakenedBonus=0.1
+[B] equip=True Lv9 stage=Eligible eligibleAt=0 d=0
+[D] choices: [hunt_training, speed_down, fe|attack_up]
+[pick] hunt_training resolved after 0.6s
+[pick] fe|attack_up resolved after 0.6s
+[P] EXP bucket 1.80 -> 2.40, multiplier x2.80 -> x3.10 (curve), remaining 2000m
+[O] 3s x 8 enemies hit every frame (3988 frames): lightning procs 10, lightning hits 18, burn procs 3377, spread burns 14, worst frame 69.11ms, proc budget drops 3
+[summary] activations=10 ends=10 rebirths=1 bloodBlocks=0 autoHits=0 slashWaves=0 spreads=14
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

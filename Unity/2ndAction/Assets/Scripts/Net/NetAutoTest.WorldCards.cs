@@ -13,12 +13,13 @@ using UnityEngine;
 //  -wcProbe "t,t"       HOST が先頭の前に HP を見る雑魚を置く(出た時の HP がその後の世界の変化で変わらないか)
 //  -wcBoss "出す,倒す,倒す人"  荒野のオオカミ(本物の HP)→ 倒す人が倒す → WCBOSS(ボスの HP/ボスの MILE/世界の報酬/扉)
 //  -wcCap t             HOST: 雑魚の上限(先頭の周り 36 / 全体 60)の確認 → WCCAP
+//  -wcFe "t,id"        全端末: id を Lv9 → 資格から 6,000m 走ったことにする → マルチで READY/候補/発動が無いこと → WCFE(2026-12-05)
 //  -wcEnd t             終わり / -wcLogEvery 2 / -wcRun 8(最初の秒数だけ走る。後ろに地面を作る)
 public partial class NetAutoTest
 {
     string wcArg = "", wcKillArg = "", wcProbeArg = "", wcBossArg = "";
     float wcCapAt = -1f, wcEnd = 90f, wcLogEvery = 2f, wcRunFor = 8f;
-    string wcShotArg = "", wcShotDir = "", wcLang = "";
+    string wcShotArg = "", wcShotDir = "", wcLang = "", wcFeArg = "";
     bool wcNatural; // -wcNatural 1: 走り続け、通常の出現(EncounterDirector)で敵が出る。前へ攻撃し続ける(高速・負荷の試験)
     int wcFrames; float wcFrameTime, wcLastFlick; int wcMaxId; // -wcShot "t,t" -wcShotDir <フォルダ>: その時の画面(1 行)と、1 秒後に詳細を開いた画面
     bool wcOn => wcArg != "";
@@ -46,6 +47,7 @@ public partial class NetAutoTest
         if (a == "-wcShot") { wcShotArg = next ?? ""; return true; }
         if (a == "-wcNatural") { wcNatural = next == "1"; return true; }
         if (a == "-wcShotDir") { wcShotDir = next ?? ""; return true; }
+        if (a == "-wcFe") { wcFeArg = next ?? ""; return true; }
         if (a == "-wcLang") { wcLang = next ?? ""; return true; } // 画面の言語(撮影の確認用。-fileSave の試験用の保存に残るだけ)
         return false;
     }
@@ -230,10 +232,41 @@ public partial class NetAutoTest
             if (Wc(shots[i] + 1.5f, "shotClose" + i)) NetMatch.DebugSetWorldDetail(false);
         }
 
+        // ---- FINAL EVOLUTION はマルチで READY/候補/発動にならない(2026-12-05)
+        if (wcFeArg != "") WcFeTick(gm, now, me);
+
         // ---- 雑魚の上限
         if (host && wcCapAt > 0f) WcCapTick(pc, now);
 
         if (Wc(wcEnd, "end")) { WcState(gm, now); L($"WC finished role={role} me=P{me}"); Finish("wc done"); }
+    }
+
+    void WcFeTick(GameManager gm, float now, int me)
+    {
+        var p = wcFeArg.Split(',');
+        float t = float.Parse(p[0], System.Globalization.CultureInfo.InvariantCulture);
+        string id = p.Length > 1 ? p[1] : "attack_up";
+        if (Wc(t, "fe9"))
+        {
+            var c = CardDatabase.FindBaseById(id);
+            int from = gm.CardLevel(id);
+            // 本物の取得と同じ口(能力ごとの Lv を数える ApplyRunCardCapped)。FE の資格は能力の Lv で決まる
+            if (c != null && from < 9) typeof(GameManager).GetMethod("ApplyRunCardCapped", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance).Invoke(gm, new object[] { c, 9 - from, "wcFe" });
+            L($"WCFE0 role={role} me=P{me} {id} Lv{from}->{gm.CardLevel(id)} stack={gm.GetAbilityRunStack(id)} stage={FinalEvolution.StageOf(id)} offersAllowed={FinalEvolution.OffersAllowed} mp={NetRunLauncher.IsMultiplayerRun}");
+        }
+        if (Wc(t + 0.5f, "feAge")) { FinalEvolution.DebugAgeEligibility(id, 6000f); L($"WCFEAGE role={role} me=P{me} {id} stage={FinalEvolution.StageOf(id)} eligibleAt={FinalEvolution.EligibleAt(id):0} d={gm.MaxDistance:0}"); }
+        if (Wc(t + 1.5f, "feChk"))
+        {
+            int offered0 = GameManager.ChoiceFeOffered;
+            int cand = FinalEvolution.CandidateCount, picked = FinalEvolution.PickCandidates(3).Count;
+            // 本物の3択の組み立て(LEVEL UP / ボス報酬と同じ ComposeChoice)に通常の候補 3 枚を渡す
+            var pool = new List<CardDefinition>();
+            foreach (var cid in new[] { "speed_up", "heart_up", "exp_up", "attack_range_up" }) { var cd = CardDatabase.FindBaseById(cid); if (cd != null) pool.Add(cd); }
+            var res = (CardDefinition[])typeof(GameManager).GetMethod("ComposeChoice", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance).Invoke(gm, new object[] { pool, "wcFe" });
+            int feInChoice = res.Count(x => x != null && FinalEvolution.IsChoiceId(x.cardId));
+            bool viaChoice = FinalEvolution.ActivateFromChoice(FinalEvolution.ChoicePrefix + id); // 候補以外の経路から fe| が届いた時
+            L($"WCFE role={role} me=P{me} {id} stage={FinalEvolution.StageOf(id)} offersAllowed={FinalEvolution.OffersAllowed} candidates={cand} picked={picked} choice={res.Length} feInChoice={feInChoice} offeredDelta={GameManager.ChoiceFeOffered - offered0} choiceActivate={viaChoice} active={FinalEvolution.IsActive(id)} anyActive={FinalEvolution.AnyActive}");
+        }
     }
 
     // 穴を平らに・障害物を消す(敵の出現はそのまま)

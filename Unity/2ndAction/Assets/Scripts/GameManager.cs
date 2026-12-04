@@ -3436,7 +3436,7 @@ public partial class GameManager : MonoBehaviour
         {
             CardDefinition card = FinalEvolution.IsChoiceId(cardId) ? null : CardDatabase.FindById(cardId);
             // FINAL EVOLUTION の候補: カードの Lv/取得の履歴は変えない(一時的な限界突破だけ)
-            if (FinalEvolution.IsChoiceId(cardId)) FinalEvolution.Activate(FinalEvolution.AbilityOfChoice(cardId));
+            if (FinalEvolution.IsChoiceId(cardId)) FinalEvolution.ActivateFromChoice(cardId); // マルチでは発動しない(候補にも出ない)
             if (card != null && !CanStillPick(card))
             {
                 // Lv9に届いているカード(通常は候補に出ない): 効果は重ねない

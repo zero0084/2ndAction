@@ -1,0 +1,24 @@
+== wc_on2b: OK
+  PASS HOST の合算 = 期待値(独立の計算): 19/19 回の記録が一致
+  PASS 第2段階の危険の値 = 世界の Lv からの計算: 38/38 回(全端末)
+  PASS P1 は Alive → 合算から外さない(tracks danger_bounty4)
+  PASS P2 は Alive → 合算から外さない(tracks boss_rush9)
+    最後: sum=[boss_rush9,danger_bounty4] eff=[0.0, 0.0, 0.0, 0.0, 0.0, 9.0, 4.0, 0.0, 0.0] rew=[0.6, 0.4, 4.5, 0] contrib=2(model 2) tracks=[P1:danger_bounty4 P2:boss_rush9]
+  PASS 寄与している人数 2 = 2
+  PASS p2_join.log: HOST と同じ世界の値 16/16
+    受け付けた寄与: {'host': 1, 'start': 1}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(0 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(0 体)
+  PASS P1 kill 0: MILE 倍率 0.8000 = (自分 1.0 + 世界 0.6) / 2人
+  PASS P1 kill 0: 世界の報酬が付いた撃破 2 (stamp [0.6, 0.4, 4.5], 分配 2)
+  PASS P2 kill 0: MILE 倍率 0.8000 = (自分 1.0 + 世界 0.6) / 2人
+  PASS P2 kill 0: 世界の報酬が付いた撃破 2 (stamp [0.6, 0.4, 4.5], 分配 2)
+  PASS P1 boss: MILE 倍率 2.7500 = (自分 1 + 世界 4.5) / 2人
+  PASS P1 boss: 世界の報酬が付いた撃破 1
+  PASS P2 boss: MILE 倍率 2.7500 = (自分 1 + 世界 4.5) / 2人
+  PASS P2 boss: 世界の報酬が付いた撃破 1
+  PASS p1_host.log: ボス戦の間は扉が閉じる 4/4
+    p1_host.log: ボスのいない記録 15 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+  PASS p2_join.log: ボス戦の間は扉が閉じる 4/4
+    p2_join.log: ボスのいない記録 15 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    WCBOSSSPAWN t=14.01 id=3 maxHp=185 bossHpMul=1 mileReward=137 stamp=0.6/0.4/4.5 seq=1

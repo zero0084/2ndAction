@@ -1,0 +1,68 @@
+[tuning] readyMeters=5000 usesPerRun=0 entries=200 awakenedBonus=0.1
+== R: 再使用の必須テスト A〜O ==
+[pick] fe|attack_up resolved after 0.6s
+[pick] attack_range_up resolved after 0.6s
+[pick] fe|attack_up resolved after 0.6s
+[J: EXP] during: ExpMultDist 2.8->3.1, ExpMultKill 2.8->3.1, ExpBucketDist 1.8->2.4, FE.ExpBucket 0->0.6
+[K: MILE] during: FE.MileMul 1->1.5, FE.DamageTakenMul 1->1.3
+[fair] attack_up=2 exp_up=4 greed=3 (other READY abilities share the slot too)
+== A: 全対象カード(データから)==
+[A] cards 200, FE targets 200
+[A] objects by name (top increases): Outline+64, GroundFill+16, GroundSegment+16, Mid+16, Visual+12, WallHazard+8, Enemy+7, GroundShadow+5, Left+4, Right+4
+[A] 200 passed, 0 failed; effects/projectiles 12 -> 14, all objects (incl. terrain/enemies while running) 535 -> 707 after all 200 cards x 11 windows
+== S: 組み合わせの負荷 ==
+[S] Attack+AttackSpeed+DoubleAttack objects by name: Mid+40, GroundSegment+40, GroundFill+30, Outline+16, WallHazard+16, BranchUndersideFill+10, Left+9, Right+9, Decor_decor_signpost+8, Decor_decor_cart+8
+[S] Attack+AttackSpeed+DoubleAttack 3 8 16.7 33.3 16.7 8 6008 13 0 0 0 0 0 4->7 581->787 - True 0
+[S] Fire+Inferno+BurningSoul objects by name: a+427, ElemAura+85, GroundSegment+61, Mid+61, GroundFill+41, Outline+40, WallHazard+30, BranchUndersideFill+20, Decor_decor_cart+17, Left+17
+[S] Fire+Inferno+BurningSoul 3 8 16.7 33.3 16.7 8 -3120 13 3632 437 120 0 81 12->9 613->1469 - True 0
+[S] Lightning+ChainLightning+ThunderLord objects by name: GroundSegment+43, Mid+43, GroundFill+33, Outline+24, WallHazard+18, Left+10, BranchUndersideFill+10, Right+10, Decor_decor_cratebarrel+8, Decor_decor_cart+6
+[S] Lightning+ChainLightning+ThunderLord 3 8 16.8 50.0 16.7 5 3908 3 225 0 0 225 0 8->2 560->782 - True 0
+[S] Speed+Momentum+Overdrive objects by name: GroundSegment+66, Mid+66, Outline+48, GroundFill+46, WallHazard+32, BranchUndersideFill+20, Left+18, Right+18, Decor_decor_cart+15, SpeedLine+12
+[S] Speed+Momentum+Overdrive 3 8 16.7 33.3 16.7 11 -3008 15 0 0 0 0 0 10->10 617->1010 - True 0
+[S] Vampire+Overheal+Blood objects by name: Outline+80, ElemAura+69, a+69, Mid+41, GroundSegment+41, GroundFill+31, WallHazard+18, BranchUndersideFill+10, Enemy+10, Left+10
+[S] Vampire+Overheal+Blood 5 8 16.7 33.3 16.7 13 -3148 14 0 0 0 0 0 10->14 614->1052 - True 0
+[S] EXP x4 objects by name: Outline+72, Mid+62, GroundSegment+62, GroundFill+42, WallHazard+22, BranchUndersideFill+20, Right+13, Decor_decor_signpost+13, Decor_decor_cratebarrel+13, Left+13
+[S] EXP x4 4 8 16.7 33.3 16.7 11 -1704 14 0 0 0 0 0 0->11 607->999 - True 0
+[S] MILE x4 objects by name: Mid+69, GroundSegment+69, GroundFill+49, WallHazard+37, Left+21, Right+20, BranchUndersideFill+20, Outline+16, Decor_decor_cratebarrel+11, Decor_decor_fence+10
+[S] MILE x4 4 8 16.7 33.3 16.7 9 7076 14 0 0 0 0 0 0->8 617->984 - True 0
+[S] HellMode+Pandemonium+Horde objects by name: GroundSegment+41, Mid+41, GroundFill+31, Outline+16, WallHazard+16, BranchUndersideFill+10, Left+9, Right+9, Decor_decor_fence+6, Decor_decor_cratebarrel+5
+[S] HellMode+Pandemonium+Horde 3 8 16.7 33.3 16.7 5 3228 9 0 0 0 0 0 11->15 620->826 - True 0
+[S] phoenix lethal hits: Hit:lives25:fe1:phx0  Ignored:lives10:fe1:phx0  Ignored:lives10:fe1:phx0
+[S] Phoenix+LastChance+SecondWind objects by name: Mid+65, GroundSegment+65, WallHazard+46, GroundFill+45, Outline+40, Right+25, Left+25, BranchUndersideFill+20, Decor_decor_fence+11, Decor_decor_cart+9
+[S] Phoenix+LastChance+SecondWind 3 8 16.7 33.3 16.7 14 -6216 11 0 0 0 0 0 7->5 565->951 - True 0
+[S] ULTIMATE activation with 6 FEs: True 
+[S] FE x6 + ULTIMATE objects by name: a+144, Mid+135, GroundSegment+135, GroundFill+95, WallHazard+67, BranchUndersideFill+40, Left+38, Right+37, Outline+32, ElemAura+25
+[S] FE x6 + ULTIMATE 6 8 16.9 66.7 33.3 8 4724 9 791 197 42 279 149 7->11 574->1437 - True 0
+== P: 実時間の10回反復 ==
+[P] speed_up objects by name, cycle 1 -> 10: Outline+176, GroundSegment+82, Mid+82, GroundFill+62, WallHazard+32, Visual+23, Enemy+22, GroundShadow+21, BranchUndersideFill+20, Right+18
+[P] speed_up: activations 10, effects/projectiles after each window 11 -> 0 (max 11), all objects 1020 -> 1623, listeners 0 -> 0, tracked 0
+[P] attack_range_up objects by name, cycle 1 -> 10: fx+401, Outline+72, Mid+69, GroundSegment+69, GroundFill+49, WallHazard+20, BranchUndersideFill+20, Decor_decor_cart+12, Right+12, Left+12
+[P] attack_range_up: activations 10, effects/projectiles after each window 4 -> 0 (max 11), all objects 1184 -> 1978, listeners 0 -> 0, tracked 0
+[P] flame_blade objects by name, cycle 1 -> 10: a+515, fx+297, ElemAura+103, Mid+72, GroundSegment+72, GroundFill+52, WallHazard+32, Outline+32, BranchUndersideFill+20, Right+18
+[P] flame_blade: activations 10, effects/projectiles after each window 0 -> 0 (max 12), all objects 1692 -> 2982, listeners 0 -> 0, tracked 0
+[P] thunder_strike objects by name, cycle 1 -> 10: fx-286, ElemAura+176, a+176, Mid+75, GroundSegment+75, Outline+64, GroundFill+55, WallHazard+36, Right+20, BranchUndersideFill+20
+[P] thunder_strike: activations 10, effects/projectiles after each window 2 -> 11 (max 11), all objects 2989 -> 3505, listeners 0 -> 0, tracked 0
+[P] tornado objects by name, cycle 1 -> 10: fx+119, Outline+56, GroundSegment+45, Mid+45, GroundFill+35, WallHazard+32, Right+17, Left+17, BranchUndersideFill+10, Visual+7
+[P] tornado: activations 10, effects/projectiles after each window 6 -> 1 (max 11), all objects 3629 -> 4055, listeners 0 -> 0, tracked 0
+[P] gale objects by name, cycle 1 -> 10: fx-234, Outline+88, GroundSegment+47, Mid+47, GroundFill+37, WallHazard+33, Right+18, Left+17, Enemy+11, Visual+11
+[P] gale: activations 10, effects/projectiles after each window 4 -> 12 (max 14), all objects 4016 -> 4143, listeners 0 -> 0, tracked 0
+[P] shockwave objects by name, cycle 1 -> 10: GroundSegment+48, Mid+48, Outline+40, GroundFill+38, WallHazard+29, Right+16, Left+15, BranchUndersideFill+10, Decor_decor_signpost+8, Decor_decor_fence+6
+[P] shockwave: activations 10, effects/projectiles after each window 8 -> 0 (max 10), all objects 4378 -> 4654, listeners 0 -> 0, tracked 0
+[P] chain_explosion objects by name, cycle 1 -> 10: GroundSegment-424, Mid-424, GroundFill-314, fx+277, Outline-256, WallHazard-187, BranchUndersideFill-110, Left-105, Right-104, Decor_decor_signpost-65
+[P] chain_explosion: activations 10, effects/projectiles after each window 4 -> 1 (max 13), all objects 4443 -> 1434, listeners 0 -> 0, tracked 0
+[P] vampire objects by name, cycle 1 -> 10: fx+110, Outline+88, GroundSegment+46, Mid+46, GroundFill+36, WallHazard+20, Left+12, Visual+12, BranchUndersideFill+10, Right+10
+[P] vampire: activations 10, effects/projectiles after each window 0 -> 3 (max 12), all objects 1538 -> 1970, listeners 0 -> 0, tracked 0
+[P] phoenix objects by name, cycle 1 -> 10: fx+431, GroundSegment+68, Mid+68, GroundFill+48, WallHazard+32, BranchUndersideFill+20, Left+18, Right+18, Outline+16, Decor_decor_cratebarrel+13
+[P] phoenix: activations 10, effects/projectiles after each window 10 -> 6 (max 16), all objects 1660 -> 2427, listeners 0 -> 0, tracked 0
+[P] more_enemies objects by name, cycle 1 -> 10: fx+388, Outline-144, Mid-113, GroundSegment-113, GroundFill-83, WallHazard-70, Left-39, Right-37, BranchUndersideFill-30, Visual-17
+[P] more_enemies: activations 10, effects/projectiles after each window 13 -> 0 (max 13), all objects 2054 -> 1709, listeners 0 -> 0, tracked 0
+[P] horde objects by name, cycle 1 -> 10: fx+156, Mid+69, GroundSegment+69, GroundFill+49, Outline+48, WallHazard+34, BranchUndersideFill+20, Left+19, Right+19, Decor_decor_fence+12
+[P] horde: activations 10, effects/projectiles after each window 8 -> 10 (max 10), all objects 1598 -> 2140, listeners 0 -> 0, tracked 0
+[P] greed objects by name, cycle 1 -> 10: Outline-144, Mid-79, GroundSegment-79, GroundFill-63, fx-55, WallHazard-36, Left-20, Right-19, Visual-17, Enemy-17
+[P] greed: activations 10, effects/projectiles after each window 0 -> 8 (max 10), all objects 2315 -> 1721, listeners 0 -> 0, tracked 0
+[P] exp_up objects by name, cycle 1 -> 10: fx-335, Outline+136, GroundSegment+68, Mid+68, GroundFill+48, WallHazard+41, Left+23, Right+22, BranchUndersideFill+20, Visual+17
+[P] exp_up: activations 10, effects/projectiles after each window 0 -> 1 (max 12), all objects 1627 -> 1808, listeners 0 -> 0, tracked 0
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

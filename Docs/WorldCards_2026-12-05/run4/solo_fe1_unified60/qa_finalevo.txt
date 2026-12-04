@@ -1,0 +1,15 @@
+[tuning] readyMeters=5000 usesPerRun=0 entries=200 awakenedBonus=0.1
+[B] equip=True Lv9 stage=Eligible eligibleAt=0 d=0
+[D] choices: [air_attack_up, attack_speed_up, fe|attack_up]
+[pick] air_attack_up resolved after 0.6s
+[pick] fe|attack_up resolved after 0.6s
+[FAIL] G: attack back to normal (39 vs 36)
+[P] EXP bucket 1.80 -> 2.40, multiplier x2.80 -> x3.10 (curve), remaining 60m
+[FAIL] H: distance-type ends -> back to Lv9, READY again (bucket 2.40)
+[FAIL] L: AWAKENED adds a small duration bonus (60.0s vs 8s)
+[O] 3s x 8 enemies hit every frame (3987 frames): lightning procs 9, lightning hits 17, burn procs 3353, spread burns 14, worst frame 60.29ms, proc budget drops 1
+[summary] activations=10 ends=10 rebirths=1 bloodBlocks=0 autoHits=0 slashWaves=0 spreads=14
+
+failures=3 warnings=0
+3 CHECK(S) FAILED
+NO EXCEPTIONS LOGGED

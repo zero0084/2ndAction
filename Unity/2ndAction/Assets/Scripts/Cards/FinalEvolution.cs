@@ -167,7 +167,8 @@ public class FinalEvolution : MonoBehaviour
                 }
                 continue;
             }
-            if (d - s.eligibleAt >= T.readyMeters)
+            // 2026-12-05: マルチ(候補に出ない)では READY にしない。金の枠/★/READY の音で「選べる」と誤解させないため(資格=Eligible の表示は元から無し)
+            if (OffersAllowed && d - s.eligibleAt >= T.readyMeters)
             {
                 s.ready = true;
                 Debug.Log($"[FinalEvo] {e.abilityId} READY at {d:F0}m");
@@ -224,6 +225,14 @@ public class FinalEvolution : MonoBehaviour
         }
     }
 
+    // LEVEL UP の3択で選んだ FINAL EVOLUTION の候補(GameManager.ApplyUpgradeByCardId から)。
+    //  2026-12-05: マルチでは候補に出さないので、ここへ来ても発動しない(候補の経路以外から fe| が届いた時の守り。開発用の強制発動は Activate を直接呼ぶ)
+    public static bool ActivateFromChoice(string cardId)
+    {
+        if (!IsChoiceId(cardId)) return false;
+        if (!OffersAllowed) { Debug.LogWarning($"[FinalEvo] choice {cardId} refused: FINAL EVOLUTION is not offered in multiplayer"); return false; }
+        return Activate(AbilityOfChoice(cardId));
+    }
     public static bool IsChoiceId(string cardId) => cardId != null && cardId.StartsWith(ChoicePrefix);
     public static string AbilityOfChoice(string cardId) => IsChoiceId(cardId) ? cardId.Substring(ChoicePrefix.Length) : null;
 
@@ -660,6 +669,10 @@ public class FinalEvolution : MonoBehaviour
     // FINAL EVOLUTION TEST / 自動テスト用
     public static string DebugForceCandidate; // FINAL EVOLUTION TEST: この能力を候補にする(null = 通常の公平な抽選)
     public static void DebugSetEligibleAt(string id, float d) { if (Instance != null) { var s = Instance.St(id); s.eligible = true; s.eligibleAt = d; } }
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    // 試験用: 資格を得てから meters 走ったことにする(READY にするかは Update が決める。マルチで READY にならないことの確認)
+    public static void DebugAgeEligibility(string id, float meters) { if (Instance == null) return; var s = Instance.St(id); if (s.eligible) s.eligibleAt -= meters; }
+#endif
     public static void DebugMakeReady(string id) { if (Instance == null) return; var s = Instance.St(id); if (!s.eligible && GameManager.Instance != null) { s.eligible = true; s.eligibleAt = GameManager.Instance.MaxDistance - T.readyMeters; } s.ready = true; }
     public static void DebugEnd(string id) { if (Instance != null) Instance.End(id); }
     public static int DebugListenerCount => Activated == null ? 0 : Activated.GetInvocationList().Length;

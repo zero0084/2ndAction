@@ -1,0 +1,270 @@
+[F] follow_blade Lv9: dmg:follow_blade=72 fired=6 hits=6 dmg=72 live=0 orbits=0 skippedCombo=6
+[F] follow_blade Lv9 FE: dmg:follow_blade=136 fired=6 hits=16 dmg=136 live=1 orbits=0 skippedCombo=22
+[E] follow_blade: Lv9 72 / FE 136
+[ok] [E] follow_blade works during FINAL EVOLUTION (136 vs Lv9 72)
+[ok] [E] follow_blade ends cleanly (Lv 9)
+[F] cruise_shot Lv9: dmg:cruise_shot=60 fired=4 hits=4 dmg=60 live=0 orbits=0 skippedCombo=26
+[F] cruise_shot Lv9 FE: dmg:cruise_shot=196 fired=7 hits=14 dmg=196 live=0 orbits=0 skippedCombo=40
+[E] cruise_shot: Lv9 60 / FE 196
+[ok] [E] cruise_shot works during FINAL EVOLUTION (196 vs Lv9 60)
+[ok] [E] cruise_shot ends cleanly (Lv 9)
+[F] crossfire Lv9: dmg:crossfire=96 fired=3 hits=6 dmg=96 live=0 orbits=0 skippedCombo=46
+[F] crossfire Lv9 FE: dmg:crossfire=131 fired=4 hits=7 dmg=131 live=2 orbits=0 skippedCombo=53
+[E] crossfire: Lv9 96 / FE 131
+[ok] [E] crossfire works during FINAL EVOLUTION (131 vs Lv9 96)
+[ok] [E] crossfire ends cleanly (Lv 9)
+[F] crescent_gun Lv9: dmg:crescent_gun=120 fired=2 hits=6 dmg=120 live=0 orbits=0 skippedCombo=59
+[F] crescent_gun Lv9 FE: dmg:crescent_gun=150 fired=2 hits=6 dmg=150 live=0 orbits=0 skippedCombo=65
+[E] crescent_gun: Lv9 120 / FE 150
+[ok] [E] crescent_gun works during FINAL EVOLUTION (150 vs Lv9 120)
+[ok] [E] crescent_gun ends cleanly (Lv 9)
+[F] pierce_tuning Lv9: pierce=9 fired=3 hits=12 dmg=87 live=0 orbits=0 skippedCombo=77
+[F] pierce_tuning Lv9 FE: pierce=8 fired=3 hits=11 dmg=83 live=0 orbits=0 skippedCombo=88
+[E] pierce_tuning: Lv9 9 / FE 8
+[ok] [E] pierce_tuning works during FINAL EVOLUTION (8 vs Lv9 9)
+[ok] [E] pierce_tuning ends cleanly (Lv 9)
+[F] siege_pact Lv9: dmg:cruise_shot=74 fired=2 hits=6 dmg=74 live=0 orbits=0 skippedCombo=94
+[F] siege_pact Lv9 FE: dmg:cruise_shot=98 fired=2 hits=6 dmg=98 live=0 orbits=0 skippedCombo=100
+[E] siege_pact: Lv9 74 / FE 98
+[ok] [E] siege_pact works during FINAL EVOLUTION (98 vs Lv9 74)
+[ok] [E] siege_pact ends cleanly (Lv 9)
+[F] herd_splitter Lv9: push=84 fired=0 hits=0 dmg=0 live=0 orbits=0 skippedCombo=100
+[F] herd_splitter Lv9 FE: push=100 fired=0 hits=0 dmg=0 live=0 orbits=0 skippedCombo=100
+[E] herd_splitter: Lv9 84 / FE 100
+[ok] [E] herd_splitter works during FINAL EVOLUTION (100 vs Lv9 84)
+[ok] [E] herd_splitter ends cleanly (Lv 9)
+[F] guard_ring Lv9: dmg:guard_ring=144 fired=0 hits=18 dmg=144 live=0 orbits=1 skippedCombo=118
+[F] guard_ring Lv9 FE: dmg:guard_ring=380 fired=0 hits=38 dmg=380 live=0 orbits=1 skippedCombo=156
+[E] guard_ring: Lv9 144 / FE 380
+[ok] [E] guard_ring works during FINAL EVOLUTION (380 vs Lv9 144)
+[ok] [E] guard_ring ends cleanly (Lv 9)
+[F] steel_cage Lv9: dmg:steel_cage=350 fired=0 hits=26 dmg=358 live=0 orbits=1 skippedCombo=182
+[F] steel_cage Lv9 FE: dmg:steel_cage=714 fired=0 hits=42 dmg=714 live=0 orbits=1 skippedCombo=224
+[E] steel_cage: Lv9 350 / FE 714
+[ok] [E] steel_cage works during FINAL EVOLUTION (714 vs Lv9 350)
+[ok] [E] steel_cage ends cleanly (Lv 9)
+[F] ward_orbit Lv9: dmg:ward_orbit=180 fired=0 hits=20 dmg=180 live=0 orbits=1 skippedCombo=244
+[F] ward_orbit Lv9 FE: dmg:ward_orbit=242 fired=0 hits=22 dmg=242 live=0 orbits=1 skippedCombo=266
+[E] ward_orbit: Lv9 180 / FE 242
+[ok] [E] ward_orbit works during FINAL EVOLUTION (242 vs Lv9 180)
+[ok] [E] ward_orbit ends cleanly (Lv 9)
+[F] echo_crystal Lv9: dmg:echo_crystal=105 fired=3 hits=9 dmg=105 live=0 orbits=0 skippedCombo=275
+[F] echo_crystal Lv9 FE: dmg:echo_crystal=278 fired=4 hits=21 dmg=278 live=0 orbits=0 skippedCombo=296
+[E] echo_crystal: Lv9 105 / FE 278
+[ok] [E] echo_crystal works during FINAL EVOLUTION (278 vs Lv9 105)
+[ok] [E] echo_crystal ends cleanly (Lv 9)
+[F] bloodfrost Lv9: dmg:bloodfrost=66 fired=2 hits=4 dmg=66 live=0 orbits=0 skippedCombo=300
+[F] bloodfrost Lv9 FE: dmg:bloodfrost=126 fired=3 hits=6 dmg=126 live=0 orbits=0 skippedCombo=306
+[E] bloodfrost: Lv9 66 / FE 126
+[ok] [E] bloodfrost works during FINAL EVOLUTION (126 vs Lv9 66)
+[ok] [E] bloodfrost ends cleanly (Lv 9)
+[F] crystal_moon Lv9: dmg:crystal_moon=24 fired=0 hits=4 dmg=24 live=0 orbits=1 skippedCombo=310
+[F] crystal_moon Lv9 FE: dmg:crystal_moon=32 fired=0 hits=4 dmg=32 live=0 orbits=1 skippedCombo=314
+[E] crystal_moon: Lv9 24 / FE 32
+[ok] [E] crystal_moon works during FINAL EVOLUTION (32 vs Lv9 24)
+[ok] [E] crystal_moon ends cleanly (Lv 9)
+[F] orbit_pact Lv9: dmg:guard_ring=171 fired=0 hits=19 dmg=171 live=0 orbits=1 skippedCombo=333
+[F] orbit_pact Lv9 FE: dmg:guard_ring=200 fired=0 hits=20 dmg=200 live=0 orbits=1 skippedCombo=353
+[E] orbit_pact: Lv9 171 / FE 200
+[ok] [E] orbit_pact works during FINAL EVOLUTION (200 vs Lv9 171)
+[ok] [E] orbit_pact ends cleanly (Lv 9)
+[F] guiding_light Lv9: dmg:guiding_light=55 fired=5 hits=5 dmg=55 live=0 orbits=0 skippedCombo=358
+[F] guiding_light Lv9 FE: dmg:guiding_light=132 fired=6 hits=12 dmg=132 live=0 orbits=0 skippedCombo=370
+[E] guiding_light: Lv9 55 / FE 132
+[ok] [E] guiding_light works during FINAL EVOLUTION (132 vs Lv9 55)
+[ok] [E] guiding_light ends cleanly (Lv 9)
+[F] wind_reader Lv9: dmg:arcane_lantern=22 fired=2 hits=2 dmg=22 live=0 orbits=0 skippedCombo=372
+[F] wind_reader Lv9 FE: dmg:arcane_lantern=22 fired=2 hits=2 dmg=22 live=0 orbits=0 skippedCombo=374
+[E] wind_reader: Lv9 22 / FE 22
+[ok] [E] wind_reader works during FINAL EVOLUTION (22 vs Lv9 22)
+[ok] [E] wind_reader ends cleanly (Lv 9)
+[F] familiar_pact Lv9: dmg:familiar_pact=48 fired=2 hits=4 dmg=48 live=0 orbits=0 skippedCombo=378
+[F] familiar_pact Lv9 FE: dmg:familiar_pact=135 fired=3 hits=9 dmg=135 live=0 orbits=0 skippedCombo=387
+[E] familiar_pact: Lv9 48 / FE 135
+[ok] [E] familiar_pact works during FINAL EVOLUTION (135 vs Lv9 48)
+[ok] [E] familiar_pact ends cleanly (Lv 9)
+[F] seeker_wings Lv9: dmg:seeker_wings=60 fired=5 hits=5 dmg=60 live=0 orbits=0 skippedCombo=392
+[F] seeker_wings Lv9 FE: dmg:seeker_wings=120 fired=4 hits=8 dmg=120 live=0 orbits=0 skippedCombo=400
+[E] seeker_wings: Lv9 60 / FE 120
+[ok] [E] seeker_wings works during FINAL EVOLUTION (120 vs Lv9 60)
+[ok] [E] seeker_wings ends cleanly (Lv 9)
+[F] return_blade Lv9: dmg:return_blade=0 fired=2 hits=0 dmg=0 live=0 orbits=0 skippedCombo=400
+[F] return_blade Lv9 FE: dmg:return_blade=234 fired=3 hits=21 dmg=234 live=1 orbits=0 skippedCombo=421
+[E] return_blade: Lv9 0 / FE 234
+[ok] [E] return_blade works during FINAL EVOLUTION (234 vs Lv9 0)
+[ok] [E] return_blade ends cleanly (Lv 9)
+[F] star_rain Lv9: dmg:star_rain=22 fired=2 hits=3 dmg=22 live=5 orbits=0 skippedCombo=424
+[F] star_rain Lv9 FE: dmg:star_rain=74 fired=2 hits=8 dmg=74 live=0 orbits=0 skippedCombo=432
+[E] star_rain: Lv9 22 / FE 74
+[ok] [E] star_rain works during FINAL EVOLUTION (74 vs Lv9 22)
+[ok] [E] star_rain ends cleanly (Lv 9)
+[F] tailwind Lv9: dmg:cruise_shot=33 fired=3 hits=3 dmg=33 live=0 orbits=0 skippedCombo=435
+[F] tailwind Lv9 FE: dmg:cruise_shot=33 fired=3 hits=3 dmg=33 live=0 orbits=0 skippedCombo=438
+[E] tailwind: Lv9 33 / FE 33
+[ok] [E] tailwind works during FINAL EVOLUTION (33 vs Lv9 33)
+[ok] [E] tailwind ends cleanly (Lv 9)
+[F] cruise_cast Lv9: fired:cruise_shot=4 fired=4 hits=4 dmg=44 live=0 orbits=0 skippedCombo=442
+[F] cruise_cast Lv9 FE: fired:cruise_shot=4 fired=4 hits=4 dmg=44 live=0 orbits=0 skippedCombo=446
+[E] cruise_cast: Lv9 4 / FE 4
+[ok] [E] cruise_cast works during FINAL EVOLUTION (4 vs Lv9 4)
+[ok] [E] cruise_cast ends cleanly (Lv 9)
+[F] arcane_lantern Lv9: dmg:arcane_lantern=45 fired=3 hits=3 dmg=45 live=0 orbits=0 skippedCombo=449
+[F] arcane_lantern Lv9 FE: dmg:arcane_lantern=112 fired=4 hits=8 dmg=112 live=0 orbits=0 skippedCombo=457
+[E] arcane_lantern: Lv9 45 / FE 112
+[ok] [E] arcane_lantern works during FINAL EVOLUTION (112 vs Lv9 45)
+[ok] [E] arcane_lantern ends cleanly (Lv 9)
+[F] focus_mark Lv9: marks=27 fired=2 hits=2 dmg=28 live=0 orbits=0 skippedCombo=459
+[F] focus_mark Lv9 FE: marks=26 fired=2 hits=2 dmg=30 live=0 orbits=0 skippedCombo=461
+[E] focus_mark: Lv9 27 / FE 26
+[ok] [E] focus_mark works during FINAL EVOLUTION (26 vs Lv9 27)
+[ok] [E] focus_mark ends cleanly (Lv 9)
+[F] split_pact Lv9: copies=3 fired=3 hits=6 dmg=93 live=0 orbits=0 skippedCombo=467
+[F] split_pact Lv9 FE: copies=6 fired=3 hits=9 dmg=127 live=0 orbits=0 skippedCombo=476
+[E] split_pact: Lv9 3 / FE 6
+[ok] [E] split_pact works during FINAL EVOLUTION (6 vs Lv9 3)
+[ok] [E] split_pact ends cleanly (Lv 9)
+[F] sword_array Lv9: dmg:sword_array=126 fired=2 hits=12 dmg=126 live=0 orbits=1 skippedCombo=488
+[F] sword_array Lv9 FE: dmg:sword_array=308 fired=2 hits=24 dmg=308 live=0 orbits=1 skippedCombo=512
+[E] sword_array: Lv9 126 / FE 308
+[ok] [E] sword_array works during FINAL EVOLUTION (308 vs Lv9 126)
+[ok] [E] sword_array ends cleanly (Lv 9)
+[F] shadow_spike Lv9: dmg:shadow_spike=205 fired=0 hits=10 dmg=205 live=0 orbits=0 skippedCombo=522
+[F] shadow_spike Lv9 FE: dmg:shadow_spike=346 fired=0 hits=20 dmg=346 live=0 orbits=0 skippedCombo=542
+[E] shadow_spike: Lv9 205 / FE 346
+[ok] [E] shadow_spike works during FINAL EVOLUTION (346 vs Lv9 205)
+[ok] [E] shadow_spike ends cleanly (Lv 9)
+[F] convergence Lv9: converge=3 fired=5 hits=26 dmg=223 live=0 orbits=1 skippedCombo=568
+[F] convergence Lv9 FE: converge=3 fired=5 hits=31 dmg=382 live=0 orbits=1 skippedCombo=599
+[E] convergence: Lv9 3 / FE 3
+[ok] [E] convergence works during FINAL EVOLUTION (3 vs Lv9 3)
+[ok] [E] convergence ends cleanly (Lv 9)
+[F] synergy_blade Lv9: synergy=10 fired=3 hits=3 dmg=33 live=0 orbits=0 skippedCombo=602
+[F] synergy_blade Lv9 FE: synergy=10 fired=3 hits=3 dmg=33 live=0 orbits=0 skippedCombo=605
+[E] synergy_blade: Lv9 10 / FE 10
+[ok] [E] synergy_blade works during FINAL EVOLUTION (10 vs Lv9 10)
+[ok] [E] synergy_blade ends cleanly (Lv 9)
+[F] arcane_armor Lv9: armor=1 fired=5 hits=21 dmg=151 live=0 orbits=1 skippedCombo=626
+[F] arcane_armor Lv9 FE: armor=1 fired=5 hits=24 dmg=169 live=0 orbits=1 skippedCombo=650
+[E] arcane_armor: Lv9 1 / FE 1
+[ok] [E] arcane_armor works during FINAL EVOLUTION (1 vs Lv9 1)
+[ok] [E] arcane_armor ends cleanly (Lv 9)
+[F] retarget_seal Lv9: retarget=1 fired=5 hits=7 dmg=71 live=0 orbits=0 skippedCombo=657
+[F] retarget_seal Lv9 FE: retarget=2 fired=5 hits=8 dmg=79 live=0 orbits=0 skippedCombo=665
+[E] retarget_seal: Lv9 1 / FE 2
+[ok] [E] retarget_seal works during FINAL EVOLUTION (2 vs Lv9 1)
+[ok] [E] retarget_seal ends cleanly (Lv 9)
+[F] casting_pact Lv9: dmg:cruise_shot=60 fired=4 hits=4 dmg=60 live=0 orbits=0 skippedCombo=669
+[F] casting_pact Lv9 FE: dmg:cruise_shot=64 fired=4 hits=4 dmg=64 live=0 orbits=0 skippedCombo=673
+[E] casting_pact: Lv9 60 / FE 64
+[ok] [E] casting_pact works during FINAL EVOLUTION (64 vs Lv9 60)
+[ok] [E] casting_pact ends cleanly (Lv 9)
+[F] element_weave Lv9: weave=0 fired=3 hits=3 dmg=33 live=0 orbits=0 skippedCombo=676
+[F] element_weave Lv9 FE: weave=2 fired=3 hits=3 dmg=33 live=0 orbits=0 skippedCombo=679
+[E] element_weave: Lv9 0 / FE 2
+[ok] [E] element_weave works during FINAL EVOLUTION (2 vs Lv9 0)
+[ok] [E] element_weave ends cleanly (Lv 9)
+[F] recast Lv9: recast=4 fired=4 hits=0 dmg=0 live=0 orbits=0 skippedCombo=679
+[F] recast Lv9 FE: recast=5 fired=5 hits=0 dmg=0 live=0 orbits=0 skippedCombo=679
+[E] recast: Lv9 4 / FE 5
+[ok] [E] recast works during FINAL EVOLUTION (5 vs Lv9 4)
+[ok] [E] recast ends cleanly (Lv 9)
+[F] range_mark Lv9: dmg:cruise_shot=33 fired=3 hits=3 dmg=33 live=0 orbits=0 skippedCombo=682
+[F] range_mark Lv9 FE: dmg:cruise_shot=33 fired=3 hits=3 dmg=33 live=0 orbits=0 skippedCombo=685
+[E] range_mark: Lv9 33 / FE 33
+[ok] [E] range_mark works during FINAL EVOLUTION (33 vs Lv9 33)
+[ok] [E] range_mark ends cleanly (Lv 9)
+[ok] [E] combo_pay: ComboPayLevel 9 -> FE 13 -> end 9
+[ok] [E] hunt_pay: HuntPayLevel 9 -> FE 13 -> end 9
+[ok] [E] boss_pay: BossMileGainMultiplier 1.08 -> FE 1.56 -> end 1.08
+[ok] [E] road_pay: RoadPayLevel 9 -> FE 13 -> end 9
+[ok] [E] survival_pay: SurvivalPayLevel 9 -> FE 13 -> end 9
+[ok] [E] combo_training: ComboTrainingLevel 9 -> FE 13 -> end 9
+[ok] [E] hunt_training: HuntTrainingLevel 9 -> FE 13 -> end 9
+[ok] [E] boss_training: BossExpPct 1.35 -> FE 1.95 -> end 1.35
+[ok] [E] road_training: RoadTrainingLevel 9 -> FE 13 -> end 9
+[ok] [E] survival_training: SurvivalTrainingLevel 9 -> FE 13 -> end 9
+[ok] [E] danger_bounty: DangerBountyLevel 9 -> FE 13 -> end 9
+[ok] [E] sky_siege: SkySiegeLevel 9 -> FE 13 -> end 9
+[ok] [E] crossroads: CrossroadsLevel 9 -> FE 13 -> end 9
+[ok] [E] high_stakes: HighStakesLevel 9 -> FE 13 -> end 9
+[ok] [E] chain_bounty: ChainBountyLevel 9 -> FE 13 -> end 9
+[ok] [E] iron_marathon: IronMarathonLevel 9 -> FE 13 -> end 9
+[ok] [E] trophy_hunt: TrophyHuntLevel 9 -> FE 13 -> end 9
+[ok] [E] horizon: HorizonLevel 9 -> FE 13 -> end 9
+[ok] [E] last_bastion: LastBastionLevel 9 -> FE 13 -> end 9
+[ok] [E] overflow_ward: OverflowWardLevel 9 -> FE 13 -> end 9
+[ok] [E] revenge_armor: RevengeArmorLevel 9 -> FE 13 -> end 9
+[ok] [E] break_feast: BreakFeastLevel 9 -> FE 13 -> end 9
+[ok] [E] iron_heart: IronHeartLevel 9 -> FE 13 -> end 9
+[ok] [E] air_combo: AirComboLevel 9 -> FE 13 -> end 9
+[ok] [E] sky_breaker: SkyBreakerLevel 9 -> FE 13 -> end 9
+[ok] [E] dive_boost: DiveBoostLevel 9 -> FE 13 -> end 9
+[ok] [E] launch_master: LaunchMasterLevel 9 -> FE 13 -> end 9
+[ok] [E] sonic_edge: SonicEdgeLevel 9 -> FE 13 -> end 9
+[ok] [E] second_rise: SecondRiseLevel 9 -> FE 13 -> end 9
+[ok] [E] shield_burst: ShieldBurstLevel 9 -> FE 13 -> end 9
+[ok] [E] blood_armor: BloodArmorLevel 9 -> FE 13 -> end 9
+[ok] [E] elemental_chaos: ElementalChaosLevel 9 -> FE 13 -> end 9
+[ok] [E] elemental_focus: ElementalFocusLevel 9 -> FE 13 -> end 9
+[ok] [E] break_dominion: BreakDominionLevel 9 -> FE 13 -> end 9
+[ok] [E] endless_growth: EndlessGrowthLevel 9 -> FE 13 -> end 9
+[ok] [E] final_drive: FinalDriveLevel 9 -> FE 13 -> end 9
+[ok] [E] last_gamble: LastGambleLevel 1 -> FE 1.44 -> end 1
+[ok] [E] one_more_chance: OneMoreChanceLevel 9 -> FE 13 -> end 9
+[ok] [E] character_ultimate: UltimateLevel 9 -> FE 9 -> end 9
+[ok] [E] follow_blade: ChaseSwordLevel 9 -> FE 13 -> end 9
+[ok] [E] break_seal: BreakSealLevel 9 -> FE 13 -> end 9
+[ok] [E] cruise_shot: CruiseShotLevel 9 -> FE 13 -> end 9
+[ok] [E] crossfire: CrossFireLevel 9 -> FE 13 -> end 9
+[ok] [E] finish_mark: PursuitMarkLevel 9 -> FE 13 -> end 9
+[ok] [E] intercept_seal: InterceptMarkLevel 9 -> FE 13 -> end 9
+[ok] [E] crescent_gun: ArcCannonLevel 9 -> FE 13 -> end 9
+[ok] [E] siege_pact: HeavyGunPactLevel 9 -> FE 13 -> end 9
+[ok] [E] vanguard_charm: VanguardCharmLevel 9 -> FE 13 -> end 9
+[ok] [E] herd_splitter: HordePathLevel 9 -> FE 13 -> end 9
+[ok] [E] combo_echo: ComboLingerLevel 9 -> FE 13 -> end 9
+[ok] [E] pierce_tuning: PierceKitLevel 9 -> FE 13 -> end 9
+[ok] [E] guard_ring: GuardRingLevel 9 -> FE 13 -> end 9
+[ok] [E] shot_ward: ArrowWardLevel 9 -> FE 13 -> end 9
+[ok] [E] steel_cage: SteelCagePactLevel 9 -> FE 13 -> end 9
+[ok] [E] ward_orbit: GuardOrbitLevel 9 -> FE 13 -> end 9
+[ok] [E] echo_crystal: EchoCrystalLevel 9 -> FE 13 -> end 9
+[ok] [E] bloodfrost: BloodFrostLanceLevel 9 -> FE 13 -> end 9
+[ok] [E] ground_anchor: BraceLevel 9 -> FE 13 -> end 9
+[ok] [E] impact_charm: ImpactCharmLevel 9 -> FE 13 -> end 9
+[ok] [E] sealed_armor: SealedArmorPactLevel 9 -> FE 13 -> end 9
+[ok] [E] mirror_shield: MirrorShieldLevel 9 -> FE 13 -> end 9
+[ok] [E] crystal_moon: CrystalSatelliteLevel 9 -> FE 13 -> end 9
+[ok] [E] orbit_pact: TightRingPactLevel 9 -> FE 13 -> end 9
+[ok] [E] guiding_light: GuidingArrowLevel 9 -> FE 13 -> end 9
+[ok] [E] wind_reader: WindReadingLevel 9 -> FE 13 -> end 9
+[ok] [E] familiar_pact: FamiliarPactLevel 9 -> FE 13 -> end 9
+[ok] [E] seeker_wings: GuidingWingsLevel 9 -> FE 13 -> end 9
+[ok] [E] range_mark: FarStrikeLevel 9 -> FE 13 -> end 9
+[ok] [E] return_blade: ReturnBladeLevel 9 -> FE 13 -> end 9
+[ok] [E] star_rain: StardustRainLevel 9 -> FE 13 -> end 9
+[ok] [E] dive_ward: DiveGuardLevel 9 -> FE 13 -> end 9
+[ok] [E] aegis_wings: WardingWingsLevel 9 -> FE 13 -> end 9
+[ok] [E] tailwind: TailwindRangeLevel 9 -> FE 13 -> end 9
+[ok] [E] landing_wings: HomecomingWingsLevel 9 -> FE 13 -> end 9
+[ok] [E] leap_pact: LeapPactLevel 9 -> FE 13 -> end 9
+[ok] [E] cruise_cast: CruiseChantLevel 9 -> FE 13 -> end 9
+[ok] [E] arcane_lantern: ArcaneLampLevel 9 -> FE 13 -> end 9
+[ok] [E] focus_mark: FocusMarkLevel 9 -> FE 13 -> end 9
+[ok] [E] split_pact: SplitPactLevel 9 -> FE 13 -> end 9
+[ok] [E] sword_array: SwordArrayLevel 9 -> FE 13 -> end 9
+[ok] [E] shadow_spike: ShadowStakeLevel 9 -> FE 13 -> end 9
+[ok] [E] convergence: FocusFireLevel 9 -> FE 13 -> end 9
+[ok] [E] synergy_blade: SynergyEdgeLevel 9 -> FE 13 -> end 9
+[ok] [E] deflect_pact: DeflectPactLevel 9 -> FE 13 -> end 9
+[ok] [E] arcane_armor: ArcaneArmorLevel 9 -> FE 13 -> end 9
+[ok] [E] retarget_seal: RecallMarkLevel 9 -> FE 13 -> end 9
+[ok] [E] casting_pact: PriceChantLevel 9 -> FE 13 -> end 9
+[ok] [E] element_weave: ElementWeaveLevel 9 -> FE 13 -> end 9
+[ok] [E] recast: RecastLevel 9 -> FE 13 -> end 9
+[cards200] checks passed 159 / failed 0
+[cards200] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED
