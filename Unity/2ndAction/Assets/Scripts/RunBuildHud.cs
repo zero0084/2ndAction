@@ -12,7 +12,7 @@ using UnityEngine;
 // ・Level Up/Boss Rewardの3択中も、縮小+半透明で表示を続ける(選んだ結果は通常走行へ戻った時に反映+演出)。
 //
 // 将来(Combo/最終進化): Slot.flags と DrawSlotOverlay() にマーカー/枠の状態を足せるようにしてある(今回は未使用)。
-public class RunBuildHud : MonoBehaviour
+public partial class RunBuildHud : MonoBehaviour
 {
     public static RunBuildHud Instance { get; private set; }
 
@@ -71,7 +71,7 @@ public class RunBuildHud : MonoBehaviour
     {
         var gm = GameManager.Instance;
         if (gm == null) return;
-        if (!gm.HasStarted) { if (slots.Count > 0) slots.Clear(); synced = false; return; }
+        if (!gm.HasStarted) { if (slots.Count > 0) slots.Clear(); synced = false; ResetSurvivalMarks(); return; }
         // 3択の最中は開いた時の表示のまま(取ったカードは通常走行へ戻った時に追加/Lv更新の演出で見せる)
         if (ChoiceOpen(gm)) return;
         Sync(gm);
@@ -309,7 +309,15 @@ public class RunBuildHud : MonoBehaviour
     {
         IsVisible = ShouldShow(out bool compact);
         IsCompact = compact;
-        if (!IsVisible) { ComboRects.Clear(); return; }
+        if (Event.current.type == EventType.Repaint) { SurvivalBadgesDrawn = 0; SurvivalStripDrawn = 0; SurvivalDrawnLog.Clear(); }
+        if (!IsVisible)
+        {
+            ComboRects.Clear();
+            // 2026-12-05 依頼K: カードの欄が出ない表示(シンプル等)では、生存系の印だけ HP の下へ
+            var gmS = GameManager.Instance;
+            if (SurvivalStripAllowed(gmS)) { EnsureStyles(); DrawSurvivalStrip(gmS); }
+            return;
+        }
         EnsureStyles();
         smallNow = !compact && !Expanded;
         // キャラ固有カードを先頭に、デッキから取ったカードを後ろに(GameManager.CollectRunCardIdsの並び)
@@ -534,6 +542,7 @@ public class RunBuildHud : MonoBehaviour
         }
 
         DrawSlotOverlay(slot, body);
+        DrawSurvivalBadge(slot, body); // 2026-12-05 依頼K: シールド系・復活系の今の状態(下中央)
 
         // キャラ固有: 左上に★。このランで重ねて取った分は左下に「+N」
         if (slot.character)

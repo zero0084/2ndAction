@@ -46,6 +46,8 @@ public partial class PlayerController
     public bool DiveBoostActive => Time.time < diveBoostUntil;
     public bool SecondRiseActive => Time.time < secondRiseUntil;
     public bool OneMoreActive => Time.time < oneMoreUntil;
+    public float OneMoreLeft => Mathf.Max(0f, oneMoreUntil - Time.time); // 2026-12-05 依頼K: 表示用(読むだけ)
+    public float SecondRiseLeft => Mathf.Max(0f, secondRiseUntil - Time.time);
     public int AirComboHitCount => airComboHits;
 
     int MLv(EffectType t) => Mathf.Clamp(Mathf.RoundToInt(CT(t)), 0, NewCards.MaxLv); // 2026-12-01: FINAL EVOLUTION の増幅で 13 まで(通常は 9)

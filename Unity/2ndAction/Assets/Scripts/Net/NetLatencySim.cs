@@ -25,6 +25,7 @@ public static class NetLatencySim
             if (a[i] == "-netLatency" && int.TryParse(a[i + 1], out int d)) DelayMs = Mathf.Max(0, d);
             if (a[i] == "-netJitter" && int.TryParse(a[i + 1], out int j)) JitterMs = Mathf.Max(0, j);
             if (a[i] == "-netAutoCondCutAt") CutTest = true;
+            if (a[i] == "-netAutoReaperLStall") CutTest = true; // 2026-12-05 依頼L: 追われる JOIN の位置同期を短く止める試験
             if (a[i] == "-netLoss" && int.TryParse(a[i + 1], out int l)) LossPercent = Mathf.Clamp(l, 0, 100);
         }
 #endif

@@ -1,0 +1,7 @@
+char	cond	kmh	fps	cruiseKmh	actualKmh	extraMps	gapStart	gapMean	gapMax	gapLast5	leftEdge	escapeLine	offSec	longestOff	backToScreenSec	reacqMax	reaperMeanMps	strikes	reached	firstCaptureSec	capturedSec	attacks	tapAttacks	maxNoReach	gapMaxAfterCap	hitches
+ninja	Q	100	60	130.0	155.8	7.16	8.6	17.3	38.5	13.2	17.3	15.6	17.7	4.0	4.0	1.00	43.3	0	0	-1.0	0.0	301	0	40.0	0.0	0
+ninja	Q	300	60	390.0	415.9	7.18	8.2	32.2	79.4	21.0	18.6	16.7	20.9	4.3	4.3	1.00	115.5	0	0	-1.0	0.0	300	0	40.0	0.0	0
+luka	Q	100	60	130.0	136.4	1.79	8.6	16.1	31.3	12.7	16.0	14.4	17.8	3.8	3.8	1.00	37.9	0	0	-1.0	0.0	301	0	40.0	0.0	0
+luka	Q	300	60	390.0	396.4	1.77	8.3	30.9	71.8	20.1	17.2	15.5	21.0	4.3	4.3	1.00	110.2	0	0	-1.0	0.0	301	0	40.0	0.0	0
+swordsman	Q	100	60	129.9	140.6	2.98	8.6	16.4	32.4	12.8	16.4	14.8	17.8	3.8	3.8	1.00	39.1	0	0	-1.0	0.0	300	0	40.0	0.0	0
+swordsman	Q	300	60	390.0	400.5	2.93	8.2	31.3	73.2	20.4	17.6	15.9	21.0	4.3	4.3	1.00	111.3	0	0	-1.0	0.0	300	0	40.0	0.0	0

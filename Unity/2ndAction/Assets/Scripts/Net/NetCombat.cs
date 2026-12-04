@@ -893,6 +893,9 @@ public class NetCombat : MonoBehaviour
     // 2026-12-03: HOST が JOIN のカードの静かなダメージを掛けている間だけ、「この端末の攻撃(0)」をその JOIN の人として数える(撃破/ラストヒット)
     static int quietAttacker;
     public static int QuietAttackerNow => quietAttacker;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    public static System.Action<int, int, bool> QaDamageBy; // (攻撃した人, ダメージ, ボスか)
+#endif
     public static void BeginQuietAttacker(int pn) { quietAttacker = pn; }
     public static void EndQuietAttacker() { quietAttacker = 0; }
 
@@ -904,6 +907,9 @@ public class NetCombat : MonoBehaviour
         if (!Instance.entities.TryGetValue(netId, out Entity e)) return;
         if (e.Dead) return; // 死亡後は何も上書きしない(ロック)
         int who = ResolveAttacker(attacker);
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        QaDamageBy?.Invoke(who, damage, e.Kind == Kind.Boss); // 2026-12-05 依頼J: 攻撃した人ごとの与ダメージ(開発版の試験だけ)
+#endif
         e.Hp = Mathf.Max(0, hpAfter);
         e.LastDamagedBy = who; e.LastDamagedTime = Time.unscaledTime;
         Instance.StatDamageEvents++;

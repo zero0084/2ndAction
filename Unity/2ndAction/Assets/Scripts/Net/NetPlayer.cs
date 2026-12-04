@@ -423,12 +423,18 @@ public class NetPlayer : NetworkBehaviour
         bool running = gm != null && gm.HasStarted && !gm.IsGameOver && !gm.CountdownActive && !pc.IsDeadPosing && !pc.IsFinishing && !pc.NetIsDowned && !pc.NetIsChoosing; // カード選択中の本人も走行中ではない
         if (running) s.Flags |= NetPlayerSnapshot.FlagRunning;
         s.RunSpeed = running ? pc.CurrentAutoRunSpeed : 0f;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        s.RunSpeed *= QaRunSpeedLie; // 依頼L の試験だけ(既定 1)
+#endif
         s.Distance = NetMatch.OwnDistance(pc); // 依頼G(通信の版 22): VERSUS は個人の距離(ゲームの距離)、CO-OP は今まで通りコース上の位置
         return true;
     }
 
     // 自動スロー(2026-09-27): 相手の最新の走行状態(HOSTが最高速度を決めるのに使う)。
     float remoteRunSpeed;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    public static float QaRunSpeedLie = 1f; // 2026-12-05 依頼L: 送る巡航を偽る試験(-netAutoReaperLLie)。製品版には無い
+#endif
     bool remoteRunning;
     float lastSnapshotRealtime = -99f;
     public float RemoteRunSpeed => remoteRunSpeed;

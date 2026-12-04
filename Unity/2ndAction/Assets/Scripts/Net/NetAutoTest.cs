@@ -351,7 +351,7 @@ public partial class NetAutoTest : MonoBehaviour
         {
             string a = args[i];
             string next = i + 1 < args.Length ? args[i + 1] : "";
-            if (ParseWorldArg(a, next) || ParseAuraArg(a, next) || ParseRulesArg(a, next) || ParseMapCardsArg(a, next) || ParseHFixArg(a, next) || ParseIFixArg(a, next) || ParseStaggerArg(a, next) || ParseChatArg(a, next) || ParseNaturalArg(a, next)) { } // 2026-11-06 マップ専用カード / 2026-11-07 崩しの倍率 / 2026-11-27 通常条件の通し試験
+            if (ParseWorldArg(a, next) || ParseAuraArg(a, next) || ParseRulesArg(a, next) || ParseMapCardsArg(a, next) || ParseHFixArg(a, next) || ParseIFixArg(a, next) || ParseCardJArg(a, next) || ParseSurvHudArg(a, next) || ParseReaperLArg(a, next) || ParseStaggerArg(a, next) || ParseChatArg(a, next) || ParseNaturalArg(a, next)) { } // 2026-11-06 マップ専用カード / 2026-11-07 崩しの倍率 / 2026-11-27 通常条件の通し試験
             else if (a == "-netAutoHost") role = "HOST";
             else if (a == "-netAutoJoin") { role = "JOIN"; joinIp = next; }
             else if (a == "-netAutoRoom") onlineRoom = next; // ONLINE: HOST が作る部屋の名前 / JOIN が一覧から探す名前
@@ -625,6 +625,9 @@ public partial class NetAutoTest : MonoBehaviour
                 MapCardsTick(gm); // 2026-11-06 マップ専用カード(-netAutoMapCards)
                 HFixTick(gm); // 2026-12-04 依頼H 直したカードの発動(-netAutoHFix)
                 IFixTick(gm); // 2026-12-05 依頼I 実動作の確認(-netAutoIFix)
+                CardJTick(gm); // 2026-12-05 依頼J 全200枚の HOST/JOIN 実測(-netAutoCardJ)
+                SurvHudTick(gm); // 2026-12-05 依頼K シールド/復活の状態表示(-netAutoSurvHud)
+                ReaperLTick(gm); // 2026-12-05 依頼L マルチの死神の追跡(-netAutoReaperL)
                 ChatTick(gm); // 2026-11-08 定型メッセージ(-netAutoChat)
                 StaggerTick(gm); // 2026-11-07 崩しの倍率(-netAutoStaggerTest)
                 if (step == Step.Done) break;

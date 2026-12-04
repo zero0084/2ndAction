@@ -17,7 +17,7 @@ public partial class NetAutoTest
 {
     string ifix = "", ievents = "";
     bool iOwnHpEv; // 筋書きに DOWN させる出来事がある(KeepAlive の無敵/HP の補充を止める)
-    bool IFixOwnsHp => ifix == "dmg" || ifix == "after" || iOwnHpEv;
+    bool IFixOwnsHp => ifix == "dmg" || ifix == "after" || iOwnHpEv || cjOn || shkOn; // 依頼J(-netAutoCardJ)も HP を筋書きが決める
     class IEv { public float T; public string Kind; public int Arg; public bool Done, Reported; public int HostLost, HostN, JoinLost, JoinN, HostShield, Noise; public string Tag => $"{T:F0}:{Kind}:{Arg}"; }
     readonly List<IEv> iev = new List<IEv>();
     float iWinUntil = -1f, iStandFrom = -1f, iWatchTimer, iHoldKmh = -1f;

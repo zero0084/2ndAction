@@ -14,6 +14,8 @@ public partial class GameManager
     float bloodCarryHp, bloodDecayAt;
     float overflowCarryHp, overflowReadyAt;
     float lastBastionReadyAt, revengeReadyAt, breakFeastReadyAt;
+    public float LastBastionWaitLeft => Mathf.Max(0f, lastBastionReadyAt - Time.time); // 2026-12-05 依頼K: 表示用(読むだけ)
+    public float RevengeWaitLeft => Mathf.Max(0f, revengeReadyAt - Time.time);
 
     void MapCardsResetRun()
     {

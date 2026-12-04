@@ -290,6 +290,7 @@ public partial class GameManager
     public int PhoenixConsumedCount => phoenixConsumed;
     float secondWindReadyDistance;
     public float SecondWindReadyDistance => secondWindReadyDistance;
+    public static float SecondWindCooldownFor(int sw) => Mathf.Max(1000f, CardRules.SecondWindBaseCooldownMeters - CardRules.SecondWindCooldownPerLevel * (sw - 1)); // 2026-12-05 依頼K: 表示(待ちの進み具合)と同じ式
     bool lastChanceArmed = true;
     float lastChanceUsedAt = -999f;
     public bool LastChanceArmed => lastChanceArmed;
@@ -366,7 +367,7 @@ public partial class GameManager
         {
             int hearts = 1 + (sw >= 5 ? 1 : 0) + (sw >= 9 ? 1 : 0);
             CardHeal(HealHearts(hearts) * per);
-            secondWindReadyDistance = MaxDistance + Mathf.Max(1000f, CardRules.SecondWindBaseCooldownMeters - CardRules.SecondWindCooldownPerLevel * (sw - 1));
+            secondWindReadyDistance = MaxDistance + SecondWindCooldownFor(sw);
             SecondWinds++;
             BossBattleHud.Banner("SECOND WIND", new Color(0.6f, 1f, 0.7f), 1.2f);
         }

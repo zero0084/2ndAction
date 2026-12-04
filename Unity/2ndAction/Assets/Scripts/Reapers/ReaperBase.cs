@@ -58,7 +58,83 @@ public abstract class ReaperBase : MonoBehaviour
         if (t == null || t == player) return;
         player = t;
         haveLast = false; // 今の位置のまま、新しい標的を追い直す(ワープしない)
+        predOn = false; predCruise = 0f; RemoteStale = false;
+        fwdExtra = 0f;
     }
+
+    // 2026-12-05 依頼L: 追っている相手が他の端末の人なら、その人の端末が送ってくる巡航の速さ(走っている時だけ)
+    bool TryRemoteCruise(out float v)
+    {
+        v = 0f;
+        if (player == null || !NetRunLauncher.IsMultiplayerRun) return false;
+        float now = Time.realtimeSinceStartup;
+        foreach (var p in NetPlayer.All)
+        {
+            if (p == null || p.IsOwner || p.Avatar == null || p.Avatar.transform != player) continue;
+            if (!p.IsRunningRemote(now)) return false;
+            // 2026-12-05 エステルの追加検証 5: 走っているのに巡航 0 が届いた(偽り/異常)時も、従来の粗い分身の動きへ戻さない。
+            //  巡航が実際より低くても、実際の移動との差は上乗せの平均(fwdExtra)が拾う(-netAutoReaperLLie 0 で以前は届かなかった)
+            v = Mathf.Max(0f, p.RemoteRunSpeed);
+            return true;
+        }
+        return false;
+    }
+
+    // 2026-12-05 依頼L(位置同期の一時停止): 他の端末の人の位置が StaleAfter 秒以上届いていない間は、分身が止まって見えても
+    //  「最後に届いた巡航で走り続けている」とみなして予測の位置を追う。修正前は、止まった分身を「被弾で止まった」と見て死神が減速し、
+    //  再開時に分身の補間が後ろへ戻る(外挿の行き過ぎの戻し)のを「後ろへ戻った」と見て画面左端の外から出直していた
+    //  (試験 mp_stall: 8 秒ごとに 1.5 秒止めると 100km/h でも 20 秒で一度も届かなかった)。
+    //  届いていない間は大鎌を振らない(予測の位置で被弾を確定しない)。届き始めてから ResumeBlend 秒は予測と分身の前の方を使う。
+    //  StaleMax 秒を超えて届かない時は従来どおり(分身の位置だけ)
+    const float StaleAfter = 0.25f, StaleMax = 3f, ResumeBlend = 0.75f;
+    double predPx; bool predOn; float predCruise, resumeLeft;
+    public bool RemoteStale { get; private set; }
+    NetPlayer TargetNetPlayer()
+    {
+        if (player == null || !NetRunLauncher.IsMultiplayerRun) return null;
+        foreach (var p in NetPlayer.All) if (p != null && !p.IsOwner && p.Avatar != null && p.Avatar.transform == player) return p;
+        return null;
+    }
+    double PredictRemote(double px, float dt)
+    {
+        RemoteStale = false;
+        var np = LegacyCruiseBasis ? null : TargetNetPlayer();
+        if (np == null) { predOn = false; return px; }
+        float age = Time.realtimeSinceStartup - np.LastSnapshotRealtime;
+        if (age < StaleAfter)
+        {
+            // 予測に使う速さ = 届いた巡航と、実際の動きから見た速さ(巡航+上乗せの平均)の大きい方(巡航を偽っても予測が止まらない)
+            if (np.IsRunningRemote(Time.realtimeSinceStartup)) { float pv = Mathf.Max(np.RemoteRunSpeed, RemoteBasis && !Stunned ? PlayerSpeed : 0f); if (pv > 0.01f) predCruise = pv; }
+            if (!predOn) return px;
+            predPx += predCruise * dt;
+            resumeLeft -= dt;
+            if (resumeLeft <= 0f || px >= predPx) { predOn = false; return px; }
+            return System.Math.Max(px, predPx);
+        }
+        if (age < StaleMax && predCruise > 0.01f && haveLast && CurrentPhase != Phase.Waiting)
+        {
+            if (!predOn) { predOn = true; predPx = System.Math.Max(px, lastPlayerX); }
+            else predPx += predCruise * dt;
+            resumeLeft = ResumeBlend;
+            RemoteStale = true;
+            return predPx;
+        }
+        predOn = false;
+        return px;
+    }
+
+    // 2026-12-05 依頼L: 走行以外の前進(踏み込み/突進/走行に入らない加速)の平均(m/s)。符号付きで平均し、基準へは正の分だけ足す
+    float fwdExtra;
+    public float ForwardExtra => fwdExtra;
+    public bool RemoteBasis { get; private set; } // 確認用: 他の端末の人を「送られてきた巡航+上乗せ」で追っている
+    const float ForwardExtraAvgTime = 1.5f; // 平均の時間(加速への追従の遅れ accelFollowTime と同じ)
+    const float ForwardJumpIgnore = 15f;    // 1 フレームでこれ以上(巡航の分を除く)前へ飛んだら位置の置き直しとみなして数えない
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    // 開発版の試験だけ: true で修正前の基準(巡航の速さだけ)に戻す(修正前後の比較用、-rpLegacy / -netAutoReaperLLegacy)
+    public static bool LegacyCruiseBasis;
+#else
+    const bool LegacyCruiseBasis = false;
+#endif
 
     // ===================================================================== //
     // 出現
@@ -153,7 +229,7 @@ public abstract class ReaperBase : MonoBehaviour
         foreach (var c in GetComponentsInChildren<Collider2D>()) c.enabled = false;
         FreezeDiagnostics.LogEvent($"[Reaper] {(data != null ? data.sister.ToString() : name)} stopped (run ended) phase={CurrentPhase} strikes={Strikes}");
     }
-    void OnWarped(float d) { reaperX += d; lastPlayerX += d; }
+    void OnWarped(float d) { reaperX += d; lastPlayerX += d; predPx += d; }
 
     // ===================================================================== //
     // 追跡
@@ -167,6 +243,7 @@ public abstract class ReaperBase : MonoBehaviour
         if (dt <= 0f) return;
         var ch = data.chase;
         double px = player.position.x + FloatingOrigin.Offset;
+        px = PredictRemote(px, dt); // 他の端末の人の位置が届いていない間だけ予測(上の説明)
         LeftEdgeGap = MeasureLeftEdgeGap();
         // 2026-10-29: 通常のボス戦の間は戦闘範囲の外(画面左端の外)へ退避し、追跡を一時停止する(登場からの時間=詰める速さの強化も進めない)
         if (haveLast && BossFightHolds()) { UpdateRetreat(px, dt); return; }
@@ -194,7 +271,8 @@ public abstract class ReaperBase : MonoBehaviour
             anim.Reappear();
             FreezeDiagnostics.LogEvent($"[Reaper] {data.sister} target moved back {px - lastPlayerX:F1}m -> reappear from the left");
         }
-        float actual = Mathf.Clamp((float)((px - lastPlayerX) / dt), 0f, 600f); // 実際の移動(ノックバック/復帰で後ろへ戻る分は0)
+        double moved = px - lastPlayerX;
+        float actual = Mathf.Clamp((float)(moved / dt), 0f, 600f); // 実際の移動(ノックバック/復帰で後ろへ戻る分は0)
         lastPlayerX = px;
         // 追う速さの基準: 自分の端末のプレイヤーなら「巡航の走行速度」(被弾の停止/ノックバック/復帰の移動を含まない)。
         // 他の端末のプレイヤーは実際の移動から測る(急に遅くなったら被弾で止まったとみなす)。
@@ -204,7 +282,29 @@ public abstract class ReaperBase : MonoBehaviour
         // 被弾で止まっている間: 追従の速さはそのまま保ち(止まった分だけ遅れて再加速で置いていかれる、を防ぐ)、
         // 死神は「プレイヤーの実際の速さ+stunCloseSpeed」で詰める(高速でも被弾1回で一気に捕まらない)。
         Stunned = local ? localPc.IsReacting : (FollowSpeed > 3f && actual < FollowSpeed * 0.35f);
-        PlayerSpeed = Stunned ? actual : cruise;
+        // 2026-12-05 依頼L: 自分の端末のプレイヤーは、走行以外で前へ進んだ分(攻撃の踏み込み・突進・吸血鬼の Blood Rush・
+        //  DIVE BOOST / FINAL DRIVE 等の CurrentAutoRunSpeed に入らない加速)の 1.5 秒の平均を、追従(FollowSpeed)の後で死神の速さへ足す
+        //  (追従の加速/減速の遅れが違うため、先に足すと揺れる上乗せが低めに均されて約 0.4m/s 遅れ続けた = 試験 solo_fix1)。
+        //  修正前は巡航だけを追っていたため、前攻撃を続けると死神が画面左端あたりに留まり、一度も届かなかった(全キャラ)。
+        //  平均なので一度の突進では引き離せる(数秒で戻る)。巡航より遅い分は引かない(止まる技で死神が急に迫らない)。
+        //  1 フレームで巡航より ForwardJumpIgnore m 以上前へ飛んだ分(復帰/位置の置き直し)は数えない。
+        //  他の端末の人(HOST から見た JOIN)も同じ基準にする: 本人の端末が送ってくる巡航(NetPlayer.RemoteRunSpeed = その人の
+        //  CurrentAutoRunSpeed)+ 同じ上乗せの平均。修正前は分身の 1 フレームごとの移動(通信で粗い)をそのまま追従へ入れていたため、
+        //  加速/減速の遅れの違いで低めに均され、900km/h では JOIN がただ走るだけで捕まらなかった(mp_chk3)。巡航が届いていない時は従来どおり
+        float extraNow = 0f;
+        float remoteCruise = 0f;
+        bool remoteBase = !local && !LegacyCruiseBasis && TryRemoteCruise(out remoteCruise);
+        if (remoteBase) cruise = remoteCruise;
+        if ((local || remoteBase) && !LegacyCruiseBasis)
+        {
+            float excess = (float)moved - cruise * dt;
+            if (!Stunned && excess < ForwardJumpIgnore)
+                fwdExtra += (excess / dt - fwdExtra) * (1f - Mathf.Exp(-dt / ForwardExtraAvgTime));
+            extraNow = Mathf.Max(0f, fwdExtra);
+        }
+        else fwdExtra = 0f;
+        RemoteBasis = remoteBase;
+        PlayerSpeed = Stunned ? actual : cruise + extraNow;
         if (!Stunned)
         {
             float tau = cruise > FollowSpeed ? ch.accelFollowTime : ch.decelFollowTime;
@@ -239,7 +339,7 @@ public abstract class ReaperBase : MonoBehaviour
                 break;
         }
 
-        ReaperSpeed = Stunned && CurrentPhase != Phase.Waiting ? actual + ch.stunCloseSpeed : FollowSpeed + approach + catchup;
+        ReaperSpeed = Stunned && CurrentPhase != Phase.Waiting ? actual + ch.stunCloseSpeed : FollowSpeed + extraNow + approach + catchup;
         double xBeforeMove = reaperX;
         reaperX += ReaperSpeed * dt;
         // プレイヤーを追い越さない(捕捉の距離で止まる)。ノックバックでプレイヤーが少し下がった時は、一気に引き戻さず
@@ -258,7 +358,7 @@ public abstract class ReaperBase : MonoBehaviour
         rootY = Mathf.Lerp(rootY, groundY + BaseHeight, 1f - Mathf.Exp(-dt * 10f));
         transform.position = new Vector3(x, rootY, 0f);
 
-        if (CurrentPhase == Phase.Captured && !striking && Time.time >= nextStrike) StartCoroutine(CaptureStrike());
+        if (CurrentPhase == Phase.Captured && !striking && !RemoteStale && Time.time >= nextStrike) StartCoroutine(CaptureStrike());
         UpdateCombat(dt);
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
         // 2026-12-02 マルチ総合試験: 追う相手(自分の端末/他の端末)ごとの詰まり方の記録(1秒ごと、マルチだけ)
@@ -403,13 +503,14 @@ public abstract class ReaperBase : MonoBehaviour
         anim.SetStrikeWindup(false);
         Strikes++;
         if (RunEnded || GameManager.Instance == null || GameManager.Instance.IsGameOver) { striking = false; yield break; }
-        bool reached = Gap <= ch.captureGap + 0.6f;
+        bool reached = Gap <= ch.captureGap + 0.6f && !RemoteStale; // 位置が届いていない間(予測)は確定しない
         FreezeDiagnostics.LogEvent($"[Reaper] {data.sister} strike gap={Gap:F2} reached={reached}");
         if (reached && !DebugNoReap && !NetRunLauncher.IsMultiplayerRun && ch.captureLethalSolo && player == (PlayerController.Instance != null ? PlayerController.Instance.transform : null))
             GameManager.Instance.ReapPlayer("Reaper:" + data.sister);
         // 2026-12-02: マルチで HOST の死神が他の端末の人(分身)を捕まえた時は、HOST がその人への被弾を確定する(NetMatch.HostReaperStrikeRemote)。
         //  自分の端末の人は今までどおり大鎌の判定(BossHitbox)で当たる
-        if (reached && NetRunLauncher.IsMultiplayerRun && NetCombat.Authority && player != null && (PlayerController.Instance == null || player != PlayerController.Instance.transform))
+        //  (DebugNoReap = 開発版の追跡の測定だけ: マルチでも被弾を確定しない。通常は常に false)
+        if (reached && !DebugNoReap && NetRunLauncher.IsMultiplayerRun && NetCombat.Authority && player != null && (PlayerController.Instance == null || player != PlayerController.Instance.transform))
         {
             bool hit = NetMatch.HostReaperStrikeRemote(player, BossManager.ScaleDamage(scythe.damageAmount), "BossCombatPart:" + scythe.gameObject.name);
             FreezeDiagnostics.LogEvent($"[Reaper] {data.sister} remote strike host-judged hit={hit}");

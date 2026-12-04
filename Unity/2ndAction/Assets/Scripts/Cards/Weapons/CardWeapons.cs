@@ -989,6 +989,8 @@ public class CardWeapons : MonoBehaviour
         return true;
     }
     public static bool ArmorCharged => armorCharged;
+    public static float ArmorWaitLeft => Mathf.Max(0f, armorReadyAt - Time.time); // 2026-12-05 依頼K: 表示用(読むだけ)
+    public static float ArmorHitProgress { get { int lv = Lv(EffectType.ArcaneArmorLevel); return lv > 0 ? Mathf.Clamp01(armorHits / (float)Mathf.Max(1, NewCards.ArmorHits(lv))) : 0f; } }
     // 2026-12-05 依頼I: 使わずに見るだけ(マルチの JOIN が HOST 判定の被弾の軽減を前もって知らせる NetPlayer.DefenseVar)
     public static bool ArmorReady(out float reduce)
     {

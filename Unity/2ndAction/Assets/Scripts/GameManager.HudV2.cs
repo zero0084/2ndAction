@@ -72,6 +72,8 @@ public partial class GameManager
     Rect GetLvChipRect() => HudStacked
         ? HudReal(VSafeLeft + HudStyle.Margin, VSafeTop + HudStyle.Margin, Mathf.Max(120f, VW - VSafeLeft - VSafeRight - HudStyle.Margin * 2f - (HpVisibleNow ? HeartsPanelWidth + HudStyle.Gap : 0f)), LvChipH)
         : HudReal(VW / 2f - LvChipW / 2f, VSafeTop + HudStyle.Margin, LvChipW, LvChipH);
+    public Rect HpRectPx => GetHpRectV2(); // 2026-12-05 依頼K: シンプル表示の生存の印を HP の下に置く
+    public bool HpShownNow => HpVisibleNow;
     Rect GetHpRectV2() => HudReal(VW - VSafeRight - HudStyle.Margin - HeartsPanelWidth, VSafeTop + HudStyle.Margin, HeartsPanelWidth, HpPanelHV2);
 
     // 非表示モードの HP: 被弾の直後と、残りが少ない間だけ短く見せる(どのくらい危ないかが全く分からなくならないように)

@@ -1,0 +1,5 @@
+set	char	cond	kmh	reachedStrikes	survived	died	diedAt	reason	contAfterMax	gapMaxAfterSurvive	shieldBlocks	phoenixUsed	omcFired	secondWinds	events
+shield	ninja	C	100	4	3	True	30.4	Reaper:Eldest	2.1	3.4	2	0	False	0	t=24.3 lives 40->10 shield 3->2 phoenixUsed=0 omc=False sw=0 dead=False; t=26.5 lives 10->10 shield 2->1 phoenixUsed=0 omc=False sw=0 dead=False; t=28.2 lives 10->10 shield 1->0 phoenixUsed=0 omc=False sw=0 dead=False; t=30.4 lives 10->0 shield 0->0 phoenixUsed=0 omc=False sw=0 dead=True; 
+phoenix	ninja	C	100	3	2	True	28.2	Reaper:Eldest	1.8	3.3	0	1	False	0	t=24.3 lives 40->40 shield 0->0 phoenixUsed=1 omc=False sw=0 dead=False; t=26.0 lives 40->10 shield 0->0 phoenixUsed=1 omc=False sw=0 dead=False; t=28.2 lives 10->0 shield 0->0 phoenixUsed=1 omc=False sw=0 dead=True; 
+omc	ninja	C	100	0	0	True	11.7	HPZero:Obstacle:BreakableTree	0.0	0.0	0	0	True	0	
+all	ninja	C	100	2	1	True	28.5	Reaper:Eldest	0.0	29.6	2	1	True	1	t=18.5 lives 20->22 shield 0->0 phoenixUsed=0 omc=True sw=0 dead=False; t=28.4 lives 40->0 shield 0->0 phoenixUsed=1 omc=True sw=1 dead=True; 

@@ -103,33 +103,7 @@ public partial class QaSweep
     float KmhAtNaturalCap => GameManager.SpeedKmh(pc.runSpeed * pc.MaxSpeedRatio);
 
     // 主な値(表/差分の比較用)
-    Dictionary<string, float> V3Snap()
-    {
-        var T = gm.Card;
-        var d = new Dictionary<string, float>
-        {
-            ["atkA"] = pc.CardAttackFactor - 1f,
-            ["air"] = T.Get(EffectType.AirPct), ["ground"] = T.Get(EffectType.GroundPct), ["first"] = T.Get(EffectType.FirstPct), ["combo"] = T.Get(EffectType.ComboPct),
-            ["fin"] = T.Get(EffectType.FinisherPct), ["boss"] = T.Get(EffectType.BossPct), ["mob"] = T.Get(EffectType.MobPct), ["antiair"] = T.Get(EffectType.AntiAirPct),
-            ["down"] = T.Get(EffectType.DownPct), ["fullhp"] = T.Get(EffectType.FullHpPct), ["low50"] = T.Get(EffectType.LowHp50Pct), ["low25"] = T.Get(EffectType.LowHp25Pct),
-            ["kmhCap"] = KmhAtNaturalCap, ["jump"] = pc.CardJumpFactor, ["jumps"] = pc.maxJumps, ["mageAlt"] = pc.MageExtraAltitudeLevels,
-            ["tempo"] = 1f / Mathf.Max(0.01f, pc.AttackSpeedMultiplier), ["mainTempo"] = 1f / Mathf.Max(0.01f, pc.MainAttackSpeedMultiplier),
-            ["range"] = pc.CardRangeFactor, ["projRange"] = PlayerController.ProjectileTravelFactor,
-            ["hearts"] = gm.maxLives / (float)CombatScale.HpPerHeart, ["sealed"] = gm.SealedHearts, ["shield"] = pc.ShieldCapacity, ["shieldRe"] = pc.ShieldRechargeSeconds,
-            ["exp"] = gm.ExpMultDistance, ["expKillMul"] = gm.ExpMultKill, ["expDist"] = T.Get(EffectType.DistanceExpPct), ["expKill"] = T.Get(EffectType.KillExpPct),
-            ["mile"] = gm.MileGainMultiplier, ["bossMile"] = gm.BossMileGainMultiplier, ["treasure"] = T.Get(EffectType.TreasureMilePct), ["distMile"] = T.Get(EffectType.DistanceMilePct),
-            ["spawn"] = gm.EnemySpawnRateMultiplier, ["enemyHp"] = gm.EnemyHpMultiplier, ["bossHp"] = gm.BossHpMultiplier, ["action"] = ChallengeSystem.EnemyActionScale, ["elite"] = ChallengeSystem.EliteChance,
-            ["steal"] = T.Get(EffectType.LifestealChance), ["steal25"] = T.Get(EffectType.LowHp25LifestealChance), ["heal"] = gm.HealHearts(1), ["dbl"] = T.Get(EffectType.DoubleAttackChance),
-            ["phoenix"] = gm.PhoenixCharges, ["phoenixHp"] = T.Get(EffectType.PhoenixLevel),
-            ["edge"] = T.Get(EffectType.ComboEdgePct), ["airDom"] = T.Get(EffectType.AirDominionPct), ["momentum"] = T.Get(EffectType.MomentumPct),
-            ["overdrive"] = T.Get(EffectType.OverdrivePct), ["odAS"] = T.Get(EffectType.OverdriveAttackSpeedPct), ["lowAS"] = T.Get(EffectType.LowHpAttackSpeedPct), ["sealedPct"] = T.Get(EffectType.SealedHeartPct),
-            ["hurtInv"] = T.Get(EffectType.HurtInvincibleSeconds), ["kbReduce"] = T.Get(EffectType.HurtKnockbackReduce),
-        };
-        // 挙動のカードは Lv(EffectType の合計)をそのまま
-        foreach (EffectType t in System.Enum.GetValues(typeof(EffectType)))
-            if (CardEffectFormat.IsBehaviorLevel(t) || ElementStats.IsElementEffect(t) || t >= EffectType.BurnPowerPct) d["fx." + t] = T.Get(t);
-        return d;
-    }
+    Dictionary<string, float> V3Snap() => QaCardProbe.Snap(gm, pc); // 2026-12-05: 依頼J のマルチ試験と共通(QaCardProbe)
 
     static string V3Fmt(float v) => Mathf.Approximately(v, Mathf.Round(v)) ? Mathf.RoundToInt(v).ToString() : v.ToString("0.###", IC);
 

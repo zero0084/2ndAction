@@ -191,6 +191,10 @@ public partial class QaSweep : MonoBehaviour
             if (a[i] == "-qaLdName") { mode = "ldname"; dir = a[i + 1]; } // 2026-12-01 正式名称「終焉ノ路」の表示
             if (a[i] == "-qaCards200") { mode = "cards200"; dir = a[i + 1]; } // 2026-12-01 カード200枚化(新しい50枚・FE・組み合わせ)
             if (a[i] == "-qaC2Verify") { mode = "c2verify"; dir = a[i + 1]; } // 2026-12-02 確認版の追加確認(CONTINUE/命中率/見やすさ)
+            if (a[i] == "-qaCardJ") { mode = "cardj"; dir = a[i + 1]; } // 2026-12-05 依頼J 全200枚の実測
+            if (a[i] == "-qaReaperChase") { mode = "reaperchase"; dir = a[i + 1]; } // 2026-12-05 依頼L 死神の追跡の実測
+            if (a[i] == "-qaReaperSurv") { mode = "reapersurv"; dir = a[i + 1]; } // 2026-12-05 依頼L 守り/復活を持って大鎌を受ける
+            if (a[i] == "-qaSurvHud") { mode = "survhud"; dir = a[i + 1]; } // 2026-12-05 依頼K シールド/復活の状態表示
             if (a[i] == "-qaC200Shots") { mode = "c200shots"; dir = a[i + 1]; } // 2026-12-01 カード200枚化の見え方の撮影
             if (a[i] == "-qaFinalBoss") { mode = "finalboss"; dir = a[i + 1]; } // 2026-11-06 通常マップの専用ラスボス
             if (a[i] == "-qaMaxSpeed") { mode = "maxspeed"; dir = a[i + 1]; }
@@ -438,6 +442,10 @@ public partial class QaSweep : MonoBehaviour
         else if (mode == "ldname") yield return LdNameMode();
         else if (mode == "cards200") yield return Cards200Mode();
         else if (mode == "c2verify") yield return C2VerifyMode();
+        else if (mode == "cardj") yield return CardJMode();
+        else if (mode == "reaperchase") yield return ReaperChaseMode();
+        else if (mode == "survhud") yield return SurvHudMode();
+        else if (mode == "reapersurv") yield return ReaperSurvMode();
         else if (mode == "c200shots") yield return Cards200ShotsMode();
         else if (mode == "finalboss") yield return FinalBossMode();
         else if (mode == "maxspeed") yield return MaxSpeedMode();
