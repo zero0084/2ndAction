@@ -1,0 +1,112 @@
+id	name	lv	round2_verdict	checks	not_measured_or_reason
+jump_power_up	JUMP POWER UP	1	PASS	OK 跳んだ高さ 2.22m(基準 2.09 ×1.062、仕様 ジャンプ力×1.03 → 高さ ×1.061)	
+jump_power_up	JUMP POWER UP	5	PASS	OK 跳んだ高さ 2.76m(基準 2.09 ×1.321、仕様 ジャンプ力×1.15 → 高さ ×1.322)	
+jump_power_up	JUMP POWER UP	9	PASS	OK 跳んだ高さ 3.36m(基準 2.09 ×1.608、仕様 ジャンプ力×1.27 → 高さ ×1.613)	
+jump_count_up	JUMP COUNT UP	1	PARTIAL	OK 跳べた回数 3(仕様 計3回)	空中ジャンプの初速の弱まり(-10%/回)は測っていない
+jump_count_up	JUMP COUNT UP	5	PARTIAL	OK 跳べた回数 7(仕様 計7回)	空中ジャンプの初速の弱まり(-10%/回)は測っていない
+jump_count_up	JUMP COUNT UP	9	PARTIAL	OK 跳べた回数 11(仕様 計11回)	空中ジャンプの初速の弱まり(-10%/回)は測っていない
+heart_up	HEART UP	1	PASS	OK 最大HP 6 ハート(仕様 6) / OK 1ハートの被弾 5 回で残り1ハート	
+heart_up	HEART UP	5	PASS	OK 最大HP 10 ハート(仕様 10) / OK 1ハートの被弾 9 回で残り1ハート	
+heart_up	HEART UP	9	PASS	OK 最大HP 14 ハート(仕様 14) / OK 1ハートの被弾 13 回で残り1ハート	
+attack_range_up	ATTACK RANGE UP	1	PARTIAL	OK 前の端 ×1.007(4.850→4.882m)	判定の横幅 2.076m は基準(2段目)と違う段(1段目)の値と見られ、比べられなかった(1段目の基準 = 2.016m なら仕様 ×1.03 と合うが、直接は測っていない)
+attack_range_up	ATTACK RANGE UP	5	PARTIAL	OK 攻撃の判定の横幅 ×1.150(基準 2.354m → 2.707m、仕様 ×1.150) / OK 前の端 ×1.096(4.850→5.314m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)
+attack_range_up	ATTACK RANGE UP	9	PARTIAL	OK 攻撃の判定の横幅 ×1.270(基準 2.354m → 2.989m、仕様 ×1.270) / OK 前の端 ×1.099(4.850→5.332m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)
+heavy_armor	HEAVY ARMOR	1	PARTIAL	OK 跳んだ高さ ×0.943(仕様 ジャンプ力×0.97 → ×0.941) / OK 最大HP 6 ハート(仕様 6)	軽減: 試験の一撃が最大HPの1/3で2ハート未満になり、条件を満たさなかった
+heavy_armor	HEAVY ARMOR	5	PASS	OK 跳んだ高さ ×0.727(仕様 ジャンプ力×0.85 → ×0.722) / OK 最大HP 8 ハート(仕様 8) / OK 2ハートの一撃 20→10 点(仕様 ハート1つ軽く)	
+heavy_armor	HEAVY ARMOR	9	PASS	OK 跳んだ高さ ×0.541(仕様 ジャンプ力×0.73 → ×0.533) / OK 最大HP 10 ハート(仕様 10) / OK 2ハートの一撃 20→10 点(仕様 ハート1つ軽く)	
+treasure_hunter	TREASURE HUNTER	1	PARTIAL	OK ボスMILE ×1.100(仕様 ×1.10)	宝(+30%)・距離MILE(+5%)は未測定(BONUS ZONE/WANTED の宝を出していない・距離の MILE は帰還の時の計算)
+treasure_hunter	TREASURE HUNTER	5	PARTIAL	OK ボスMILE ×1.500(仕様 ×1.50)	宝(+150%)・距離MILE(+25%)は未測定(BONUS ZONE/WANTED の宝を出していない・距離の MILE は帰還の時の計算)
+treasure_hunter	TREASURE HUNTER	9	PARTIAL	OK ボスMILE ×1.900(仕様 ×1.90)	宝(+270%)・距離MILE(+45%)は未測定(BONUS ZONE/WANTED の宝を出していない・距離の MILE は帰還の時の計算)
+combo_edge	COMBO EDGE	1	PARTIAL	OK 10HIT以上の1撃 21(基準 20、仕様 +4% → 21)	1HIT ごとに増える途中の段(1〜9HIT)は測れていない(連続ヒットが前の回から続いていた)
+combo_edge	COMBO EDGE	5	PARTIAL	OK 10HIT以上の1撃 24(基準 20、仕様 +20% → 24)	1HIT ごとに増える途中の段(1〜9HIT)は測れていない(連続ヒットが前の回から続いていた)
+combo_edge	COMBO EDGE	9	PARTIAL	OK 10HIT以上の1撃 27(基準 20、仕様 +36% → 27)	1HIT ごとに増える途中の段(1〜9HIT)は測れていない(連続ヒットが前の回から続いていた)
+piercing_blade	PIERCING BLADE	1	NOT TESTED		貫通の数(+1/Lv)は飛び道具の 1 発が何体に当たるかを見る試験が要る。今回は作っていない(仕様の判定規則も無い)
+piercing_blade	PIERCING BLADE	5	NOT TESTED		貫通の数(+1/Lv)は飛び道具の 1 発が何体に当たるかを見る試験が要る。今回は作っていない(仕様の判定規則も無い)
+piercing_blade	PIERCING BLADE	9	NOT TESTED		貫通の数(+1/Lv)は飛び道具の 1 発が何体に当たるかを見る試験が要る。今回は作っていない(仕様の判定規則も無い)
+overheal	OVERHEAL	1	PASS	OK 1ハートの回復が 2 ハート(仕様 +1) / OK 満タンで溢れた回復が Shield 1つ	
+overheal	OVERHEAL	5	PARTIAL	OK 1ハートの回復が 3 ハート(仕様 +2) / OK 満タンで溢れた回復が Shield 1つ	Lv5 の +2 は仕様の推定(3Lvごと)
+overheal	OVERHEAL	9	PASS	OK 1ハートの回復が 4 ハート(仕様 +3) / OK 満タンで溢れた回復が Shield 1つ	
+predator	PREDATOR	1	NOT CONFIRMED		ボスへ 90 撃で回復 0 点。確率(1撃の1/4 × 吸収率)に対して回数が少なく、発動を確認できなかった
+predator	PREDATOR	5	PARTIAL	OK HP 半分でボスへ 89 撃 → 回復 10 点	吸収の確率(+4%/Lv)の割合はこの回数では決められない(回復が起きたかだけ)
+predator	PREDATOR	9	PARTIAL	OK HP 半分でボスへ 89 撃 → 回復 30 点	吸収の確率(+4%/Lv)の割合はこの回数では決められない(回復が起きたかだけ)
+boss_killer	BOSS KILLER	1	PASS	OK ボスへの1撃 22(仕様 +8% → C枠後 ×1.080 = 22、基準 20)	
+boss_killer	BOSS KILLER	5	PASS	OK ボスへの1撃 28(仕様 +40% → C枠後 ×1.400 = 28、基準 20)	
+boss_killer	BOSS KILLER	9	PASS	OK ボスへの1撃 31(仕様 +72% → C枠後 ×1.528 = 31、基準 20)	
+boss_challenge	BOSS CHALLENGE	1	PASS	OK ボス最大HP 228(基準 207 ×1.101、仕様 ×1.10) / OK ボスMILE ×1.400(仕様 ×1.40)	
+boss_challenge	BOSS CHALLENGE	5	PASS	OK ボス最大HP 310(基準 207 ×1.498、仕様 ×1.50) / OK ボスMILE ×3.000(仕様 ×3.00)	
+boss_challenge	BOSS CHALLENGE	9	PASS	OK ボス最大HP 393(基準 207 ×1.899、仕様 ×1.90) / OK ボスMILE ×4.600(仕様 ×4.60)	
+momentum	MOMENTUM	1	NOT TESTED		走行速度ごとの火力(V3 の実測 125km/h +18% / 175km/h +41% はある)。Lv1/5 の速さを変えた測定は今回作っていない
+momentum	MOMENTUM	5	NOT TESTED		走行速度ごとの火力(V3 の実測 125km/h +18% / 175km/h +41% はある)。Lv1/5 の速さを変えた測定は今回作っていない
+momentum	MOMENTUM	9	NOT TESTED		走行速度ごとの火力(V3 の実測 125km/h +18% / 175km/h +41% はある)。Lv1/5 の速さを変えた測定は今回作っていない
+double_attack	DOUBLE ATTACK	1	PASS	OK 追加の1撃 2/39 = 0.051(仕様 0.03、許す幅 ±0.068)	
+double_attack	DOUBLE ATTACK	5	PASS	OK 追加の1撃 6/39 = 0.154(仕様 0.15、許す幅 ±0.143)	
+double_attack	DOUBLE ATTACK	9	PASS	OK 追加の1撃 7/38 = 0.184(仕様 0.27、許す幅 ±0.180)	
+long_blade	LONG BLADE	1	PARTIAL	OK 攻撃の判定の横幅 ×1.050(基準 2.354m → 2.472m、仕様 ×1.050) / OK 前の端 ×1.016(4.850→4.930m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)
+long_blade	LONG BLADE	5	PARTIAL	OK 攻撃の判定の横幅 ×1.250(基準 2.354m → 2.942m、仕様 ×1.250) / OK 前の端 ×1.129(4.850→5.474m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)
+long_blade	LONG BLADE	9	PARTIAL	OK 攻撃の判定の横幅 ×1.375(基準 2.354m → 3.237m、仕様 ×1.375) / OK 前の端 ×1.170(4.850→5.674m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)
+air_dominion	AIR DOMINION	1	NOT TESTED		空中で連続して当てた回数ごとの上乗せ。空中に敵を置いて当て続ける試験は今回作っていない
+air_dominion	AIR DOMINION	5	NOT TESTED		空中で連続して当てた回数ごとの上乗せ。空中に敵を置いて当て続ける試験は今回作っていない
+air_dominion	AIR DOMINION	9	NOT TESTED		空中で連続して当てた回数ごとの上乗せ。空中に敵を置いて当て続ける試験は今回作っていない
+boss_rush	BOSS RUSH	1	PARTIAL	OK ボスMILE ×1.500(仕様 ×1.50) / OK もう1体の確率 0.090(2000回、仕様 0.08) / OK 10kmごとの関門には足さない(gate10:0)	関門の本物の進行で 2 体目が出る所は見ていない(関門の判定そのものを2000回呼んだ)
+boss_rush	BOSS RUSH	5	PARTIAL	OK ボスMILE ×3.500(仕様 ×3.50) / OK もう1体の確率 0.414(2000回、仕様 0.40) / OK 10kmごとの関門には足さない(gate10:0)	関門の本物の進行で 2 体目が出る所は見ていない(関門の判定そのものを2000回呼んだ)
+boss_rush	BOSS RUSH	9	PARTIAL	OK ボスMILE ×5.500(仕様 ×5.50) / OK もう1体の確率 0.740(2000回、仕様 0.72) / OK 10kmごとの関門には足さない(gate10:0)	関門の本物の進行で 2 体目が出る所は見ていない(関門の判定そのものを2000回呼んだ)
+phoenix	PHOENIX	1	PARTIAL	OK 倒れる一撃で復活した / OK 復活後 1 ハート(仕様 1) / OK 無敵 残り 1.68秒(0.3秒後、仕様 2秒)	取り直しの扱い(ランから外れて再び候補に)は見ていない
+phoenix	PHOENIX	5	PARTIAL	OK 倒れる一撃で復活した / OK 復活後 3 ハート(仕様 3) / OK 無敵 残り 1.68秒(0.3秒後、仕様 2秒)	取り直しの扱い(ランから外れて再び候補に)は見ていない
+phoenix	PHOENIX	9	PARTIAL	OK 倒れる一撃で復活した / OK 復活後 5 ハート(仕様 5) / OK 無敵 残り 1.68秒(0.3秒後、仕様 2秒)	取り直しの扱い(ランから外れて再び候補に)は見ていない
+air_strike	AIR STRIKE	1	NOT TESTED		空中の敵への攻撃。空中の雑魚を出して当てる試験は今回作っていない
+air_strike	AIR STRIKE	5	NOT TESTED		空中の敵への攻撃。空中の雑魚を出して当てる試験は今回作っていない
+air_strike	AIR STRIKE	9	NOT TESTED		空中の敵への攻撃。空中の雑魚を出して当てる試験は今回作っていない
+hunter	HUNTER	1	NOT TESTED		ボス戦の前進/後退の伸び・寄る速さ。仕様の判定規則が無く、移動の量の比べ方も決めていない
+hunter	HUNTER	5	NOT TESTED		ボス戦の前進/後退の伸び・寄る速さ。仕様の判定規則が無く、移動の量の比べ方も決めていない
+hunter	HUNTER	9	NOT TESTED		ボス戦の前進/後退の伸び・寄る速さ。仕様の判定規則が無く、移動の量の比べ方も決めていない
+glacier_guard	GLACIER GUARD	1	PASS	OK Shield が戻る間隔 最短 21.1秒(仕様 19秒より短くならない) / OK 条件を頻繁に起こすと間隔は 21.1秒(仕様の間隔で止まっている)	
+glacier_guard	GLACIER GUARD	5	PASS	OK Shield が戻る間隔 最短 15.6秒(仕様 15秒より短くならない) / OK 条件を頻繁に起こすと間隔は 15.6秒(仕様の間隔で止まっている)	
+glacier_guard	GLACIER GUARD	9	PASS	OK Shield が戻る間隔 最短 12.7秒(仕様 11秒より短くならない) / OK 条件を頻繁に起こすと間隔は 12.7秒(仕様の間隔で止まっている)	
+combo_pay	COMBO PAY	1	PASS	OK 払い 1 回(最大 12 HIT。連続ヒットは前の回から続いているので、区切り 10 を越えた回数) / OK 1回 1 MILE(仕様 Lv1 1)	
+hunt_pay	HUNT PAY	1	PASS	OK 払い 1 回(撃破 11 体 → 10体ごと) / OK 1回 1 MILE(仕様 Lv1 1)	
+boss_pay	BOSS PAY	1	PASS	OK ボスMILE ×1.120(仕様 ×1.12)	
+boss_pay	BOSS PAY	5	PASS	OK ボスMILE ×1.600(仕様 ×1.60)	
+boss_pay	BOSS PAY	9	PASS	OK ボスMILE ×2.080(仕様 ×2.08)	
+road_pay	ROAD PAY	1	PASS	OK 払い 2 回(走った 7566.5→9317.2m の 1km の区切り 2 回) / OK 1回 2 MILE(仕様 Lv1 2)	
+survival_pay	SURVIVAL PAY	1	PASS	OK 払い 1 回(31.51秒 → 30秒ごと 1 回) / OK 1回 1 MILE(仕様 Lv1 1)	
+boss_training	BOSS TRAINING	1	PASS	OK ボス撃破のEXP ×1.150(仕様 +15%)	
+boss_training	BOSS TRAINING	5	PASS	OK ボス撃破のEXP ×1.750(仕様 +75%)	
+boss_training	BOSS TRAINING	9	PASS	OK ボス撃破のEXP ×2.350(仕様 +135%)	
+overflow_ward	OVERFLOW WARD	1	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+overflow_ward	OVERFLOW WARD	5	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+revenge_armor	REVENGE ARMOR	1	PASS	OK 効果時間 3.02秒(仕様 3秒) / OK 効果中の1撃 ×1.200(仕様 攻撃+20%)	
+revenge_armor	REVENGE ARMOR	5	PASS	OK 効果時間 4.02秒(仕様 4秒) / OK 効果中の1撃 ×1.300(仕様 攻撃+30%)	
+revenge_armor	REVENGE ARMOR	9	PASS	OK 効果時間 5.02秒(仕様 5秒) / OK 効果中の1撃 ×1.400(仕様 攻撃+40%)	
+break_feast	BREAK FEAST	1	NOT TESTED		マップ専用(Lv9 は第1弾で本物のボスの BREAK で確認)。Lv1/5 は今回作っていない
+break_feast	BREAK FEAST	5	NOT TESTED		マップ専用(Lv9 は第1弾で本物のボスの BREAK で確認)。Lv1/5 は今回作っていない
+iron_heart	IRON HEART	1	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+iron_heart	IRON HEART	5	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+air_combo	AIR COMBO	1	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+air_combo	AIR COMBO	5	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+sky_breaker	SKY BREAKER	1	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 の空中の条件は今回作っていない
+sky_breaker	SKY BREAKER	5	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 の空中の条件は今回作っていない
+dive_boost	DIVE BOOST	1	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+dive_boost	DIVE BOOST	5	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+launch_master	LAUNCH MASTER	1	NOT TESTED		打ち上げの攻撃 +44% は打ち上げ中の敵へ当てる必要がある。今回は作っていない
+launch_master	LAUNCH MASTER	5	NOT TESTED		打ち上げの攻撃 +44% は打ち上げ中の敵へ当てる必要がある。今回は作っていない
+launch_master	LAUNCH MASTER	9	NOT TESTED		打ち上げの攻撃 +44% は打ち上げ中の敵へ当てる必要がある。今回は作っていない
+sonic_edge	SONIC EDGE	1	NOT TESTED		マップ専用(Lv9 は第1弾のマップの試験で確認)。Lv1/5 の速さの条件は今回作っていない
+sonic_edge	SONIC EDGE	5	NOT TESTED		マップ専用(Lv9 は第1弾のマップの試験で確認)。Lv1/5 の速さの条件は今回作っていない
+blood_armor	BLOOD ARMOR	1	NOT TESTED		超過の回復の変換率 100% は吸収の回復を満タンで起こす必要がある。今回は作っていない
+blood_armor	BLOOD ARMOR	5	NOT TESTED		超過の回復の変換率 100% は吸収の回復を満タンで起こす必要がある。今回は作っていない
+blood_armor	BLOOD ARMOR	9	NOT TESTED		超過の回復の変換率 100% は吸収の回復を満タンで起こす必要がある。今回は作っていない
+elemental_chaos	ELEMENTAL CHAOS	1	NOT TESTED		属性を 2/3/4 種持った時の値。属性カードの組み合わせの試験は今回作っていない
+elemental_chaos	ELEMENTAL CHAOS	5	NOT TESTED		属性を 2/3/4 種持った時の値。属性カードの組み合わせの試験は今回作っていない
+elemental_chaos	ELEMENTAL CHAOS	9	NOT TESTED		属性を 2/3/4 種持った時の値。属性カードの組み合わせの試験は今回作っていない
+elemental_focus	ELEMENTAL FOCUS	1	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+elemental_focus	ELEMENTAL FOCUS	5	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+break_dominion	BREAK DOMINION	1	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+break_dominion	BREAK DOMINION	5	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+endless_growth	ENDLESS GROWTH	1	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+endless_growth	ENDLESS GROWTH	5	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+final_drive	FINAL DRIVE	1	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+final_drive	FINAL DRIVE	5	NOT TESTED		マップ専用(Lv9 は第1弾で確認)。Lv1/5 は今回作っていない
+last_gamble	LAST GAMBLE	5	NOT TESTED		ソロ専用・確率の効果。第1弾のマップの試験(Lv9)以外は作っていない
+one_more_chance	ONE MORE CHANCE	1	NOT TESTED		BREAK +80% は本物のボスの BREAK 中の 1 撃が要る。今回は作っていない
+one_more_chance	ONE MORE CHANCE	5	NOT TESTED		BREAK +80% は本物のボスの BREAK 中の 1 撃が要る。今回は作っていない
+one_more_chance	ONE MORE CHANCE	9	NOT TESTED		BREAK +80% は本物のボスの BREAK 中の 1 撃が要る。今回は作っていない

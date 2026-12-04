@@ -219,6 +219,11 @@ public partial class QaSweep
         if (only.Contains('I')) yield return CjInferno(lvs);
         if (only.Contains('U')) yield return CjUlt(lvs, secs);
         if (only.Contains('F')) yield return CjFe(ids);
+        // 依頼J 第2弾(2026-12-04): NOT TESTED の行の実測(QaSweep.CardsJ2.cs)
+        if (only.Contains('B')) yield return Cj2Boss(lvs);
+        if (only.Contains('Y')) yield return Cj2Pay(lvs);
+        if (only.Contains('Z')) yield return Cj2Body(lvs);
+        if (only.Contains('K')) yield return Cj2Cond(lvs);
 
         stopKeepAlive = false;
         yield return V3End();

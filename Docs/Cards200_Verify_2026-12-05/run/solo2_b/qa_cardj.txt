@@ -1,0 +1,13 @@
+[cardj] 200 cards, Lv 1/5/9, only B
+[cardj] B (none) Lv0: maxHp 207 hit 20 x6 mile 145->145 exp 100 heal 0 stakes 10x200:Hit/10 rush 0/gate10:0
+[cardj] B high_stakes Lv1: maxHp 207 hit 20 x5 mile 145->195.75 exp 115 heal 0 stakes 10x200:Hit/10.9 rush 
+[cardj] B high_stakes Lv5: maxHp 207 hit 20 x7 mile 145->398.75 exp 175 heal 0 stakes 10x200:Hit/15.6 rush 
+[cardj] B high_stakes Lv9: maxHp 207 hit 20 x6 mile 145->601.75 exp 235 heal 0 stakes 10x200:Hit/19.05 rush 
+[cardj] B predator Lv1: maxHp 207 hit 20 x90 mile 145->145 exp 100 heal 0 stakes / rush 
+[cardj] B predator Lv5: maxHp 207 hit 20 x89 mile 145->145 exp 100 heal 10 stakes / rush 
+[cardj] B predator Lv9: maxHp 207 hit 20 x89 mile 145->145 exp 100 heal 30 stakes / rush 
+[cardj] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

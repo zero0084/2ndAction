@@ -1,0 +1,18 @@
+id	lv	test	rangeMul	reach_m	jumpMaxJumps	jump_height	jumps_used_max	maxLives	hearts	hits_to_last_heart	hurt	phoenix	overheal	note
+(none)	0	reach	1	4.850										width=2.354 lunge=2.50 frames=147
+attack_range_up	1	reach	1.03	4.882										width=2.076 lunge=2.50 frames=147
+attack_range_up	5	reach	1.15	5.314										width=2.707 lunge=2.50 frames=146
+attack_range_up	9	reach	1.27	5.332										width=2.989 lunge=2.50 frames=147
+long_blade	1	reach	1.05	4.930										width=2.472 lunge=2.50 frames=147
+long_blade	5	reach	1.25	5.474										width=2.942 lunge=2.50 frames=147
+long_blade	9	reach	1.375	5.674										width=3.237 lunge=2.50 frames=147
+(none)	0	jump			2	2.09	2							
+jump_power_up	1	jump			2	2.22	2							
+jump_power_up	5	jump			2	2.76	2							
+jump_power_up	9	jump			2	3.36	2							
+heavy_armor	1	jump			2	1.97	2							
+heavy_armor	5	jump			2	1.52	2							
+heavy_armor	9	jump			2	1.13	2							
+jump_count_up	1	jump			3	2.09	3							
+jump_count_up	5	jump			7	2.09	7							
+jump_count_up	9	jump			11	2.09	11							

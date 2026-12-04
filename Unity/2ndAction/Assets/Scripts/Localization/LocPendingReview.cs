@@ -100,6 +100,12 @@ public static class LocPendingReview
     public const string TornadoText = "竜巻：威力{0}×{1}回・半径{2}m・1回ごとに{3}m引き寄せ";                            // ID 10201 {0}=威力 {1}=回数 {2}=半径 {3}=引き寄せ
     public const string LightningCounterText = "命中{0}回ごとに必ず落雷";                                          // ID 10202 {0}=回数
     public const string PredatorText = "ボス命中時にも撃破時の1/4の確率で回復・ボスへの命中による吸収量2倍";          // ID 10203
+    // ID 11420〜11423(2026-12-04 依頼J 第2弾: 説明の欠けを補う。数・バランスは不変)。エステルのレビュー待ち(Docs/Cards200_Verify_2026-12-05/loc)。
+    //  訳が入るまで: 11420〜11422 はその言語では出さない(前の行のまま)/ 11423 は前の文(基本飛距離だけ)
+    public const string UltBuffText = "強化中 攻撃+{0}%・走行速度+{1}%・攻撃速度+{2}%";                              // ID 11420 ULTIMATE {0}{1}{2}=%
+    public const string UltGaugeText = "Gauge蓄積量 ×{0}";                                                        // ID 11421 ULTIMATE {0}=倍率(1.00〜1.32)
+    public const string LabelLowHp25AttackSpeed = "HP25%以下の攻撃速度";                                             // ID 11422 ADRENALINE / BERSERK DRIVE(後ろに +数値%)
+    public const string SonicBladeText = "飛ぶ斬撃 威力{0}・飛距離{1}m(60km/h以下)〜{2}m(150km/h以上)";          // ID 11423 {0}=威力 {1}=基本 {2}=最大
     // ID 10223〜10238(2026-10-31 デッキのプリセット。10232 は欠番): エステルのレビュー後に30言語へ反映済み(Docs/LocReview_2026-10-31)。
     public const string PresetListTitle = "デッキの切り替え";                                                   // ID 10223(一覧の見出し)
     public const string PresetUse = "使う";                                                                     // ID 10224(選んだプリセットを使用中にする)
@@ -148,5 +154,6 @@ public static class LocPendingReview
     //  (Tools/loc/est39・keys_extra39all.tsv、merge_add.py 39)→ 外した。カード名(10500〜10517)は既存のカードと同じく全言語で英字のまま
     // 2026-11-06: マップ専用カード 20 枚(LocCardMap、map_cards_v2.md)。説明 10577〜10596・効果の行 10597〜10616 → エステルの訳を28言語へ反映済み(merge_add.py 40)
     //  (Tools/loc/est40/src40_for_estelle.txt・keys_extra40.tsv)。日本語と英語だけ入っている。名前(10557〜10576)は英字のまま
-    public static readonly (string id, string key)[] Pending = new (string id, string key)[0]; // 2026-11-06: マップのカード20枚の40件(LocCardMap)はエステルの訳を28言語へ反映済み
+    // 2026-12-04 依頼J 第2弾: 11420〜11423 はエステルの日本語の確認と 29 言語の訳を反映済み(Tools/loc/keys_extra54・est54・collect54.py・merge_add.py 54)→ 外した
+    public static readonly (string id, string key)[] Pending = new (string id, string key)[0];
 }

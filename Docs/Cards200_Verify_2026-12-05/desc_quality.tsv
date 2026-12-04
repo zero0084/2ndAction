@@ -1,28 +1,28 @@
-id	name	lv	desc_verdict	kind	text_says	measured_or_spec	note
-inferno	INFERNO	1	FAIL	数値の食い違い	延焼 威力11	実測 10(式 8+2.5×Lv=10.5 を RoundToInt が偶数へ丸める)	Lv1〜9 を追加で実測(run/solo_est): 説明 11/13/16/18/21/23/26/28/31・実測 10/13/16/18/20/23/26/28/30。説明は ToString("0")(.5 を 0 から遠い方へ)、威力は偶数への丸め。食い違いは Lv1/5/9 だけ。エステル推奨は説明を実測へ合わせる(マスター判断待ち)
-inferno	INFERNO	5	FAIL	数値の食い違い	延焼 威力21	実測 20(20.5 → 20)	同上
-inferno	INFERNO	9	FAIL	数値の食い違い	延焼 威力31	実測 30(30.5 → 30)	同上
-exp_converter	EXP CONVERTER	9	FAIL	数値の食い違い	獲得EXP -90%	実測 ×0.25(= -75%。説明本文の「最低でも通常の25%」が効く)	Lv1〜7 は表記どおり(実測 ×0.90〜×0.30、run/solo_est)。エステル推奨: Lv8/9 の行を実効値 -75% に、本文の下限25%は残す(マスター判断待ち)
-exp_converter	EXP CONVERTER	8	FAIL	数値の食い違い	獲得EXP -80%	実測 ×0.25(= -75%、run/solo_est で追加の実測)	Lv9 と同じ理由
-adrenaline	ADRENALINE	1/5/9	NOTE	Lvの行の欠け	HP50%以下の攻撃速度 +3/+15/+27%	実測 HP25%以下 ×1.06/1.30/1.42(本文の「25%以下で2倍」どおり)	数字は正しい。Lvの行に25%以下の値が無い(本文にはある)
-berserk_drive	BERSERK DRIVE	1/5/9	NOTE	Lvの行の欠け	攻撃速度は HP50%以下 +2/+10/+18% だけ	実測 HP25%以下 ×1.04/1.20/1.33	攻撃力は25%以下の行があるが攻撃速度には無い(本文にはある)
-character_ultimate	ULTIMATE	1/5/9	NOTE	本文とLvの行の欠け	「しばらく強化が続く(5→12秒)」	実測 攻撃×1.10/1.15/1.20・走行106/109/112km/h・攻撃速度×1.08/1.12/1.15・Gauge×1.00/1.16/1.32	強化の中身と Gauge の溜まりの倍率がどこにも書かれていない
-sonic_blade	SONIC BLADE	1/5/9	NOTE	Lvの行の欠け	基本飛距離 3.2/4.0/4.8m(速度で延長)	実測 最大到達 8.2/9.0/9.8m(150km/h 以上で頭打ち)	誤りではない。最大値の記載が無い
-second_rise	SECOND RISE	5	NOTE	端数	回復 45%	実測 22(50×45%=22.5 を切り捨て)	HP の最小単位が 1 のため。表示上の問題は小さい
-tornado	TORNADO	1/5/9	NOTE	端数(未測定)	威力 6/11/16	仕様 6.25/11.25/16.25(表は 6/11/16)	竜巻の1回の威力は今回測っていない
-shield	SHIELD	1/5/9	PASS	書き方の違い	回復の短縮 +1.5/+7.5/+13.5秒	仕様 回復 22.5/16.5/10.5秒(基本24秒から引いた値)	数字は一致
-last_stand	LAST STAND	1/5/9	PASS	書き方の違い	50%以下 +4/20/36% と 25%以下 +4/20/36%	仕様 計 +8/40/72%	足すと一致。実測も一致
-combo_edge	COMBO EDGE	1	PASS	書き方の違い	1HITごと +0.4%	仕様 +0.4%(10ヒットで+4%)	一致
-double_attack	DOUBLE ATTACK	1	PASS	書き方の違い	追加攻撃の確率 +3%	仕様 3%	一致(比較の機械が「1撃」の1を拾った)
-sky_master	SKY MASTER	1/5/9	PASS	書き方の違い	ジャンプ回復 1/2/3回	仕様 1/2/3回	一致
-phoenix	PHOENIX	1	PASS	書き方の違い	ハート1(2秒無敵)	仕様 1ハート・無敵2秒	一致
-exp_converter	EXP CONVERTER	1/5	PASS	一致	-10%/-50%・MILE +30%/+150%	実測 ×0.9/×0.5・MILE ×1.3/×2.5	一致
-fire_whirl	FIRE WHIRL	1/5/9	PASS	書き方の違い	15/27/39%・1.6/1.8/2m・2.4m	仕様と同じ	一致
-glacier_guard	GLACIER GUARD	1/5/9	PASS	書き方の違い	19/15/11秒に1回	仕様と同じ	一致(間隔の実測は未)
-volt_surge	VOLT SURGE	1/5/9	PASS	書き方の違い	威力65/85/105%	仕様と同じ	一致
-tempest	TEMPEST	1/5/9	PASS	書き方の違い	後の風刃 30/42/54%	仕様と同じ	一致
-overflow_ward	OVERFLOW WARD	1/5/9	PASS	書き方の違い	30/50/70%・最大1/2/3枚	仕様と同じ	一致
-iron_heart	IRON HEART	1/5/9	PASS	書き方の違い	+2/3/4%・上限+30/40/50%	仕様と同じ	一致
-shield_burst	SHIELD BURST	1/5/9	PASS	書き方の違い	300/500/700%・6/4.5/3秒	仕様と同じ・実測 60/100/140(攻撃力20の300/500/700%)	一致
-blood_armor	BLOOD ARMOR	1/5/9	PASS	書き方の違い	50/75/100%・最大1/2/3	仕様と同じ	一致
-endless_growth	ENDLESS GROWTH	1/5/9	PASS	書き方の違い	+0.2/0.3/0.4%・上限15/27/40%	仕様と同じ	一致
+id	name	lv	desc_verdict	kind	text_says	measured_or_spec	note	fix_2026-12-04
+inferno	INFERNO	1	FAIL	数値の食い違い	延焼 威力11	実測 10(式 8+2.5×Lv=10.5 を RoundToInt が偶数へ丸める)	Lv1〜9 を追加で実測(run/solo_est): 説明 11/13/16/18/21/23/26/28/31・実測 10/13/16/18/20/23/26/28/30。説明は ToString("0")(.5 を 0 から遠い方へ)、威力は偶数への丸め。食い違いは Lv1/5/9 だけ。エステル推奨は説明を実測へ合わせる(マスター判断待ち)	説明を直した(威力は変えない): 説明も RoundToInt で丸める → Lv1〜9 = 10/13/16/18/20/23/26/28/30(実測と同じ)。CardBehaviorText
+inferno	INFERNO	5	FAIL	数値の食い違い	延焼 威力21	実測 20(20.5 → 20)	同上	説明を直した(威力は変えない): 説明も RoundToInt で丸める → Lv1〜9 = 10/13/16/18/20/23/26/28/30(実測と同じ)。CardBehaviorText
+inferno	INFERNO	9	FAIL	数値の食い違い	延焼 威力31	実測 30(30.5 → 30)	同上	説明を直した(威力は変えない): 説明も RoundToInt で丸める → Lv1〜9 = 10/13/16/18/20/23/26/28/30(実測と同じ)。CardBehaviorText
+exp_converter	EXP CONVERTER	9	FAIL	数値の食い違い	獲得EXP -90%	実測 ×0.25(= -75%。説明本文の「最低でも通常の25%」が効く)	Lv1〜7 は表記どおり(実測 ×0.90〜×0.30、run/solo_est)。エステル推奨: Lv8/9 の行を実効値 -75% に、本文の下限25%は残す(マスター判断待ち)	説明を直した: 獲得EXP の項目を実際の効き(下限 25%)で表示 → Lv8/9 = -75%(効果上限)。本文「最低でも通常の25%」は維持。CardVariant.EffectsAtLevel
+exp_converter	EXP CONVERTER	8	FAIL	数値の食い違い	獲得EXP -80%	実測 ×0.25(= -75%、run/solo_est で追加の実測)	Lv9 と同じ理由	説明を直した: 獲得EXP の項目を実際の効き(下限 25%)で表示 → Lv8/9 = -75%(効果上限)。本文「最低でも通常の25%」は維持。CardVariant.EffectsAtLevel
+adrenaline	ADRENALINE	1/5/9	NOTE	Lvの行の欠け	HP50%以下の攻撃速度 +3/+15/+27%	実測 HP25%以下 ×1.06/1.30/1.42(本文の「25%以下で2倍」どおり)	数字は正しい。Lvの行に25%以下の値が無い(本文にはある)	説明を足した: 「HP25%以下の攻撃速度」の項目(ID 11422、29言語の訳あり)。値は変えない
+berserk_drive	BERSERK DRIVE	1/5/9	NOTE	Lvの行の欠け	攻撃速度は HP50%以下 +2/+10/+18% だけ	実測 HP25%以下 ×1.04/1.20/1.33	攻撃力は25%以下の行があるが攻撃速度には無い(本文にはある)	説明を足した: 「HP25%以下の攻撃速度」の項目(ID 11422)。値は変えない
+character_ultimate	ULTIMATE	1/5/9	NOTE	本文とLvの行の欠け	「しばらく強化が続く(5→12秒)」	実測 攻撃×1.10/1.15/1.20・走行106/109/112km/h・攻撃速度×1.08/1.12/1.15・Gauge×1.00/1.16/1.32	強化の中身と Gauge の溜まりの倍率がどこにも書かれていない	説明を足した: 既存の行の後ろに「強化中 攻撃+%・走行速度+%・攻撃速度+%」(11420)と「Gauge蓄積量 ×」(11421)。既存の説明は残した
+sonic_blade	SONIC BLADE	1/5/9	NOTE	Lvの行の欠け	基本飛距離 3.2/4.0/4.8m(速度で延長)	実測 最大到達 8.2/9.0/9.8m(150km/h 以上で頭打ち)	誤りではない。最大値の記載が無い	説明を直した: 「飛距離{1}m(60km/h以下)〜{2}m(150km/h以上)」(11423、エステルの文)。値は変えない
+second_rise	SECOND RISE	5	NOTE	端数	回復 45%	実測 22(50×45%=22.5 を切り捨て)	HP の最小単位が 1 のため。表示上の問題は小さい	
+tornado	TORNADO	1/5/9	NOTE	端数(未測定)	威力 6/11/16	仕様 6.25/11.25/16.25(表は 6/11/16)	竜巻の1回の威力は今回測っていない	追加で見つけた同じ丸めの食い違い(Lv6 説明 13・実際 12)を INFERNO と同じ形で直した → 説明 6/8/9/10/11/12/14/15/16(RoundToInt)
+shield	SHIELD	1/5/9	PASS	書き方の違い	回復の短縮 +1.5/+7.5/+13.5秒	仕様 回復 22.5/16.5/10.5秒(基本24秒から引いた値)	数字は一致	
+last_stand	LAST STAND	1/5/9	PASS	書き方の違い	50%以下 +4/20/36% と 25%以下 +4/20/36%	仕様 計 +8/40/72%	足すと一致。実測も一致	
+combo_edge	COMBO EDGE	1	PASS	書き方の違い	1HITごと +0.4%	仕様 +0.4%(10ヒットで+4%)	一致	
+double_attack	DOUBLE ATTACK	1	PASS	書き方の違い	追加攻撃の確率 +3%	仕様 3%	一致(比較の機械が「1撃」の1を拾った)	
+sky_master	SKY MASTER	1/5/9	PASS	書き方の違い	ジャンプ回復 1/2/3回	仕様 1/2/3回	一致	
+phoenix	PHOENIX	1	PASS	書き方の違い	ハート1(2秒無敵)	仕様 1ハート・無敵2秒	一致	
+exp_converter	EXP CONVERTER	1/5	PASS	一致	-10%/-50%・MILE +30%/+150%	実測 ×0.9/×0.5・MILE ×1.3/×2.5	一致	説明を直した: 獲得EXP の項目を実際の効き(下限 25%)で表示 → Lv8/9 = -75%(効果上限)。本文「最低でも通常の25%」は維持。CardVariant.EffectsAtLevel
+fire_whirl	FIRE WHIRL	1/5/9	PASS	書き方の違い	15/27/39%・1.6/1.8/2m・2.4m	仕様と同じ	一致	
+glacier_guard	GLACIER GUARD	1/5/9	PASS	書き方の違い	19/15/11秒に1回	仕様と同じ	一致(間隔の実測は未)	
+volt_surge	VOLT SURGE	1/5/9	PASS	書き方の違い	威力65/85/105%	仕様と同じ	一致	
+tempest	TEMPEST	1/5/9	PASS	書き方の違い	後の風刃 30/42/54%	仕様と同じ	一致	
+overflow_ward	OVERFLOW WARD	1/5/9	PASS	書き方の違い	30/50/70%・最大1/2/3枚	仕様と同じ	一致	
+iron_heart	IRON HEART	1/5/9	PASS	書き方の違い	+2/3/4%・上限+30/40/50%	仕様と同じ	一致	
+shield_burst	SHIELD BURST	1/5/9	PASS	書き方の違い	300/500/700%・6/4.5/3秒	仕様と同じ・実測 60/100/140(攻撃力20の300/500/700%)	一致	
+blood_armor	BLOOD ARMOR	1/5/9	PASS	書き方の違い	50/75/100%・最大1/2/3	仕様と同じ	一致	
+endless_growth	ENDLESS GROWTH	1/5/9	PASS	書き方の違い	+0.2/0.3/0.4%・上限15/27/40%	仕様と同じ	一致	

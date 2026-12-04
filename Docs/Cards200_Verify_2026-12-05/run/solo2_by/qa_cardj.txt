@@ -1,0 +1,59 @@
+[cardj] 200 cards, Lv 1/5/9, only BY
+[cardj] B (none) Lv0: maxHp 207 hit 20 x6 mile 145->145 exp 100 heal 0 stakes 10:Hit/10 rush 0/gate10:0
+[cardj] B boss_killer Lv1: maxHp 207 hit 22 x6 mile 145->145 exp 100 heal 0 stakes / rush 
+[cardj] B boss_killer Lv5: maxHp 207 hit 28 x5 mile 145->145 exp 100 heal 0 stakes / rush 
+[cardj] B boss_killer Lv9: maxHp 207 hit 31 x6 mile 145->145 exp 100 heal 0 stakes / rush 
+[cardj] B boss_challenge Lv1: maxHp 228 hit 20 x7 mile 145->203 exp 100 heal 0 stakes / rush 
+[cardj] B boss_challenge Lv5: maxHp 310 hit 20 x5 mile 145->435 exp 100 heal 0 stakes / rush 
+[cardj] B boss_challenge Lv9: maxHp 393 hit 20 x6 mile 145->667 exp 100 heal 0 stakes / rush 
+[cardj] B boss_pay Lv1: maxHp 207 hit 20 x5 mile 145->162.4 exp 100 heal 0 stakes / rush 
+[cardj] B boss_pay Lv5: maxHp 207 hit 20 x7 mile 145->232 exp 100 heal 0 stakes / rush 
+[cardj] B boss_pay Lv9: maxHp 207 hit 20 x5 mile 145->301.6 exp 100 heal 0 stakes / rush 
+[cardj] B boss_rush Lv1: maxHp 207 hit 20 x5 mile 145->217.5 exp 100 heal 0 stakes / rush 0.09/gate10:0
+[cardj] B boss_rush Lv5: maxHp 207 hit 20 x6 mile 145->507.5 exp 100 heal 0 stakes / rush 0.414/gate10:0
+[cardj] B boss_rush Lv9: maxHp 207 hit 20 x5 mile 145->797.5 exp 100 heal 0 stakes / rush 0.74/gate10:0
+[cardj] B boss_training Lv1: maxHp 207 hit 20 x6 mile 145->145 exp 115 heal 0 stakes / rush 
+[cardj] B boss_training Lv5: maxHp 207 hit 20 x6 mile 145->145 exp 175 heal 0 stakes / rush 
+[cardj] B boss_training Lv9: maxHp 207 hit 20 x5 mile 145->145 exp 235 heal 0 stakes / rush 
+[cardj] B treasure_hunter Lv1: maxHp 207 hit 20 x6 mile 145->159.5 exp 100 heal 0 stakes / rush 
+[cardj] B treasure_hunter Lv5: maxHp 207 hit 20 x6 mile 145->217.5 exp 100 heal 0 stakes / rush 
+[cardj] B treasure_hunter Lv9: maxHp 207 hit 20 x7 mile 145->275.5 exp 100 heal 0 stakes / rush 
+[cardj] B high_stakes Lv1: maxHp 207 hit 20 x6 mile 145->195.75 exp 115 heal 0 stakes 10:Hit/20 rush 
+[cardj] B high_stakes Lv5: maxHp 207 hit 20 x6 mile 145->398.75 exp 175 heal 0 stakes 10:Hit/10 rush 
+[cardj] B high_stakes Lv9: maxHp 207 hit 20 x7 mile 145->601.75 exp 235 heal 0 stakes 10:Hit/20 rush 
+[cardj] B predator Lv1: maxHp 207 hit 20 x5 mile 145->145 exp 100 heal 0 stakes / rush 
+[cardj] B predator Lv5: maxHp 207 hit 20 x6 mile 145->145 exp 100 heal 0 stakes / rush 
+[cardj] B predator Lv9: maxHp 207 hit 20 x5 mile 145->145 exp 100 heal 0 stakes / rush 
+[cardj] B pandemonium Lv1: maxHp 228 hit 20 x7 mile 145->232 exp 100 heal 0 stakes / rush 
+[cardj] B pandemonium Lv5: maxHp 310 hit 20 x5 mile 145->580 exp 100 heal 0 stakes / rush 
+[cardj] B pandemonium Lv9: maxHp 393 hit 20 x5 mile 145->928 exp 100 heal 0 stakes / rush 
+[cardj] Y (none) Lv0: combo 12 kills 11 dist 5540->7291 31.5s pays c0 h0 r0 s0 mile 0 exp 0
+[cardj] Y combo_pay Lv1: combo 12 kills 0 dist 0->0 0.0s pays c1 h0 r0 s0 mile 1 exp 0
+[cardj] Y combo_pay Lv5: combo 25 kills 0 dist 0->0 0.0s pays c1 h0 r0 s0 mile 5 exp 0
+[cardj] Y combo_pay Lv9: combo 38 kills 0 dist 0->0 0.0s pays c1 h0 r0 s0 mile 9 exp 0
+[cardj] Y combo_training Lv1: combo 51 kills 0 dist 0->0 0.0s pays c2 h0 r0 s0 mile 0 exp 40
+[cardj] Y combo_training Lv5: combo 64 kills 0 dist 0->0 0.0s pays c1 h0 r0 s0 mile 0 exp 100
+[cardj] Y combo_training Lv9: combo 76 kills 0 dist 0->0 0.0s pays c1 h0 r0 s0 mile 0 exp 180
+[cardj] Y hunt_pay Lv1: combo 0 kills 11 dist 0->0 0.0s pays c0 h1 r0 s0 mile 1 exp 0
+[cardj] Y hunt_pay Lv5: combo 0 kills 11 dist 0->0 0.0s pays c0 h1 r0 s0 mile 5 exp 0
+[cardj] Y hunt_pay Lv9: combo 0 kills 11 dist 0->0 0.0s pays c0 h1 r0 s0 mile 9 exp 0
+[cardj] Y hunt_training Lv1: combo 0 kills 11 dist 0->0 0.0s pays c0 h1 r0 s0 mile 0 exp 30
+[cardj] Y hunt_training Lv5: combo 0 kills 11 dist 0->0 0.0s pays c0 h1 r0 s0 mile 0 exp 150
+[cardj] Y hunt_training Lv9: combo 0 kills 11 dist 0->0 0.0s pays c0 h1 r0 s0 mile 0 exp 270
+[cardj] Y road_pay Lv1: combo 0 kills 0 dist 7566->9317 31.5s pays c0 h0 r2 s0 mile 4 exp 0
+[cardj] Y road_pay Lv5: combo 0 kills 0 dist 9326->11076 31.5s pays c0 h0 r2 s0 mile 20 exp 0
+[cardj] Y road_pay Lv9: combo 0 kills 0 dist 11085->12836 31.5s pays c0 h0 r1 s0 mile 18 exp 0
+[cardj] Y road_training Lv1: combo 0 kills 0 dist 12845->14595 31.5s pays c0 h0 r2 s0 mile 0 exp 200
+[cardj] Y road_training Lv5: combo 0 kills 0 dist 14604->16355 31.5s pays c0 h0 r2 s0 mile 0 exp 1000
+[cardj] Y road_training Lv9: combo 0 kills 0 dist 16363->18114 31.5s pays c0 h0 r2 s0 mile 0 exp 1800
+[cardj] Y survival_pay Lv1: combo 0 kills 0 dist 18122->19873 31.5s pays c0 h0 r0 s1 mile 1 exp 0
+[cardj] Y survival_pay Lv5: combo 0 kills 0 dist 19882->21632 31.5s pays c0 h0 r0 s1 mile 5 exp 0
+[cardj] Y survival_pay Lv9: combo 0 kills 0 dist 21641->23392 31.5s pays c0 h0 r0 s1 mile 9 exp 0
+[cardj] Y survival_training Lv1: combo 0 kills 0 dist 23401->25151 31.5s pays c0 h0 r0 s1 mile 0 exp 30
+[cardj] Y survival_training Lv5: combo 0 kills 0 dist 25160->26911 31.5s pays c0 h0 r0 s1 mile 0 exp 150
+[cardj] Y survival_training Lv9: combo 0 kills 0 dist 26919->28670 31.5s pays c0 h0 r0 s1 mile 0 exp 270
+[cardj] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

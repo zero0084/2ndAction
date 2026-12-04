@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-// 2026-12-05 依頼J: 全200枚の HOST / JOIN の実測(-netAutoCardJ <id,id,...|all> [-netAutoCardJLvs 1,5,9] [-netAutoCardJFrom id] [-netAutoCardJCount N])
+// 2026-12-05 依頼J: 全200枚の HOST / JOIN の実測(-netAutoCardJ <id,id,...|all> [-netAutoCardJLvs 1,5,9] [-netAutoCardJFrom id] [-netAutoCardJCount N] [-netAutoCardJSide both|host|join])
 //  HOST と JOIN が同じ時刻に同じカード・同じ Lv を持ち、同じことをする(1枠 15 秒、その場に立ったまま):
 //   0.0  カードを外して基本値へ → そのカードだけ付ける(両方)。最大HPを揃える
 //   0.4  CJSTATE: 付けた後の能力値の差(各端末)
@@ -16,6 +16,8 @@ using UnityEngine;
 public partial class NetAutoTest
 {
     string cjArg = "", cjLvArg = "1,5,9", cjFrom = ""; int cjCount = 0;
+    // 2026-12-04 依頼J 第2弾: 片方だけがカードを持つ(-netAutoCardJSide host|join、既定 both)。世界の値(出現率・敵HP など)は誰の値で決まるかを見る
+    string cjSide = "both";
     bool cjOn => cjArg != "";
     const float CjT0 = 10f, CjSlot = 15f;
     List<(string id, int lv)> cjSlots;
@@ -37,6 +39,7 @@ public partial class NetAutoTest
         if (a == "-netAutoCardJLvs") { cjLvArg = next ?? "1,5,9"; return true; }
         if (a == "-netAutoCardJFrom") { cjFrom = next ?? ""; return true; }
         if (a == "-netAutoCardJCount") { int.TryParse(next, out cjCount); return true; }
+        if (a == "-netAutoCardJSide") { cjSide = next ?? "both"; return true; }
         return false;
     }
 
@@ -99,10 +102,20 @@ public partial class NetAutoTest
             QaCardProbe.Reset(gm);
             if (cjBaseSnap == null) cjBaseSnap = QaCardProbe.Snap(gm, pc);
             var c = CardDatabase.FindBaseById(id);
-            if (c != null) gm.ApplyCardEffectsStacked(c, lv);
+            bool mine = cjSide == "both" || (cjSide == "host") == host;
+            if (c != null && mine) gm.ApplyCardEffectsStacked(c, lv);
             QaCardProbe.SetLives(gm, gm.maxLives);
             if (host) NetMatch.HostLocalHpChanged("qa-cardj"); else NetMatch.RequestSetMax(gm.maxLives, true);
             cjSnap0 = cjBaseSnap;
+        }
+        // 2026-12-04 依頼J 第2弾: 世界の値(出現の頻度・敵HP・ボスHP・敵の動き・精鋭)と報酬の倍率を各端末で。出現と敵の HP を決めるのは HOST だけ
+        if (Cj(0.45f, k, "world"))
+        {
+            var dtm = DistanceTierManager.Instance; var dir = EncounterDirector.Instance;
+            bool mine = cjSide == "both" || (cjSide == "host") == host;
+            L($"CJWORLD {id} {lv} role={role} side={cjSide} hasCard={mine} spawnMul={gm.EnemySpawnRateMultiplier:0.###} spawnFreq={(dir != null ? dir.SpawnFrequency : -1f):0.###} enemyHpMul={gm.EnemyHpMultiplier:0.###} " +
+              $"goblinHp={(dtm != null ? dtm.EnemyHpFor(1f) : -1)} bossHpMul={gm.BossHpMultiplier:0.###} action={ChallengeSystem.EnemyActionScale:0.###} elite={ChallengeSystem.EliteChance:0.###} " +
+              $"mileMul={gm.MileGainMultiplier:0.###} bossMileMul={gm.BossMileGainMultiplier:0.###} expGain={gm.Card.Get(EffectType.ExpGain):0.###} killExp={gm.Card.Get(EffectType.KillExpPct):0.###}");
         }
         if (Cj(0.4f, k, "state"))
             L($"CJSTATE {id} {lv} role={role} maxHp={gm.maxLives} shield={pc.ShieldCharges} phoenix={gm.PhoenixCharges} diff=[{QaCardProbe.Diff(cjSnap0, QaCardProbe.Snap(gm, pc))}]");

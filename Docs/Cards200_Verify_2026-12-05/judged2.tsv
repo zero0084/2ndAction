@@ -1,0 +1,88 @@
+id	lv	verdict	checks	not_measured	measured
+boss_killer	1	PASS	OK ボスへの1撃 22(仕様 +8% → C枠後 ×1.080 = 22、基準 20)		hits 6
+boss_challenge	1	PASS	OK ボス最大HP 228(基準 207 ×1.101、仕様 ×1.10) / OK ボスMILE ×1.400(仕様 ×1.40)		mile 203
+boss_pay	1	PASS	OK ボスMILE ×1.120(仕様 ×1.12)		mile 162.4
+boss_rush	1	PARTIAL	OK ボスMILE ×1.500(仕様 ×1.50) / OK もう1体の確率 0.090(2000回、仕様 0.08) / OK 10kmごとの関門には足さない(gate10:0)	関門の本物の進行で 2 体目が出る所は見ていない(関門の判定そのものを2000回呼んだ)	
+boss_training	1	PASS	OK ボス撃破のEXP ×1.150(仕様 +15%)		exp 115
+treasure_hunter	1	PARTIAL	OK ボスMILE ×1.100(仕様 ×1.10)	宝(+30%)・距離MILE(+5%)は未測定(BONUS ZONE/WANTED の宝を出していない・距離の MILE は帰還の時の計算)	
+high_stakes	1	BLOCKED	OK ボスMILE ×1.350・ボスEXP ×1.150・ボスからの1ハートの被弾 平均 10.9 点(10点=1ハート、10x200:Hit)		仕様に数が無い(★3リスク、数値未規定)
+predator	1	NOT CONFIRMED		ボスへ 90 撃で回復 0 点。確率(1撃の1/4 × 吸収率)に対して回数が少なく、発動を確認できなかった	
+pandemonium	1	PARTIAL	OK ボス最大HP ×1.101(仕様 ×1.10) / OK ボスMILE ×1.600(仕様 ×1.60)	(追加の実測。PANDEMONIUM のほかの項目は第1弾の判定のまま)	
+boss_killer	5	PASS	OK ボスへの1撃 28(仕様 +40% → C枠後 ×1.400 = 28、基準 20)		hits 5
+boss_challenge	5	PASS	OK ボス最大HP 310(基準 207 ×1.498、仕様 ×1.50) / OK ボスMILE ×3.000(仕様 ×3.00)		mile 435
+boss_pay	5	PASS	OK ボスMILE ×1.600(仕様 ×1.60)		mile 232
+boss_rush	5	PARTIAL	OK ボスMILE ×3.500(仕様 ×3.50) / OK もう1体の確率 0.414(2000回、仕様 0.40) / OK 10kmごとの関門には足さない(gate10:0)	関門の本物の進行で 2 体目が出る所は見ていない(関門の判定そのものを2000回呼んだ)	
+boss_training	5	PASS	OK ボス撃破のEXP ×1.750(仕様 +75%)		exp 175
+treasure_hunter	5	PARTIAL	OK ボスMILE ×1.500(仕様 ×1.50)	宝(+150%)・距離MILE(+25%)は未測定(BONUS ZONE/WANTED の宝を出していない・距離の MILE は帰還の時の計算)	
+high_stakes	5	BLOCKED	OK ボスMILE ×2.750・ボスEXP ×1.750・ボスからの1ハートの被弾 平均 15.6 点(10点=1ハート、10x200:Hit)		仕様に数が無い(★3リスク、数値未規定)
+predator	5	PARTIAL	OK HP 半分でボスへ 89 撃 → 回復 10 点	吸収の確率(+4%/Lv)の割合はこの回数では決められない(回復が起きたかだけ)	
+pandemonium	5	PARTIAL	OK ボス最大HP ×1.498(仕様 ×1.50) / OK ボスMILE ×4.000(仕様 ×4.00)	(追加の実測。PANDEMONIUM のほかの項目は第1弾の判定のまま)	
+boss_killer	9	PASS	OK ボスへの1撃 31(仕様 +72% → C枠後 ×1.528 = 31、基準 20)		hits 6
+boss_challenge	9	PASS	OK ボス最大HP 393(基準 207 ×1.899、仕様 ×1.90) / OK ボスMILE ×4.600(仕様 ×4.60)		mile 667
+boss_pay	9	PASS	OK ボスMILE ×2.080(仕様 ×2.08)		mile 301.6
+boss_rush	9	PARTIAL	OK ボスMILE ×5.500(仕様 ×5.50) / OK もう1体の確率 0.740(2000回、仕様 0.72) / OK 10kmごとの関門には足さない(gate10:0)	関門の本物の進行で 2 体目が出る所は見ていない(関門の判定そのものを2000回呼んだ)	
+boss_training	9	PASS	OK ボス撃破のEXP ×2.350(仕様 +135%)		exp 235
+treasure_hunter	9	PARTIAL	OK ボスMILE ×1.900(仕様 ×1.90)	宝(+270%)・距離MILE(+45%)は未測定(BONUS ZONE/WANTED の宝を出していない・距離の MILE は帰還の時の計算)	
+high_stakes	9	BLOCKED	OK ボスMILE ×4.150・ボスEXP ×2.350・ボスからの1ハートの被弾 平均 19.05 点(10点=1ハート、10x200:Hit)		仕様に数が無い(★3リスク、数値未規定)
+predator	9	PARTIAL	OK HP 半分でボスへ 89 撃 → 回復 30 点	吸収の確率(+4%/Lv)の割合はこの回数では決められない(回復が起きたかだけ)	
+pandemonium	9	PARTIAL	OK ボス最大HP ×1.899(仕様 ×1.90) / OK ボスMILE ×6.400(仕様 ×6.40)	(追加の実測。PANDEMONIUM のほかの項目は第1弾の判定のまま)	
+combo_pay	1	PASS	OK 払い 1 回(最大 12 HIT。連続ヒットは前の回から続いているので、区切り 10 を越えた回数) / OK 1回 1 MILE(仕様 Lv1 1)		mile 1
+combo_pay	5	BLOCKED	OK 払い 1 回(最大 25 HIT。連続ヒットは前の回から続いているので、区切り 10 を越えた回数) / OK 1回 5 MILE		仕様に Lv の増え方/量が無い(未規定)
+combo_pay	9	BLOCKED	OK 払い 1 回(最大 38 HIT。連続ヒットは前の回から続いているので、区切り 10 を越えた回数) / OK 1回 9 MILE		仕様に Lv の増え方/量が無い(未規定)
+hunt_pay	1	PASS	OK 払い 1 回(撃破 11 体 → 10体ごと) / OK 1回 1 MILE(仕様 Lv1 1)		mile 1
+hunt_pay	5	BLOCKED	OK 払い 1 回(撃破 11 体 → 10体ごと) / OK 1回 5 MILE		仕様に Lv の増え方/量が無い(未規定)
+hunt_pay	9	BLOCKED	OK 払い 1 回(撃破 11 体 → 10体ごと) / OK 1回 9 MILE		仕様に Lv の増え方/量が無い(未規定)
+road_pay	1	PASS	OK 払い 2 回(走った 7566.5→9317.2m の 1km の区切り 2 回) / OK 1回 2 MILE(仕様 Lv1 2)		mile 4
+road_pay	5	BLOCKED	OK 払い 2 回(走った 9325.6→11076.3m の 1km の区切り 2 回) / OK 1回 10 MILE		仕様に Lv の増え方/量が無い(未規定)
+road_pay	9	BLOCKED	OK 払い 1 回(走った 11085.1→12835.7m の 1km の区切り 1 回) / OK 1回 18 MILE		仕様に Lv の増え方/量が無い(未規定)
+survival_pay	1	PASS	OK 払い 1 回(31.51秒 → 30秒ごと 1 回) / OK 1回 1 MILE(仕様 Lv1 1)		mile 1
+survival_pay	5	BLOCKED	OK 払い 1 回(31.51秒 → 30秒ごと 1 回) / OK 1回 5 MILE		仕様に Lv の増え方/量が無い(未規定)
+survival_pay	9	BLOCKED	OK 払い 1 回(31.51秒 → 30秒ごと 1 回) / OK 1回 9 MILE		仕様に Lv の増え方/量が無い(未規定)
+combo_training	1	BLOCKED	OK 払い 2 回(最大 51 HIT。連続ヒットは前の回から続いているので、区切り 10 を越えた回数) / OK 1回 20 EXP		仕様に Lv の増え方/量が無い(未規定)
+combo_training	5	BLOCKED	OK 払い 1 回(最大 64 HIT。連続ヒットは前の回から続いているので、区切り 10 を越えた回数) / OK 1回 100 EXP		仕様に Lv の増え方/量が無い(未規定)
+combo_training	9	BLOCKED	OK 払い 1 回(最大 76 HIT。連続ヒットは前の回から続いているので、区切り 10 を越えた回数) / OK 1回 180 EXP		仕様に Lv の増え方/量が無い(未規定)
+hunt_training	1	BLOCKED	OK 払い 1 回(撃破 11 体 → 10体ごと) / OK 1回 30 EXP		仕様に Lv の増え方/量が無い(未規定)
+hunt_training	5	BLOCKED	OK 払い 1 回(撃破 11 体 → 10体ごと) / OK 1回 150 EXP		仕様に Lv の増え方/量が無い(未規定)
+hunt_training	9	BLOCKED	OK 払い 1 回(撃破 11 体 → 10体ごと) / OK 1回 270 EXP		仕様に Lv の増え方/量が無い(未規定)
+road_training	1	BLOCKED	OK 払い 2 回(走った 12844.5→14595.1m の 1km の区切り 2 回) / OK 1回 100 EXP		仕様に Lv の増え方/量が無い(未規定)
+road_training	5	BLOCKED	OK 払い 2 回(走った 14603.9→16354.6m の 1km の区切り 2 回) / OK 1回 500 EXP		仕様に Lv の増え方/量が無い(未規定)
+road_training	9	BLOCKED	OK 払い 2 回(走った 16363.4→18114m の 1km の区切り 2 回) / OK 1回 900 EXP		仕様に Lv の増え方/量が無い(未規定)
+survival_training	1	BLOCKED	OK 払い 1 回(31.51秒 → 30秒ごと 1 回) / OK 1回 30 EXP		仕様に Lv の増え方/量が無い(未規定)
+survival_training	5	BLOCKED	OK 払い 1 回(31.51秒 → 30秒ごと 1 回) / OK 1回 150 EXP		仕様に Lv の増え方/量が無い(未規定)
+survival_training	9	BLOCKED	OK 払い 1 回(31.51秒 → 30秒ごと 1 回) / OK 1回 270 EXP		仕様に Lv の増え方/量が無い(未規定)
+jump_power_up	1	PASS	OK 跳んだ高さ 2.22m(基準 2.09 ×1.062、仕様 ジャンプ力×1.03 → 高さ ×1.061)		
+jump_count_up	1	PARTIAL	OK 跳べた回数 3(仕様 計3回)	空中ジャンプの初速の弱まり(-10%/回)は測っていない	
+heavy_armor	1	PARTIAL	OK 跳んだ高さ ×0.943(仕様 ジャンプ力×0.97 → ×0.941) / OK 最大HP 6 ハート(仕様 6)	軽減: 試験の一撃が最大HPの1/3で2ハート未満になり、条件を満たさなかった	
+heart_up	1	PASS	OK 最大HP 6 ハート(仕様 6) / OK 1ハートの被弾 5 回で残り1ハート		
+phoenix	1	PARTIAL	OK 倒れる一撃で復活した / OK 復活後 1 ハート(仕様 1) / OK 無敵 残り 1.68秒(0.3秒後、仕様 2秒)	取り直しの扱い(ランから外れて再び候補に)は見ていない	
+overheal	1	PASS	OK 1ハートの回復が 2 ハート(仕様 +1) / OK 満タンで溢れた回復が Shield 1つ		
+jump_power_up	5	PASS	OK 跳んだ高さ 2.76m(基準 2.09 ×1.321、仕様 ジャンプ力×1.15 → 高さ ×1.322)		
+jump_count_up	5	PARTIAL	OK 跳べた回数 7(仕様 計7回)	空中ジャンプの初速の弱まり(-10%/回)は測っていない	
+heavy_armor	5	PASS	OK 跳んだ高さ ×0.727(仕様 ジャンプ力×0.85 → ×0.722) / OK 最大HP 8 ハート(仕様 8) / OK 2ハートの一撃 20→10 点(仕様 ハート1つ軽く)		
+heart_up	5	PASS	OK 最大HP 10 ハート(仕様 10) / OK 1ハートの被弾 9 回で残り1ハート		
+phoenix	5	PARTIAL	OK 倒れる一撃で復活した / OK 復活後 3 ハート(仕様 3) / OK 無敵 残り 1.68秒(0.3秒後、仕様 2秒)	取り直しの扱い(ランから外れて再び候補に)は見ていない	
+overheal	5	PARTIAL	OK 1ハートの回復が 3 ハート(仕様 +2) / OK 満タンで溢れた回復が Shield 1つ	Lv5 の +2 は仕様の推定(3Lvごと)	
+jump_power_up	9	PASS	OK 跳んだ高さ 3.36m(基準 2.09 ×1.608、仕様 ジャンプ力×1.27 → 高さ ×1.613)		
+jump_count_up	9	PARTIAL	OK 跳べた回数 11(仕様 計11回)	空中ジャンプの初速の弱まり(-10%/回)は測っていない	
+heavy_armor	9	PASS	OK 跳んだ高さ ×0.541(仕様 ジャンプ力×0.73 → ×0.533) / OK 最大HP 10 ハート(仕様 10) / OK 2ハートの一撃 20→10 点(仕様 ハート1つ軽く)		
+heart_up	9	PASS	OK 最大HP 14 ハート(仕様 14) / OK 1ハートの被弾 13 回で残り1ハート		
+phoenix	9	PARTIAL	OK 倒れる一撃で復活した / OK 復活後 5 ハート(仕様 5) / OK 無敵 残り 1.68秒(0.3秒後、仕様 2秒)	取り直しの扱い(ランから外れて再び候補に)は見ていない	
+overheal	9	PASS	OK 1ハートの回復が 4 ハート(仕様 +3) / OK 満タンで溢れた回復が Shield 1つ		
+attack_range_up	1	PARTIAL	OK 前の端 ×1.007(4.850→4.882m)	判定の横幅 2.076m は基準(2段目)と違う段(1段目)の値と見られ、比べられなかった(1段目の基準 = 2.016m なら仕様 ×1.03 と合うが、直接は測っていない)	
+attack_range_up	5	PARTIAL	OK 攻撃の判定の横幅 ×1.150(基準 2.354m → 2.707m、仕様 ×1.150) / OK 前の端 ×1.096(4.850→5.314m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)	
+attack_range_up	9	PARTIAL	OK 攻撃の判定の横幅 ×1.270(基準 2.354m → 2.989m、仕様 ×1.270) / OK 前の端 ×1.099(4.850→5.332m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)	
+long_blade	1	PARTIAL	OK 攻撃の判定の横幅 ×1.050(基準 2.354m → 2.472m、仕様 ×1.050) / OK 前の端 ×1.016(4.850→4.930m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)	
+long_blade	5	PARTIAL	OK 攻撃の判定の横幅 ×1.250(基準 2.354m → 2.942m、仕様 ×1.250) / OK 前の端 ×1.129(4.850→5.474m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)	
+long_blade	9	PARTIAL	OK 攻撃の判定の横幅 ×1.375(基準 2.354m → 3.237m、仕様 ×1.375) / OK 前の端 ×1.170(4.850→5.674m。踏み込みの分は伸びないので比は横幅より小さい)	飛び道具の射程(飛び道具のキャラ)は測っていない(黒剣士の近接だけ)	
+combo_edge	1	PARTIAL	OK 10HIT以上の1撃 21(基準 20、仕様 +4% → 21)	1HIT ごとに増える途中の段(1〜9HIT)は測れていない(連続ヒットが前の回から続いていた)	
+double_attack	1	PASS	OK 追加の1撃 2/39 = 0.051(仕様 0.03、許す幅 ±0.068)		
+glacier_guard	1	PASS	OK Shield が戻る間隔 最短 21.1秒(仕様 19秒より短くならない) / OK 条件を頻繁に起こすと間隔は 21.1秒(仕様の間隔で止まっている)		restores@0.1,21.2 gaps=21.1 min_gap=21.1
+revenge_armor	1	PASS	OK 効果時間 3.02秒(仕様 3秒) / OK 効果中の1撃 ×1.200(仕様 攻撃+20%)		
+combo_edge	5	PARTIAL	OK 10HIT以上の1撃 24(基準 20、仕様 +20% → 24)	1HIT ごとに増える途中の段(1〜9HIT)は測れていない(連続ヒットが前の回から続いていた)	
+double_attack	5	PASS	OK 追加の1撃 6/39 = 0.154(仕様 0.15、許す幅 ±0.143)		
+glacier_guard	5	PASS	OK Shield が戻る間隔 最短 15.6秒(仕様 15秒より短くならない) / OK 条件を頻繁に起こすと間隔は 15.6秒(仕様の間隔で止まっている)		restores@0.2,15.8 gaps=15.6 min_gap=15.6
+revenge_armor	5	PASS	OK 効果時間 4.02秒(仕様 4秒) / OK 効果中の1撃 ×1.300(仕様 攻撃+30%)		
+combo_edge	9	PARTIAL	OK 10HIT以上の1撃 27(基準 20、仕様 +36% → 27)	1HIT ごとに増える途中の段(1〜9HIT)は測れていない(連続ヒットが前の回から続いていた)	
+double_attack	9	PASS	OK 追加の1撃 7/38 = 0.184(仕様 0.27、許す幅 ±0.180)		
+glacier_guard	9	PASS	OK Shield が戻る間隔 最短 12.7秒(仕様 11秒より短くならない) / OK 条件を頻繁に起こすと間隔は 12.7秒(仕様の間隔で止まっている)		restores@0.4,13.1 gaps=12.7 min_gap=12.7
+revenge_armor	9	PASS	OK 効果時間 5.02秒(仕様 5秒) / OK 効果中の1撃 ×1.400(仕様 攻撃+40%)		

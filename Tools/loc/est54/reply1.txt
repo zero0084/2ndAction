@@ -1,0 +1,41 @@
+11420	[en]	While boosted: Attack +{0}%, Running Speed +{1}%, Attack Speed +{2}%
+11421	[en]	Gauge gain ×{0}
+11422	[en]	Attack Speed at HP ≤25%
+11423	[en]	Flying slash: power {0}, range {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[ar]	أثناء التعزيز: الهجوم +{0}%・سرعة الجري +{1}%・سرعة الهجوم +{2}%
+11421	[ar]	مقدار تراكم Gauge ×{0}
+11422	[ar]	سرعة الهجوم عند HP 25% أو أقل
+11423	[ar]	ضربة طائرة: القوة {0}・المدى {1}m (60km/h أو أقل)–{2}m (150km/h أو أكثر)
+11420	[bn]	শক্তিবৃদ্ধির সময় আক্রমণ +{0}%・দৌড়ের গতি +{1}%・আক্রমণের গতি +{2}%
+11421	[bn]	Gauge বৃদ্ধির পরিমাণ ×{0}
+11422	[bn]	HP 25% বা কমে আক্রমণের গতি
+11423	[bn]	উড়ন্ত কোপ শক্তি {0}・দূরত্ব {1}m (60km/h বা কম)–{2}m (150km/h বা বেশি)
+11420	[cs]	Při posílení: útok +{0}%・rychlost běhu +{1}%・rychlost útoku +{2}%
+11421	[cs]	Přírůstek Gauge ×{0}
+11422	[cs]	Rychlost útoku při HP do 25%
+11423	[cs]	Létající sek: síla {0}・dolet {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[de]	Während der Verstärkung: Angriff +{0}%, Lauftempo +{1}%, Angriffstempo +{2}%
+11421	[de]	Gauge-Zuwachs ×{0}
+11422	[de]	Angriffstempo bei HP ≤25%
+11423	[de]	Fliegender Hieb: Stärke {0}, Reichweite {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[es]	Durante la mejora: ataque +{0}%, vel. de carrera +{1}%, vel. de ataque +{2}%
+11421	[es]	Carga de Gauge ×{0}
+11422	[es]	Vel. de ataque con HP ≤25%
+11423	[es]	Tajo volador: potencia {0}, alcance {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[fa]	هنگام تقویت: حمله +{0}%・سرعت دویدن +{1}%・سرعت حمله +{2}%
+11421	[fa]	مقدار افزایش Gauge ×{0}
+11422	[fa]	سرعت حمله با HP 25% یا کمتر
+11423	[fa]	ضربهٔ پرنده: قدرت {0}・برد {1}m (60km/h یا کمتر)–{2}m (150km/h یا بیشتر)
+11420	[fil]	Habang may buff: Atake +{0}%・Bilis ng Takbo +{1}%・Bilis ng Atake +{2}%
+11421	[fil]	Dagdag sa Gauge ×{0}
+11422	[fil]	Bilis ng Atake sa HP 25% Pababa
+11423	[fil]	Lumilipad na hiwa, lakas {0}・layo {1}m (60km/h pababa)–{2}m (150km/h pataas)
+11420	[fr]	Pendant le bonus : attaque +{0}%, vitesse de course +{1}%, vitesse d'attaque +{2}%
+11421	[fr]	Gain de Gauge ×{0}
+11422	[fr]	Vitesse d'attaque à HP ≤25%
+11423	[fr]	Taillade volante : puissance {0}, portée {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[hi]	बढ़त के दौरान: हमला +{0}%・दौड़ने की गति +{1}%・हमले की गति +{2}%
+11421	[hi]	Gauge बढ़ने की मात्रा ×{0}
+11422	[hi]	HP 25% या कम पर हमले की गति
+11423	[hi]	उड़ता वार ताकत {0}・दूरी {1}m (60km/h या कम)–{2}m (150km/h या अधिक)
+

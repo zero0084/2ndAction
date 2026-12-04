@@ -28,7 +28,11 @@ public static class CardBehaviorText
         switch (t)
         {
             case EffectType.OverdriveLevel: return Loc.Src("115km/h以上を維持 → OVERDRIVE発動まで{0}秒", Mathf.Max(0.5f, CardRules.OverdriveBaseActivateSeconds - CardRules.OverdriveActivatePerLevel * (lv - 1)).ToString("0.##"));
-            case EffectType.SonicBladeLevel: return Loc.Src("飛ぶ斬撃 威力{0}・基本飛距離{1}m(速度で延長)", P(0.25f + 0.03f * lv), M(3f + 0.2f * lv));
+            // 2026-12-04 依頼J 第2弾: 最大到達も出す(CardProcs.TrySonicSlash: 飛距離 = 3 + 5×速度の割合(60→150km/h) + 0.2×Lv)。訳が入るまでは前の文
+            case EffectType.SonicBladeLevel:
+                return Loc.Ready(LocPendingReview.SonicBladeText)
+                    ? Loc.Src(LocPendingReview.SonicBladeText, P(0.25f + 0.03f * lv), M(3f + 0.2f * lv), M(8f + 0.2f * lv))
+                    : Loc.Src("飛ぶ斬撃 威力{0}・基本飛距離{1}m(速度で延長)", P(0.25f + 0.03f * lv), M(3f + 0.2f * lv));
             case EffectType.CounterLevel: return Loc.Src("Shield で防いだ時の反撃 威力{0}・範囲3m", P(1f + 0.25f * lv));
             case EffectType.PerfectGuardLevel: return Loc.Src("Shield で防いだ後の無敵 {0}秒", M(0.4f + 0.1f * lv));
             case EffectType.FlameCounterLevel: return Loc.Src("Shield で防いだ時の炎の反撃 威力{0}・炎上 毎秒{1}", P(CardProcs.FlameCounterPower(lv)), (4 + lv).ToString());
@@ -49,13 +53,14 @@ public static class CardBehaviorText
             case EffectType.HeavyArmorLevel: return Loc.Src("ハート2つ以上の被弾をハート1つ分軽く");
             case EffectType.BossRushLevel: return Loc.Src("ボスがもう1体加わる確率 {0}%", Mathf.Min(100, 8 * lv).ToString());
             case EffectType.WantedLevel: return Loc.Src("賞金首 {0}mごと・HP×{1}・撃破で{2} MILE", Mathf.Max(1500, 3000 - 150 * (lv - 1)).ToString("#,0"), M(3f + 0.3f * lv), RunRewards.WantedBounty(lv).ToString());
-            case EffectType.InfernoLevel: return Loc.Src("炎上中の敵を撃破 → 延焼 威力{0}・半径{1}m", CardProcs.InfernoDamage(lv).ToString("0"), M(CardProcs.InfernoRadius(lv)));
+            // 2026-12-04 依頼J 第2弾: 威力は実際と同じ RoundToInt(.5 は偶数へ)で出す。ToString("0") は .5 を 0 から遠い方へ丸めて 10.5→11 と実際(10)より1大きかった
+            case EffectType.InfernoLevel: return Loc.Src("炎上中の敵を撃破 → 延焼 威力{0}・半径{1}m", Mathf.RoundToInt(CardProcs.InfernoDamage(lv)).ToString(), M(CardProcs.InfernoRadius(lv)));
             case EffectType.AbsoluteZeroLevel: return Loc.Src("冷えた/凍結した敵への攻撃+{0}%・凍結時の砕け 威力{1}", (3 * lv).ToString(), ElementSystem.ShatterBase(lv).ToString("0"));
             // 2026-10-30: 回数と引き寄せを足した新しい文。訳が入るまでは前の文(回数の所は前の「×3回」のまま)
             case EffectType.TornadoLevel:
                 return Loc.Ready(LocPendingReview.TornadoText)
-                    ? Loc.Src(LocPendingReview.TornadoText, CardProcs.TornadoDamage(lv).ToString("0"), CardProcs.TornadoPulses(lv).ToString(), CardProcs.TornadoRadius(lv).ToString("0.##"), CardProcs.TornadoPull(lv).ToString("0.##"))
-                    : Loc.Src("竜巻 威力{0}×3回・半径{1}m", CardProcs.TornadoDamage(lv).ToString("0"), CardProcs.TornadoRadius(lv).ToString("0.##"));
+                    ? Loc.Src(LocPendingReview.TornadoText, Mathf.RoundToInt(CardProcs.TornadoDamage(lv)).ToString(), CardProcs.TornadoPulses(lv).ToString(), CardProcs.TornadoRadius(lv).ToString("0.##"), CardProcs.TornadoPull(lv).ToString("0.##"))
+                    : Loc.Src("竜巻 威力{0}×3回・半径{1}m", Mathf.RoundToInt(CardProcs.TornadoDamage(lv)).ToString(), CardProcs.TornadoRadius(lv).ToString("0.##"));
             case EffectType.LightningCounterLevel:
                 return Loc.Ready(LocPendingReview.LightningCounterText) ? Loc.Src(LocPendingReview.LightningCounterText, ElementStats.LightningEveryFor(lv).ToString()) : "";
             case EffectType.BloodBladeLevel: return Loc.Src("HP満タンの時 出血の確率×2");
@@ -115,8 +120,14 @@ public static class CardBehaviorText
             {
                 var u = UltimateTuning.I;
                 if (u == null) return "";
-                return Loc.Src("前進{0}m・ボスへ最大HPの{1}%ダメージ・強化{2}秒", Mathf.RoundToInt(UltimateTuning.At(u.advance, lv)).ToString(),
+                string ult = Loc.Src("前進{0}m・ボスへ最大HPの{1}%ダメージ・強化{2}秒", Mathf.RoundToInt(UltimateTuning.At(u.advance, lv)).ToString(),
                     Mathf.RoundToInt(UltimateTuning.At(u.bossDamageFraction, lv) * 100f).ToString(), M(UltimateTuning.At(u.buffSeconds, lv)));
+                // 2026-12-04 依頼J 第2弾: 強化中の中身と Gauge の蓄積量の倍率(UltimateArt.BuffAttackMul / BuffDurationFactor / 走行 / GainScale と同じ値)。訳が入るまでその言語では足さない
+                if (Loc.Ready(LocPendingReview.UltBuffText))
+                    ult += " / " + Loc.Src(LocPendingReview.UltBuffText, Pct(UltimateTuning.At(u.buffAttack, lv)), Pct(UltimateTuning.At(u.buffRunSpeed, lv)), Pct(UltimateTuning.At(u.buffAttackSpeed, lv)));
+                if (Loc.Ready(LocPendingReview.UltGaugeText))
+                    ult += " / " + Loc.Src(LocPendingReview.UltGaugeText, (1f + u.gaugeLevelBonus * (lv - 1)).ToString("0.00"));
+                return ult;
             }
         }
         if (NewCards.IsNewType(t)) return NewCards.Describe(t, lv); // 2026-12-01 カード200枚化(新しい50枚)

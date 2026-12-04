@@ -1,0 +1,22 @@
+H CJWORLD greed 9 role=HOST side=host hasCard=True spawnMul=1.72 spawnFreq=1.72 enemyHpMul=1 goblinHp=19 bossHpMul=1 action=1 elite=0 mileMul=1 bossMileMul=1 expGain=0 killExp=0
+H CJKILL greed 9 role=HOST exp=15 mile=5 mileAll=5 kills=1 expPerKill=15 mileExact=5 mileBase=10
+H CJWORLD more_enemies 9 role=HOST side=host hasCard=True spawnMul=1.9 spawnFreq=1.9 enemyHpMul=1 goblinHp=19 bossHpMul=1 action=1 elite=0 mileMul=1.27 bossMileMul=1 expGain=0 killExp=0
+H CJKILL more_enemies 9 role=HOST exp=15 mile=6 mileAll=6 kills=1 expPerKill=15 mileExact=6.35 mileBase=10
+H CJWORLD tough_enemies 9 role=HOST side=host hasCard=True spawnMul=1 spawnFreq=1 enemyHpMul=2.35 goblinHp=45 bossHpMul=1 action=1 elite=0 mileMul=2.35 bossMileMul=1 expGain=0 killExp=0.45
+H CJKILL tough_enemies 9 role=HOST exp=43.5 mile=12 mileAll=12 kills=2 expPerKill=21.75 mileExact=11.75 mileBase=10
+H CJWORLD fast_enemies 9 role=HOST side=host hasCard=True spawnMul=1 spawnFreq=1 enemyHpMul=1 goblinHp=19 bossHpMul=1 action=1.36 elite=0 mileMul=2.35 bossMileMul=1 expGain=0 killExp=0.45
+H CJKILL fast_enemies 9 role=HOST exp=43.5 mile=11 mileAll=11 kills=2 expPerKill=21.75 mileExact=11.75 mileBase=10
+H CJWORLD monster_rush 9 role=HOST side=host hasCard=True spawnMul=1.9 spawnFreq=1.9 enemyHpMul=1 goblinHp=19 bossHpMul=1 action=1 elite=0 mileMul=1 bossMileMul=1 expGain=1.35 killExp=0
+H CJKILL monster_rush 9 role=HOST exp=35.25 mile=5 mileAll=5 kills=1 expPerKill=35.25 mileExact=5 mileBase=10
+H CJWORLD elite_enemies 9 role=HOST side=host hasCard=True spawnMul=1 spawnFreq=1 enemyHpMul=1 goblinHp=19 bossHpMul=1 action=1 elite=0.36 mileMul=3.7 bossMileMul=1 expGain=0 killExp=0
+H CJKILL elite_enemies 9 role=HOST exp=15 mile=19 mileAll=19 kills=1 expPerKill=15 mileExact=18.5 mileBase=10
+H CJWORLD horde 9 role=HOST side=host hasCard=True spawnMul=2.35 spawnFreq=2 enemyHpMul=1 goblinHp=19 bossHpMul=1 action=1 elite=0 mileMul=1.45 bossMileMul=1 expGain=0 killExp=0.45
+H CJKILL horde 9 role=HOST exp=21.75 mile=7 mileAll=7 kills=1 expPerKill=21.75 mileExact=7.25 mileBase=10
+H CJWORLD boss_challenge 9 role=HOST side=host hasCard=True spawnMul=1 spawnFreq=1 enemyHpMul=1 goblinHp=19 bossHpMul=1.9 action=1 elite=0 mileMul=1 bossMileMul=4.6 expGain=0 killExp=0
+H CJKILL boss_challenge 9 role=HOST exp=15 mile=5 mileAll=5 kills=1 expPerKill=15 mileExact=5 mileBase=10
+H CJWORLD hell_mode 9 role=HOST side=host hasCard=True spawnMul=1.72 spawnFreq=1.72 enemyHpMul=2.08 goblinHp=40 bossHpMul=1 action=1.36 elite=0 mileMul=5.5 bossMileMul=3.7 expGain=0 killExp=0
+H CJKILL hell_mode 9 role=HOST exp=15 mile=28 mileAll=28 kills=1 expPerKill=15 mileExact=27.5 mileBase=10
+H CJWORLD no_turning_back 9 role=HOST side=host hasCard=True spawnMul=1.9 spawnFreq=1.9 enemyHpMul=1 goblinHp=19 bossHpMul=1 action=1 elite=0 mileMul=1 bossMileMul=1 expGain=0 killExp=0
+H CJKILL no_turning_back 9 role=HOST exp=15 mile=5 mileAll=5 kills=1 expPerKill=15 mileExact=5 mileBase=10
+H CJWORLD pandemonium 9 role=HOST side=host hasCard=True spawnMul=2.08 spawnFreq=2 enemyHpMul=2.35 goblinHp=45 bossHpMul=1.9 action=1.45 elite=0.18 mileMul=6.4 bossMileMul=6.4 expGain=0 killExp=0
+H CJKILL pandemonium 9 role=HOST exp=30 mile=32 mileAll=32 kills=2 expPerKill=15 mileExact=32 mileBase=10

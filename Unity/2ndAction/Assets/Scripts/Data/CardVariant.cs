@@ -205,9 +205,18 @@ public sealed class CardVariant
                 float cap = DisplayCap(t);
                 bool capped = cap > 0f && v > cap;
                 if (capped) v = cap;
+                // 2026-12-04 依頼J 第2弾: 獲得EXP のマイナスは実際の倍率の下限(CardRules.ExpMultiplier、×0.25)で止まる → 実際の値(-75%)を出す
+                if (t == EffectType.ExpGain && v < 0f)
+                {
+                    float eff = CardRules.ExpMultiplier(v) - 1f;
+                    if (eff > v + 0.0001f) { v = eff; capped = true; }
+                }
                 string lab = EffectLabel(t);
                 if (lab == null) continue; // 2026-10-30: 訳のレビュー待ちの新しい名前(その言語では出さない)
                 part = lab + " " + CardEffectFormat.FormatTotal(t, v) + (capped ? "(効果上限)" : "");
+                // 2026-12-04 依頼J 第2弾: HP25%以下では上昇量が2倍(PlayerController.CardDynamicDurationFactor と同じ曲線を通した、このカードだけを持った時の値)
+                if (t == EffectType.LowHpAttackSpeedPct && Loc.Ready(LocPendingReview.LabelLowHp25AttackSpeed))
+                    part += " / " + LocPendingReview.LabelLowHp25AttackSpeed + " " + CardEffectFormat.FormatTotal(t, CardRules.SoftAttackSpeed(2f * v));
             }
             if (string.IsNullOrEmpty(part)) continue;
             if (sb.Length > 0) sb.Append(" / ");

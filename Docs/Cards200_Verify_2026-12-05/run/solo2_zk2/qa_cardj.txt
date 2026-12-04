@@ -1,0 +1,51 @@
+[cardj] 200 cards, Lv 1/5/9, only ZK
+[cardj] Z reach (none) Lv0: x1 reach 0.00m
+[cardj] Z reach attack_range_up Lv1: x1.03 reach 0.00m
+[cardj] Z reach attack_range_up Lv5: x1.15 reach 0.00m
+[cardj] Z reach attack_range_up Lv9: x1.27 reach 0.00m
+[cardj] Z reach long_blade Lv1: x1.05 reach 0.00m
+[cardj] Z reach long_blade Lv5: x1.25 reach 0.00m
+[cardj] Z reach long_blade Lv9: x1.375 reach 0.00m
+[cardj] Z jump (none) Lv0: height 2.09 maxJumps 2 used 2
+[cardj] Z jump jump_power_up Lv1: height 2.22 maxJumps 2 used 2
+[cardj] Z jump jump_power_up Lv5: height 2.84 maxJumps 2 used 2
+[cardj] Z jump jump_power_up Lv9: height 3.36 maxJumps 2 used 2
+[cardj] Z jump heavy_armor Lv1: height 1.97 maxJumps 2 used 2
+[cardj] Z jump heavy_armor Lv5: height 1.52 maxJumps 2 used 2
+[cardj] Z jump heavy_armor Lv9: height 1.25 maxJumps 2 used 2
+[cardj] Z jump jump_count_up Lv1: height 2.09 maxJumps 3 used 3
+[cardj] Z jump jump_count_up Lv5: height 2.09 maxJumps 7 used 7
+[cardj] Z jump jump_count_up Lv9: height 2.09 maxJumps 11 used 11
+[cardj] Z hp (none) Lv0: max 50 hits 4 hurt hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00
+[cardj] Z hp heart_up Lv1: max 60 hits 5 hurt hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00
+[cardj] Z hp heart_up Lv5: max 100 hits 9 hurt hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00
+[cardj] Z hp heart_up Lv9: max 140 hits 13 hurt hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00
+[cardj] Z hp heavy_armor Lv1: max 60 hits 5 hurt hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00
+[cardj] Z hp heavy_armor Lv5: max 80 hits 7 hurt hit:10->10:Hit:sh0->0:inv0.00 heavy:20->10:Hit:sh0->0:inv0.00
+[cardj] Z hp heavy_armor Lv9: max 100 hits 9 hurt hit:10->10:Hit:sh0->0:inv0.00 heavy:20->10:Hit:sh0->0:inv0.00
+[cardj] Z phoenix Lv1: Hit:revives+1:hp10:hearts1:overFalse:inv1.68
+[cardj] Z phoenix Lv5: Hit:revives+1:hp30:hearts3:overFalse:inv1.68
+[cardj] Z phoenix Lv9: Hit:revives+1:hp50:hearts5:overFalse:inv1.68
+[cardj] Z overheal (none) Lv0: heal1=1h:hp45->50/50:overShields+0:temp0->0:shield0->0
+[cardj] Z overheal overheal Lv1: heal1=2h:hp45->50/50:overShields+1:temp0->0:shield0->1
+[cardj] Z overheal overheal Lv5: heal1=3h:hp45->50/50:overShields+1:temp0->0:shield0->1
+[cardj] Z overheal overheal Lv9: heal1=4h:hp45->50/50:overShields+1:temp0->0:shield0->1
+[cardj] K edge (none) Lv0: combo1+:20x1 combo5+:20x2 combo10+:20x3
+[cardj] K edge combo_edge Lv1: combo20+:21x7
+[cardj] K edge combo_edge Lv5: combo20+:24x7
+[cardj] K edge combo_edge Lv9: combo20+:27x7
+[cardj] K double (none) Lv0: 0/39
+[cardj] K double double_attack Lv1: 2/39
+[cardj] K double double_attack Lv5: 6/39
+[cardj] K double double_attack Lv9: 7/38
+[cardj] K glacier Lv1: 2 restores gaps 21.1
+[cardj] K glacier Lv5: 2 restores gaps 15.6
+[cardj] K glacier Lv9: 2 restores gaps 12.7
+[cardj] K revenge Lv1: Hit dur 3.02 ratio 1.2
+[cardj] K revenge Lv5: Hit dur 4.02 ratio 1.3
+[cardj] K revenge Lv9: Hit dur 5.02 ratio 1.4
+[cardj] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

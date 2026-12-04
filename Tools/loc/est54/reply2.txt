@@ -1,0 +1,41 @@
+11420	[id]	Saat penguatan: Serangan +{0}%・Kec. lari +{1}%・Kec. serang +{2}%
+11421	[id]	Perolehan Gauge ×{0}
+11422	[id]	Kec. serang saat HP 25% ke bawah
+11423	[id]	Tebasan terbang daya {0}・jarak {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[it]	Durante il potenziamento: attacco +{0}%・velocità di corsa +{1}%・velocità d'attacco +{2}%
+11421	[it]	Accumulo Gauge ×{0}
+11422	[it]	Velocità d'attacco con HP ≤25%
+11423	[it]	Fendente volante: danno {0}・gittata {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[km]	ពេលពង្រឹង៖ កម្លាំងវាយ +{0}%・ល្បឿនរត់ +{1}%・ល្បឿនវាយ +{2}%
+11421	[km]	បរិមាណ Gauge ដែលទទួលបាន ×{0}
+11422	[km]	ល្បឿនវាយពេល HP 25% ឬតិចជាង
+11423	[km]	ស្នាមកាប់ហោះ អានុភាព {0}・ចម្ងាយ {1}m (60km/h ឬតិចជាង)–{2}m (150km/h ឬច្រើនជាង)
+11420	[ko]	강화 중 공격력 +{0}%・달리기 속도 +{1}%・공격 속도 +{2}%
+11421	[ko]	Gauge 축적량 ×{0}
+11422	[ko]	HP 25% 이하 공격 속도
+11423	[ko]	날아가는 참격 위력 {0}・사거리 {1}m(60km/h 이하)~{2}m(150km/h 이상)
+11420	[lo]	ຂະນະເສີມ: ພະລັງໂຈມຕີ +{0}%・ຄວາມໄວແລ່ນ +{1}%・ຄວາມໄວໂຈມຕີ +{2}%
+11421	[lo]	ປະລິມານ Gauge ທີ່ໄດ້ຮັບ ×{0}
+11422	[lo]	ຄວາມໄວໂຈມຕີເມື່ອ HP 25% ຫຼືຕ່ຳກວ່າ
+11423	[lo]	ຄົມດາບບິນ ອານຸພາບ {0}・ໄລຍະ {1}m (60km/h ຫຼືຕ່ຳກວ່າ)–{2}m (150km/h ຫຼືສູງກວ່າ)
+11420	[ms]	Semasa penguatan: Serangan +{0}%・Kelajuan larian +{1}%・Kelajuan serangan +{2}%
+11421	[ms]	Perolehan Gauge ×{0}
+11422	[ms]	Kelajuan serangan pada HP 25% ke bawah
+11423	[ms]	Tebasan terbang kuasa {0}・jarak {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[my]	အားမြှင့်နေစဉ် တိုက်ခိုက်အား +{0}%・ပြေးနှုန်း +{1}%・တိုက်ခိုက်နှုန်း +{2}%
+11421	[my]	Gauge စုဆောင်းရရှိမှုပမာဏ ×{0}
+11422	[my]	HP 25% နှင့်အောက် တိုက်ခိုက်နှုန်း
+11423	[my]	ပျံဓားချက် အား {0}・အကွာအဝေး {1}m (60km/h နှင့်အောက်)–{2}m (150km/h နှင့်အထက်)
+11420	[pl]	Podczas wzmocnienia: atak +{0}%・szybkość biegu +{1}%・szybkość ataku +{2}%
+11421	[pl]	Przyrost Gauge ×{0}
+11422	[pl]	Szybkość ataku przy HP ≤25%
+11423	[pl]	Latające cięcie: obrażenia {0}・zasięg {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[pt-BR]	Durante o bônus: ataque +{0}%・velocidade de corrida +{1}%・velocidade de ataque +{2}%
+11421	[pt-BR]	Ganho de Gauge ×{0}
+11422	[pt-BR]	Velocidade de ataque com HP até 25%
+11423	[pt-BR]	Corte voador: dano {0}・alcance {1}m (≤60km/h)–{2}m (≥150km/h)
+11420	[ro]	În timpul întăririi: atac +{0}%・viteză de alergare +{1}%・viteză de atac +{2}%
+11421	[ro]	Acumulare Gauge ×{0}
+11422	[ro]	Viteză de atac cu HP ≤25%
+11423	[ro]	Tăietură zburătoare: putere {0}・rază {1}m (≤60km/h)–{2}m (≥150km/h)
+

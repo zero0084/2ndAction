@@ -1,0 +1,601 @@
+id	name	category	lv	class	evidence_host	evidence_join	state_applied	state_same	counters_host	counters_join	note
+speed_up	SPEED UP	Movement	1	C			yes	yes			
+speed_up	SPEED UP	Movement	5	C			yes	yes			
+speed_up	SPEED UP	Movement	9	C			yes	yes			
+speed_down	SPEED DOWN	Movement	1	C			yes	yes			
+speed_down	SPEED DOWN	Movement	5	C			yes	yes			
+speed_down	SPEED DOWN	Movement	9	C			yes	yes			
+attack_up	ATTACK UP	Attack	1	A	dmg	dmg	yes	yes			
+attack_up	ATTACK UP	Attack	5	A	dmg	dmg	yes	yes			
+attack_up	ATTACK UP	Attack	9	A	dmg	dmg	yes	yes			
+jump_power_up	JUMP POWER UP	Movement	1	C			yes	yes			
+jump_power_up	JUMP POWER UP	Movement	5	C			yes	yes			
+jump_power_up	JUMP POWER UP	Movement	9	C			yes	yes			
+jump_count_up	JUMP COUNT UP	Movement	1	C			yes	yes			
+jump_count_up	JUMP COUNT UP	Movement	5	C			yes	yes			
+jump_count_up	JUMP COUNT UP	Movement	9	C			yes	yes			
+heart_up	HEART UP	Defense	1	C			yes	yes			
+heart_up	HEART UP	Defense	5	C			yes	yes			
+heart_up	HEART UP	Defense	9	C			yes	yes			
+attack_range_up	ATTACK RANGE UP	Attack	1	C			yes	yes			
+attack_range_up	ATTACK RANGE UP	Attack	5	C			yes	yes			
+attack_range_up	ATTACK RANGE UP	Attack	9	C			yes	yes			
+attack_speed_up	ATTACK SPEED UP	Attack	1	C			yes	yes			
+attack_speed_up	ATTACK SPEED UP	Attack	5	C			yes	yes			
+attack_speed_up	ATTACK SPEED UP	Attack	9	C			yes	yes			
+air_attack_up	AIR ATTACK UP	Attack	1	C			yes	yes			
+air_attack_up	AIR ATTACK UP	Attack	5	C			yes	yes			
+air_attack_up	AIR ATTACK UP	Attack	9	C			yes	yes			
+shield	SHIELD	Defense	1	A	hurt	hurt	yes	yes			
+shield	SHIELD	Defense	5	A	hurt	hurt	yes	yes			
+shield	SHIELD	Defense	9	A	hurt	hurt	yes	yes			
+exp_up	EXP UP	Growth	1	A	kill	kill	yes	yes			
+exp_up	EXP UP	Growth	5	A	kill	kill	yes	yes			
+exp_up	EXP UP	Growth	9	A	kill	kill	yes	yes			
+vampire	VAMPIRE	Heal	1	C			yes	yes			
+vampire	VAMPIRE	Heal	5	C			yes	yes			
+vampire	VAMPIRE	Heal	9	C			yes	yes			
+berserker	BERSERKER	Risk	1	A	dmg	dmg	yes	yes			
+berserker	BERSERKER	Risk	5	A	dmg	dmg	yes	yes			
+berserker	BERSERKER	Risk	9	A	dmg	dmg	yes	yes			
+heavy_armor	HEAVY ARMOR	Risk	1	C			yes	yes			
+heavy_armor	HEAVY ARMOR	Risk	5	C			yes	yes			
+heavy_armor	HEAVY ARMOR	Risk	9	C			yes	yes			
+greed	GREED	Risk	1	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+greed	GREED	Risk	5	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+greed	GREED	Risk	9	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+pathfinder	PATHFINDER	Growth	1	C			yes	yes			
+pathfinder	PATHFINDER	Growth	5	C			yes	yes			
+pathfinder	PATHFINDER	Growth	9	C			yes	yes			
+more_enemies	MORE ENEMIES	Risk	1	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+more_enemies	MORE ENEMIES	Risk	5	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+more_enemies	MORE ENEMIES	Risk	9	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+brake_attack	BRAKE ATTACK	Attack	1	A	dmg	dmg	yes	yes			
+brake_attack	BRAKE ATTACK	Attack	5	A	dmg	dmg	yes	yes			
+brake_attack	BRAKE ATTACK	Attack	9	A	dmg	dmg	yes	yes			
+first_strike	FIRST STRIKE	Attack	1	A	dmg	dmg	yes	yes			
+first_strike	FIRST STRIKE	Attack	5	A	dmg	dmg	yes	yes			
+first_strike	FIRST STRIKE	Attack	9	A	dmg	dmg	yes	yes			
+executioner	EXECUTIONER	Risk	1	C			yes	yes			
+executioner	EXECUTIONER	Risk	5	B		kill	yes	yes			
+executioner	EXECUTIONER	Risk	9	A	kill	kill	yes	yes			
+treasure_hunter	TREASURE HUNTER	Growth	1	C			yes	yes			
+treasure_hunter	TREASURE HUNTER	Growth	5	C			yes	yes			
+treasure_hunter	TREASURE HUNTER	Growth	9	C			yes	yes			
+combo_plus	COMBO PLUS	Attack	1	A	dmg	dmg	yes	yes			
+combo_plus	COMBO PLUS	Attack	5	A	dmg	dmg	yes	yes			
+combo_plus	COMBO PLUS	Attack	9	A	dmg	dmg	yes	yes			
+mob_killer	MOB KILLER	Attack	1	A	dmg	dmg	yes	yes			
+mob_killer	MOB KILLER	Attack	5	A	dmg,kill	dmg,kill	yes	yes			
+mob_killer	MOB KILLER	Attack	9	A	dmg,kill	dmg,kill	yes	yes			
+ground_fighter	GROUND FIGHTER	Attack	1	A	dmg	dmg	yes	yes			
+ground_fighter	GROUND FIGHTER	Attack	5	A	dmg	dmg	yes	yes			
+ground_fighter	GROUND FIGHTER	Attack	9	A	dmg	dmg	yes	yes			
+tough_enemies	TOUGH ENEMIES	Risk	1	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+tough_enemies	TOUGH ENEMIES	Risk	5	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+tough_enemies	TOUGH ENEMIES	Risk	9	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+fast_enemies	FAST ENEMIES	Risk	1	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+fast_enemies	FAST ENEMIES	Risk	5	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+fast_enemies	FAST ENEMIES	Risk	9	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+combo_edge	COMBO EDGE	Attack	1	A	dmg	dmg	yes	yes			
+combo_edge	COMBO EDGE	Attack	5	A	dmg	dmg	yes	yes			
+combo_edge	COMBO EDGE	Attack	9	A	dmg	dmg	yes	yes			
+piercing_blade	PIERCING BLADE	Attack	1	C			yes	yes			
+piercing_blade	PIERCING BLADE	Attack	5	C			yes	yes			
+piercing_blade	PIERCING BLADE	Attack	9	C			yes	yes			
+shockwave	SHOCKWAVE	Attack	1	C			yes	yes			
+shockwave	SHOCKWAVE	Attack	5	C			yes	yes			
+shockwave	SHOCKWAVE	Attack	9	C			yes	yes			
+aerial_blade	AERIAL BLADE	Attack	1	C			yes	yes			
+aerial_blade	AERIAL BLADE	Attack	5	C			yes	yes			
+aerial_blade	AERIAL BLADE	Attack	9	C			yes	yes			
+counter	COUNTER	Defense	1	A	hurt	hurt	yes	yes			
+counter	COUNTER	Defense	5	A	hurt	hurt	yes	yes			
+counter	COUNTER	Defense	9	A	hurt	hurt	yes	yes			
+last_stand	LAST STAND	Risk	1	C			yes	yes			
+last_stand	LAST STAND	Risk	5	C			yes	yes			
+last_stand	LAST STAND	Risk	9	C			yes	yes			
+overheal	OVERHEAL	Heal	1	C			yes	yes			
+overheal	OVERHEAL	Heal	5	C			yes	yes			
+overheal	OVERHEAL	Heal	9	C			yes	yes			
+blood_rush	BLOOD RUSH	Heal	1	C			yes	yes			
+blood_rush	BLOOD RUSH	Heal	5	C			yes	yes			
+blood_rush	BLOOD RUSH	Heal	9	C			yes	yes			
+predator	PREDATOR	Heal	1	C			yes	yes			
+predator	PREDATOR	Heal	5	C			yes	yes			
+predator	PREDATOR	Heal	9	C			yes	yes			
+glass_cannon	GLASS CANNON	Risk	1	A	dmg	dmg	yes	no			状態の差が HOST/JOIN で違う
+glass_cannon	GLASS CANNON	Risk	5	A	dmg	dmg	yes	yes			
+glass_cannon	GLASS CANNON	Risk	9	A	dmg	dmg	yes	yes			
+iron_will	IRON WILL	Defense	1	A	dmg	dmg	yes	yes			
+iron_will	IRON WILL	Defense	5	A	dmg	dmg	yes	yes			
+iron_will	IRON WILL	Defense	9	A	dmg	dmg	yes	yes			
+long_haul	LONG HAUL	Growth	1	A	kill	kill	yes	yes			
+long_haul	LONG HAUL	Growth	5	A	kill	kill	yes	yes			
+long_haul	LONG HAUL	Growth	9	A	kill	kill	yes	yes			
+boss_killer	BOSS KILLER	Attack	1	C			yes	yes			
+boss_killer	BOSS KILLER	Attack	5	C			yes	yes			
+boss_killer	BOSS KILLER	Attack	9	C			yes	yes			
+adrenaline	ADRENALINE	Risk	1	C			yes	yes			
+adrenaline	ADRENALINE	Risk	5	C			yes	yes			
+adrenaline	ADRENALINE	Risk	9	C			yes	yes			
+sky_runner	SKY RUNNER	Movement	1	C			yes	yes			
+sky_runner	SKY RUNNER	Movement	5	C			yes	yes			
+sky_runner	SKY RUNNER	Movement	9	C			yes	yes			
+monster_rush	MONSTER RUSH	Risk	1	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+monster_rush	MONSTER RUSH	Risk	5	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+monster_rush	MONSTER RUSH	Risk	9	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+elite_enemies	ELITE ENEMIES	Risk	1	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+elite_enemies	ELITE ENEMIES	Risk	5	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+elite_enemies	ELITE ENEMIES	Risk	9	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+horde	HORDE	Risk	1	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+horde	HORDE	Risk	5	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+horde	HORDE	Risk	9	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+boss_challenge	BOSS CHALLENGE	Risk	1	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+boss_challenge	BOSS CHALLENGE	Risk	5	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+boss_challenge	BOSS CHALLENGE	Risk	9	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+momentum	MOMENTUM	Movement	1	C			yes	yes			
+momentum	MOMENTUM	Movement	5	C			yes	yes			
+momentum	MOMENTUM	Movement	9	C			yes	yes			
+second_wind	SECOND WIND	Heal	1	C			yes	yes			
+second_wind	SECOND WIND	Heal	5	C			yes	yes			
+second_wind	SECOND WIND	Heal	9	C			yes	yes			
+chain_explosion	CHAIN EXPLOSION	Attack	1	C			yes	yes			
+chain_explosion	CHAIN EXPLOSION	Attack	5	C			yes	yes			
+chain_explosion	CHAIN EXPLOSION	Attack	9	C			yes	yes			
+thunder_strike	THUNDER STRIKE	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+8 NetCardProxy.HostQuiet=+1 	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+4 NetCardProxy.QuietSent=+1 	
+thunder_strike	THUNDER STRIKE	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+4 ElementSystem.LightningHits=+4 ElementSystem.ElementDamage=+40 ElementSystem.ForcedStrik	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+8 NetCardProxy.QuietSent=+1 	
+thunder_strike	THUNDER STRIKE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+3 ElementSystem.LightningHits=+3 ElementSystem.ElementDamage=+60 ElementSystem.ForcedStrik	ElementSystem.LightningProcs=+3 ElementSystem.LightningHits=+3 ElementSystem.ElementDamage=+30 ElementSystem.ForcedStrik	
+level_break	LEVEL BREAK	Growth	1	A	kill	kill	yes	yes			
+level_break	LEVEL BREAK	Growth	5	A	kill	kill	yes	yes			
+level_break	LEVEL BREAK	Growth	9	A	kill	kill	yes	yes			
+double_attack	DOUBLE ATTACK	Attack	1	C			yes	yes			
+double_attack	DOUBLE ATTACK	Attack	5	A	cnt	cnt	yes	yes	CardProcs.DoubleAttacks=+6 ElementSystem.ElementDamage=+320 NetCardProxy.HostQuiet=+10 NetCardProxy.HostQuietDamage=+200	CardProcs.DoubleAttacks=+10 ElementSystem.ElementDamage=+200 NetCardProxy.QuietSent=+10 NetCardProxy.QuietDamageSent=+20	
+double_attack	DOUBLE ATTACK	Attack	9	A	cnt	cnt	yes	yes	CardProcs.DoubleAttacks=+6 ElementSystem.ElementDamage=+280 NetCardProxy.HostQuiet=+8 NetCardProxy.HostQuietDamage=+160	CardProcs.DoubleAttacks=+8 ElementSystem.ElementDamage=+160 NetCardProxy.QuietSent=+8 NetCardProxy.QuietDamageSent=+160	
+sonic_blade	SONIC BLADE	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardProcs.SonicSlashes=+12	CardProcs.SonicSlashes=+12	
+sonic_blade	SONIC BLADE	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardProcs.SonicSlashes=+12	CardProcs.SonicSlashes=+12	
+sonic_blade	SONIC BLADE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardProcs.SonicSlashes=+12	CardProcs.SonicSlashes=+12	
+giant_slayer	GIANT SLAYER	Risk	1	A	dmg	dmg	yes	yes			
+giant_slayer	GIANT SLAYER	Risk	5	A	dmg	dmg	yes	yes			
+giant_slayer	GIANT SLAYER	Risk	9	A	dmg	dmg	yes	yes			
+rapid_edge	RAPID EDGE	Attack	1	C			yes	yes			
+rapid_edge	RAPID EDGE	Attack	5	C			yes	yes			
+rapid_edge	RAPID EDGE	Attack	9	C			yes	yes			
+long_blade	LONG BLADE	Attack	1	C			yes	yes			
+long_blade	LONG BLADE	Attack	5	C			yes	yes			
+long_blade	LONG BLADE	Attack	9	C			yes	yes			
+sky_master	SKY MASTER	Attack	1	C			yes	yes			
+sky_master	SKY MASTER	Attack	5	C			yes	yes			
+sky_master	SKY MASTER	Attack	9	C			yes	yes			
+fortress	FORTRESS	Risk	1	C			yes	yes			
+fortress	FORTRESS	Risk	5	C			yes	yes			
+fortress	FORTRESS	Risk	9	C			yes	yes			
+perfect_guard	PERFECT GUARD	Defense	1	A	hurt	hurt	yes	yes			
+perfect_guard	PERFECT GUARD	Defense	5	A	hurt	hurt	yes	yes			
+perfect_guard	PERFECT GUARD	Defense	9	A	hurt	hurt	yes	yes			
+experience_burst	EXPERIENCE BURST	Growth	1	A	kill	kill	yes	yes			
+experience_burst	EXPERIENCE BURST	Growth	5	A	kill	kill	yes	yes			
+experience_burst	EXPERIENCE BURST	Growth	9	A	kill	kill	yes	yes			
+blood_blade	BLOOD BLADE	Heal	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BleedProcs=+5 ElementSystem.ElementDamage=+36 ElementSystem.BleedHealed=+2 NetCardProxy.HostQuiet=+9 NetCa	ElementSystem.BleedProcs=+4 ElementSystem.ElementDamage=+18 ElementSystem.BleedHealed=+2 NetCardProxy.QuietSent=+9 NetCa	
+blood_blade	BLOOD BLADE	Heal	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BleedProcs=+10 ElementSystem.ElementDamage=+72 ElementSystem.BleedHealed=+7 NetCardProxy.HostQuiet=+9 NetC	ElementSystem.BleedProcs=+8 ElementSystem.ElementDamage=+36 ElementSystem.BleedHealed=+7 NetCardProxy.QuietSent=+9 NetCa	
+blood_blade	BLOOD BLADE	Heal	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BleedProcs=+12 ElementSystem.ElementDamage=+108 ElementSystem.BleedHealed=+15 NetCardProxy.HostQuiet=+9 Ne	ElementSystem.BleedProcs=+10 ElementSystem.ElementDamage=+54 ElementSystem.BleedHealed=+15 NetCardProxy.QuietSent=+9 Net	
+berserk_drive	BERSERK DRIVE	Risk	1	C			yes	yes			
+berserk_drive	BERSERK DRIVE	Risk	5	C			yes	yes			
+berserk_drive	BERSERK DRIVE	Risk	9	C			yes	yes			
+heavy_impact	HEAVY IMPACT	Attack	1	A	dmg	dmg	yes	yes			
+heavy_impact	HEAVY IMPACT	Attack	5	A	dmg	dmg	yes	yes			
+heavy_impact	HEAVY IMPACT	Attack	9	A	dmg	dmg	yes	yes			
+air_dominion	AIR DOMINION	Attack	1	C			yes	yes			
+air_dominion	AIR DOMINION	Attack	5	C			yes	yes			
+air_dominion	AIR DOMINION	Attack	9	C			yes	yes			
+combo_master	COMBO MASTER	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardProcs.ComboMasterHits=+4 ElementSystem.ElementDamage=+96 NetCardProxy.HostQuiet=+4 NetCardProxy.HostQuietDamage=+48	CardProcs.ComboMasterHits=+4 ElementSystem.ElementDamage=+48 NetCardProxy.QuietSent=+4 NetCardProxy.QuietDamageSent=+48	
+combo_master	COMBO MASTER	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardProcs.ComboMasterHits=+4 ElementSystem.ElementDamage=+144 NetCardProxy.HostQuiet=+4 NetCardProxy.HostQuietDamage=+72	CardProcs.ComboMasterHits=+4 ElementSystem.ElementDamage=+72 NetCardProxy.QuietSent=+4 NetCardProxy.QuietDamageSent=+72	
+combo_master	COMBO MASTER	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardProcs.ComboMasterHits=+4 ElementSystem.ElementDamage=+192 NetCardProxy.HostQuiet=+4 NetCardProxy.HostQuietDamage=+96	CardProcs.ComboMasterHits=+4 ElementSystem.ElementDamage=+96 NetCardProxy.QuietSent=+4 NetCardProxy.QuietDamageSent=+96	
+high_voltage	HIGH VOLTAGE	Attack	1	B	dmg,cnt		yes	yes	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+1		
+high_voltage	HIGH VOLTAGE	Attack	5	C			yes	yes			
+high_voltage	HIGH VOLTAGE	Attack	9	A	cnt	dmg,cnt	yes	yes	ElementSystem.ElementDamage=+8 NetCardProxy.HostQuiet=+2 NetCardProxy.HostControl=+2 NetCardProxy.HostQuietDamage=+8	ElementSystem.LightningProcs=+2 ElementSystem.LightningHits=+2 ElementSystem.ElementDamage=+8 NetCardProxy.QuietSent=+2 	
+overdrive	OVERDRIVE	Movement	1	C			yes	yes			
+overdrive	OVERDRIVE	Movement	5	C			yes	yes			
+overdrive	OVERDRIVE	Movement	9	C			yes	yes			
+reverse_gear	REVERSE GEAR	Risk	1	A	dmg	dmg	yes	yes			
+reverse_gear	REVERSE GEAR	Risk	5	A	dmg	dmg	yes	yes			
+reverse_gear	REVERSE GEAR	Risk	9	A	dmg	dmg	yes	yes			
+heart_breaker	HEART BREAKER	Risk	1	A	dmg	dmg	yes	yes			
+heart_breaker	HEART BREAKER	Risk	5	A	dmg	dmg	yes	yes			
+heart_breaker	HEART BREAKER	Risk	9	A	dmg	dmg	yes	yes			
+exp_converter	EXP CONVERTER	Risk	1	A	kill	kill	yes	yes			
+exp_converter	EXP CONVERTER	Risk	5	A	kill	kill	yes	yes			
+exp_converter	EXP CONVERTER	Risk	9	A	kill	kill	yes	yes			
+ground_zero	GROUND ZERO	Risk	1	A	dmg	dmg	yes	yes			
+ground_zero	GROUND ZERO	Risk	5	A	dmg	dmg	yes	yes			
+ground_zero	GROUND ZERO	Risk	9	A	dmg	dmg	yes	yes			
+skybound	SKYBOUND	Risk	1	A	dmg	dmg	yes	yes			
+skybound	SKYBOUND	Risk	5	A	dmg	dmg	yes	yes			
+skybound	SKYBOUND	Risk	9	A	dmg	dmg	yes	yes			
+flame_blade	FLAME BLADE	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+3 ElementSystem.ElementDamage=+42 NetCardProxy.HostQuiet=+6 NetCardProxy.HostQuietDamage=+18	ElementSystem.BurnProcs=+1 ElementSystem.ElementDamage=+18 NetCardProxy.QuietSent=+6 NetCardProxy.QuietDamageSent=+18	
+flame_blade	FLAME BLADE	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+5 ElementSystem.ElementDamage=+131 NetCardProxy.HostQuiet=+9 NetCardProxy.HostQuietDamage=+67	ElementSystem.BurnProcs=+5 ElementSystem.ElementDamage=+67 NetCardProxy.QuietSent=+9 NetCardProxy.QuietDamageSent=+67	
+flame_blade	FLAME BLADE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+8 ElementSystem.ElementDamage=+224 NetCardProxy.HostQuiet=+9 NetCardProxy.HostQuietDamage=+112	ElementSystem.BurnProcs=+8 ElementSystem.ElementDamage=+112 NetCardProxy.QuietSent=+9 NetCardProxy.QuietDamageSent=+112	
+frost_edge	FROST EDGE	Attack	1	A	cnt	cnt	yes	yes	ElementSystem.ChillProcs=+3 NetCardProxy.HostControl=+3	ElementSystem.ChillProcs=+3 NetCardProxy.ControlSent=+3	
+frost_edge	FROST EDGE	Attack	5	A	cnt	cnt	yes	yes	ElementSystem.ChillProcs=+4 NetCardProxy.HostControl=+7	ElementSystem.ChillProcs=+6 ElementSystem.FreezeProcs=+1 NetCardProxy.ControlSent=+7	
+frost_edge	FROST EDGE	Attack	9	A	cnt	cnt	yes	yes	ElementSystem.ChillProcs=+2 NetCardProxy.HostControl=+7	ElementSystem.ChillProcs=+6 ElementSystem.FreezeProcs=+1 NetCardProxy.ControlSent=+7	
+wind_cutter	WIND CUTTER	Attack	1	B	dmg,cnt		yes	yes	ElementSystem.WindBlades=+3		
+wind_cutter	WIND CUTTER	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.WindBlades=+5	ElementSystem.WindBlades=+1	
+wind_cutter	WIND CUTTER	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.WindBlades=+4	ElementSystem.WindBlades=+5	
+hell_mode	HELL MODE	Risk	1	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+hell_mode	HELL MODE	Risk	5	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+hell_mode	HELL MODE	Risk	9	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+boss_rush	BOSS RUSH	Risk	1	C			yes	yes			
+boss_rush	BOSS RUSH	Risk	5	C			yes	yes			
+boss_rush	BOSS RUSH	Risk	9	C			yes	yes			
+wanted	WANTED	Risk	1	A	kill	kill	yes	yes			
+wanted	WANTED	Risk	5	A	kill	kill	yes	yes			
+wanted	WANTED	Risk	9	A	kill	kill	yes	yes			
+phoenix	PHOENIX	Heal	1	C			yes	yes			
+phoenix	PHOENIX	Heal	5	C			yes	yes			
+phoenix	PHOENIX	Heal	9	C			yes	yes			
+ultimate	ALMIGHTY	Special	1	A	dmg	dmg	yes	yes			
+ultimate	ALMIGHTY	Special	5	A	dmg	dmg	yes	yes			
+ultimate	ALMIGHTY	Special	9	A	dmg	dmg	yes	yes			
+one_more_mile	ONE MORE MILE	Special	1	A	kill	kill	yes	yes			
+one_more_mile	ONE MORE MILE	Special	5	A	kill	kill	yes	yes			
+one_more_mile	ONE MORE MILE	Special	9	A	kill	kill	yes	yes			
+deaths_contract	DEATH'S CONTRACT	Risk	1	A	dmg	dmg	yes	yes			
+deaths_contract	DEATH'S CONTRACT	Risk	5	A	dmg	dmg	yes	yes			
+deaths_contract	DEATH'S CONTRACT	Risk	9	A	dmg	dmg	yes	yes			
+no_turning_back	NO TURNING BACK	Risk	1	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+no_turning_back	NO TURNING BACK	Risk	5	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+no_turning_back	NO TURNING BACK	Risk	9	C			yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+the_long_road	THE LONG ROAD	Growth	1	A	kill	kill	yes	yes			
+the_long_road	THE LONG ROAD	Growth	5	A	kill	kill	yes	yes			
+the_long_road	THE LONG ROAD	Growth	9	A	kill	kill	yes	yes			
+pandemonium	PANDEMONIUM	Risk	1	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+pandemonium	PANDEMONIUM	Risk	5	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+pandemonium	PANDEMONIUM	Risk	9	A	kill	kill	yes	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+ground_breaker	GROUND BREAKER	Attack	1	C			yes	yes			
+ground_breaker	GROUND BREAKER	Attack	5	A	dmg	dmg	yes	yes			
+ground_breaker	GROUND BREAKER	Attack	9	A	dmg	dmg	yes	yes			
+flame_counter	FLAME COUNTER	Defense	1	A	hurt	hurt	yes	yes			
+flame_counter	FLAME COUNTER	Defense	5	A	hurt	hurt	yes	yes			
+flame_counter	FLAME COUNTER	Defense	9	A	hurt	hurt	yes	yes			
+combo_rush	COMBO RUSH	Attack	1	A	dmg	dmg	yes	yes			
+combo_rush	COMBO RUSH	Attack	5	A	dmg	dmg	yes	yes			
+combo_rush	COMBO RUSH	Attack	9	A	dmg	dmg	yes	yes			
+air_strike	AIR STRIKE	Attack	1	C			yes	yes			
+air_strike	AIR STRIKE	Attack	5	C			yes	yes			
+air_strike	AIR STRIKE	Attack	9	C			yes	yes			
+last_chance	LAST CHANCE	Defense	1	C			yes	yes			
+last_chance	LAST CHANCE	Defense	5	C			yes	yes			
+last_chance	LAST CHANCE	Defense	9	C			yes	yes			
+close_call	CLOSE CALL	Movement	1	C			yes	yes			
+close_call	CLOSE CALL	Movement	5	C			yes	yes			
+close_call	CLOSE CALL	Movement	9	C			yes	yes			
+hunter	HUNTER	Attack	1	C			yes	yes			
+hunter	HUNTER	Attack	5	C			yes	yes			
+hunter	HUNTER	Attack	9	C			yes	yes			
+burning_soul	BURNING SOUL	Attack	1	A	cnt	dmg,cnt	yes	yes	ElementSystem.ElementDamage=+16 NetCardProxy.HostQuiet=+8 NetCardProxy.HostQuietDamage=+16	ElementSystem.BurnProcs=+2 ElementSystem.ElementDamage=+16 NetCardProxy.QuietSent=+8 NetCardProxy.QuietDamageSent=+16	
+burning_soul	BURNING SOUL	Attack	5	B	dmg,cnt		yes	yes	ElementSystem.BurnProcs=+2 ElementSystem.ElementDamage=+41		
+burning_soul	BURNING SOUL	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+5 ElementSystem.ElementDamage=+139 NetCardProxy.HostQuiet=+8 NetCardProxy.HostQuietDamage=+62	ElementSystem.BurnProcs=+3 ElementSystem.ElementDamage=+62 NetCardProxy.QuietSent=+8 NetCardProxy.QuietDamageSent=+62	
+inferno	INFERNO	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+1 ElementSystem.ElementDamage=+22 NetCardProxy.HostQuiet=+5 NetCardProxy.HostQuietDamage=+10	ElementSystem.BurnProcs=+1 ElementSystem.ElementDamage=+10 NetCardProxy.QuietSent=+5 NetCardProxy.QuietDamageSent=+10	
+inferno	INFERNO	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+5 ElementSystem.ElementDamage=+60 NetCardProxy.HostQuiet=+6 NetCardProxy.HostQuietDamage=+24	ElementSystem.BurnProcs=+1 ElementSystem.ElementDamage=+24 NetCardProxy.QuietSent=+6 NetCardProxy.QuietDamageSent=+24	
+inferno	INFERNO	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+2 ElementSystem.ElementDamage=+41 NetCardProxy.HostQuiet=+2 NetCardProxy.HostQuietDamage=+13	ElementSystem.BurnProcs=+2 ElementSystem.ElementDamage=+13 NetCardProxy.QuietSent=+2 NetCardProxy.QuietDamageSent=+13	
+ice_prison	ICE PRISON	Attack	1	A	cnt	cnt	yes	yes	ElementSystem.ChillProcs=+1 NetCardProxy.HostControl=+2	ElementSystem.ChillProcs=+2 NetCardProxy.ControlSent=+2	
+ice_prison	ICE PRISON	Attack	5	A	cnt	cnt	yes	yes	ElementSystem.ChillProcs=+1 NetCardProxy.HostControl=+2	ElementSystem.ChillProcs=+2 NetCardProxy.ControlSent=+2	
+ice_prison	ICE PRISON	Attack	9	B	cnt		yes	yes	ElementSystem.ChillProcs=+3 ElementSystem.FreezeProcs=+1		
+absolute_zero	ABSOLUTE ZERO	Attack	1	B	dmg,cnt		yes	yes	ElementSystem.ChillProcs=+1		
+absolute_zero	ABSOLUTE ZERO	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.ChillProcs=+1 NetCardProxy.HostControl=+2	ElementSystem.ChillProcs=+2 NetCardProxy.ControlSent=+2	
+absolute_zero	ABSOLUTE ZERO	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.ChillProcs=+5 NetCardProxy.HostControl=+2	ElementSystem.ChillProcs=+2 NetCardProxy.ControlSent=+2	
+chain_lightning	CHAIN LIGHTNING	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+6 NetCardProxy.HostQuiet=+1 	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+3 NetCardProxy.QuietSent=+1 	
+chain_lightning	CHAIN LIGHTNING	Attack	5	A	cnt	dmg,cnt	yes	yes	ElementSystem.ElementDamage=+9 NetCardProxy.HostQuiet=+3 NetCardProxy.HostQuietDamage=+9	ElementSystem.LightningProcs=+3 ElementSystem.LightningHits=+3 ElementSystem.ElementDamage=+9 NetCardProxy.QuietSent=+3 	
+chain_lightning	CHAIN LIGHTNING	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+5 ElementSystem.LightningHits=+5 ElementSystem.ElementDamage=+30 NetCardProxy.HostQuiet=+1	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+5 NetCardProxy.QuietSent=+1 	
+thunder_lord	THUNDER LORD	Attack	1	A	cnt	dmg,cnt	yes	yes	ElementSystem.ElementDamage=+3 NetCardProxy.HostQuiet=+1 NetCardProxy.HostQuietDamage=+3	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+3 NetCardProxy.QuietSent=+1 	
+thunder_lord	THUNDER LORD	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+3 ElementSystem.LightningHits=+3 ElementSystem.ElementDamage=+20 NetCardProxy.HostQuiet=+1	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+5 NetCardProxy.QuietSent=+1 	
+thunder_lord	THUNDER LORD	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+18 NetCardProxy.HostQuiet=+1	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+9 NetCardProxy.QuietSent=+1 	
+gale	GALE	Attack	1	C			yes	yes			
+gale	GALE	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.WindBlades=+2	ElementSystem.WindBlades=+2	
+gale	GALE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.WindBlades=+1	ElementSystem.WindBlades=+4	
+tornado	TORNADO	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardProcs.Tornados=+1 CardProcs.TornadoPulls=+2 ElementSystem.WindBlades=+1 ElementSystem.ElementDamage=+18 NetCardProxy	CardProcs.Tornados=+1 ElementSystem.WindBlades=+1 ElementSystem.ElementDamage=+6 NetCardProxy.QuietSent=+1 NetCardProxy.	
+tornado	TORNADO	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardProcs.Tornados=+2 CardProcs.TornadoPulls=+5 ElementSystem.WindBlades=+2 ElementSystem.ElementDamage=+154 NetCardProx	CardProcs.Tornados=+3 CardProcs.TornadoPulls=+5 ElementSystem.WindBlades=+3 ElementSystem.ElementDamage=+88 NetCardProxy	
+tornado	TORNADO	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardProcs.Tornados=+2 CardProcs.TornadoPulls=+4 ElementSystem.WindBlades=+3 ElementSystem.ElementDamage=+176 NetCardProx	CardProcs.Tornados=+1 CardProcs.TornadoPulls=+4 ElementSystem.WindBlades=+1 ElementSystem.ElementDamage=+80 NetCardProxy	
+character_ultimate	ULTIMATE	Special	1	C			yes	yes			
+character_ultimate	ULTIMATE	Special	5	C			yes	yes			
+character_ultimate	ULTIMATE	Special	9	C			yes	yes			
+scorch	SCORCH	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+2 ElementSystem.ElementDamage=+28 NetCardProxy.HostQuiet=+6 NetCardProxy.HostQuietDamage=+12	ElementSystem.BurnProcs=+1 ElementSystem.ElementDamage=+12 NetCardProxy.QuietSent=+6 NetCardProxy.QuietDamageSent=+12	
+scorch	SCORCH	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+4 ElementSystem.ElementDamage=+65 NetCardProxy.HostQuiet=+7 NetCardProxy.HostQuietDamage=+23	ElementSystem.BurnProcs=+3 ElementSystem.ElementDamage=+23 NetCardProxy.QuietSent=+7 NetCardProxy.QuietDamageSent=+23	
+scorch	SCORCH	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+8 ElementSystem.ElementDamage=+120 NetCardProxy.HostQuiet=+10 NetCardProxy.HostQuietDamage=+40	ElementSystem.BurnProcs=+3 ElementSystem.ElementDamage=+40 NetCardProxy.QuietSent=+10 NetCardProxy.QuietDamageSent=+40	
+fire_whirl	FIRE WHIRL	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.ExpSpreads=+1 ElementSystem.BurnProcs=+4 ElementSystem.ElementDamage=+46 NetCardProxy.HostQuiet=+7 NetCard	ElementSystem.BurnProcs=+2 ElementSystem.ElementDamage=+14 NetCardProxy.QuietSent=+7 NetCardProxy.QuietDamageSent=+14	
+fire_whirl	FIRE WHIRL	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+6 ElementSystem.ElementDamage=+95 NetCardProxy.HostQuiet=+15 NetCardProxy.HostQuietDamage=+51	ElementSystem.BurnProcs=+4 ElementSystem.ElementDamage=+51 NetCardProxy.QuietSent=+15 NetCardProxy.QuietDamageSent=+51	
+fire_whirl	FIRE WHIRL	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+11 ElementSystem.ElementDamage=+139 NetCardProxy.HostQuiet=+13 NetCardProxy.HostQuietDamage=+59	ElementSystem.BurnProcs=+5 ElementSystem.ElementDamage=+59 NetCardProxy.QuietSent=+13 NetCardProxy.QuietDamageSent=+59	
+combustion	COMBUSTION	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+4 ElementSystem.ElementDamage=+38 NetCardProxy.HostQuiet=+9 NetCardProxy.HostQuietDamage=+18	ElementSystem.BurnProcs=+4 ElementSystem.ElementDamage=+18 NetCardProxy.QuietSent=+9 NetCardProxy.QuietDamageSent=+18	
+combustion	COMBUSTION	Attack	5	A	cnt	dmg,cnt	yes	yes	ElementSystem.ElementDamage=+12 NetCardProxy.HostQuiet=+4 NetCardProxy.HostQuietDamage=+12	ElementSystem.BurnProcs=+3 ElementSystem.ElementDamage=+12 NetCardProxy.QuietSent=+4 NetCardProxy.QuietDamageSent=+12	
+combustion	COMBUSTION	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.BurnProcs=+5 ElementSystem.ElementDamage=+101 NetCardProxy.HostQuiet=+7 NetCardProxy.HostQuietDamage=+31	ElementSystem.BurnProcs=+4 ElementSystem.ElementDamage=+31 NetCardProxy.QuietSent=+7 NetCardProxy.QuietDamageSent=+31	
+permafrost	PERMAFROST	Attack	1	A	cnt	cnt	yes	yes	ElementSystem.ChillProcs=+3 NetCardProxy.HostControl=+2	ElementSystem.ChillProcs=+2 NetCardProxy.ControlSent=+2	
+permafrost	PERMAFROST	Attack	5	A	cnt	cnt	yes	yes	ElementSystem.ChillProcs=+5 NetCardProxy.HostControl=+7	ElementSystem.ChillProcs=+7 NetCardProxy.ControlSent=+7	
+permafrost	PERMAFROST	Attack	9	A	cnt	cnt	yes	yes	ElementSystem.ChillProcs=+3 NetCardProxy.HostControl=+1	ElementSystem.ChillProcs=+1 NetCardProxy.ControlSent=+1	
+glacier_guard	GLACIER GUARD	Defense	1	A	cnt,hurt	cnt,hurt	yes	yes	ElementSystem.ChillProcs=+1 NetCardProxy.HostControl=+2	ElementSystem.ChillProcs=+2 NetCardProxy.ControlSent=+2	
+glacier_guard	GLACIER GUARD	Defense	5	A	cnt,hurt	cnt,hurt	yes	yes	ElementSystem.ChillProcs=+4 NetCardProxy.HostControl=+4	ElementSystem.ChillProcs=+4 NetCardProxy.ControlSent=+4	
+glacier_guard	GLACIER GUARD	Defense	9	A	cnt,hurt	cnt,hurt	yes	yes	ElementSystem.ChillProcs=+4 NetCardProxy.HostControl=+4	ElementSystem.ChillProcs=+4 NetCardProxy.ControlSent=+4	
+shatter_strike	SHATTER STRIKE	Attack	1	A	cnt	cnt	yes	yes	ElementSystem.ChillProcs=+1 NetCardProxy.HostControl=+1	ElementSystem.ChillProcs=+1 NetCardProxy.ControlSent=+1	
+shatter_strike	SHATTER STRIKE	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.ExpShatters=+1 ElementSystem.ChillProcs=+7 ElementSystem.ElementDamage=+162 NetCardProxy.HostQuiet=+2 NetC	ElementSystem.ExpShatters=+1 ElementSystem.ChillProcs=+4 ElementSystem.ElementDamage=+81 NetCardProxy.QuietSent=+2 NetCa	
+shatter_strike	SHATTER STRIKE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.ExpShatters=+2 ElementSystem.ChillProcs=+7 ElementSystem.ElementDamage=+351 NetCardProxy.HostQuiet=+2 NetC	ElementSystem.ExpShatters=+1 ElementSystem.ChillProcs=+3 ElementSystem.ElementDamage=+117 NetCardProxy.QuietSent=+2 NetC	
+conductor	CONDUCTOR	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+4 NetCardProxy.HostQuiet=+1 	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+2 NetCardProxy.QuietSent=+1 	
+conductor	CONDUCTOR	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+2 ElementSystem.LightningHits=+2 ElementSystem.ElementDamage=+8 NetCardProxy.HostQuiet=+2 	ElementSystem.LightningProcs=+2 ElementSystem.LightningHits=+2 ElementSystem.ElementDamage=+4 NetCardProxy.QuietSent=+2 	
+conductor	CONDUCTOR	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+4 ElementSystem.LightningHits=+4 ElementSystem.ElementDamage=+30 NetCardProxy.HostQuiet=+6	ElementSystem.LightningProcs=+6 ElementSystem.LightningHits=+6 ElementSystem.ElementDamage=+18 NetCardProxy.QuietSent=+6	
+volt_surge	VOLT SURGE	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+2 ElementSystem.LightningHits=+2 ElementSystem.ElementDamage=+10 NetCardProxy.HostQuiet=+3	ElementSystem.LightningProcs=+3 ElementSystem.LightningHits=+3 ElementSystem.ElementDamage=+6 NetCardProxy.QuietSent=+3 	
+volt_surge	VOLT SURGE	Attack	5	B	dmg,cnt		yes	yes	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+2		
+volt_surge	VOLT SURGE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+6 ElementSystem.LightningHits=+6 ElementSystem.ElementDamage=+24 NetCardProxy.HostQuiet=+2	ElementSystem.LightningProcs=+2 ElementSystem.LightningHits=+2 ElementSystem.ElementDamage=+6 NetCardProxy.QuietSent=+2 	
+judgment_bolt	JUDGMENT BOLT	Attack	1	B	dmg,cnt		yes	yes	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+2		
+judgment_bolt	JUDGMENT BOLT	Attack	5	A	cnt	dmg,cnt	yes	yes	ElementSystem.ElementDamage=+2 NetCardProxy.HostQuiet=+1 NetCardProxy.HostQuietDamage=+2	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+2 NetCardProxy.QuietSent=+1 	
+judgment_bolt	JUDGMENT BOLT	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.LightningProcs=+1 ElementSystem.LightningHits=+1 ElementSystem.ElementDamage=+12 NetCardProxy.HostQuiet=+3	ElementSystem.LightningProcs=+3 ElementSystem.LightningHits=+3 ElementSystem.ElementDamage=+9 NetCardProxy.QuietSent=+3 	
+slipstream	SLIPSTREAM	Attack	1	B		dmg,cnt	yes	yes		ElementSystem.WindBlades=+2	
+slipstream	SLIPSTREAM	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.WindBlades=+4	ElementSystem.WindBlades=+6	
+slipstream	SLIPSTREAM	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.WindBlades=+7	ElementSystem.WindBlades=+4	
+updraft	UPDRAFT	Attack	1	B	dmg,cnt		yes	yes	ElementSystem.WindBlades=+3		
+updraft	UPDRAFT	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.WindBlades=+5	ElementSystem.WindBlades=+4	
+updraft	UPDRAFT	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.WindBlades=+4	ElementSystem.WindBlades=+7	
+tempest	TEMPEST	Attack	1	B	dmg,cnt		yes	yes	ElementSystem.ExpTempestBlades=+2 ElementSystem.WindBlades=+2		
+tempest	TEMPEST	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.ExpTempestBlades=+2 ElementSystem.WindBlades=+2	ElementSystem.ExpTempestBlades=+1 ElementSystem.WindBlades=+1	
+tempest	TEMPEST	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	ElementSystem.ExpTempestBlades=+4 ElementSystem.WindBlades=+2	ElementSystem.ExpTempestBlades=+6 ElementSystem.WindBlades=+4	
+combo_pay	COMBO PAY	Growth	1	C			yes	yes			
+combo_pay	COMBO PAY	Growth	5	C			yes	yes			
+combo_pay	COMBO PAY	Growth	9	C			yes	yes			
+hunt_pay	HUNT PAY	Growth	1	C			yes	yes			
+hunt_pay	HUNT PAY	Growth	5	C			yes	yes			
+hunt_pay	HUNT PAY	Growth	9	C			yes	yes			
+boss_pay	BOSS PAY	Growth	1	C			yes	yes			
+boss_pay	BOSS PAY	Growth	5	C			yes	yes			
+boss_pay	BOSS PAY	Growth	9	C			yes	yes			
+road_pay	ROAD PAY	Growth	1	C			yes	yes			
+road_pay	ROAD PAY	Growth	5	C			yes	yes			
+road_pay	ROAD PAY	Growth	9	C			yes	yes			
+survival_pay	SURVIVAL PAY	Growth	1	C			yes	yes			
+survival_pay	SURVIVAL PAY	Growth	5	C			yes	yes			
+survival_pay	SURVIVAL PAY	Growth	9	C			yes	yes			
+combo_training	COMBO TRAINING	Growth	1	C			yes	yes			
+combo_training	COMBO TRAINING	Growth	5	C			yes	yes			
+combo_training	COMBO TRAINING	Growth	9	C			yes	yes			
+hunt_training	HUNT TRAINING	Growth	1	C			yes	yes			
+hunt_training	HUNT TRAINING	Growth	5	B		kill	yes	yes			
+hunt_training	HUNT TRAINING	Growth	9	C			yes	yes			
+boss_training	BOSS TRAINING	Growth	1	C			yes	yes			
+boss_training	BOSS TRAINING	Growth	5	C			yes	yes			
+boss_training	BOSS TRAINING	Growth	9	C			yes	yes			
+road_training	ROAD TRAINING	Growth	1	C			yes	yes			
+road_training	ROAD TRAINING	Growth	5	C			yes	yes			
+road_training	ROAD TRAINING	Growth	9	C			yes	yes			
+survival_training	SURVIVAL TRAINING	Growth	1	C			yes	yes			
+survival_training	SURVIVAL TRAINING	Growth	5	C			yes	yes			
+survival_training	SURVIVAL TRAINING	Growth	9	C			yes	yes			
+danger_bounty	DANGER BOUNTY	Risk	1	A	kill	kill	yes	yes			
+danger_bounty	DANGER BOUNTY	Risk	5	A	kill	kill	yes	yes			
+danger_bounty	DANGER BOUNTY	Risk	9	A	kill	kill	yes	yes			
+sky_siege	SKY SIEGE	Risk	1	A	kill	kill	yes	yes			
+sky_siege	SKY SIEGE	Risk	5	A	kill	kill	yes	yes			
+sky_siege	SKY SIEGE	Risk	9	A	kill	kill	yes	yes			
+crossroads	CROSSROADS	Risk	1	A	kill	kill	yes	yes			
+crossroads	CROSSROADS	Risk	5	A	kill	kill	yes	yes			
+crossroads	CROSSROADS	Risk	9	A	kill	kill	yes	yes			
+high_stakes	HIGH STAKES	Risk	1	C			yes	yes			
+high_stakes	HIGH STAKES	Risk	5	B	hurt		yes	yes			
+high_stakes	HIGH STAKES	Risk	9	B		hurt	yes	yes			
+chain_bounty	CHAIN BOUNTY	Growth	1	C			yes	yes			
+chain_bounty	CHAIN BOUNTY	Growth	5	C			yes	yes			
+chain_bounty	CHAIN BOUNTY	Growth	9	C			yes	yes			
+iron_marathon	IRON MARATHON	Growth	1	C			yes	yes			
+iron_marathon	IRON MARATHON	Growth	5	C			yes	yes			
+iron_marathon	IRON MARATHON	Growth	9	C			yes	yes			
+trophy_hunt	TROPHY HUNT	Growth	1	C			yes	yes			
+trophy_hunt	TROPHY HUNT	Growth	5	C			yes	yes			
+trophy_hunt	TROPHY HUNT	Growth	9	C			yes	yes			
+horizon	HORIZON	Growth	1	C			yes	yes			
+horizon	HORIZON	Growth	5	C			yes	yes			
+horizon	HORIZON	Growth	9	C			yes	yes			
+last_bastion	LAST BASTION	Defense	1	C			yes	yes			
+last_bastion	LAST BASTION	Defense	5	C			yes	yes			
+last_bastion	LAST BASTION	Defense	9	C			yes	yes			
+overflow_ward	OVERFLOW WARD	Defense	1	C			yes	yes			
+overflow_ward	OVERFLOW WARD	Defense	5	C			yes	yes			
+overflow_ward	OVERFLOW WARD	Defense	9	C			yes	yes			
+revenge_armor	REVENGE ARMOR	Defense	1	C			yes	yes			
+revenge_armor	REVENGE ARMOR	Defense	5	C			yes	yes			
+revenge_armor	REVENGE ARMOR	Defense	9	C			yes	yes			
+break_feast	BREAK FEAST	Heal	1	C			yes	yes			
+break_feast	BREAK FEAST	Heal	5	C			yes	yes			
+break_feast	BREAK FEAST	Heal	9	C			yes	yes			
+iron_heart	IRON HEART	Defense	1	C			yes	yes			
+iron_heart	IRON HEART	Defense	5	C			yes	yes			
+iron_heart	IRON HEART	Defense	9	C			yes	yes			
+air_combo	AIR COMBO	Attack	1	C			yes	yes			
+air_combo	AIR COMBO	Attack	5	C			yes	yes			
+air_combo	AIR COMBO	Attack	9	C			yes	yes			
+sky_breaker	SKY BREAKER	Attack	1	C			yes	yes			
+sky_breaker	SKY BREAKER	Attack	5	C			yes	yes			
+sky_breaker	SKY BREAKER	Attack	9	C			yes	yes			
+dive_boost	DIVE BOOST	Movement	1	C			yes	yes			
+dive_boost	DIVE BOOST	Movement	5	C			yes	yes			
+dive_boost	DIVE BOOST	Movement	9	C			yes	yes			
+launch_master	LAUNCH MASTER	Attack	1	C			yes	yes			
+launch_master	LAUNCH MASTER	Attack	5	C			yes	yes			
+launch_master	LAUNCH MASTER	Attack	9	C			yes	yes			
+sonic_edge	SONIC EDGE	Attack	1	C			yes	yes			
+sonic_edge	SONIC EDGE	Attack	5	C			yes	yes			
+sonic_edge	SONIC EDGE	Attack	9	C			yes	yes			
+second_rise	SECOND RISE	Heal	1	C			yes	yes			
+second_rise	SECOND RISE	Heal	5	C			yes	yes			
+second_rise	SECOND RISE	Heal	9	C			yes	yes			
+shield_burst	SHIELD BURST	Defense	1	C			yes	yes			
+shield_burst	SHIELD BURST	Defense	5	C			yes	yes			
+shield_burst	SHIELD BURST	Defense	9	C			yes	yes			
+blood_armor	BLOOD ARMOR	Defense	1	C			yes	yes			
+blood_armor	BLOOD ARMOR	Defense	5	C			yes	yes			
+blood_armor	BLOOD ARMOR	Defense	9	C			yes	yes			
+elemental_chaos	ELEMENTAL CHAOS	Special	1	C			yes	yes			
+elemental_chaos	ELEMENTAL CHAOS	Special	5	C			yes	yes			
+elemental_chaos	ELEMENTAL CHAOS	Special	9	C			yes	yes			
+elemental_focus	ELEMENTAL FOCUS	Special	1	C			yes	yes			
+elemental_focus	ELEMENTAL FOCUS	Special	5	C			yes	yes			
+elemental_focus	ELEMENTAL FOCUS	Special	9	C			yes	yes			
+break_dominion	BREAK DOMINION	Attack	1	C			yes	yes			
+break_dominion	BREAK DOMINION	Attack	5	C			yes	yes			
+break_dominion	BREAK DOMINION	Attack	9	C			yes	yes			
+endless_growth	ENDLESS GROWTH	Attack	1	C			yes	yes			
+endless_growth	ENDLESS GROWTH	Attack	5	C			yes	yes			
+endless_growth	ENDLESS GROWTH	Attack	9	C			yes	yes			
+final_drive	FINAL DRIVE	Special	1	C			yes	yes			
+final_drive	FINAL DRIVE	Special	5	C			yes	yes			
+final_drive	FINAL DRIVE	Special	9	C			yes	yes			
+last_gamble	LAST GAMBLE	Risk	1	D			no	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+last_gamble	LAST GAMBLE	Risk	5	D			no	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+last_gamble	LAST GAMBLE	Risk	9	D			no	yes			世界の値(出現率/敵HP等)は試験で起きない→CJWORLD で別に確認
+one_more_chance	ONE MORE CHANCE	Special	1	D			no	yes			
+one_more_chance	ONE MORE CHANCE	Special	5	D			no	yes			
+one_more_chance	ONE MORE CHANCE	Special	9	D			no	yes			
+follow_blade	FOLLOW BLADE	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+6 CardWeapons.FiredBy[follow_blade]=+6 CardWeapons.HitsBy[follow_blade]=+10 CardWeapons.DamageBy[foll	CardWeapons.Fired=+6 CardWeapons.FiredBy[follow_blade]=+6 CardWeapons.HitsBy[follow_blade]=+12 CardWeapons.DamageBy[foll	
+follow_blade	FOLLOW BLADE	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+6 CardWeapons.FiredBy[follow_blade]=+6 CardWeapons.HitsBy[follow_blade]=+6 CardWeapons.DamageBy[follo	CardWeapons.Fired=+6 CardWeapons.FiredBy[follow_blade]=+6 CardWeapons.HitsBy[follow_blade]=+6 CardWeapons.DamageBy[follo	
+follow_blade	FOLLOW BLADE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+6 CardWeapons.FiredBy[follow_blade]=+6 CardWeapons.HitsBy[follow_blade]=+6 CardWeapons.DamageBy[follo	CardWeapons.Fired=+6 CardWeapons.FiredBy[follow_blade]=+6 CardWeapons.HitsBy[follow_blade]=+5 CardWeapons.DamageBy[follo	
+break_seal	BREAK SEAL	Attack	1	C			yes	yes			
+break_seal	BREAK SEAL	Attack	5	C			yes	yes			
+break_seal	BREAK SEAL	Attack	9	C			yes	yes			
+cruise_shot	CRUISE SHOT	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+4 CardWeapons.FiredBy[cruise_shot]=+4 CardWeapons.HitsBy[cruise_shot]=+4 CardWeapons.DamageBy[cruise_	CardWeapons.Fired=+4 CardWeapons.FiredBy[cruise_shot]=+4 CardWeapons.HitsBy[cruise_shot]=+4 CardWeapons.DamageBy[cruise_	
+cruise_shot	CRUISE SHOT	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[cruise_shot]=+3 CardWeapons.HitsBy[cruise_shot]=+1 CardWeapons.DamageBy[cruise_	CardWeapons.Fired=+3 CardWeapons.FiredBy[cruise_shot]=+3 CardWeapons.HitsBy[cruise_shot]=+3 CardWeapons.DamageBy[cruise_	
+cruise_shot	CRUISE SHOT	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+5 CardWeapons.FiredBy[cruise_shot]=+5 CardWeapons.HitsBy[cruise_shot]=+5 CardWeapons.DamageBy[cruise_	CardWeapons.Fired=+5 CardWeapons.FiredBy[cruise_shot]=+5 CardWeapons.HitsBy[cruise_shot]=+5 CardWeapons.DamageBy[cruise_	
+crossfire	CROSSFIRE	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[crossfire]=+3 CardWeapons.HitsBy[crossfire]=+6 CardWeapons.DamageBy[crossfire]=	CardWeapons.Fired=+3 CardWeapons.FiredBy[crossfire]=+3 CardWeapons.HitsBy[crossfire]=+6 CardWeapons.DamageBy[crossfire]=	
+crossfire	CROSSFIRE	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[crossfire]=+3 CardWeapons.HitsBy[crossfire]=+6 CardWeapons.DamageBy[crossfire]=	CardWeapons.Fired=+3 CardWeapons.FiredBy[crossfire]=+3 CardWeapons.HitsBy[crossfire]=+6 CardWeapons.DamageBy[crossfire]=	
+crossfire	CROSSFIRE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[crossfire]=+3 CardWeapons.HitsBy[crossfire]=+6 CardWeapons.DamageBy[crossfire]=	CardWeapons.Fired=+3 CardWeapons.FiredBy[crossfire]=+3 CardWeapons.HitsBy[crossfire]=+6 CardWeapons.DamageBy[crossfire]=	
+finish_mark	FINISH MARK	Attack	1	C			yes	yes			
+finish_mark	FINISH MARK	Attack	5	C			yes	yes			
+finish_mark	FINISH MARK	Attack	9	C			yes	yes			
+intercept_seal	INTERCEPT SEAL	Attack	1	C			yes	yes			
+intercept_seal	INTERCEPT SEAL	Attack	5	C			yes	yes			
+intercept_seal	INTERCEPT SEAL	Attack	9	C			yes	yes			
+crescent_gun	CRESCENT GUN	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[crescent_gun]=+2 CardWeapons.HitsBy[crescent_gun]=+4 CardWeapons.DamageBy[cresc	CardWeapons.Fired=+2 CardWeapons.FiredBy[crescent_gun]=+2 CardWeapons.HitsBy[crescent_gun]=+4 CardWeapons.DamageBy[cresc	
+crescent_gun	CRESCENT GUN	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[crescent_gun]=+3 CardWeapons.HitsBy[crescent_gun]=+6 CardWeapons.DamageBy[cresc	CardWeapons.Fired=+3 CardWeapons.FiredBy[crescent_gun]=+3 CardWeapons.HitsBy[crescent_gun]=+6 CardWeapons.DamageBy[cresc	
+crescent_gun	CRESCENT GUN	Attack	9	A	cnt	cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[crescent_gun]=+3 CardWeapons.HitsBy[crescent_gun]=+6 CardWeapons.DamageBy[cresc	CardWeapons.Fired=+3 CardWeapons.FiredBy[crescent_gun]=+3 CardWeapons.HitsBy[crescent_gun]=+6 CardWeapons.DamageBy[cresc	
+siege_pact	SIEGE PACT	Risk	1	C			yes	yes			
+siege_pact	SIEGE PACT	Risk	5	C			yes	yes			
+siege_pact	SIEGE PACT	Risk	9	C			yes	yes			
+vanguard_charm	VANGUARD CHARM	Defense	1	A	cnt	cnt	yes	yes	CardWeapons.Marks=+12	CardWeapons.Marks=+12	
+vanguard_charm	VANGUARD CHARM	Defense	5	A	cnt	cnt	yes	yes	CardWeapons.Marks=+12	CardWeapons.Marks=+12	
+vanguard_charm	VANGUARD CHARM	Defense	9	A	cnt	cnt	yes	yes	CardWeapons.Marks=+12	CardWeapons.Marks=+12	
+herd_splitter	HERD SPLITTER	Special	1	C			yes	yes			
+herd_splitter	HERD SPLITTER	Special	5	C			yes	yes			
+herd_splitter	HERD SPLITTER	Special	9	C			yes	yes			
+combo_echo	COMBO ECHO	Attack	1	C			yes	yes			
+combo_echo	COMBO ECHO	Attack	5	C			yes	yes			
+combo_echo	COMBO ECHO	Attack	9	C			yes	yes			
+pierce_tuning	PIERCE TUNING	Attack	1	C			yes	yes			
+pierce_tuning	PIERCE TUNING	Attack	5	C			yes	yes			
+pierce_tuning	PIERCE TUNING	Attack	9	C			yes	yes			
+guard_ring	GUARD RING	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[guard_ring]=+4 CardWeapons.DamageBy[guard_ring]=+16	CardWeapons.HitsBy[guard_ring]=+5 CardWeapons.DamageBy[guard_ring]=+20	
+guard_ring	GUARD RING	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[guard_ring]=+10 CardWeapons.DamageBy[guard_ring]=+60	CardWeapons.HitsBy[guard_ring]=+10 CardWeapons.DamageBy[guard_ring]=+60	
+guard_ring	GUARD RING	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[guard_ring]=+10 CardWeapons.DamageBy[guard_ring]=+80	CardWeapons.HitsBy[guard_ring]=+10 CardWeapons.DamageBy[guard_ring]=+80	
+shot_ward	SHOT WARD	Defense	1	C			yes	yes			
+shot_ward	SHOT WARD	Defense	5	C			yes	yes			
+shot_ward	SHOT WARD	Defense	9	C			yes	yes			
+steel_cage	STEEL CAGE	Risk	1	A	dmg,cnt	dmg,cnt	yes	no	CardWeapons.HitsBy[steel_cage]=+14 CardWeapons.DamageBy[steel_cage]=+70	CardWeapons.HitsBy[steel_cage]=+13 CardWeapons.DamageBy[steel_cage]=+65	状態の差が HOST/JOIN で違う
+steel_cage	STEEL CAGE	Risk	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[steel_cage]=+14 CardWeapons.DamageBy[steel_cage]=+126	CardWeapons.HitsBy[steel_cage]=+13 CardWeapons.DamageBy[steel_cage]=+117	
+steel_cage	STEEL CAGE	Risk	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[steel_cage]=+14 CardWeapons.DamageBy[steel_cage]=+196	CardWeapons.HitsBy[steel_cage]=+13 CardWeapons.DamageBy[steel_cage]=+182	
+ward_orbit	WARD ORBIT	Defense	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[ward_orbit]=+14 CardWeapons.DamageBy[ward_orbit]=+70	CardWeapons.HitsBy[ward_orbit]=+12 CardWeapons.DamageBy[ward_orbit]=+60	
+ward_orbit	WARD ORBIT	Defense	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[ward_orbit]=+14 CardWeapons.DamageBy[ward_orbit]=+98	CardWeapons.HitsBy[ward_orbit]=+12 CardWeapons.DamageBy[ward_orbit]=+84	
+ward_orbit	WARD ORBIT	Defense	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[ward_orbit]=+13 CardWeapons.DamageBy[ward_orbit]=+117	CardWeapons.HitsBy[ward_orbit]=+12 CardWeapons.DamageBy[ward_orbit]=+108	
+echo_crystal	ECHO CRYSTAL	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[echo_crystal]=+3 CardWeapons.HitsBy[echo_crystal]=+3 CardWeapons.DamageBy[echo_	CardWeapons.Fired=+3 CardWeapons.FiredBy[echo_crystal]=+3 CardWeapons.HitsBy[echo_crystal]=+3 CardWeapons.DamageBy[echo_	
+echo_crystal	ECHO CRYSTAL	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+4 CardWeapons.FiredBy[echo_crystal]=+4 CardWeapons.HitsBy[echo_crystal]=+4 CardWeapons.DamageBy[echo_	CardWeapons.Fired=+4 CardWeapons.FiredBy[echo_crystal]=+4 CardWeapons.HitsBy[echo_crystal]=+4 CardWeapons.DamageBy[echo_	
+echo_crystal	ECHO CRYSTAL	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+4 CardWeapons.FiredBy[echo_crystal]=+4 CardWeapons.HitsBy[echo_crystal]=+4 CardWeapons.DamageBy[echo_	CardWeapons.Fired=+4 CardWeapons.FiredBy[echo_crystal]=+4 CardWeapons.HitsBy[echo_crystal]=+4 CardWeapons.DamageBy[echo_	
+bloodfrost	BLOODFROST	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[bloodfrost]=+2 CardWeapons.HitsBy[bloodfrost]=+2 CardWeapons.DamageBy[bloodfros	CardWeapons.Fired=+2 CardWeapons.FiredBy[bloodfrost]=+2 CardWeapons.HitsBy[bloodfrost]=+2 CardWeapons.DamageBy[bloodfros	
+bloodfrost	BLOODFROST	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[bloodfrost]=+2 CardWeapons.HitsBy[bloodfrost]=+2 CardWeapons.DamageBy[bloodfros	CardWeapons.Fired=+2 CardWeapons.FiredBy[bloodfrost]=+2 CardWeapons.HitsBy[bloodfrost]=+2 CardWeapons.DamageBy[bloodfros	
+bloodfrost	BLOODFROST	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[bloodfrost]=+3 CardWeapons.HitsBy[bloodfrost]=+3 CardWeapons.DamageBy[bloodfros	CardWeapons.Fired=+3 CardWeapons.FiredBy[bloodfrost]=+3 CardWeapons.HitsBy[bloodfrost]=+3 CardWeapons.DamageBy[bloodfros	
+ground_anchor	GROUND ANCHOR	Defense	1	C			yes	yes			
+ground_anchor	GROUND ANCHOR	Defense	5	C			yes	yes			
+ground_anchor	GROUND ANCHOR	Defense	9	C			yes	yes			
+impact_charm	IMPACT CHARM	Defense	1	A	hurt	hurt	yes	yes			
+impact_charm	IMPACT CHARM	Defense	5	A	hurt	hurt	yes	yes			
+impact_charm	IMPACT CHARM	Defense	9	A	hurt	hurt	yes	yes			
+sealed_armor	SEALED ARMOR	Risk	1	A	hurt	hurt	yes	yes			
+sealed_armor	SEALED ARMOR	Risk	5	A	hurt	hurt	yes	yes			
+sealed_armor	SEALED ARMOR	Risk	9	A	hurt	hurt	yes	yes			
+mirror_shield	MIRROR SHIELD	Defense	1	A	hurt	hurt	yes	yes			
+mirror_shield	MIRROR SHIELD	Defense	5	A	hurt	hurt	yes	yes			
+mirror_shield	MIRROR SHIELD	Defense	9	A	hurt	hurt	yes	yes			
+crystal_moon	CRYSTAL MOON	Defense	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[crystal_moon]=+4 CardWeapons.DamageBy[crystal_moon]=+12	CardWeapons.HitsBy[crystal_moon]=+5 CardWeapons.DamageBy[crystal_moon]=+15	
+crystal_moon	CRYSTAL MOON	Defense	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[crystal_moon]=+4 CardWeapons.DamageBy[crystal_moon]=+16	CardWeapons.HitsBy[crystal_moon]=+5 CardWeapons.DamageBy[crystal_moon]=+20	
+crystal_moon	CRYSTAL MOON	Defense	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.HitsBy[crystal_moon]=+4 CardWeapons.DamageBy[crystal_moon]=+24	CardWeapons.HitsBy[crystal_moon]=+5 CardWeapons.DamageBy[crystal_moon]=+30	
+orbit_pact	ORBIT PACT	Risk	1	C			yes	yes			
+orbit_pact	ORBIT PACT	Risk	5	C			yes	yes			
+orbit_pact	ORBIT PACT	Risk	9	C			yes	yes			
+guiding_light	GUIDING LIGHT	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+6 CardWeapons.FiredBy[guiding_light]=+6 CardWeapons.HitsBy[guiding_light]=+6 CardWeapons.DamageBy[gui	CardWeapons.Fired=+6 CardWeapons.FiredBy[guiding_light]=+6 CardWeapons.HitsBy[guiding_light]=+6 CardWeapons.DamageBy[gui	
+guiding_light	GUIDING LIGHT	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+6 CardWeapons.FiredBy[guiding_light]=+6 CardWeapons.HitsBy[guiding_light]=+6 CardWeapons.DamageBy[gui	CardWeapons.Fired=+6 CardWeapons.FiredBy[guiding_light]=+6 CardWeapons.HitsBy[guiding_light]=+6 CardWeapons.DamageBy[gui	
+guiding_light	GUIDING LIGHT	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+6 CardWeapons.FiredBy[guiding_light]=+6 CardWeapons.HitsBy[guiding_light]=+6 CardWeapons.DamageBy[gui	CardWeapons.Fired=+6 CardWeapons.FiredBy[guiding_light]=+6 CardWeapons.HitsBy[guiding_light]=+6 CardWeapons.DamageBy[gui	
+wind_reader	WIND READER	Attack	1	C			yes	yes			
+wind_reader	WIND READER	Attack	5	C			yes	yes			
+wind_reader	WIND READER	Attack	9	C			yes	yes			
+familiar_pact	FAMILIAR PACT	Risk	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[familiar_pact]=+2 CardWeapons.HitsBy[familiar_pact]=+4 CardWeapons.DamageBy[fam	CardWeapons.Fired=+2 CardWeapons.FiredBy[familiar_pact]=+2 CardWeapons.HitsBy[familiar_pact]=+4 CardWeapons.DamageBy[fam	
+familiar_pact	FAMILIAR PACT	Risk	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[familiar_pact]=+3 CardWeapons.HitsBy[familiar_pact]=+6 CardWeapons.DamageBy[fam	CardWeapons.Fired=+3 CardWeapons.FiredBy[familiar_pact]=+3 CardWeapons.HitsBy[familiar_pact]=+6 CardWeapons.DamageBy[fam	
+familiar_pact	FAMILIAR PACT	Risk	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+4 CardWeapons.FiredBy[familiar_pact]=+4 CardWeapons.HitsBy[familiar_pact]=+6 CardWeapons.DamageBy[fam	CardWeapons.Fired=+4 CardWeapons.FiredBy[familiar_pact]=+4 CardWeapons.HitsBy[familiar_pact]=+6 CardWeapons.DamageBy[fam	
+seeker_wings	SEEKER WINGS	Movement	1	C			yes	yes			
+seeker_wings	SEEKER WINGS	Movement	5	C			yes	yes			
+seeker_wings	SEEKER WINGS	Movement	9	C			yes	yes			
+range_mark	RANGE MARK	Attack	1	C			yes	yes			
+range_mark	RANGE MARK	Attack	5	C			yes	yes			
+range_mark	RANGE MARK	Attack	9	C			yes	yes			
+return_blade	RETURN BLADE	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[return_blade]=+2 CardWeapons.HitsBy[return_blade]=+4 CardWeapons.DamageBy[retur	CardWeapons.Fired=+2 CardWeapons.FiredBy[return_blade]=+2 CardWeapons.HitsBy[return_blade]=+4 CardWeapons.DamageBy[retur	
+return_blade	RETURN BLADE	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[return_blade]=+3 CardWeapons.HitsBy[return_blade]=+6 CardWeapons.DamageBy[retur	CardWeapons.Fired=+3 CardWeapons.FiredBy[return_blade]=+3 CardWeapons.HitsBy[return_blade]=+6 CardWeapons.DamageBy[retur	
+return_blade	RETURN BLADE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+4 CardWeapons.FiredBy[return_blade]=+4 CardWeapons.HitsBy[return_blade]=+7 CardWeapons.DamageBy[retur	CardWeapons.Fired=+4 CardWeapons.FiredBy[return_blade]=+4 CardWeapons.HitsBy[return_blade]=+7 CardWeapons.DamageBy[retur	
+star_rain	STAR RAIN	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[star_rain]=+2 CardWeapons.HitsBy[star_rain]=+3 CardWeapons.DamageBy[star_rain]=	CardWeapons.Fired=+2 CardWeapons.FiredBy[star_rain]=+2 CardWeapons.HitsBy[star_rain]=+3 CardWeapons.DamageBy[star_rain]=	
+star_rain	STAR RAIN	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[star_rain]=+2 CardWeapons.HitsBy[star_rain]=+5 CardWeapons.DamageBy[star_rain]=	CardWeapons.Fired=+2 CardWeapons.FiredBy[star_rain]=+2 CardWeapons.HitsBy[star_rain]=+4 CardWeapons.DamageBy[star_rain]=	
+star_rain	STAR RAIN	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[star_rain]=+2 CardWeapons.HitsBy[star_rain]=+6 CardWeapons.DamageBy[star_rain]=	CardWeapons.Fired=+2 CardWeapons.FiredBy[star_rain]=+2 CardWeapons.HitsBy[star_rain]=+6 CardWeapons.DamageBy[star_rain]=	
+dive_ward	DIVE WARD	Defense	1	C			yes	yes			
+dive_ward	DIVE WARD	Defense	5	C			yes	yes			
+dive_ward	DIVE WARD	Defense	9	C			yes	yes			
+aegis_wings	AEGIS WINGS	Movement	1	C			yes	yes			
+aegis_wings	AEGIS WINGS	Movement	5	C			yes	yes			
+aegis_wings	AEGIS WINGS	Movement	9	C			yes	yes			
+tailwind	TAILWIND	Attack	1	C			yes	yes			
+tailwind	TAILWIND	Attack	5	C			yes	yes			
+tailwind	TAILWIND	Attack	9	C			yes	yes			
+landing_wings	LANDING WINGS	Movement	1	C			yes	yes			
+landing_wings	LANDING WINGS	Movement	5	C			yes	yes			
+landing_wings	LANDING WINGS	Movement	9	C			yes	yes			
+leap_pact	LEAP PACT	Risk	1	C			yes	yes			
+leap_pact	LEAP PACT	Risk	5	C			yes	yes			
+leap_pact	LEAP PACT	Risk	9	C			yes	yes			
+cruise_cast	CRUISE CAST	Attack	1	C			yes	yes			
+cruise_cast	CRUISE CAST	Attack	5	C			yes	yes			
+cruise_cast	CRUISE CAST	Attack	9	C			yes	yes			
+arcane_lantern	ARCANE LANTERN	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[arcane_lantern]=+3 CardWeapons.HitsBy[arcane_lantern]=+1 CardWeapons.DamageBy[a	CardWeapons.Fired=+3 CardWeapons.FiredBy[arcane_lantern]=+3 CardWeapons.HitsBy[arcane_lantern]=+2 CardWeapons.DamageBy[a	
+arcane_lantern	ARCANE LANTERN	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+4 CardWeapons.FiredBy[arcane_lantern]=+4 CardWeapons.HitsBy[arcane_lantern]=+2 CardWeapons.DamageBy[a	CardWeapons.Fired=+4 CardWeapons.FiredBy[arcane_lantern]=+4 CardWeapons.HitsBy[arcane_lantern]=+2 CardWeapons.DamageBy[a	
+arcane_lantern	ARCANE LANTERN	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+4 CardWeapons.FiredBy[arcane_lantern]=+4 CardWeapons.HitsBy[arcane_lantern]=+2 CardWeapons.DamageBy[a	CardWeapons.Fired=+4 CardWeapons.FiredBy[arcane_lantern]=+4 CardWeapons.HitsBy[arcane_lantern]=+3 CardWeapons.DamageBy[a	
+focus_mark	FOCUS MARK	Attack	1	A	cnt	cnt	yes	yes	CardWeapons.Marks=+12	CardWeapons.Marks=+12	
+focus_mark	FOCUS MARK	Attack	5	A	cnt	cnt	yes	yes	CardWeapons.Marks=+12	CardWeapons.Marks=+12	
+focus_mark	FOCUS MARK	Attack	9	A	cnt	cnt	yes	yes	CardWeapons.Marks=+12	CardWeapons.Marks=+12	
+split_pact	SPLIT PACT	Risk	1	A	dmg	dmg	yes	yes			
+split_pact	SPLIT PACT	Risk	5	A	dmg	dmg	yes	yes			
+split_pact	SPLIT PACT	Risk	9	A	dmg	dmg	yes	yes			
+sword_array	SWORD ARRAY	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[sword_array]=+2 CardWeapons.HitsBy[sword_array]=+9 CardWeapons.DamageBy[sword_a	CardWeapons.Fired=+2 CardWeapons.FiredBy[sword_array]=+2 CardWeapons.HitsBy[sword_array]=+7 CardWeapons.DamageBy[sword_a	
+sword_array	SWORD ARRAY	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+2 CardWeapons.FiredBy[sword_array]=+2 CardWeapons.HitsBy[sword_array]=+8 CardWeapons.DamageBy[sword_a	CardWeapons.Fired=+2 CardWeapons.FiredBy[sword_array]=+2 CardWeapons.HitsBy[sword_array]=+5 CardWeapons.DamageBy[sword_a	
+sword_array	SWORD ARRAY	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.Fired=+3 CardWeapons.FiredBy[sword_array]=+3 CardWeapons.HitsBy[sword_array]=+6 CardWeapons.DamageBy[sword_a	CardWeapons.Fired=+3 CardWeapons.FiredBy[sword_array]=+3 CardWeapons.HitsBy[sword_array]=+4 CardWeapons.DamageBy[sword_a	
+shadow_spike	SHADOW SPIKE	Attack	1	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.FollowUps=+4 CardWeapons.Spikes=+4 CardWeapons.HitsBy[shadow_spike]=+4 CardWeapons.DamageBy[shadow_spike]=+4	CardWeapons.FollowUps=+4 CardWeapons.Spikes=+4 CardWeapons.HitsBy[shadow_spike]=+4 CardWeapons.DamageBy[shadow_spike]=+4	
+shadow_spike	SHADOW SPIKE	Attack	5	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.FollowUps=+4 CardWeapons.Spikes=+4 CardWeapons.HitsBy[shadow_spike]=+4 CardWeapons.DamageBy[shadow_spike]=+7	CardWeapons.FollowUps=+4 CardWeapons.Spikes=+4 CardWeapons.HitsBy[shadow_spike]=+4 CardWeapons.DamageBy[shadow_spike]=+7	
+shadow_spike	SHADOW SPIKE	Attack	9	A	dmg,cnt	dmg,cnt	yes	yes	CardWeapons.FollowUps=+6 CardWeapons.Spikes=+6 CardWeapons.HitsBy[shadow_spike]=+6 CardWeapons.DamageBy[shadow_spike]=+1	CardWeapons.FollowUps=+6 CardWeapons.Spikes=+6 CardWeapons.HitsBy[shadow_spike]=+6 CardWeapons.DamageBy[shadow_spike]=+1	
+convergence	CONVERGENCE	Attack	1	C			yes	yes			
+convergence	CONVERGENCE	Attack	5	C			yes	yes			
+convergence	CONVERGENCE	Attack	9	C			yes	yes			
+synergy_blade	SYNERGY BLADE	Attack	1	C			yes	yes			
+synergy_blade	SYNERGY BLADE	Attack	5	C			yes	yes			
+synergy_blade	SYNERGY BLADE	Attack	9	C			yes	yes			
+deflect_pact	DEFLECT PACT	Risk	1	C			yes	yes			
+deflect_pact	DEFLECT PACT	Risk	5	C			yes	yes			
+deflect_pact	DEFLECT PACT	Risk	9	C			yes	yes			
+arcane_armor	ARCANE ARMOR	Defense	1	C			yes	yes			
+arcane_armor	ARCANE ARMOR	Defense	5	C			yes	yes			
+arcane_armor	ARCANE ARMOR	Defense	9	C			yes	yes			
+retarget_seal	RETARGET SEAL	Attack	1	C			yes	yes			
+retarget_seal	RETARGET SEAL	Attack	5	C			yes	yes			
+retarget_seal	RETARGET SEAL	Attack	9	C			yes	yes			
+casting_pact	CASTING PACT	Risk	1	C			yes	yes			
+casting_pact	CASTING PACT	Risk	5	C			yes	yes			
+casting_pact	CASTING PACT	Risk	9	C			yes	yes			
+element_weave	ELEMENT WEAVE	Special	1	C			yes	yes			
+element_weave	ELEMENT WEAVE	Special	5	C			yes	yes			
+element_weave	ELEMENT WEAVE	Special	9	C			yes	yes			
+recast	RECAST	Special	1	C			yes	yes			
+recast	RECAST	Special	5	C			yes	yes			
+recast	RECAST	Special	9	C			yes	yes			

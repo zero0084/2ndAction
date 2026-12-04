@@ -1,0 +1,32 @@
+id	lv	test	rangeMul	reach_m	jumpMaxJumps	jump_height	jumps_used_max	maxLives	hearts	hits_to_last_heart	hurt	phoenix	overheal	note
+(none)	0	reach	1	0.00										NO_HIT_AT_0.4
+attack_range_up	1	reach	1.03	0.00										NO_HIT_AT_0.4
+attack_range_up	5	reach	1.15	0.00										NO_HIT_AT_0.4
+attack_range_up	9	reach	1.27	0.00										NO_HIT_AT_0.4
+long_blade	1	reach	1.05	0.00										NO_HIT_AT_0.4
+long_blade	5	reach	1.25	0.00										NO_HIT_AT_0.4
+long_blade	9	reach	1.375	0.00										NO_HIT_AT_0.4
+(none)	0	jump			2	2.09	2							
+jump_power_up	1	jump			2	2.22	2							
+jump_power_up	5	jump			2	2.84	2							
+jump_power_up	9	jump			2	3.36	2							
+heavy_armor	1	jump			2	1.97	2							
+heavy_armor	5	jump			2	1.52	2							
+heavy_armor	9	jump			2	1.25	2							
+jump_count_up	1	jump			3	2.09	3							
+jump_count_up	5	jump			7	2.09	7							
+jump_count_up	9	jump			11	2.09	11							
+(none)	0	hp						50	5	4	hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00			
+heart_up	1	hp						60	6	5	hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00			
+heart_up	5	hp						100	10	9	hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00			
+heart_up	9	hp						140	14	13	hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00			
+heavy_armor	1	hp						60	6	5	hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00			
+heavy_armor	5	hp						80	8	7	hit:10->10:Hit:sh0->0:inv0.00 heavy:20->10:Hit:sh0->0:inv0.00			
+heavy_armor	9	hp						100	10	9	hit:10->10:Hit:sh0->0:inv0.00 heavy:20->10:Hit:sh0->0:inv0.00			
+phoenix	1	phoenix						50				Hit:revives+1:hp10:hearts1:overFalse:inv1.68		
+phoenix	5	phoenix						50				Hit:revives+1:hp30:hearts3:overFalse:inv1.68		
+phoenix	9	phoenix						50				Hit:revives+1:hp50:hearts5:overFalse:inv1.68		
+(none)	0	overheal						50					heal1=1h:hp45->50/50:overShields+0:temp0->0:shield0->0	
+overheal	1	overheal						50					heal1=2h:hp45->50/50:overShields+1:temp0->0:shield0->1	
+overheal	5	overheal						50					heal1=3h:hp45->50/50:overShields+1:temp0->0:shield0->1	
+overheal	9	overheal						50					heal1=4h:hp45->50/50:overShields+1:temp0->0:shield0->1	

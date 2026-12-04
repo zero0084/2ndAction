@@ -1,0 +1,8 @@
+id	lv	bossHpMul	bossMileMul	boss_maxHp	hits	per_hit_mode	per_hit_avg	cond_code	killed	mile_base	mile_exact	mile_ratio	boss_exp	predator_heal	predator_hits	stakes_hit	stakes_lost	rush_rate	note
+(none)	0	1	1	207	6	20	20.0	0	killed	145	145	1	100	0	0	10x200:Hit	10	0/gate10:0	
+high_stakes	1	1	1.35	207	5	20	20.0	0	killed	145	195.75	1.35	115	0	0	10x200:Hit	10.9		
+high_stakes	5	1	2.75	207	7	20	20.0	0	killed	145	398.75	2.75	175	0	0	10x200:Hit	15.6		
+high_stakes	9	1	4.15	207	6	20	20.0	0	killed	145	601.75	4.15	235	0	0	10x200:Hit	19.05		
+predator	1	1	1	207	90	20	21.2	0	killed	145	145	1	100	0	90				
+predator	5	1	1	207	89	20	21.2	0	killed	145	145	1	100	10	89				
+predator	9	1	1	207	89	20	21.2	0	killed	145	145	1	100	30	89				

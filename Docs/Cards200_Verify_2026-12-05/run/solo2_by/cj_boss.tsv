@@ -1,0 +1,29 @@
+id	lv	bossHpMul	bossMileMul	boss_maxHp	hits	per_hit_mode	per_hit_avg	cond_code	killed	mile_base	mile_exact	mile_ratio	boss_exp	predator_heal	predator_hits	stakes_hit	stakes_lost	rush_rate	note
+(none)	0	1	1	207	6	20	20.0	0	killed	145	145	1	100	0	0	10:Hit	10	0/gate10:0	
+boss_killer	1	1	1	207	6	22	22.0	0.08	killed	145	145	1	100	0	0				
+boss_killer	5	1	1	207	5	28	28.0	0.4	killed	145	145	1	100	0	0				
+boss_killer	9	1	1	207	6	31	31.0	0.72	killed	145	145	1	100	0	0				
+boss_challenge	1	1.1	1.4	228	7	20	20.0	0	killed	145	203	1.4	100	0	0				
+boss_challenge	5	1.5	3	310	5	20	20.0	0	killed	145	435	3	100	0	0				
+boss_challenge	9	1.9	4.6	393	6	20	20.0	0	killed	145	667	4.6	100	0	0				
+boss_pay	1	1	1.12	207	5	20	20.0	0	killed	145	162.4	1.12	100	0	0				
+boss_pay	5	1	1.6	207	7	20	20.0	0	killed	145	232	1.6	100	0	0				
+boss_pay	9	1	2.08	207	5	20	20.0	0	killed	145	301.6	2.08	100	0	0				
+boss_rush	1	1	1.5	207	5	20	20.0	0	killed	145	217.5	1.5	100	0	0			0.09/gate10:0	
+boss_rush	5	1	3.5	207	6	20	20.0	0	killed	145	507.5	3.5	100	0	0			0.414/gate10:0	
+boss_rush	9	1	5.5	207	5	20	20.0	0	killed	145	797.5	5.5	100	0	0			0.74/gate10:0	
+boss_training	1	1	1	207	6	20	20.0	0	killed	145	145	1	115	0	0				
+boss_training	5	1	1	207	6	20	20.0	0	killed	145	145	1	175	0	0				
+boss_training	9	1	1	207	5	20	20.0	0	killed	145	145	1	235	0	0				
+treasure_hunter	1	1	1.1	207	6	20	20.0	0	killed	145	159.5	1.1	100	0	0				
+treasure_hunter	5	1	1.5	207	6	20	20.0	0	killed	145	217.5	1.5	100	0	0				
+treasure_hunter	9	1	1.9	207	7	20	20.0	0	killed	145	275.5	1.9	100	0	0				
+high_stakes	1	1	1.35	207	6	20	20.0	0	killed	145	195.75	1.35	115	0	0	10:Hit	20		
+high_stakes	5	1	2.75	207	6	20	20.0	0	killed	145	398.75	2.75	175	0	0	10:Hit	10		
+high_stakes	9	1	4.15	207	7	20	20.0	0	killed	145	601.75	4.15	235	0	0	10:Hit	20		
+predator	1	1	1	207	5	20	20.0	0	killed	145	145	1	100	0	5				
+predator	5	1	1	207	6	20	20.0	0	killed	145	145	1	100	0	6				
+predator	9	1	1	207	5	20	20.0	0	killed	145	145	1	100	0	5				
+pandemonium	1	1.1	1.6	228	7	20	20.0	0	killed	145	232	1.6	100	0	0				
+pandemonium	5	1.5	4	310	5	20	20.0	0	killed	145	580	4	100	0	0				
+pandemonium	9	1.9	6.4	393	5	20	20.0	0	killed	145	928	6.4	100	0	0				
