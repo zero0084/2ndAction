@@ -15,10 +15,13 @@ public static class HudPrefs
     {
         Best = 0, Distance = 1, Speed = 2, TakeHome = 3, LevelExp = 4, Hp = 5, CharCards = 6, Deck = 7,
         BossHp = 8, BreakGauge = 9, Combo = 10, Guide = 11, FinalEvo = 12, Party = 13,
+        World = 14, // 2026-12-05 世界共有カード(マルチの WORLD EFFECT)
     }
-    public const int ItemCount = 14;
+    public const int ItemCount = 15;
 
     public const string ModeKey = "HudModeV1", ItemsKey = "HudItemsV1", ScaleKey = "HudScaleV1", OpacityKey = "HudOpacityV1";
+    // 2026-12-05: カスタムの項目の版。版 1(14 項目)で保存した人には、足した項目(World)を「出す」で始める
+    public const string ItemsVerKey = "HudItemsVerV1"; const int ItemsVer = 2;
     public const int AllItems = (1 << ItemCount) - 1;
 
     static bool loaded;
@@ -31,6 +34,7 @@ public static class HudPrefs
         loaded = true;
         mode = (Mode)Mathf.Clamp(SaveStore.GetInt(ModeKey, 0), 0, 3);
         items = SaveStore.GetInt(ItemsKey, AllItems) & AllItems;
+        if (SaveStore.GetInt(ItemsVerKey, 1) < 2) items |= 1 << (int)Item.World;
         scale = Mathf.Clamp(SaveStore.GetInt(ScaleKey, 1), 0, 2);
         opacity = Mathf.Clamp(SaveStore.GetInt(OpacityKey, 0), 0, 2);
     }
@@ -46,7 +50,7 @@ public static class HudPrefs
     {
         Load();
         items = on ? items | (1 << (int)it) : items & ~(1 << (int)it);
-        SaveStore.SetInt(ItemsKey, items); SaveStore.Save();
+        SaveStore.SetInt(ItemsKey, items); SaveStore.SetInt(ItemsVerKey, ItemsVer); SaveStore.Save();
     }
     public static void SetScale(int i) { Load(); scale = Mathf.Clamp(i, 0, 2); SaveStore.SetInt(ScaleKey, scale); SaveStore.Save(); }
     public static void SetOpacity(int i) { Load(); opacity = Mathf.Clamp(i, 0, 2); SaveStore.SetInt(OpacityKey, opacity); SaveStore.Save(); }

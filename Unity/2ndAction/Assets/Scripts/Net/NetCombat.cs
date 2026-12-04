@@ -629,6 +629,8 @@ public class NetCombat : MonoBehaviour
                 var si = e.SpawnInfo;
                 w.WriteValueSafe(new FixedString64Bytes(si.DefId ?? ""));
                 w.WriteValueSafe(lx); w.WriteValueSafe(y);
+                // 2026-12-05: 精鋭(ELITE)は登録の後に最大 HP が上がる → 送る時の値に合わせる(JOIN の HP の表示が上限を超えていた。世界の精鋭で増える)
+                if (e.Enemy != null && e.Enemy.maxHp > e.MaxHp) e.MaxHp = e.Enemy.maxHp;
                 w.WriteValueSafe(e.MaxHp); w.WriteValueSafe(e.Enemy != null ? e.Enemy.NetHp : e.Hp);
                 w.WriteValueSafe(si.Flags);
                 w.WriteValueSafe((byte)si.MovementType); w.WriteValueSafe((byte)si.BehaviorKind); w.WriteValueSafe((byte)si.AiTier);
@@ -938,11 +940,12 @@ public class NetCombat : MonoBehaviour
         int rewardee = lastHit > 0 ? lastHit : e.LastDamagedBy;
         if (e.Kind == Kind.Boss) LastBossRewardRecipient = rewardee;
         NetMatch.HostRecordKill(rewardee, e.Kind == Kind.Boss);
+        if (e.Kind == Kind.Boss) WorldEffects.NoteBossDefeated(); // 2026-12-05: ボスの報酬の自動取得の直後は、世界カードの Lv の増加を確かめずに受け付ける
         string line = $"{KindTag(e.Kind)} KILL id={e.Id} LastHit={P(lastHit)} LastDamagedBy={P(e.LastDamagedBy)}";
         KillLog.Add(line);
         Log(KindTag(e.Kind), $"Death id={e.Id} type={e.TypeKey} cause={(cause == 0 ? "hit" : cause == 1 ? "fall" : "other")} share=1/{(GameManager.Instance != null ? GameManager.Instance.MileShareCount : 1)} rewardee={P(rewardee)}");
         Log(KindTag(e.Kind), $"LastHit={P(lastHit)} id={e.Id} lastDamagedBy={P(e.LastDamagedBy)}");
-        using (var w = new FastBufferWriter(48, Allocator.Temp))
+        using (var w = new FastBufferWriter(72, Allocator.Temp))
         {
             w.WriteValueSafe(e.RunSeed);
             w.WriteValueSafe(OpDeath);
@@ -952,6 +955,9 @@ public class NetCombat : MonoBehaviour
             w.WriteValueSafe(e.Enemy != null ? e.Enemy.NetFinishCode : e.Wild != null ? e.Wild.BossFinishCode : e.Dragon != null ? e.Dragon.BossFinishCode : e.Majin != null ? e.Majin.BossFinishCode : (ushort)0); // FINISH: 撃破の向き/種類(見た目は各端末で再生)
             // 通信の版 17(2026-11-28): この撃破の報酬の分配の人数(HOST が撃破を確定した時の人数。退出と重なっても全員が同じ人数で受け取る)
             w.WriteValueSafe((byte)Mathf.Clamp(GameManager.Instance != null ? GameManager.Instance.MileShareCount : 1, 1, 8));
+            // 通信の版 25(2026-12-05 世界共有カード): その敵/ボスが出た時に付けた世界の報酬(MILE / 撃破 EXP / ボス MILE)
+            var ws = RewardStamp(e);
+            w.WriteValueSafe(ws.Mile); w.WriteValueSafe(ws.Exp); w.WriteValueSafe(ws.BossMile);
             if (e.SpawnSent) SendReliableToClients(w);
         }
         if (GameManager.Instance != null && GameManager.Instance.DebugMode)
@@ -970,8 +976,8 @@ public class NetCombat : MonoBehaviour
         // 2026-10-15: 協力マルチは HOST も分け前の MILE を受け取る(EXP はラストヒットの人だけ)
         if (other && CoopShare && GameManager.Instance != null)
         {
-            if (e.Kind == Kind.Boss) GameManager.Instance.RegisterBossDefeat(RewardMileBase(e), RewardExpMul(e), false);
-            else GameManager.Instance.RegisterEnemyKill(RewardMileBase(e), RewardExpMul(e), false);
+            if (e.Kind == Kind.Boss) GameManager.Instance.RegisterBossDefeat(RewardMileBase(e), RewardExpMul(e), false, RewardStamp(e));
+            else GameManager.Instance.RegisterEnemyKill(RewardMileBase(e), RewardExpMul(e), false, RewardStamp(e));
             Log("REWARD", $"kill id={e.Id} reward applied share=1/{GameManager.Instance.MileShareCount} mine=False base={RewardMileBase(e):F2} runMile={GameManager.Instance.RunMile} carry={GameManager.Instance.MileCarryDebug:F3} (HOST)");
         }
         return other;
@@ -981,6 +987,9 @@ public class NetCombat : MonoBehaviour
 
     // 2026-10-15: 撃破の報酬の基本(人数で割る前)。雑魚は種類の MILE × 距離の係数(精鋭の ×3 も、倒した時の値で)。ボスは出した時に決めた値
     static float RewardMileBase(Entity e) => e.Enemy != null ? e.Enemy.MileRewardBase : e.Wild != null ? e.Wild.mileReward : e.Dragon != null ? e.Dragon.mileReward : e.Majin != null ? e.Majin.mileReward : e.MileReward;
+    // 2026-12-05: その敵/ボスが出た時に付けた世界の報酬(HOST)
+    static WorldEffects.Stamp RewardStamp(Entity e) => e.Enemy != null ? e.Enemy.WorldStamp
+        : e.Wild != null ? WorldEffects.StampOf(e.Wild) : e.Dragon != null ? WorldEffects.StampOf(e.Dragon) : e.Majin != null ? WorldEffects.StampOf(e.Majin) : default;
     // 雑魚 = EXP の倍率(精鋭 ×2)/ ボス = 次のレベルまでの量に対する割合(格ごと)
     static float RewardExpMul(Entity e) => e.Enemy != null ? e.Enemy.KillExpMultiplier
         : e.Wild != null ? RunRewards.BossExpFraction(e.Wild.RewardClass)
@@ -1449,6 +1458,9 @@ public class NetCombat : MonoBehaviour
         r.ReadValueSafe(out ushort finishCode);
         r.ReadValueSafe(out byte shareN); // 通信の版 17: この報酬の分配の人数(HOST が確定)
         shareN = (byte)Mathf.Clamp(shareN, 1, 8);
+        // 通信の版 25: 世界の報酬(出た時の値)。壊れた/改変した値で増えないよう、世界カードで届き得る範囲だけ
+        r.ReadValueSafe(out float wMile); r.ReadValueSafe(out float wExp); r.ReadValueSafe(out float wBoss);
+        var wstamp = new WorldEffects.Stamp { Mile = NetSecurity.ClampFinite(wMile, 0f, NetSecurity.MaxWorldBonus), Exp = NetSecurity.ClampFinite(wExp, 0f, NetSecurity.MaxWorldBonus), BossMile = NetSecurity.ClampFinite(wBoss, 0f, NetSecurity.MaxWorldBonus) };
         // 2026-11-25 セキュリティ監査: HOST から届く報酬の値は有限・現実的な範囲だけ(壊れた/改変した HOST の値で MILE が増えない)
         mileBase = NetSecurity.ClampFinite(mileBase, 0f, NetSecurity.MaxMileBase); expMul = NetSecurity.ClampFinite(expMul, 0f, NetSecurity.MaxExpMul);
         bounty = Mathf.Clamp(bounty, 0, NetSecurity.MaxBounty);
@@ -1492,8 +1504,8 @@ public class NetCombat : MonoBehaviour
             GameManager.ShareOverride = CoopShare ? shareN : 0; // 協力: HOST が確定した人数で割る(この端末の表がまだ古くても同じ額)
             try
             {
-                if (e.Kind == Kind.Boss) GameManager.Instance.RegisterBossDefeat(mileBase, expMul, mine);
-                else GameManager.Instance.RegisterEnemyKill(mileBase, expMul, mine);
+                if (e.Kind == Kind.Boss) GameManager.Instance.RegisterBossDefeat(mileBase, expMul, mine, wstamp);
+                else GameManager.Instance.RegisterEnemyKill(mileBase, expMul, mine, wstamp);
             }
             finally { GameManager.ShareOverride = 0; }
             Log("REWARD", $"kill id={id} reward applied share=1/{(CoopShare ? shareN : 1)} mine={mine} base={mileBase:F2} runMile={GameManager.Instance.RunMile} carry={GameManager.Instance.MileCarryDebug:F3}");

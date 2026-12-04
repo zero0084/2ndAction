@@ -1,0 +1,111 @@
+== wc_p8: OK
+  PASS HOST の合算 = 期待値(独立の計算): 22/22 回の記録が一致
+  PASS P1 は Alive → 合算から外さない(tracks tough_enemies9,horde9)
+  PASS P2 は Alive → 合算から外さない(tracks tough_enemies9,horde9)
+  PASS P3 は Alive → 合算から外さない(tracks tough_enemies9,horde9)
+  PASS P4 は Alive → 合算から外さない(tracks tough_enemies9,horde9)
+  PASS P5 は Alive → 合算から外さない(tracks tough_enemies9,horde9,boss_challenge9)
+  PASS P6 は Alive → 合算から外さない(tracks tough_enemies9,elite_enemies9,horde9)
+  PASS P7 は Alive → 合算から外さない(tracks tough_enemies9,horde9,pandemonium9)
+  PASS P8 は Alive → 合算から外さない(tracks tough_enemies9,fast_enemies9,horde9)
+    最後: sum=[tough_enemies72,fast_enemies9,elite_enemies9,horde72,boss_challenge9,pandemonium9] eff=[7.0, 2.0, 0.705, 0.47, 1.8] rew=[14.42, 3.683, 6.07, 0] contrib=8(model 8) tracks=[P1:tough_enemies9,horde9 P8:tough_enemies9,fast_enemies9,horde9 P2:tough_enemies9,horde9 P3:tough_enemies9,horde9 P4:tough_enemies9,horde9 P5:tough_enemies9,horde9,boss_challenge9 P6:tough_enemies9,elite_enemies9,horde9 P7:tough_enemies9,horde9,pandemonium9]
+  PASS 寄与している人数 8 = 8
+  PASS p2_join.log: HOST と同じ世界の値 14/14
+  PASS p3_join.log: HOST と同じ世界の値 14/14
+  PASS p4_join.log: HOST と同じ世界の値 14/14
+  PASS p5_join.log: HOST と同じ世界の値 14/14
+  PASS p6_join.log: HOST と同じ世界の値 14/14
+  PASS p7_join.log: HOST と同じ世界の値 14/14
+  PASS p8_join.log: HOST と同じ世界の値 14/14
+    受け付けた寄与: {'host': 2, 'start': 18}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(42 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(22 体)
+  PASS p3_join.log: 出た後の敵の HP が変わらない(22 体)
+  PASS p4_join.log: 出た後の敵の HP が変わらない(22 体)
+  PASS p5_join.log: 出た後の敵の HP が変わらない(30 体)
+  PASS p6_join.log: 出た後の敵の HP が変わらない(30 体)
+  PASS p7_join.log: 出た後の敵の HP が変わらない(30 体)
+  PASS p8_join.log: 出た後の敵の HP が変わらない(22 体)
+  PASS p2_join.log: HOST と同じ敵の最大 HP 59/59
+  PASS p3_join.log: HOST と同じ敵の最大 HP 59/59
+  PASS p4_join.log: HOST と同じ敵の最大 HP 59/59
+  PASS p5_join.log: HOST と同じ敵の最大 HP 67/67
+  PASS p6_join.log: HOST と同じ敵の最大 HP 67/67
+  PASS p7_join.log: HOST と同じ敵の最大 HP 67/67
+  PASS p8_join.log: HOST と同じ敵の最大 HP 59/59
+  PASS probe 0 maxHp 19 = 出た時の敵HP 19 (hpMul 1)
+  PASS P1 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P1 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P1 kill 1: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P1 kill 1: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P1 kill 1: EXP 112.2499 = 基本 15.000 × 曲線(0.0+3.6833) 112.249
+  PASS P1 kill 2: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P1 kill 2: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P1 kill 2: EXP 56.1249 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P2 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P2 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P2 kill 1: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P2 kill 1: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P2 kill 1: EXP 56.125 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P2 kill 2: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P2 kill 2: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P2 kill 2: EXP 56.125 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P3 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P3 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P3 kill 1: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P3 kill 1: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P3 kill 1: EXP 56.125 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P3 kill 2: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P3 kill 2: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P3 kill 2: EXP 56.1249 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P4 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P4 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P4 kill 1: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P4 kill 1: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P4 kill 1: EXP 112.2499 = 基本 15.000 × 曲線(0.0+3.6833) 112.249
+  PASS P4 kill 2: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P4 kill 2: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P4 kill 2: EXP 56.125 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P5 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P5 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P5 kill 1: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P5 kill 1: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P5 kill 1: EXP 56.125 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P5 kill 2: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P5 kill 2: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P5 kill 2: EXP 112.2499 = 基本 15.000 × 曲線(0.0+3.6833) 112.249
+  PASS P6 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P6 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P6 kill 1: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P6 kill 1: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P6 kill 1: EXP 112.2499 = 基本 15.000 × 曲線(0.0+3.6833) 112.249
+  PASS P6 kill 2: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P6 kill 2: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P6 kill 2: EXP 56.1249 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P7 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P7 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P7 kill 1: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P7 kill 1: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P7 kill 1: EXP 56.125 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P7 kill 2: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P7 kill 2: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P7 kill 2: EXP 56.125 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+  PASS P8 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P8 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P8 kill 1: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P8 kill 1: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P8 kill 1: EXP 112.2499 = 基本 15.000 × 曲線(0.0+3.6833) 112.249
+  PASS P8 kill 2: MILE 倍率 1.9275 = (自分 1.0 + 世界 14.4197) / 8人
+  PASS P8 kill 2: 世界の報酬が付いた撃破 8 (stamp [14.4197, 3.6833, 6.0697], 分配 8)
+  PASS P8 kill 2: EXP 56.1249 = 基本 15.000 × 曲線(0.0+3.6833) 56.125
+    p1_host.log: ボスのいない記録 22 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p2_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p3_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p4_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p5_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p6_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p7_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p8_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+  PASS cap a: living 42 nearFront 2 held=False (期待 False) 先頭で許可=1 全体上限=0
+  PASS cap b: living 58 nearFront 38 held=True (期待 True) 先頭で許可=0 全体上限=0
+  PASS cap c: living 64 nearFront 38 held=True (期待 True) 先頭で許可=0 全体上限=1

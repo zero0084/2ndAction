@@ -71,7 +71,10 @@ public partial class GameManager
 
     // 雑魚: mileBase = 種類の MILE × 距離の係数(精鋭は ×3 済み)。grantExp=false は協力マルチの分け前だけ(EXP/撃破数はラストヒットの人)
     bool TimeUpRewardFrozen => !QaLegacyH && NetMatch.TimeUpFrozen;
-    public void RegisterEnemyKill(float mileBase = 1f, float expMul = 1f, bool grantExp = true)
+    // 2026-12-05 世界共有カード: ws = その敵が出た時に HOST が付けた世界の報酬(マルチ。ソロは 0 で、世界カードの報酬は今まで通り自分の倍率に入っている)。
+    //  個人の MILE の倍率と「足してから」掛ける(掛け合わせない → 世界カードを 1 人だけが持つ時はソロと同じ額)。EXP は撃破の枠に足して曲線
+    public static int WorldRewardKills; public static float WorldMileAdded, WorldExpBucketAdded; // 確認用
+    public void RegisterEnemyKill(float mileBase = 1f, float expMul = 1f, bool grantExp = true, WorldEffects.Stamp ws = default)
     {
         if (TimeUpRewardFrozen) return; // 2026-12-04 依頼H: VERSUS の時間切れから結果までの間(最大 約4秒)は撃破の報酬/EXP を増やさない(順位表の確定と同じ時点で止める)
         if (EscapeFrozen || IsGameOver) return; // 脱出の成功の確定後は報酬を増やさない(2026-10-24)。2026-11-27: ランの終了後も(協力で先に帰還した人に、走り続ける仲間の撃破の分け前が入り続け、RESULT の表示 +110 と保存 +108 がずれていた)
@@ -79,7 +82,8 @@ public partial class GameManager
         if (grantExp)
         {
             EnemyKillCount++;
-            GainExp(enemyKillExp * (chain > 0f ? CardRules.ExpMultiplier(ExpBucketKill + chain) : KillExpScale) * Mathf.Max(0f, expMul)); // v3: 精鋭は EXP×2
+            float wExp = Mathf.Max(0f, ws.Exp);
+            GainExp(enemyKillExp * (chain > 0f || wExp > 0f ? CardRules.ExpMultiplier(ExpBucketKill + chain + wExp) : KillExpScale) * Mathf.Max(0f, expMul)); // v3: 精鋭は EXP×2
             CardRewards.OnEnemyKilled(this); // 2026-11-06 HUNT PAY / HUNT TRAINING / TROPHY HUNT の数え
             MapOnKill(); // 2026-11-06 ENDLESS GROWTH(撃破の数。マルチはラストヒットの人)
             UltimateArt.OnEnemyKilled(expMul > 1.5f); // #100 ULTIMATE の Gauge(発動中は溜まらない)
@@ -87,7 +91,8 @@ public partial class GameManager
             ChallengeTracker.OnEnemyKilled(); // 2026-11-07 プロフィール: 空中で倒した(常設チャレンジ。最後の一撃の人だけ)
         }
         // Card Expansion/Gacha Evolution Ver.1 - Tough/Fast/Elite Enemies, Treasure Hunter, Mob Killer, Executioner, Hell Mode, etc.
-        float exact = Share(Mathf.Max(0f, mileBase)) * MileGainMultiplier * FinalEvolution.MileMul; // FINAL EVOLUTION(GREED)
+        float exact = Share(Mathf.Max(0f, mileBase)) * (MileGainMultiplier + Mathf.Max(0f, ws.Mile)) * FinalEvolution.MileMul; // FINAL EVOLUTION(GREED)。2026-12-05: + 世界の報酬
+        if (ws.Any) { WorldRewardKills++; WorldMileAdded += Share(Mathf.Max(0f, mileBase)) * Mathf.Max(0f, ws.Mile); if (grantExp) WorldExpBucketAdded += Mathf.Max(0f, ws.Exp); }
         exact *= (1f + chain) * CardRewards.HorizonMileMul(this); // 2026-11-06 CHAIN BOUNTY / HORIZON
         exact *= LastDungeonMileMul; // 2026-12-01 ラスダン
         Track(1, Mathf.Max(0f, mileBase), exact);
@@ -113,7 +118,8 @@ public partial class GameManager
     }
 
     // ボス: mileBase = 種類の MILE × 1.5 × 強さの係数(出した時に決めた値)/ expFraction = 次のレベルまでの量に対する割合
-    public void RegisterBossDefeat(float mileBase, float expFraction, bool grantExp = true)
+    public static int WorldRewardBosses; // 確認用
+    public void RegisterBossDefeat(float mileBase, float expFraction, bool grantExp = true, WorldEffects.Stamp ws = default)
     {
         if (TimeUpRewardFrozen) return; // 2026-12-04 依頼H(上と同じ)
         if (EscapeFrozen || IsGameOver) return; // 脱出の成功の確定後は報酬を増やさない(2026-10-24)。2026-11-27: ランの終了後も(協力で先に帰還した人に、走り続ける仲間の撃破の分け前が入り続け、RESULT の表示 +110 と保存 +108 がずれていた)
@@ -124,7 +130,7 @@ public partial class GameManager
             MapOnKill(); // 2026-11-06 ENDLESS GROWTH(ボスも1体)
             CpuParty.OnBossDefeated(); // CPU サポート: 仲間も1枚取る(報酬はランに1回だけ。仲間の分は増やさない)
             float exp = Mathf.Max(RunRewards.BossExpMin, ExpToNext * Mathf.Max(0f, expFraction));
-            float bossScale = CardRules.ExpMultiplier(ExpBucketKill + Card.Get(EffectType.BossExpPct)) * dominion; // 2026-11-06 BOSS TRAINING / HIGH STAKES: ボス撃破の EXP も撃破の枠に足して曲線(BREAK DOMINION は最後に掛ける)
+            float bossScale = CardRules.ExpMultiplier(ExpBucketKill + Mathf.Max(0f, ws.Exp) + Card.Get(EffectType.BossExpPct)) * dominion; // 2026-12-05: + 世界の撃破 EXP(ボスを出した時の値) // 2026-11-06 BOSS TRAINING / HIGH STAKES: ボス撃破の EXP も撃破の枠に足して曲線(BREAK DOMINION は最後に掛ける)
             LastBossExpGranted = exp * bossScale * expGainMultiplier;
             GainBossExp(exp * bossScale);
             CardRewards.OnBossKilled(this); // 2026-11-06 TROPHY HUNT
@@ -132,7 +138,8 @@ public partial class GameManager
             TryLifesteal();
         }
         // Card Expansion/Gacha Evolution Ver.1 - Boss Challenge/Rush, One More Mile, Pandemonium, etc.
-        float exact = Share(Mathf.Max(0f, mileBase)) * BossMileGainMultiplier * FinalEvolution.MileMul;
+        float exact = Share(Mathf.Max(0f, mileBase)) * (BossMileGainMultiplier + Mathf.Max(0f, ws.BossMile)) * FinalEvolution.MileMul; // 2026-12-05: + 世界のボス MILE(出した時の値)
+        if (ws.Any) WorldRewardBosses++;
         exact *= CardRewards.HorizonMileMul(this); // 2026-11-06 HORIZON
         exact *= dominion; // 2026-11-06 BREAK DOMINION
         exact *= LastDungeonMileMul; // 2026-12-01 ラスダン

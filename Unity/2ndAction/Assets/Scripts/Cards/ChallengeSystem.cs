@@ -11,7 +11,7 @@ using UnityEngine;
 public static class ChallengeSystem
 {
     public static int EliteSpawned, WantedSpawned, WantedKilled, WantedEscaped, SpawnsHeldByCap;
-    public static void ResetCounters() { EliteSpawned = WantedSpawned = WantedKilled = WantedEscaped = SpawnsHeldByCap = 0; }
+    public static void ResetCounters() { EliteSpawned = WantedSpawned = WantedKilled = WantedEscaped = SpawnsHeldByCap = SpawnsHeldByHardCap = SpawnsAllowedByFrontCount = 0; }
     public static void NoteRemoteBounty() { WantedKilled++; } // 協力マルチの JOIN: HOST の賞金首の撃破を知らせで受け取った(2026-10-15)
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
     public static void DebugSpawnWanted(int lv) => SpawnWanted(Mathf.Max(1, lv)); // 自動テスト用(HOST)
@@ -34,13 +34,41 @@ public static class ChallengeSystem
     public const float EliteExpMul = 2f;
 
     // 雑魚の行動の速さ(1 = 通常、上限 1.6)
-    public static float EnemyActionScale => 1f + Mathf.Clamp(C(EffectType.EnemyActionPct), 0f, 0.6f);
-    public static float EliteChance => Mathf.Clamp(C(EffectType.EliteChance), 0f, 0.4f);
+    // 2026-12-05 世界共有カード: マルチは全員の合算(HOST。曲線と安全上限 行動 ×2.0 / 精鋭 60% は WorldCards)。ソロは今まで通り
+    public static float EnemyActionScale => 1f + (WorldEffects.Mp ? WorldEffects.Eff(WStat.Action) : Mathf.Clamp(C(EffectType.EnemyActionPct), 0f, 0.6f));
+    public static float EliteChance => WorldEffects.Mp ? WorldEffects.Eff(WStat.Elite) : Mathf.Clamp(C(EffectType.EliteChance), 0f, 0.4f);
 
     // 生きている雑魚の数(EnemyController の OnEnable/OnDisable で数える)
     public static int LivingEnemies => EnemyController.ActiveCount;
+    // 2026-12-05 世界共有カード(マスター決定 A): マルチでは「先頭の人の周り」の雑魚で上限 36 を数える。
+    //  後ろの人の近くに残った敵で上限に届き、先頭の前に敵が出なくなるのを防ぐ(VERSUS の後方からの妨害が先頭に届くように)。
+    //  ただし全体の生きている雑魚には別の安全上限(MpHardCapLiving)を置き、後ろの敵を数から外すだけで無制限に増えないようにする
+    public static int MpHardCapLiving = 60;
+    public static float MpFrontCountBehind = 30f; // 先頭の人よりこの距離(m)より後ろの敵は「先頭の周り」に数えない
+    public static int SpawnsHeldByHardCap, SpawnsAllowedByFrontCount; // 確認用
+    static float frontCountAt = -1f; static int frontCountCached;
+    public static int EnemiesNearFront()
+    {
+        if (Time.time - frontCountAt < 0.2f) return frontCountCached;
+        frontCountAt = Time.time;
+        float back = WorldRange.WorldFrontSceneX - MpFrontCountBehind;
+        int n = 0;
+        foreach (var e in Object.FindObjectsByType<EnemyController>(FindObjectsSortMode.None))
+            if (e != null && e.isActiveAndEnabled && !e.IsDyingOrDead && e.transform.position.x >= back) n++;
+        frontCountCached = n;
+        return n;
+    }
+
     public static bool SpawnHeldByCap()
     {
+        if (NetRunLauncher.IsMultiplayerRun && NetCombat.Authority)
+        {
+            if (LivingEnemies >= MpHardCapLiving) { SpawnsHeldByCap++; SpawnsHeldByHardCap++; return true; }
+            if (LivingEnemies < CardRules.MaxLivingEnemiesForSpawn) return false;
+            if (EnemiesNearFront() < CardRules.MaxLivingEnemiesForSpawn) { SpawnsAllowedByFrontCount++; return false; }
+            SpawnsHeldByCap++;
+            return true;
+        }
         if (LivingEnemies < CardRules.MaxLivingEnemiesForSpawn) return false;
         // 2026-10-24: 通常マップの雑魚の大群は、もう走り過ぎた敵(一番後ろの人より 20m 以上後ろ)を数えない
         // (後ろに残った敵で上限に届き、91〜93km にほとんど出なくなっていた。後ろの敵は BossManager が片付ける)

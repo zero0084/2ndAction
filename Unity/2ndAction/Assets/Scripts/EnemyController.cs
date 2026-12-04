@@ -1294,6 +1294,7 @@ public partial class EnemyController : MonoBehaviour
 
     [System.NonSerialized] public int NetId;
     [System.NonSerialized] public int WantedBounty; // 2026-10-15: WANTED の賞金首の賞金(0 = 賞金首ではない)。HOST が出した時に決める
+    [System.NonSerialized] public WorldEffects.Stamp WorldStamp; // 2026-12-05 世界共有カード: 出た時に HOST が付けた世界の報酬(HP と同じく後で変えない)
     [System.NonSerialized] public int WantedLevel;  // 出した時の WANTED の Lv(強さと賞金はこの時に決まり、後でカードが変わっても変えない)
     [System.NonSerialized] public bool NetReplica;
     [System.NonSerialized] public bool NetRemoteReacting;
@@ -1315,7 +1316,7 @@ public partial class EnemyController : MonoBehaviour
         if (bonus != null) bonus.OnKilled(fallDeath);
         if (netReactionAttacker == 0 && !fallDeath) CardProcs.OnEnemyKilled(this); // v3: CHAIN EXPLOSION / INFERNO(この端末のプレイヤーが倒した時)
         if (NetCombat.RouteEnemyKillReward(NetId, fallDeath)) return;
-        if (GameManager.Instance != null) GameManager.Instance.RegisterEnemyKill(MileRewardBase, KillExpMultiplier);
+        if (GameManager.Instance != null) GameManager.Instance.RegisterEnemyKill(MileRewardBase, KillExpMultiplier, true, WorldStamp);
     }
 
     // JOIN: HOSTから届いた敵を「見た目と当たり判定だけ」のパペットにする。

@@ -58,7 +58,7 @@ public class EnemyWallManager : MonoBehaviour
         float baseInterval = wallInterval;
         // "GREED" raises GameManager.EnemySpawnRateMultiplier above 1, which
         // shortens this interval - more frequent walls, as its downside.
-        float multiplier = GameManager.Instance != null ? GameManager.Instance.EnemySpawnRateMultiplier : 1f;
+        float multiplier = WorldEffects.SpawnMul; // 2026-12-05: マルチは世界の合算(上限 ×3.0)
         return baseInterval / Mathf.Max(0.1f, multiplier);
     }
 

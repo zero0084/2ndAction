@@ -191,7 +191,7 @@ public class DistanceTierManager : MonoBehaviour
         // cards (EnemyHpMultiplier) apply here, on top of the species'
         // own hpMultiplier, so they scale every grunt uniformly regardless
         // of species.
-        float globalMultiplier = GameManager.Instance != null ? GameManager.Instance.EnemyHpMultiplier : 1f;
+        float globalMultiplier = WorldEffects.EnemyHpMul; // 2026-12-05: マルチは全員の世界カードの合算(HOST)。ソロは今まで通り GameManager.EnemyHpMultiplier
         float tune = DifficultyTuning.HpScale(hpMultiplier, CurrentDistance); // 2026-11-03: 中盤以降の雑魚は倒しやすく(大型は少し耐える)
         // 2026-11-04: 序盤の普通の小型雑魚は上限まで(初期の黒剣士の前攻撃1段目で1発。DifficultyTuning.CapSmallHp)。「敵が硬くなる」カードはその後に掛ける
         int hp = DifficultyTuning.CapSmallHp(Mathf.Max(1, Mathf.RoundToInt(CurrentEnemyHp * Mathf.Max(0.01f, hpMultiplier) * tune)), hpMultiplier, CurrentDistance);

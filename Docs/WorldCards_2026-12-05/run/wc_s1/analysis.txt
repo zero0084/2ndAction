@@ -1,0 +1,35 @@
+== wc_s1: OK
+  PASS HOST の合算 = 期待値(独立の計算): 34/34 回の記録が一致
+  PASS P1 は Alive → 合算から外さない(tracks tough_enemies9)
+  PASS P2 は Alive → 合算から外さない(tracks more_enemies3,tough_enemies9,fast_enemies5)
+    最後: sum=[more_enemies3,tough_enemies18,fast_enemies5] eff=[2.7, 0.3, 0.2, 0.0, 0.0] rew=[3.54, 1.15, 0, 0] contrib=2(model 2) tracks=[P1:tough_enemies9 P2:more_enemies3,tough_enemies9,fast_enemies5]
+  PASS 寄与している人数 2 = 2
+  PASS p2_join.log: HOST と同じ世界の値 29/29
+  PASS P2 確かめられない増加: 1 回とも +1 Lv、間隔 []
+    受け付けた寄与: {'host': 1, 'start': 1, 'unverified': 1, 'choice': 2}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(28 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(28 体)
+  PASS p2_join.log: HOST と同じ敵の最大 HP 97/97
+  PASS probe 0 maxHp 19 = 出た時の敵HP 19 (hpMul 1)
+  PASS probe 1 maxHp 70 = 出た時の敵HP 70 (hpMul 3.7)
+  PASS P1 kill 0: MILE 倍率 0.5000 = (自分 1.0 + 世界 0.0) / 2人
+  PASS P1 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 2)
+  PASS P1 kill 1: MILE 倍率 1.8500 = (自分 1.0 + 世界 2.7) / 2人
+  PASS P1 kill 1: 世界の報酬が付いた撃破 2 (stamp [2.7, 0.9, 0.0], 分配 2)
+  PASS P1 kill 1: EXP 28.5 = 基本 15.000 × 曲線(0.0+0.9) 28.500
+  PASS P1 kill 2: MILE 倍率 2.2700 = (自分 1.0 + 世界 3.54) / 2人
+  PASS P1 kill 2: 世界の報酬が付いた撃破 2 (stamp [3.54, 1.15, 0.0], 分配 2)
+  PASS P1 kill 2: EXP 32.25 = 基本 15.000 × 曲線(0.0+1.15) 32.250
+  PASS P2 kill 0: MILE 倍率 0.5000 = (自分 1.0 + 世界 0.0) / 2人
+  PASS P2 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 2)
+  PASS P2 kill 1: MILE 倍率 1.8500 = (自分 1.0 + 世界 2.7) / 2人
+  PASS P2 kill 1: 世界の報酬が付いた撃破 2 (stamp [2.7, 0.9, 0.0], 分配 2)
+  PASS P2 kill 1: EXP 28.5 = 基本 15.000 × 曲線(0.0+0.9) 28.500
+  PASS P2 kill 2: MILE 倍率 2.2700 = (自分 1.0 + 世界 3.54) / 2人
+  PASS P2 kill 2: 世界の報酬が付いた撃破 2 (stamp [3.54, 1.15, 0.0], 分配 2)
+  PASS P2 kill 2: EXP 32.25 = 基本 15.000 × 曲線(0.0+1.15) 32.250
+    p1_host.log: ボスのいない記録 35 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p2_join.log: ボスのいない記録 36 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+  PASS cap a: living 42 nearFront 2 held=False (期待 False) 先頭で許可=1 全体上限=0
+  PASS cap b: living 58 nearFront 38 held=True (期待 True) 先頭で許可=0 全体上限=0
+  PASS cap c: living 64 nearFront 38 held=True (期待 True) 先頭で許可=0 全体上限=1

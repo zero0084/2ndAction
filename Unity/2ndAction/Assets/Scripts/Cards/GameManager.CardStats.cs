@@ -48,6 +48,7 @@ public partial class GameManager
         secondWindReadyDistance = 0f; lastChanceArmed = true; lastChanceUsedAt = -999f;
         CardInvincibleUntil = -1f;
         ChallengeSystem.ResetRun();
+        WorldEffects.ResetRun(); // 2026-12-05 世界共有カード(マルチの合算)
         MapCardsResetRun(); // 2026-11-06 マップ専用カード(血の盾 / 1ランに1回 / 撃破の数 / 間隔)
         CardWeapons.ResetRun(); CardDefense.ResetRun(); // 2026-12-01 カード200枚化(弾/回る刃/印/貯め)
         if (PlayerController.Instance != null) PlayerController.Instance.ResetCardFactors();
@@ -203,9 +204,13 @@ public partial class GameManager
             // FINAL EVOLUTION(2026-10-05): ACTIVE の能力は、そのカード自身の効果(マイナスの効果も)を ×amplify。枠/曲線/上限はこの先でそのまま通る
             float amp = FinalEvolution.Amplify(c.cardId);
             if (MapCardRules.SoloOnly(c.cardId) && MapCardRules.Multiplayer) continue; // 2026-11-06: マルチでは効かない(キャラカード等で持っていても)
+            // 2026-12-05 世界共有カード: マルチでは、世界の値(敵HP/出現/行動/精鋭/ボスHP)と世界の報酬(MILE/EXP)を自分の合計に入れない。
+            //  HOST が全員分を合算して世界へ(WorldEffects)、報酬は強化された敵に付いて倒した人へ。個人の効果(GREED の移動速度など)は今まで通り
+            bool worldCard = MapCardRules.Multiplayer && WorldCards.IsWorldCard(c.cardId);
             foreach (var e in c.effects)
             {
                 if (e.type == EffectType.SacrificeHearts) continue;
+                if (worldCard && (WorldCards.TryStat(e.type, out _) || WorldCards.IsWorldReward(e.type))) continue;
                 float amount = CardRules.Scale(e.scaling, e.value, effLv) * amp;
                 // 2026-10-11: ATTACK UP の高い Lv の伸び(BalanceTuning)。Lv1〜3 は同じ
                 if (BalanceTuning.AttackUpHighLevel && c.cardId == "attack_up" && e.type == EffectType.AttackPct && e.scaling == CardScaling.PerLevel)
@@ -523,8 +528,8 @@ public partial class GameManager
     //   距離の EXP  = 全体(EXP UP / LEVEL BREAK / LONG HAUL / THE LONG ROAD / ONE MORE MILE / MONSTER RUSH / EXP CONVERTER)+ 距離(PATHFINDER)
     //   撃破の EXP  = 全体 + 撃破/ボス/BONUS(EXPERIENCE BURST / TOUGH ENEMIES / FAST ENEMIES / HORDE)
     //   以前は「全体」と「距離/撃破」を掛け合わせていた(2枚目以降が掛け算で伸びた)。今は足し算 → 曲線で、取得順でも変わらない
-    public float ExpBucketDistance => Card.Get(EffectType.ExpGain) + Card.Get(EffectType.DistanceExpPct) + FinalEvolution.ExpBucketBonus + CardRewards.HorizonBonus(this); // FINAL EVOLUTION(EXP UP)も同じ枠 → 曲線。2026-11-06 HORIZON も
-    public float ExpBucketKill => Card.Get(EffectType.ExpGain) + Card.Get(EffectType.KillExpPct) + FinalEvolution.ExpBucketBonus + CardRewards.HorizonBonus(this);
+    public float ExpBucketDistance => Card.Get(EffectType.ExpGain) + WorldEffects.ExpGainNow + Card.Get(EffectType.DistanceExpPct) + FinalEvolution.ExpBucketBonus + CardRewards.HorizonBonus(this); // FINAL EVOLUTION(EXP UP)も同じ枠 → 曲線。2026-11-06 HORIZON も
+    public float ExpBucketKill => Card.Get(EffectType.ExpGain) + WorldEffects.ExpGainNow + Card.Get(EffectType.KillExpPct) + FinalEvolution.ExpBucketBonus + CardRewards.HorizonBonus(this);
     public float ExpMultDistance => CardRules.ExpMultiplier(ExpBucketDistance);
     public float ExpMultKill => CardRules.ExpMultiplier(ExpBucketKill);
     float KillExpScale => ExpMultKill;

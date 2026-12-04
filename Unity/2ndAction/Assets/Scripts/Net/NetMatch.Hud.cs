@@ -49,7 +49,7 @@ public partial class NetMatch
 
     void OnGUI()
     {
-        LastPartyRowsDrawn = 0; LastPartyHudRect = Rect.zero; LastRevivePanelRect = Rect.zero; LastRankRect = Rect.zero;
+        LastPartyRowsDrawn = 0; LastPartyHudRect = Rect.zero; LastRevivePanelRect = Rect.zero; LastRankRect = Rect.zero; LastWorldLineRect = Rect.zero; LastWorldDetailRect = Rect.zero;
         if (!Active || !NetRunLauncher.IsMultiplayerRun) return;
         GameManager gm = GameManager.Instance;
         if (gm == null || !gm.HasStarted || gm.IsGameOver) return;
@@ -74,6 +74,7 @@ public partial class NetMatch
             }
             rowsTmp.Sort((a, b) => a.Pn.CompareTo(b.Pn));
             if (rowsTmp.Count > 0) DrawPartyHud(rowsTmp, local, front, k, all);
+            DrawWorldDetail(k, gm.PauseMenuOpen); // 2026-12-05 WORLD EFFECT の詳細(タップ / 一時停止の間)
         }
 
         // ② 自分が DOWN(CO-OP): 長押しで復活(どの HUD の設定でも出す)
@@ -102,10 +103,11 @@ public partial class NetMatch
         // 2026-11-28 依頼②: 見出しの下に自分の順位と先頭との差(走りながら読めるよう太字で少し大きく)。欄の中の1行なので他の HUD と重ならない
         var rank = ComputeRank();
         float rankH = rank.Valid ? 22f * k : 0f;
-        float h = pad * 2f + headH + rankH + rows.Count * rowH;
+        float worldH = WorldLineHeight(k); // 2026-12-05 世界共有カード(WORLD EFFECT の 1 行)
+        float h = pad * 2f + headH + rankH + rows.Count * rowH + worldH;
         // 画面の下に収まらない時は行を詰める(8人 + 縦の小さい画面)
         float maxH = Screen.height - StableSafeArea.Rect.y - a.y - 120f * k;
-        if (h > maxH && maxH > 0f) { rowH = Mathf.Max(15f * k, (maxH - pad * 2f - headH - rankH) / rows.Count); h = pad * 2f + headH + rankH + rows.Count * rowH; }
+        if (h > maxH && maxH > 0f) { rowH = Mathf.Max(15f * k, (maxH - pad * 2f - headH - rankH - worldH) / rows.Count); h = pad * 2f + headH + rankH + rows.Count * rowH + worldH; }
         Rect panel = new Rect(a.x, a.y, w, h);
         LastPartyHudRect = panel; LastPartyRowsDrawn = rows.Count;
         HudStyle.Panel(panel, 0.5f);
@@ -193,6 +195,7 @@ public partial class NetMatch
             GUI.color = keep;
             y += rowH;
         }
+        if (worldH > 0f) DrawWorldLine(new Rect(panel.x + pad, y, w - pad * 2f, worldH), k);
     }
 
     // 自分が DOWN の間: 長押しの欄(欄全体がボタン)。FRONT と HP の移り方、出来ない時は理由

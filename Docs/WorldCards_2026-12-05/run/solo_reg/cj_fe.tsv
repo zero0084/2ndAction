@@ -1,0 +1,30 @@
+id	ready	activated	fe_run_secs	fe_real_secs	remaining_at_start	active_diff	after_diff	offerAllowed
+exp_up	True	True	60.09	10.1	60.0	exp=3.1 expKillMul=3.1		True
+greed	True	True	60.09	10.1	60.0			True
+more_enemies	True	True	60.09	10.1	60.0	mile=1.54 spawn=2.8		True
+executioner	True	True	60.09	10.1	60.0	mile=3.7		True
+treasure_hunter	True	True	60.09	10.1	60.0	bossMile=2.8 treasure=5.4 distMile=0.9		True
+mob_killer	True	True	60.09	10.1	60.0	mob=0.9 mile=2.8		True
+tough_enemies	True	True	60.09	10.1	60.0	expKillMul=1.9 expKill=0.9 mile=3.7 enemyHp=3.7		True
+fast_enemies	True	True	60.09	10.1	60.0	expKillMul=1.81 expKill=0.81 mile=3.43 action=1.6		True
+long_haul	True	True	60.09	10.1	60.0	hearts=10.4 exp=3.115 expKillMul=3.115		True
+monster_rush	True	True	60.09	10.1	60.0	exp=3.25 expKillMul=3.25 spawn=2.8		True
+elite_enemies	True	True	60.09	10.1	60.0	mile=6.4 elite=0.4		True
+horde	True	True	60.09	10.1	60.0	expKillMul=1.81 expKill=0.81 mile=1.81 spawn=3.43		True
+boss_challenge	True	True	60.09	10.1	60.0	bossMile=8.2 bossHp=2.8		True
+level_break	True	True	60.09	10.1	60.0	exp=4.222 expKillMul=4.222		True
+experience_burst	True	True	60.09	10.1	60.0	expKillMul=5.842 expKill=12.96		True
+exp_converter	True	True	60.09	10.1	60.0	mile=6.4		True
+hell_mode	True	True	60.09	10.1	60.0	mile=9.1 bossMile=5.86 spawn=2.296 enemyHp=2.944 action=1.6		True
+boss_rush	True	True	60.09	10.1	60.0	bossMile=10 fx.BossRushLevel=18		True
+wanted	True	True	60.09	10.1	60.0	mile=6.67 fx.WantedLevel=16.2		True
+one_more_mile	True	True	60.09	10.1	60.0	exp=3.34 expKillMul=3.34 mile=8.2 bossMile=8.2		True
+no_turning_back	True	True	60.09	10.1	60.0	kmhCap=146.8 mile=1.4 spawn=2.44		True
+the_long_road	True	True	60.09	10.1	60.0	hearts=13 exp=4.402 expKillMul=4.402		True
+pandemonium	True	True	60.09	10.1	60.0	mile=9.64 bossMile=9.64 spawn=2.728 enemyHp=3.16 bossHp=2.44 action=1.6 elite=0.288		True
+boss_pay	True	True	60.09	10.1	60.0	bossMile=2.56		True
+danger_bounty	True	True	60.09	10.1	60.0	expKillMul=2.3 expKill=1.3 mile=2.95 fx.DangerBountyLevel=13		True
+sky_siege	True	True	60.09	10.1	60.0	expKillMul=2.875 expKill=1.95 mile=2.04 fx.SkySiegeLevel=13		True
+crossroads	True	True	60.09	10.1	60.0	exp=2.04 expKillMul=2.04 mile=2.56 fx.CrossroadsLevel=13		True
+high_stakes	True	True	60.09	10.1	60.0	bossMile=5.55 fx.BossExpPct=1.95 fx.HighStakesLevel=13		True
+last_gamble	True	True	60.09	10.1	60.0	exp=3.2 expKillMul=3.2 mile=5.333 bossMile=5.333 spawn=1.217 fx.LastGambleLevel=1.444		True

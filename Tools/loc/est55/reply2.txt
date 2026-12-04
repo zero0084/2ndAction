@@ -1,0 +1,200 @@
+11430	[id]	Hadiah untuk yang mengalahkan musuh yang diperkuat (dibagi dalam CO-OP).
+11431	[id]	Lv kartu dunia semua pemain dijumlahkan untuk memperkuat musuh.
+11432	[id]	HP musuh
+11433	[id]	Frekuensi kemunculan musuh
+11434	[id]	Kecepatan musuh
+11435	[id]	Peluang kemunculan elite
+11436	[id]	HP bos
+11437	[id]	MILE dari mengalahkan musuh +{0}%
+11438	[id]	EXP dari mengalahkan musuh +{0}%
+11439	[id]	MILE dari mengalahkan bos +{0}%
+11440	[id]	EXP didapat +{0}% (hanya saat kemunculan musuh aktif)
+11441	[id]	Terhenti
+11442	[id]	Dikecualikan
+11443	[id]	Tidak ada pemain yang memiliki kartu dunia
+11444	[id]	Multiplayer: Lv kartu dunia semua pemain dijumlahkan untuk memperkuat musuh. Hadiah untuk yang mengalahkan musuh (dibagi dalam CO-OP)
+11445	[id]	Total
+11446	[id]	Efektif
+11447	[id]	Kartu dunia tiap pemain
+11448	[id]	Penguatan dunia (Multiplayer)
+11449	[id]	Ketuk untuk menutup
+11430	[it]	Ricompense a chi sconfigge i nemici potenziati (condivise in CO-OP).
+11431	[it]	I Lv delle carte del mondo di tutti si sommano per potenziare i nemici.
+11432	[it]	HP dei nemici
+11433	[it]	Frequenza dei nemici
+11434	[it]	Velocità dei nemici
+11435	[it]	Probabilità di élite
+11436	[it]	HP del boss
+11437	[it]	MILE da uccisioni di nemici +{0}%
+11438	[it]	EXP da uccisioni di nemici +{0}%
+11439	[it]	MILE da uccisioni di boss +{0}%
+11440	[it]	EXP ottenuta +{0}% (solo durante la comparsa dei nemici)
+11441	[it]	Sospeso
+11442	[it]	Escluso
+11443	[it]	Nessun giocatore possiede carte del mondo
+11444	[it]	Multigiocatore: i Lv delle carte del mondo di tutti si sommano e potenziano i nemici. Ricompense a chi li sconfigge (condivise in CO-OP)
+11445	[it]	Somma
+11446	[it]	Effettivo
+11447	[it]	Carte del mondo per giocatore
+11448	[it]	Potenziamento del mondo (Multigiocatore)
+11449	[it]	Tocca per chiudere
+11430	[km]	រង្វាន់បានទៅអ្នកដែលកម្ចាត់សត្រូវដែលបានពង្រឹង (ចែកគ្នាក្នុង CO-OP)។
+11431	[km]	Lv នៃកាតពិភពលោករបស់អ្នកលេងទាំងអស់ត្រូវបានបូកដើម្បីពង្រឹងសត្រូវ។
+11432	[km]	HP សត្រូវ
+11433	[km]	ភាពញឹកញាប់នៃការលេចឡើងរបស់សត្រូវ
+11434	[km]	ល្បឿនសត្រូវ
+11435	[km]	អត្រាលេចឡើងនៃសត្រូវឆ្នើម
+11436	[km]	HP បូស
+11437	[km]	MILE ពីការសម្លាប់សត្រូវ +{0}%
+11438	[km]	EXP ពីការសម្លាប់សត្រូវ +{0}%
+11439	[km]	MILE ពីការសម្លាប់បូស +{0}%
+11440	[km]	EXP ទទួលបាន +{0}% (តែពេលសត្រូវបន្តលេចឡើង)
+11441	[km]	ផ្អាក
+11442	[km]	មិនរាប់បញ្ចូល
+11443	[km]	គ្មានអ្នកលេងណាមានកាតពិភពលោកទេ
+11444	[km]	លេងច្រើននាក់៖ បូក Lv កាតពិភពលោករបស់អ្នកលេងទាំងអស់ដើម្បីពង្រឹងសត្រូវ។ រង្វាន់បានទៅអ្នកកម្ចាត់សត្រូវ (ចែកគ្នាក្នុង CO-OP)
+11445	[km]	សរុប
+11446	[km]	ពិតប្រាកដ
+11447	[km]	កាតពិភពលោករបស់អ្នកលេងម្នាក់ៗ
+11448	[km]	ការពង្រឹងពិភពលោក (លេងច្រើននាក់)
+11449	[km]	ប៉ះដើម្បីបិទ
+11430	[ko]	보상은 강화된 적을 처치한 플레이어에게 지급(CO-OP에서는 분배).
+11431	[ko]	모든 플레이어의 세계 카드 Lv를 합산해 적을 강화합니다.
+11432	[ko]	적의 HP
+11433	[ko]	적 출현 빈도
+11434	[ko]	적의 행동 속도
+11435	[ko]	정예 출현율
+11436	[ko]	보스의 HP
+11437	[ko]	적 처치 MILE +{0}%
+11438	[ko]	적 처치 EXP +{0}%
+11439	[ko]	보스 처치 MILE +{0}%
+11440	[ko]	획득 EXP +{0}%(적 출현 중에만)
+11441	[ko]	중지
+11442	[ko]	제외
+11443	[ko]	세계 카드를 보유한 플레이어가 없습니다
+11444	[ko]	멀티: 모든 플레이어의 세계 카드 Lv를 합산해 적을 강화. 보상은 처치한 플레이어에게 지급(CO-OP에서는 분배)
+11445	[ko]	합산
+11446	[ko]	실제
+11447	[ko]	플레이어별 세계 카드
+11448	[ko]	세계 강화(멀티)
+11449	[ko]	탭하여 닫기
+11430	[lo]	ລາງວັນເປັນຂອງຜູ້ທີ່ກຳຈັດສັດຕູທີ່ຖືກເສີມພະລັງ (ແບ່ງກັນໃນ CO-OP).
+11431	[lo]	ລວມ Lv ຂອງກາດໂລກຈາກຜູ້ຫຼິ້ນທຸກຄົນເພື່ອເສີມພະລັງສັດຕູ.
+11432	[lo]	HP ຂອງສັດຕູ
+11433	[lo]	ຄວາມຖີ່ການປາກົດຂອງສັດຕູ
+11434	[lo]	ຄວາມໄວຂອງສັດຕູ
+11435	[lo]	ອັດຕາປາກົດຂອງສັດຕູຊັ້ນຍອດ
+11436	[lo]	HP ຂອງບອສ
+11437	[lo]	MILE ລົ້ມສັດຕູ +{0}%
+11438	[lo]	EXP ລົ້ມສັດຕູ +{0}%
+11439	[lo]	MILE ລົ້ມບອສ +{0}%
+11440	[lo]	EXP ທີ່ໄດ້ຮັບ +{0}% (ສະເພາະເວລາສັດຕູຍັງປາກົດຕໍ່ເນື່ອງ)
+11441	[lo]	ຢຸດຊົ່ວຄາວ
+11442	[lo]	ບໍ່ລວມ
+11443	[lo]	ບໍ່ມີຜູ້ຫຼິ້ນຄົນໃດມີກາດໂລກ
+11444	[lo]	ຫຼິ້ນຫຼາຍຄົນ: ລວມ Lv ກາດໂລກຂອງທຸກຄົນເພື່ອເສີມພະລັງສັດຕູ. ລາງວັນເປັນຂອງຜູ້ກຳຈັດສັດຕູ (ແບ່ງກັນໃນ CO-OP)
+11445	[lo]	ລວມ
+11446	[lo]	ຕົວຈິງ
+11447	[lo]	ກາດໂລກຂອງຜູ້ຫຼິ້ນແຕ່ລະຄົນ
+11448	[lo]	ການເສີມພະລັງໂລກ (ຫຼິ້ນຫຼາຍຄົນ)
+11449	[lo]	ແຕະເພື່ອປິດ
+11430	[ms]	Ganjaran untuk yang menewaskan musuh diperkukuh (dikongsi dalam CO-OP).
+11431	[ms]	Lv kad dunia semua pemain dijumlahkan untuk menguatkan musuh.
+11432	[ms]	HP musuh
+11433	[ms]	Kekerapan kemunculan musuh
+11434	[ms]	Kelajuan musuh
+11435	[ms]	Kadar kemunculan elit
+11436	[ms]	HP bos
+11437	[ms]	MILE menewaskan musuh +{0}%
+11438	[ms]	EXP menewaskan musuh +{0}%
+11439	[ms]	MILE menewaskan bos +{0}%
+11440	[ms]	EXP diperoleh +{0}% (hanya semasa kemunculan musuh aktif)
+11441	[ms]	Terhenti
+11442	[ms]	Dikecualikan
+11443	[ms]	Tiada pemain memiliki kad dunia
+11444	[ms]	Multiplayer: Lv kad dunia semua pemain dijumlahkan untuk menguatkan musuh. Ganjaran untuk yang menewaskan musuh (dikongsi dalam CO-OP)
+11445	[ms]	Jumlah
+11446	[ms]	Berkesan
+11447	[ms]	Kad dunia setiap pemain
+11448	[ms]	Penguatan dunia (Multiplayer)
+11449	[ms]	Ketik untuk menutup
+11430	[my]	အားမြှင့်ထားသော ရန်သူကို အနိုင်ယူသူက ဆုလာဘ်ရမည် (CO-OP တွင် မျှဝေသည်)။
+11431	[my]	ကစားသူအားလုံး၏ ကမ္ဘာကတ် Lv ကို ပေါင်း၍ ရန်သူများကို အားမြှင့်သည်။
+11432	[my]	ရန်သူ HP
+11433	[my]	ရန်သူပေါ်လာနှုန်း
+11434	[my]	ရန်သူအမြန်နှုန်း
+11435	[my]	အဆင့်မြင့်ရန်သူ ပေါ်လာနှုန်း
+11436	[my]	ဘော့စ် HP
+11437	[my]	ရန်သူနိုင် MILE +{0}%
+11438	[my]	ရန်သူနိုင် EXP +{0}%
+11439	[my]	ဘော့စ်နိုင် MILE +{0}%
+11440	[my]	ရ EXP +{0}% (ရန်သူများ ဆက်လက်ပေါ်လာချိန်၌သာ)
+11441	[my]	ရပ်ထား
+11442	[my]	မပါဝင်
+11443	[my]	ကမ္ဘာကတ်ရှိသော ကစားသူမရှိပါ
+11444	[my]	ကစားသူအများ: အားလုံး၏ ကမ္ဘာကတ် Lv ကို ပေါင်း၍ ရန်သူများကို အားမြှင့်သည်။ အနိုင်ယူသူက ဆုလာဘ်ရမည် (CO-OP တွင် မျှဝေသည်)
+11445	[my]	စုစုပေါင်း
+11446	[my]	အမှန်
+11447	[my]	ကစားသူတစ်ဦးစီ၏ ကမ္ဘာကတ်များ
+11448	[my]	ကမ္ဘာအားမြှင့်မှု (ကစားသူအများ)
+11449	[my]	ပိတ်ရန် နှိပ်ပါ
+11430	[pl]	Nagrody dla pokonującego wzmocnionych wrogów (dzielone w CO-OP).
+11431	[pl]	Lv kart świata wszystkich graczy sumują się i wzmacniają wrogów.
+11432	[pl]	HP wrogów
+11433	[pl]	Częstotliwość pojawiania się wrogów
+11434	[pl]	Szybkość wrogów
+11435	[pl]	Szansa na elitę
+11436	[pl]	HP bossa
+11437	[pl]	MILE za pokonanie wrogów +{0}%
+11438	[pl]	EXP za pokonanie wrogów +{0}%
+11439	[pl]	MILE za pokonanie bossa +{0}%
+11440	[pl]	Zdobywany EXP +{0}% (tylko przy aktywnym pojawianiu się wrogów)
+11441	[pl]	Wstrzymane
+11442	[pl]	Wyłączony
+11443	[pl]	Żaden gracz nie ma kart świata
+11444	[pl]	Tryb wieloosobowy: Lv kart świata wszystkich graczy sumują się i wzmacniają wrogów. Nagrody dla pokonującego wrogów (dzielone w CO-OP)
+11445	[pl]	Suma
+11446	[pl]	Efektywne
+11447	[pl]	Karty świata każdego gracza
+11448	[pl]	Wzmocnienie świata (tryb wieloosobowy)
+11449	[pl]	Dotknij, aby zamknąć
+11430	[pt-BR]	Recompensas para quem derrota inimigos fortalecidos (divididas no CO-OP).
+11431	[pt-BR]	Os Lv das cartas do mundo de todos são somados para fortalecer os inimigos.
+11432	[pt-BR]	HP dos inimigos
+11433	[pt-BR]	Frequência de surgimento dos inimigos
+11434	[pt-BR]	Velocidade dos inimigos
+11435	[pt-BR]	Chance de elites
+11436	[pt-BR]	HP do chefe
+11437	[pt-BR]	MILE por abates de inimigos +{0}%
+11438	[pt-BR]	EXP por abates de inimigos +{0}%
+11439	[pt-BR]	MILE por abates de chefes +{0}%
+11440	[pt-BR]	EXP obtida +{0}% (só enquanto surgem inimigos)
+11441	[pt-BR]	Pausado
+11442	[pt-BR]	Excluído
+11443	[pt-BR]	Nenhum jogador possui cartas do mundo
+11444	[pt-BR]	Multijogador: Os Lv das cartas do mundo de todos são somados para fortalecer os inimigos. Recompensas para quem os derrota (divididas no CO-OP)
+11445	[pt-BR]	Soma
+11446	[pt-BR]	Efetivo
+11447	[pt-BR]	Cartas do mundo por jogador
+11448	[pt-BR]	Fortalecimento do mundo (Multijogador)
+11449	[pt-BR]	Toque para fechar
+11430	[ro]	Recompensele revin celui care învinge inamicii întăriți (se împart în CO-OP).
+11431	[ro]	Lv cărților lumii de la toți jucătorii se adună pentru a întări inamicii.
+11432	[ro]	HP inamici
+11433	[ro]	Frecvența apariției inamicilor
+11434	[ro]	Viteza inamicilor
+11435	[ro]	Șansă de apariție a elitelor
+11436	[ro]	HP boss
+11437	[ro]	MILE din învingerea inamicilor +{0}%
+11438	[ro]	EXP din învingerea inamicilor +{0}%
+11439	[ro]	MILE din învingerea bossului +{0}%
+11440	[ro]	EXP obținut +{0}% (doar cât timp apar inamici)
+11441	[ro]	Suspendat
+11442	[ro]	Exclus
+11443	[ro]	Niciun jucător nu are cărți ale lumii
+11444	[ro]	Multiplayer: Lv cărților lumii de la toți jucătorii se adună pentru a întări inamicii. Recompensele revin celui care îi învinge (se împart în CO-OP)
+11445	[ro]	Sumă
+11446	[ro]	Efectiv
+11447	[ro]	Cărțile lumii fiecărui jucător
+11448	[ro]	Întărirea lumii (Multiplayer)
+11449	[ro]	Atinge pentru a închide

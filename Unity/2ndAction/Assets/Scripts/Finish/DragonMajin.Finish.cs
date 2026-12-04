@@ -21,7 +21,7 @@ public partial class DragonController
         {
             finishRewarded = true; bossDefeatRegistered = true;
             RewardLedger.BossTag = RewardLedger.Tag(this, name);
-            if (!NetCombat.RouteBossDefeatReward(NetId) && GameManager.Instance != null) GameManager.Instance.RegisterBossDefeat(mileReward, RunRewards.BossExpFraction(rewardClass));
+            if (!NetCombat.RouteBossDefeatReward(NetId) && GameManager.Instance != null) GameManager.Instance.RegisterBossDefeat(mileReward, RunRewards.BossExpFraction(rewardClass), true, WorldEffects.StampOf(this));
         }
         BossFinish.ClearBossHazards();
         float h = sr != null ? sr.bounds.size.y : 3f;
@@ -72,7 +72,7 @@ public partial class MajinController
         {
             finishRewarded = true; bossDefeatRegistered = true;
             RewardLedger.BossTag = RewardLedger.Tag(this, name);
-            if (!NetCombat.RouteBossDefeatReward(NetId) && GameManager.Instance != null) GameManager.Instance.RegisterBossDefeat(mileReward, RunRewards.BossExpFraction(RunRewards.BossClass.Mid));
+            if (!NetCombat.RouteBossDefeatReward(NetId) && GameManager.Instance != null) GameManager.Instance.RegisterBossDefeat(mileReward, RunRewards.BossExpFraction(RunRewards.BossClass.Mid), true, WorldEffects.StampOf(this));
         }
         BossFinish.ClearBossHazards();
         float h = sr != null ? sr.bounds.size.y : 3f;

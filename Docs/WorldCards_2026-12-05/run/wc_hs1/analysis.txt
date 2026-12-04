@@ -1,0 +1,14 @@
+== wc_hs1: OK
+  PASS HOST の合算 = 期待値(独立の計算): 36/36 回の記録が一致
+  PASS P1 は Alive → 合算から外さない(tracks elite_enemies9,pandemonium9)
+  PASS P2 は Alive → 合算から外さない(tracks more_enemies3,tough_enemies9,fast_enemies6,horde9)
+    最後: sum=[more_enemies3,tough_enemies9,fast_enemies6,elite_enemies9,horde9,pandemonium9] eff=[2.7, 1.5, 0.645, 0.4, 0.9] rew=[10.451, 0.919, 5.4, 0] contrib=2(model 2) tracks=[P1:elite_enemies9,pandemonium9 P2:more_enemies3,tough_enemies9,fast_enemies6,horde9]
+  PASS 寄与している人数 2 = 2
+  PASS p2_join.log: HOST と同じ世界の値 32/32
+  PASS P2 確かめられない増加: 3 回とも +1 Lv、間隔 [8.0, 8.0]
+    受け付けた寄与: {'host': 2, 'start': 2, 'choice': 1, 'unverified': 3}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(118 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(118 体)
+  PASS p2_join.log: HOST と同じ敵の最大 HP 444/444
+    p1_host.log: ボスのいない記録 36 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p2_join.log: ボスのいない記録 36 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)

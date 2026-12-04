@@ -79,6 +79,7 @@ public partial class ReaperSisterBoss : WildBossBase
         b.bossName = data != null && !string.IsNullOrEmpty(data.displayName) ? data.displayName : name;
         b.maxHp = hp;
         b.mileReward = RunRewards.BossMile(800, 1f); // 2026-10-15: 基本 × 1.5(最後の相手)
+        WorldEffects.StampBoss(b); // 2026-12-05 世界の報酬(出した時の値)
         b.bodyHeight = data != null ? Mathf.Max(3.8f, data.heightWorld * 1.75f) : 4.2f; // 追ってきた時より大きく(最後に真正面から向き合う相手)
         b.slotIndex = slot;
         b.slotSpacing = 4.6f; // 2026-10-20: 三人同時で体が大きく重なっていた(3.6m)。正式な絵は横幅が広いので少し離す

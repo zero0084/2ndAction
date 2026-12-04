@@ -440,6 +440,8 @@ public static class GroundFactory
             shadowGO.transform.localPosition = new Vector3(0f, 0.02f, 0f);
         }
 
+        // 2026-12-05 世界共有カード: 出た時の世界の報酬を付ける(マルチの HOST だけ。ソロは空)
+        if (enemyController != null) { enemyController.WorldStamp = WorldEffects.CurrentStamp(); if (enemyController.WorldStamp.Any) WorldEffects.Stamped++; }
         // マルチプレイPhase 2 - HOSTでは共有エンティティとして登録する(シングルでは何もしない)。
         if (NetCombat.Authority)
         {

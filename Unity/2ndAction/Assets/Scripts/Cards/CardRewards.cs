@@ -50,6 +50,9 @@ public static class CardRewards
     static float L(GameManager gm, EffectType t) => gm != null ? Mathf.Max(0f, gm.Card.Get(t)) : 0f;
     static float L(EffectType t) => L(GameManager.Instance, t);
     public static bool Has(EffectType t) => L(t) > 0f;
+    // 2026-12-05 世界共有カード 第2段階: 危険の Lv はマルチでは全員の合算(WorldEffects、HOST が計算して JOIN へ)。ソロは自分のカードのまま
+    //  (マルチでは世界カードのリスクを自分の合計に入れないので、ここを通さないと代償が 0 になる)
+    static float WL(EffectType t) => WorldEffects.LevelOf(t, L(t));
 
     // ---------------------------------------------------------------- 倍率(報酬の経路から読む)
     public static int HorizonSteps(GameManager gm) => gm == null ? 0 : Mathf.Clamp(Mathf.FloorToInt(gm.MaxDistance / HorizonStepMeters), 0, HorizonMaxSteps);
@@ -87,11 +90,11 @@ public static class CardRewards
         return false;
     }
     // 高火力敵(DANGER BOUNTY)・空中雑魚(SKY SIEGE)・判断イベント(CROSSROADS)。読むのは DecisionEvents / EncounterDirector
-    public static float HeavyChanceBonus => (L(EffectType.DangerBountyLevel) > 0f ? DangerHeavyChance(L(EffectType.DangerBountyLevel)) : 0f) + MapCardRules.GambleHeavyBonus; // 2026-11-06 LAST GAMBLE +10%
-    public static float AirChanceBonus => L(EffectType.SkySiegeLevel) > 0f ? SkySiegeAirChance(L(EffectType.SkySiegeLevel)) : 0f;
-    public static float AirFormationMul => L(EffectType.SkySiegeLevel) > 0f ? SkySiegeFormationMul(L(EffectType.SkySiegeLevel)) : 1f;
-    public static float DecisionFromKm(float normalFromKm) { float lv = L(EffectType.CrossroadsLevel); return lv > 0f ? Mathf.Min(normalFromKm, CrossroadsFromKm(lv)) : normalFromKm; }
-    public static float DecisionGapMul { get { float lv = L(EffectType.CrossroadsLevel); return (lv > 0f ? CrossroadsGapMul(lv) : 1f) * MapCardRules.GambleGapMulNow; } } // 2026-11-06 LAST GAMBLE ×0.7
+    public static float HeavyChanceBonus => (WL(EffectType.DangerBountyLevel) > 0f ? DangerHeavyChance(WL(EffectType.DangerBountyLevel)) : 0f) + MapCardRules.GambleHeavyBonus; // 2026-11-06 LAST GAMBLE +10%
+    public static float AirChanceBonus => WL(EffectType.SkySiegeLevel) > 0f ? SkySiegeAirChance(WL(EffectType.SkySiegeLevel)) : 0f;
+    public static float AirFormationMul => WL(EffectType.SkySiegeLevel) > 0f ? SkySiegeFormationMul(WL(EffectType.SkySiegeLevel)) : 1f;
+    public static float DecisionFromKm(float normalFromKm) { float lv = WL(EffectType.CrossroadsLevel); return lv > 0f ? Mathf.Min(normalFromKm, CrossroadsFromKm(lv)) : normalFromKm; }
+    public static float DecisionGapMul { get { float lv = WL(EffectType.CrossroadsLevel); return (lv > 0f ? CrossroadsGapMul(lv) : 1f) * MapCardRules.GambleGapMulNow; } } // 2026-11-06 LAST GAMBLE ×0.7
 
     // ---------------------------------------------------------------- このランの数え
     static GameManager boundGm;

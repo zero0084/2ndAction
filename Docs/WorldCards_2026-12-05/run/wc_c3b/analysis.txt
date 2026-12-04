@@ -1,0 +1,40 @@
+== wc_c3b: OK
+  PASS HOST の合算 = 期待値(独立の計算): 28/28 回の記録が一致
+  PASS P1 は Alive → 合算から外さない(tracks monster_rush4,horde9)
+  PASS P2 は Down → 合算から外さない(tracks horde9)
+  PASS P3 は Out → 合算から外す(tracks x)
+    最後: sum=[monster_rush4,horde18] eff=[0.0, 1.5, 0.0, 0.0, 0.0] rew=[0.675, 0.675, 0, 0.6] contrib=2(model 2) tracks=[P1:monster_rush4,horde9 P2:horde9 P3:x]
+  PASS 寄与している人数 2 = 2
+  PASS p2_join.log: HOST と同じ世界の値 21/21
+  PASS p3_join.log: HOST と同じ世界の値 12/12
+    受け付けた寄与: {'host': 2, 'start': 3}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(8 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(8 体)
+  PASS p3_join.log: 出た後の敵の HP が変わらない(5 体)
+  PASS p2_join.log: HOST と同じ敵の最大 HP 55/55
+  PASS p3_join.log: HOST と同じ敵の最大 HP 27/27
+  PASS probe 0 maxHp 19 = 出た時の敵HP 19 (hpMul 1)
+  PASS probe 1 maxHp 45 = 出た時の敵HP 45 (hpMul 2.35)
+  PASS probe 2 maxHp 19 = 出た時の敵HP 19 (hpMul 1)
+  PASS P1 kill 0: MILE 倍率 0.3333 = (自分 1.0 + 世界 0.0) / 3人
+  PASS P1 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 3)
+  PASS P1 kill 1: MILE 倍率 1.0833 = (自分 1.0 + 世界 2.25) / 3人
+  PASS P1 kill 1: 世界の報酬が付いた撃破 3 (stamp [2.25, 1.35, 0.0], 分配 3)
+  PASS P1 kill 1: EXP 43.125 = 基本 15.000 × 曲線(0.6+1.35) 43.125
+  PASS P1 kill 2: MILE 倍率 0.8375 = (自分 1.0 + 世界 0.675) / 2人
+  PASS P1 kill 2: 世界の報酬が付いた撃破 1 (stamp [0.675, 0.675, 0.0], 分配 2)
+  PASS P1 kill 2: EXP 34.1249 = 基本 15.000 × 曲線(0.6+0.675) 34.125
+  PASS P2 kill 0: MILE 倍率 0.3333 = (自分 1.0 + 世界 0.0) / 3人
+  PASS P2 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 3)
+  PASS P2 kill 1: MILE 倍率 1.0833 = (自分 1.0 + 世界 2.25) / 3人
+  PASS P2 kill 1: 世界の報酬が付いた撃破 3 (stamp [2.25, 1.35, 0.0], 分配 3)
+  PASS P2 kill 1: EXP 43.125 = 基本 15.000 × 曲線(0.6+1.35) 43.125
+    INFO P2 kill 2: 撃破なし(Down のため。試験の想定どおり)
+  PASS P3 kill 0: MILE 倍率 0.3333 = (自分 1.0 + 世界 0.0) / 3人
+  PASS P3 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 3)
+  PASS P3 kill 1: MILE 倍率 1.0833 = (自分 1.0 + 世界 2.25) / 3人
+  PASS P3 kill 1: 世界の報酬が付いた撃破 3 (stamp [2.25, 1.35, 0.0], 分配 3)
+  PASS P3 kill 1: EXP 43.125 = 基本 15.000 × 曲線(0.6+1.35) 43.125
+    p1_host.log: ボスのいない記録 28 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p2_join.log: ボスのいない記録 28 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p3_join.log: ボスのいない記録 19 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)

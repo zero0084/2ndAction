@@ -2073,7 +2073,7 @@ public abstract partial class WildBossBase : MonoBehaviour, IBossBattleDebug
         defeatRegistered = true;
         if (NetPuppet) return; // JOINのパペット: 撃破報酬/ボス戦終了はHOSTとラストヒットの本人が処理する
         RewardLedger.BossTag = RewardLedger.Tag(this, bossName);
-        if (!NetCombat.RouteBossDefeatReward(NetId) && GameManager.Instance != null) GameManager.Instance.RegisterBossDefeat(mileReward, RunRewards.BossExpFraction(RewardClass)); // 2026-10-15: EXP は格ごとの割合(第2弾: 関門の役割)
+        if (!NetCombat.RouteBossDefeatReward(NetId) && GameManager.Instance != null) GameManager.Instance.RegisterBossDefeat(mileReward, RunRewards.BossExpFraction(RewardClass), true, WorldEffects.StampOf(this)); // 2026-10-15: EXP は格ごとの割合(第2弾: 関門の役割)
         if (DefeatOverride != null) { DefeatOverride(this); return; }
         if (BossManager.Instance != null) BossManager.Instance.OnWildBossDefeated(this);
     }

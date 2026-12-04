@@ -1433,7 +1433,7 @@ public partial class GameManager : MonoBehaviour
         UpdateCountdownSe();
         UpdateResumeGate(); // 中断セーブからの再開の準備時間(2026-10-03)
         UpdateResumeCountdownSe();
-        if (HasStarted && !IsGameOver) using (FrameCost.Scope("GM.Cards")) { UpdateCardRunState(); ChallengeSystem.Tick(); } // カードバランス v3(LAST CHANCE の再発動 / WANTED)
+        if (HasStarted && !IsGameOver) using (FrameCost.Scope("GM.Cards")) { UpdateCardRunState(); ChallengeSystem.Tick(); WorldEffects.Tick(); } // カードバランス v3(LAST CHANCE の再発動 / WANTED)
         if (HasStarted && !IsGameOver)
         {
             if (!EscapeConfirmed) RunLedger.Tick(Time.deltaTime); // 走っていた時間(止まっている間は 0。脱出の確定後の演出は数えない)
@@ -5790,7 +5790,8 @@ public partial class GameManager : MonoBehaviour
             CardId = card.cardId,
             Icon = card.icon,
             Title = card.cardName,
-            Description = card.DisplayDescription,
+            // 2026-12-05 世界共有カード: マルチでは「敵の強化は全員の合算・報酬は倒した人へ」の 1 行を足す(訳は行ごと)
+            Description = card.DisplayDescription + (MapCardRules.Multiplayer && WorldCards.IsWorldCard(card.cardId) ? "\n" + LocWorld.W(LocWorld.MpCardNote, "Multiplayer: every player's world-card Lv adds up to power up enemies. Rewards go to whoever defeats them (shared in CO-OP).") : ""),
             Rarity = card.rarity,
             LevelLine = stackLabel,
             Category = card.category,
@@ -7071,6 +7072,10 @@ public partial class GameManager : MonoBehaviour
             if (g.width > 0f && new Rect(g.x - 8f, g.y - 8f, g.width + 16f, g.height + 16f).Contains(p)) return true;
             foreach (var r in hud.ComboRects) if (new Rect(r.x - 8f, r.y - 8f, r.width + 16f, r.height + 16f).Contains(p)) return true;
         }
+        // 2026-12-05 WORLD EFFECT の行と詳細の板(マルチ)
+        Rect wl = NetMatch.LastWorldLineRect;
+        if (wl.width > 0f && new Rect(wl.x - 6f, wl.y - 6f, wl.width + 12f, wl.height + 12f).Contains(p)) return true;
+        if (NetMatch.WorldDetailOpen && NetMatch.LastWorldDetailRect.Contains(p)) return true;
         return false;
     }
 

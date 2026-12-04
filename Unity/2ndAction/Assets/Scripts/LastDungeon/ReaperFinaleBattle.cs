@@ -43,7 +43,7 @@ public class ReaperFinaleBattle : MonoBehaviour
 
     int Hp(int baseHp)
     {
-        float m = GameManager.Instance != null ? GameManager.Instance.BossHpMultiplier : 1f;
+        float m = WorldEffects.BossHpMul; // 2026-12-05: マルチは世界の合算
         m *= BossHpPlan.Multiplier(BossHpPlan.CurrentDistance); // 2026-10-02: 再設計案(開発版のみ)
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
         if (DebugHpOverride > 0) return DebugHpOverride;

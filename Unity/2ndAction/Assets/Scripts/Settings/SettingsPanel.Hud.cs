@@ -9,7 +9,7 @@ public partial class SettingsPanel
         HudPrefs.Item.Best, HudPrefs.Item.Distance, HudPrefs.Item.Speed, HudPrefs.Item.TakeHome,
         HudPrefs.Item.LevelExp, HudPrefs.Item.Hp, HudPrefs.Item.CharCards, HudPrefs.Item.Deck,
         HudPrefs.Item.BossHp, HudPrefs.Item.BreakGauge, HudPrefs.Item.Combo, HudPrefs.Item.FinalEvo,
-        HudPrefs.Item.Guide, HudPrefs.Item.Party,
+        HudPrefs.Item.Guide, HudPrefs.Item.Party, HudPrefs.Item.World,
     };
     public static string HudItemLabel(HudPrefs.Item it)
     {
@@ -29,6 +29,7 @@ public partial class SettingsPanel
             case HudPrefs.Item.FinalEvo: return "FINAL EVOLUTIONの残り時間";
             case HudPrefs.Item.Guide: return "操作ガイド・補助情報";
             case HudPrefs.Item.Party: return "マルチの参加者";
+            case HudPrefs.Item.World: return LocWorld.W(LocWorld.HudItem, "WORLD EFFECT (multiplayer)");
         }
         return it.ToString();
     }

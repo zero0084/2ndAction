@@ -1,0 +1,200 @@
+11430	[en]	Rewards go to whoever defeats boosted enemies (shared in CO-OP).
+11431	[en]	Everyone's World Card Lv are combined to strengthen enemies.
+11432	[en]	Enemy HP
+11433	[en]	Enemy encounter rate
+11434	[en]	Enemy speed
+11435	[en]	Elite Rate
+11436	[en]	Boss HP
+11437	[en]	Enemy Kill MILE +{0}%
+11438	[en]	Enemy Kill EXP +{0}%
+11439	[en]	Boss Kill MILE +{0}%
+11440	[en]	EXP Gain +{0}% (only while enemies spawn)
+11441	[en]	Paused
+11442	[en]	Excluded
+11443	[en]	No player has World Cards
+11444	[en]	Multiplayer: Everyone's World Card Lv combine to strengthen enemies. Rewards go to the killer (shared in CO-OP)
+11445	[en]	Sum
+11446	[en]	Effective
+11447	[en]	World Cards by Player
+11448	[en]	World Boost (Multiplayer)
+11449	[en]	Tap to close
+11430	[ar]	المكافآت لمن يهزم الأعداء المعززين (تُوزع في CO-OP).
+11431	[ar]	تُجمع قيم Lv لبطاقات العالم لدى الجميع لتقوية الأعداء.
+11432	[ar]	HP الأعداء
+11433	[ar]	تكرار ظهور الأعداء
+11434	[ar]	سرعة الأعداء
+11435	[ar]	معدل ظهور النخبة
+11436	[ar]	HP الزعيم
+11437	[ar]	MILE هزيمة الأعداء +{0}%
+11438	[ar]	EXP هزيمة الأعداء +{0}%
+11439	[ar]	MILE هزيمة الزعيم +{0}%
+11440	[ar]	EXP المكتسبة +{0}% (أثناء استمرار ظهور الأعداء فقط)
+11441	[ar]	متوقف
+11442	[ar]	مستبعد
+11443	[ar]	لا أحد يملك بطاقات العالم
+11444	[ar]	اللعب الجماعي: تُجمع قيم Lv لبطاقات العالم لدى الجميع لتقوية الأعداء. المكافآت لمن يهزمهم (تُوزع في CO-OP)
+11445	[ar]	المجموع
+11446	[ar]	الفعلي
+11447	[ar]	بطاقات العالم لكل لاعب
+11448	[ar]	تعزيز العالم (اللعب الجماعي)
+11449	[ar]	اضغط للإغلاق
+11430	[bn]	শক্তিশালী শত্রুকে যে হারায়, পুরস্কার তার (CO-OP-এ ভাগ হয়)।
+11431	[bn]	সবার বিশ্ব কার্ডের Lv যোগ করে শত্রুদের শক্তিশালী করা হয়।
+11432	[bn]	শত্রুর HP
+11433	[bn]	শত্রু আসার হার
+11434	[bn]	শত্রুর গতি
+11435	[bn]	এলিট আসার হার
+11436	[bn]	বসের HP
+11437	[bn]	শত্রু খতমের MILE +{0}%
+11438	[bn]	শত্রু খতমের EXP +{0}%
+11439	[bn]	বস খতমের MILE +{0}%
+11440	[bn]	পাওয়া EXP +{0}% (শত্রু আসা চলাকালীন)
+11441	[bn]	স্থগিত
+11442	[bn]	বাদ
+11443	[bn]	কারও কাছে বিশ্ব কার্ড নেই
+11444	[bn]	মাল্টিপ্লেয়ার: সবার বিশ্ব কার্ডের Lv যোগ করে শত্রু শক্তিশালী হয়। যে হারায়, পুরস্কার তার (CO-OP-এ ভাগ হয়)
+11445	[bn]	মোট
+11446	[bn]	কার্যকর
+11447	[bn]	প্রতি খেলোয়াড়ের বিশ্ব কার্ড
+11448	[bn]	বিশ্ব শক্তিবৃদ্ধি (মাল্টিপ্লেয়ার)
+11449	[bn]	বন্ধ করতে ট্যাপ করুন
+11430	[cs]	Odměnu získá ten, kdo porazí posílené nepřátele (v CO-OP se dělí).
+11431	[cs]	Lv karet světa všech hráčů se sčítají a posilují nepřátele.
+11432	[cs]	HP nepřátel
+11433	[cs]	Četnost výskytu nepřátel
+11434	[cs]	Rychlost nepřátel
+11435	[cs]	Šance na elitu
+11436	[cs]	HP bosse
+11437	[cs]	MILE ze zabití nepřátel +{0}%
+11438	[cs]	EXP ze zabití nepřátel +{0}%
+11439	[cs]	MILE za zabití bosse +{0}%
+11440	[cs]	Získané EXP +{0}% (jen při objevování nepřátel)
+11441	[cs]	Pozastaveno
+11442	[cs]	Vyřazeno
+11443	[cs]	Nikdo nemá karty světa
+11444	[cs]	Multiplayer: Lv karet světa všech hráčů se sčítají a posilují nepřátele. Odměnu získá ten, kdo je porazí (v CO-OP se dělí)
+11445	[cs]	Součet
+11446	[cs]	Efektivní
+11447	[cs]	Karty světa jednotlivých hráčů
+11448	[cs]	Posílení světa (multiplayer)
+11449	[cs]	Klepnutím zavřete
+11430	[de]	Belohnungen erhält, wer verstärkte Gegner besiegt (in CO-OP geteilt).
+11431	[de]	Die Lv aller Weltkarten werden addiert und verstärken die Gegner.
+11432	[de]	Gegner-HP
+11433	[de]	Gegnerhäufigkeit
+11434	[de]	Gegnertempo
+11435	[de]	Elite-Rate
+11436	[de]	Boss-HP
+11437	[de]	MILE aus Gegnersiegen +{0}%
+11438	[de]	EXP aus Gegnersiegen +{0}%
+11439	[de]	MILE aus Bosssiegen +{0}%
+11440	[de]	Erhaltene EXP +{0}% (nur bei aktivem Gegner-Spawn)
+11441	[de]	Pausiert
+11442	[de]	Ausgeschlossen
+11443	[de]	Niemand besitzt Weltkarten
+11444	[de]	Multiplayer: Die Lv aller Weltkarten werden addiert und verstärken Gegner. Belohnungen erhält derjenige, der sie besiegt (in CO-OP geteilt)
+11445	[de]	Summe
+11446	[de]	Effektiv
+11447	[de]	Weltkarten je Spieler
+11448	[de]	Weltverstärkung (Multiplayer)
+11449	[de]	Tippen zum Schließen
+11430	[es]	Las recompensas son para quien derrote a los enemigos reforzados (se reparten en CO-OP).
+11431	[es]	Se suman los Lv de las cartas del mundo de todos para reforzar a los enemigos.
+11432	[es]	HP de enemigos
+11433	[es]	Frecuencia de enemigos
+11434	[es]	Velocidad de enemigos
+11435	[es]	Tasa de élites
+11436	[es]	HP del jefe
+11437	[es]	MILE por derrotar enemigos +{0}%
+11438	[es]	EXP por derrotar enemigos +{0}%
+11439	[es]	MILE por derrotar jefes +{0}%
+11440	[es]	EXP obtenida +{0}% (solo mientras aparecen enemigos)
+11441	[es]	Pausado
+11442	[es]	Excluido
+11443	[es]	Nadie tiene cartas del mundo
+11444	[es]	Multijugador: Se suman los Lv de las cartas del mundo de todos para reforzar enemigos. Recompensas para quien los derrote (se reparten en CO-OP)
+11445	[es]	Suma
+11446	[es]	Efectivo
+11447	[es]	Cartas del mundo por jugador
+11448	[es]	Mejora del mundo (multijugador)
+11449	[es]	Toca para cerrar
+11430	[fa]	پاداش به کسی می‌رسد که دشمنان تقویت‌شده را شکست دهد (در CO-OP تقسیم می‌شود).
+11431	[fa]	Lv کارت‌های جهان همهٔ بازیکنان جمع می‌شود تا دشمنان قوی‌تر شوند.
+11432	[fa]	HP دشمنان
+11433	[fa]	دفعات ظهور دشمنان
+11434	[fa]	سرعت دشمنان
+11435	[fa]	نرخ ظهور نخبه
+11436	[fa]	HP باس
+11437	[fa]	MILE شکست دشمنان +{0}%
+11438	[fa]	EXP شکست دشمنان +{0}%
+11439	[fa]	MILE شکست باس +{0}%
+11440	[fa]	EXP دریافتی +{0}% (فقط هنگام ادامهٔ ظهور دشمنان)
+11441	[fa]	متوقف
+11442	[fa]	خارج
+11443	[fa]	هیچ‌کس کارت جهان ندارد
+11444	[fa]	چندنفره: Lv کارت‌های جهان همه جمع می‌شود تا دشمنان قوی‌تر شوند. پاداش برای شکست‌دهندهٔ آن‌هاست (در CO-OP تقسیم می‌شود)
+11445	[fa]	مجموع
+11446	[fa]	مؤثر
+11447	[fa]	کارت‌های جهان هر بازیکن
+11448	[fa]	تقویت جهان (چندنفره)
+11449	[fa]	برای بستن ضربه بزنید
+11430	[fil]	Sa tumalo sa pinalakas na kalaban ang gantimpala (hinahati sa CO-OP).
+11431	[fil]	Pinagsasama ang Lv ng World Card ng lahat para lumakas ang mga kalaban.
+11432	[fil]	HP ng Kalaban
+11433	[fil]	Dalas ng Paglitaw ng Kalaban
+11434	[fil]	Bilis ng Kalaban
+11435	[fil]	Tsansa ng Paglitaw ng Elite
+11436	[fil]	HP ng boss
+11437	[fil]	MILE sa Pagpatay ng Kalaban +{0}%
+11438	[fil]	EXP sa Pagpatay ng Kalaban +{0}%
+11439	[fil]	MILE sa Pagpatay ng Boss +{0}%
+11440	[fil]	Nakuhang EXP +{0}% (habang lumilitaw ang mga kalaban)
+11441	[fil]	Nakahinto
+11442	[fil]	Hindi-kasali
+11443	[fil]	Walang may World Card
+11444	[fil]	Multiplayer: Pinagsasama ang Lv ng World Card ng lahat para lumakas ang mga kalaban. Sa tumalo ang gantimpala (hinahati sa CO-OP)
+11445	[fil]	Kabuuan
+11446	[fil]	Epektibo
+11447	[fil]	World Card ng Bawat Player
+11448	[fil]	Pagpapalakas ng Mundo (Multiplayer)
+11449	[fil]	I-tap para isara
+11430	[fr]	Récompenses à celui qui élimine les ennemis renforcés (partagées en CO-OP).
+11431	[fr]	Les Lv des cartes du monde de tous les joueurs se cumulent pour renforcer les ennemis.
+11432	[fr]	HP des ennemis
+11433	[fr]	Fréquence des ennemis
+11434	[fr]	Vitesse des ennemis
+11435	[fr]	Taux d'élites
+11436	[fr]	HP du boss
+11437	[fr]	MILE d'éliminations d'ennemis +{0}%
+11438	[fr]	EXP d'éliminations d'ennemis +{0}%
+11439	[fr]	MILE d'éliminations de boss +{0}%
+11440	[fr]	EXP gagnée +{0}% (uniquement durant l'apparition des ennemis)
+11441	[fr]	Suspendu
+11442	[fr]	Exclu
+11443	[fr]	Personne ne possède de cartes du monde
+11444	[fr]	Multijoueur : les Lv des cartes du monde de tous se cumulent pour renforcer les ennemis. Récompenses à celui qui les élimine (partagées en CO-OP)
+11445	[fr]	Somme
+11446	[fr]	Effectif
+11447	[fr]	Cartes du monde par joueur
+11448	[fr]	Renforcement du monde (multijoueur)
+11449	[fr]	Toucher pour fermer
+11430	[hi]	मज़बूत दुश्मनों को हराने वाले को इनाम मिलता है (CO-OP में बाँटा जाता है)।
+11431	[hi]	सभी के विश्व कार्ड के Lv जोड़कर दुश्मनों को मज़बूत किया जाता है।
+11432	[hi]	दुश्मनों का HP
+11433	[hi]	दुश्मनों के आने की आवृत्ति
+11434	[hi]	दुश्मनों की गति
+11435	[hi]	एलीट आने की दर
+11436	[hi]	बॉस HP
+11437	[hi]	दुश्मन हराने का MILE +{0}%
+11438	[hi]	दुश्मन हराने का EXP +{0}%
+11439	[hi]	बॉस हराने का MILE +{0}%
+11440	[hi]	मिलने वाला EXP +{0}% (केवल दुश्मनों का आना जारी रहने पर)
+11441	[hi]	स्थगित
+11442	[hi]	बहिष्कृत
+11443	[hi]	किसी के पास विश्व कार्ड नहीं है
+11444	[hi]	मल्टीप्लेयर: सभी के विश्व कार्ड के Lv जोड़कर दुश्मन मज़बूत होते हैं। हराने वाले को इनाम (CO-OP में बाँटा जाता है)
+11445	[hi]	योग
+11446	[hi]	असल
+11447	[hi]	हर खिलाड़ी के विश्व कार्ड
+11448	[hi]	विश्व की बढ़त (मल्टीप्लेयर)
+11449	[hi]	बंद करने के लिए टैप करें

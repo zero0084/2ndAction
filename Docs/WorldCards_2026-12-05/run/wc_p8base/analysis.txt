@@ -1,0 +1,105 @@
+== wc_p8base: OK
+  PASS HOST の合算 = 期待値(独立の計算): 22/22 回の記録が一致
+  PASS P1 は Alive → 合算から外さない(tracks -)
+  PASS P2 は Alive → 合算から外さない(tracks -)
+  PASS P3 は Alive → 合算から外さない(tracks -)
+  PASS P4 は Alive → 合算から外さない(tracks -)
+  PASS P5 は Alive → 合算から外さない(tracks -)
+  PASS P6 は Alive → 合算から外さない(tracks -)
+  PASS P7 は Alive → 合算から外さない(tracks -)
+  PASS P8 は Alive → 合算から外さない(tracks -)
+    最後: sum=[] eff=[0.0, 0.0, 0.0, 0.0, 0.0] rew=[0, 0, 0, 0] contrib=0(model 0) tracks=[P1:- P2:- P3:- P4:- P5:- P6:- P7:- P8:-]
+  PASS 寄与している人数 0 = 0
+    受け付けた寄与: {}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(29 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(42 体)
+  PASS p3_join.log: 出た後の敵の HP が変わらない(42 体)
+  PASS p4_join.log: 出た後の敵の HP が変わらない(34 体)
+  PASS p5_join.log: 出た後の敵の HP が変わらない(34 体)
+  PASS p6_join.log: 出た後の敵の HP が変わらない(36 体)
+  PASS p7_join.log: 出た後の敵の HP が変わらない(34 体)
+  PASS p8_join.log: 出た後の敵の HP が変わらない(42 体)
+  PASS p2_join.log: HOST と同じ敵の最大 HP 66/66
+  PASS p3_join.log: HOST と同じ敵の最大 HP 66/66
+  PASS p4_join.log: HOST と同じ敵の最大 HP 54/54
+  PASS p5_join.log: HOST と同じ敵の最大 HP 54/54
+  PASS p6_join.log: HOST と同じ敵の最大 HP 66/66
+  PASS p7_join.log: HOST と同じ敵の最大 HP 54/54
+  PASS p8_join.log: HOST と同じ敵の最大 HP 66/66
+  PASS probe 0 maxHp 19 = 出た時の敵HP 19 (hpMul 1)
+  PASS probe 1 maxHp 19 = 出た時の敵HP 19 (hpMul 1)
+  PASS P1 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P1 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P1 kill 1: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P1 kill 1: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P1 kill 1: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P1 kill 2: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P1 kill 2: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P1 kill 2: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P2 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P2 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P2 kill 1: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P2 kill 1: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P2 kill 1: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P2 kill 2: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P2 kill 2: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P2 kill 2: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P3 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P3 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P3 kill 1: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P3 kill 1: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P3 kill 1: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P3 kill 2: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P3 kill 2: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P3 kill 2: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P4 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P4 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P4 kill 1: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P4 kill 1: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P4 kill 1: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P4 kill 2: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P4 kill 2: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P4 kill 2: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P5 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P5 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P5 kill 1: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P5 kill 1: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P5 kill 1: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P5 kill 2: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P5 kill 2: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P5 kill 2: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P6 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P6 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P6 kill 1: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P6 kill 1: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P6 kill 1: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P6 kill 2: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P6 kill 2: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P6 kill 2: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P7 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P7 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P7 kill 1: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P7 kill 1: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P7 kill 1: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P7 kill 2: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P7 kill 2: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P7 kill 2: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P8 kill 0: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P8 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P8 kill 1: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P8 kill 1: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P8 kill 1: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+  PASS P8 kill 2: MILE 倍率 0.1250 = (自分 1.0 + 世界 0.0) / 8人
+  PASS P8 kill 2: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 8)
+  PASS P8 kill 2: EXP 15 = 基本 15.000 × 曲線(0.0+0.0) 15.000
+    p1_host.log: ボスのいない記録 22 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p2_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p3_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p4_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p5_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p6_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p7_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p8_join.log: ボスのいない記録 22 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+  PASS cap a: living 42 nearFront 2 held=False (期待 False) 先頭で許可=1 全体上限=0
+  PASS cap b: living 58 nearFront 38 held=True (期待 True) 先頭で許可=0 全体上限=0
+  PASS cap c: living 64 nearFront 38 held=True (期待 True) 先頭で許可=0 全体上限=1

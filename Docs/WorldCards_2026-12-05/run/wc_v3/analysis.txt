@@ -1,0 +1,43 @@
+== wc_v3: OK
+  PASS HOST の合算 = 期待値(独立の計算): 22/22 回の記録が一致
+  PASS P1 は Alive → 合算から外さない(tracks tough_enemies9)
+  PASS P2 は Eliminated → 合算から外す(tracks x)
+  PASS P3 は Alive → 合算から外さない(tracks fast_enemies9,pandemonium5)
+    最後: sum=[tough_enemies9,fast_enemies9,pandemonium5] eff=[2.1, 0.6, 0.6, 0.1, 0.5] rew=[5.7, 0.9, 3.0, 0] contrib=2(model 2) tracks=[P1:tough_enemies9 P2:x P3:fast_enemies9,pandemonium5]
+  PASS 寄与している人数 2 = 2
+  PASS p2_join.log: HOST と同じ世界の値 16/16
+  PASS p3_join.log: HOST と同じ世界の値 16/16
+    受け付けた寄与: {'host': 1, 'start': 4}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(9 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(9 体)
+  PASS p3_join.log: 出た後の敵の HP が変わらない(9 体)
+  PASS p2_join.log: HOST と同じ敵の最大 HP 46/46
+  PASS p3_join.log: HOST と同じ敵の最大 HP 46/46
+  PASS probe 0 maxHp 19 = 出た時の敵HP 19 (hpMul 1)
+  PASS probe 1 maxHp 85 = 出た時の敵HP 85 (hpMul 4.45)
+  PASS probe 2 maxHp 59 = 出た時の敵HP 59 (hpMul 3.1)
+  PASS P1 kill 0: MILE 倍率 1.0000 = (自分 1.0 + 世界 0.0) / 1人
+  PASS P1 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 1)
+  PASS P1 kill 1: MILE 倍率 8.2450 = (自分 1.0 + 世界 7.245) / 1人
+  PASS P1 kill 1: 世界の報酬が付いた撃破 1 (stamp [7.245, 1.35, 3.0], 分配 1)
+  PASS P1 kill 1: EXP 70.5 = 基本 15.000 × 曲線(0.0+1.35) 70.500
+  PASS P1 kill 2: MILE 倍率 6.7000 = (自分 1.0 + 世界 5.7) / 1人
+  PASS P1 kill 2: 世界の報酬が付いた撃破 1 (stamp [5.7, 0.9, 3.0], 分配 1)
+  PASS P1 kill 2: EXP 28.5 = 基本 15.000 × 曲線(0.0+0.9) 28.500
+  PASS P2 kill 0: MILE 倍率 1.0000 = (自分 1.0 + 世界 0.0) / 1人
+  PASS P2 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 1)
+  PASS P2 kill 1: MILE 倍率 8.2450 = (自分 1.0 + 世界 7.245) / 1人
+  PASS P2 kill 1: 世界の報酬が付いた撃破 1 (stamp [7.245, 1.35, 3.0], 分配 1)
+  PASS P2 kill 1: EXP 35.25 = 基本 15.000 × 曲線(0.0+1.35) 35.250
+    INFO P2 kill 2: 撃破なし(Eliminated のため。試験の想定どおり)
+  PASS P3 kill 0: MILE 倍率 1.0000 = (自分 1.0 + 世界 0.0) / 1人
+  PASS P3 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 1)
+  PASS P3 kill 1: MILE 倍率 8.2450 = (自分 1.0 + 世界 7.245) / 1人
+  PASS P3 kill 1: 世界の報酬が付いた撃破 1 (stamp [7.245, 1.35, 3.0], 分配 1)
+  PASS P3 kill 1: EXP 35.25 = 基本 15.000 × 曲線(0.0+1.35) 35.250
+  PASS P3 kill 2: MILE 倍率 6.7000 = (自分 1.0 + 世界 5.7) / 1人
+  PASS P3 kill 2: 世界の報酬が付いた撃破 1 (stamp [5.7, 0.9, 3.0], 分配 1)
+  PASS P3 kill 2: EXP 28.5 = 基本 15.000 × 曲線(0.0+0.9) 28.500
+    p1_host.log: ボスのいない記録 23 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p2_join.log: ボスのいない記録 23 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p3_join.log: ボスのいない記録 23 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)

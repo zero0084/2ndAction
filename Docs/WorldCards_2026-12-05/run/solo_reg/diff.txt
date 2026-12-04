@@ -1,0 +1,35 @@
+# solo_diff.py run/solo_reg Cards200 solo_all solo_kill の結果。差の行は第1弾(solo_all)の測り方の違いで、02_stage1_report.md §3 でカードの定義と直接照合済み(30/30 一致)
+  参考 cj_probe.tsv ('greed', '1'): 整数 MILE ±1(前の表は端数を測っていない) kill_mile 7->6, kill_mile_all 7->6
+  参考 cj_probe.tsv ('greed', '9'): 整数 MILE ±1(前の表は端数を測っていない) kill_mile 7->6, kill_mile_all 7->6
+  参考 cj_probe.tsv ('treasure_hunter', '1'): 整数 MILE ±1(前の表は端数を測っていない) kill_mile 7->6, kill_mile_all 7->6
+  参考 cj_probe.tsv ('treasure_hunter', '5'): 整数 MILE ±1(前の表は端数を測っていない) kill_mile 7->6, kill_mile_all 7->6
+cj_probe.tsv ('elite_enemies', '9'): kill_exp: 30 -> 15
+  参考 cj_probe.tsv ('boss_challenge', '1'): 整数 MILE ±1(前の表は端数を測っていない) kill_mile 8->7, kill_mile_all 8->7
+cj_probe.tsv ('boss_challenge', '5'): kill_mile: 8 -> 6; kill_mile_all: 8 -> 6
+  参考 cj_probe.tsv ('boss_challenge', '9'): 整数 MILE ±1(前の表は端数を測っていない) kill_mile 8->7, kill_mile_all 8->7
+cj_probe.tsv ('boss_rush', '1'): kill_mile: 9 -> 7; kill_mile_all: 9 -> 7
+cj_probe.tsv ('boss_rush', '5'): kill_mile: 10 -> 7; kill_mile_all: 10 -> 7
+cj_probe.tsv ('boss_rush', '9'): kill_mile: 9 -> 7; kill_mile_all: 9 -> 7
+cj_probe.tsv ('no_turning_back', '1'): kill_mile: 10 -> 7; kill_mile_all: 10 -> 7
+cj_probe.tsv ('no_turning_back', '5'): kill_mile: 9 -> 7; kill_mile_all: 9 -> 7
+cj_probe.tsv ('no_turning_back', '9'): kill_mile: 10 -> 7; kill_mile_all: 10 -> 7
+cj_probe.tsv ('boss_pay', '1'): kill_mile: 11 -> 7; kill_mile_all: 11 -> 7
+cj_probe.tsv ('boss_pay', '5'): kill_mile: 10 -> 7; kill_mile_all: 10 -> 7
+cj_probe.tsv ('boss_pay', '9'): kill_mile: 11 -> 7; kill_mile_all: 11 -> 7
+cj_probe.tsv ('danger_bounty', '1'): kill_mile: 12 -> 8; kill_mile_all: 12 -> 8
+cj_probe.tsv ('danger_bounty', '5'): kill_mile: 18 -> 12; kill_mile_all: 18 -> 12
+cj_probe.tsv ('danger_bounty', '9'): kill_mile: 25 -> 17; kill_mile_all: 25 -> 17
+cj_probe.tsv ('sky_siege', '1'): kill_mile: 11 -> 7; kill_mile_all: 11 -> 7
+cj_probe.tsv ('sky_siege', '5'): kill_mile: 15 -> 10; kill_mile_all: 15 -> 10
+cj_probe.tsv ('sky_siege', '9'): kill_mile: 18 -> 12; kill_mile_all: 18 -> 12
+cj_probe.tsv ('crossroads', '1'): kill_exp: 17.226 -> 16.2; kill_mile: 12 -> 8; kill_mile_all: 12 -> 8
+cj_probe.tsv ('crossroads', '5'): kill_exp: 22.334 -> 21; kill_mile: 17 -> 11; kill_mile_all: 17 -> 11
+cj_probe.tsv ('crossroads', '9'): kill_exp: 27.433 -> 25.8; kill_mile: 22 -> 16; kill_mile_all: 22 -> 16
+cj_probe.tsv ('high_stakes', '1'): kill_mile: 10 -> 7; kill_mile_all: 10 -> 7
+cj_probe.tsv ('high_stakes', '5'): kill_mile: 11 -> 8; kill_mile_all: 11 -> 8
+cj_probe.tsv ('high_stakes', '9'): kill_mile: 10 -> 7; kill_mile_all: 10 -> 7
+cj_probe.tsv ('last_gamble', '1'): kill_exp: 25.517 -> 24; kill_mile: 22 -> 15; kill_mile_all: 22 -> 15
+cj_probe.tsv ('last_gamble', '5'): kill_exp: 35.094 -> 33; kill_mile: 33 -> 23; kill_mile_all: 33 -> 23
+cj_probe.tsv ('last_gamble', '9'): kill_exp: 44.657 -> 42; kill_mile: 44 -> 30; kill_mile_all: 44 -> 30
+== cj_probe.tsv: 一致 62 / 差 26 / 後で欠けた 0
+== cj_state.tsv: 一致 87 / 差 0 / 後で欠けた 0

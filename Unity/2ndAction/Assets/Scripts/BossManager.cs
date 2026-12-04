@@ -830,7 +830,7 @@ public partial class BossManager : MonoBehaviour
         dragon.chargeFrames = dragonChargeFrames;
         dragon.fireFrames = dragonFireFrames;
         dragon.squareSprite = squareSprite;
-        dragon.maxHp = EffectiveBossMaxHp(dragonMaxHp);
+        dragon.maxHp = EffectiveBossMaxHp(dragonMaxHp); WorldEffects.StampBoss(dragon); // 2026-12-05 世界の報酬(出した時の値)
         dragon.standoffDistance = standoffDistanceForThisDragon;
         dragon.finalHitSparkSprite = bossHitSparkSprite;
         dragon.bossDeathSmokeSprite = bossDeathSmokeSprite;
@@ -931,7 +931,7 @@ public partial class BossManager : MonoBehaviour
         majin.idleFrames = majinIdleFrames;
         majin.attackFrames = majinAttackFrames;
         majin.squareSprite = squareSprite;
-        majin.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(dragonMaxHp * majinHpMultiplier));
+        majin.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(dragonMaxHp * majinHpMultiplier)); WorldEffects.StampBoss(majin); // 2026-12-05 世界の報酬(出した時の値)
         majin.standoffDistance = standoffDistanceForThisMajin;
         majin.finalHitSparkSprite = bossHitSparkSprite;
         majin.bossDeathSmokeSprite = bossDeathSmokeSprite;
@@ -1132,7 +1132,8 @@ public partial class BossManager : MonoBehaviour
     {
         var gm = GameManager.Instance;
         if (gm == null || gateK % 10 == 0 || RushGateK != 0) return 0;
-        float ch = Mathf.Clamp01(0.08f * gm.Card.Get(EffectType.BossRushLevel));
+        // 2026-12-05 世界共有カード 第2段階: マルチは全員の BOSS RUSH の合算(上限 90%。1 つの関門に追加は 1 体まで = この関数の 1)
+        float ch = Mathf.Min(0.90f, Mathf.Clamp01(0.08f * WorldEffects.LevelOf(EffectType.BossRushLevel, gm.Card.Get(EffectType.BossRushLevel))));
         if (ch <= 0f || Random.value >= ch) return 0;
         BossRushExtras++; rushExtraGateK = gateK;
         BossBattleHud.Banner("BOSS RUSH! もう1体", new Color(1f, 0.5f, 0.35f), 1.4f);
@@ -1263,7 +1264,7 @@ public partial class BossManager : MonoBehaviour
 
         boss.bossName = kind.ToString();
         float hpScale = RematchHpScaleOr((kind == WildBossKind.Wolf || kind == WildBossKind.GoblinRider) ? Mathf.Min(3f, 1f + currentGateK * smallBossHpPerKm) : 1f);
-        boss.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(spec.hp * hpScale));
+        boss.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(spec.hp * hpScale)); WorldEffects.StampBoss(boss); // 2026-12-05 世界の報酬(出した時の値)
         if (BattleTunedStage) boss.ApplyTuning(kind.ToString()); // ボス戦の強化(2026-10-01): 段階/必殺技/崩し
         ApplyRematchTo(boss); // 再戦の強化(2026-10-02)
         boss.slotIndex = index;
@@ -1359,7 +1360,7 @@ public partial class BossManager : MonoBehaviour
         // ままだったため、常にプレイヤーと逆を向いて表示されていた。
         boss.artFacesLeft = false;
         float hpScale = RematchHpScaleOr((kind == CaveBossKind.Centipede || kind == CaveBossKind.Scorpion) ? Mathf.Min(3f, 1f + currentGateK * smallBossHpPerKm) : 1f);
-        boss.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(spec.hp * hpScale));
+        boss.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(spec.hp * hpScale)); WorldEffects.StampBoss(boss); // 2026-12-05 世界の報酬(出した時の値)
         if (BattleTunedStage) boss.ApplyTuning(kind.ToString()); // 自然洞窟ボス強化(2026-10-04): 荒野街道と同じ段階/必殺技/崩し
         ApplyRematchTo(boss); // 再戦の強化(2026-10-02)
         boss.slotIndex = index;
@@ -1463,7 +1464,7 @@ public partial class BossManager : MonoBehaviour
             dragon.chargeAttackEnabled = true;
             dragon.landingAttackEnabled = currentGateK * gateIntervalMeters >= skyDragonLandingFromMeters;
             dragon.landingAttackChance = 0.2f;
-            dragon.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(dragonMaxHp * RematchHpScaleOr(SkySmallBossHpScale())));
+            dragon.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(dragonMaxHp * RematchHpScaleOr(SkySmallBossHpScale()))); WorldEffects.StampBoss(dragon); // 2026-12-05 世界の報酬(出した時の値)
             dragon.mileReward = RunRewards.BossMile(50, RematchHpScaleOr(SkySmallBossHpScale())); // 2026-10-15: 天空 1km の竜(小ボス。以前は既定の 50 のまま)
             dragon.rewardClass = RunRewards.BossClass.Small;
             if (BattleTunedStage)
@@ -1486,7 +1487,7 @@ public partial class BossManager : MonoBehaviour
         SpawnMajin(standoff, majin =>
         {
             majin.gameObject.name = "SkyMajin";
-            majin.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(dragonMaxHp * majinHpMultiplier * RematchHpScaleOr(SkySmallBossHpScale())));
+            majin.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(dragonMaxHp * majinHpMultiplier * RematchHpScaleOr(SkySmallBossHpScale()))); WorldEffects.StampBoss(majin); // 2026-12-05 世界の報酬(出した時の値)
             majin.mileReward = RunRewards.BossMile(100, RematchHpScaleOr(SkySmallBossHpScale())); // 2026-10-15: 天空 5km の魔人(以前は既定の 100 のまま)
             if (BattleTunedStage) majin.EnableSkyBattle(BossBattleTuning.I.For("Majin"), CurrentEncounterIsRematch ? currentTier : null, currentTier != null ? BossRematchTuning.I.tiers.IndexOf(currentTier) : -1); // 天空ボス強化(2026-10-05)
         });
@@ -1553,7 +1554,7 @@ public partial class BossManager : MonoBehaviour
         }
 
         boss.bossName = kind.ToString();
-        boss.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(spec.hp * RematchHpScaleOr(1f)));
+        boss.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(spec.hp * RematchHpScaleOr(1f))); WorldEffects.StampBoss(boss); // 2026-12-05 世界の報酬(出した時の値)
         if (BattleTunedStage) boss.ApplyTuning(kind.ToString()); // 天空ボス強化(2026-10-05): 荒野/洞窟と同じ段階/必殺技/崩し
         ApplyRematchTo(boss); // 再戦の強化(2026-10-02)
         boss.slotIndex = index;
@@ -1611,7 +1612,7 @@ public partial class BossManager : MonoBehaviour
         dragon.chargeFrames = dragonChargeFrames;
         dragon.fireFrames = dragonFireFrames;
         dragon.squareSprite = squareSprite;
-        dragon.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(2500 * RematchHpScaleOr(1f)));
+        dragon.maxHp = EffectiveBossMaxHp(Mathf.RoundToInt(2500 * RematchHpScaleOr(1f))); WorldEffects.StampBoss(dragon); // 2026-12-05 世界の報酬(出した時の値)
         dragon.standoffDistance = standoff;
         dragon.chargeAttackEnabled = true;
         dragon.landingAttackEnabled = true;
@@ -1720,7 +1721,7 @@ public partial class BossManager : MonoBehaviour
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
         if (NetTestBossHpOverride > 0) return NetTestBossHpOverride;
 #endif
-        float multiplier = GameManager.Instance != null ? GameManager.Instance.BossHpMultiplier : 1f;
+        float multiplier = WorldEffects.BossHpMul; // 2026-12-05: マルチは全員の世界カードの合算(HOST)
         // 2026-10-02: ボスHPの再設計案(開発版DEBUGで15/20/25発を選んだ時だけ。既定/製品版は1)
         multiplier *= BossHpPlan.Multiplier(BossHpPlan.CurrentDistance);
         multiplier *= DifficultyTuning.BossHpScale(BossHpPlan.CurrentDistance); // 2026-11-05: 通常マップの序盤のボス戦を短く(デッキ 3 段階の調整)

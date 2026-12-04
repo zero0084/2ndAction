@@ -50,6 +50,10 @@ public class NetPlayer : NetworkBehaviour
     public readonly NetworkVariable<byte> CardStateVar = new NetworkVariable<byte>(0, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
     // 2026-12-05 依頼I(版 24): HOST が直接決める被弾に掛ける、この人の防御のカード(GameManager.NetDefenseWord)。HOST は範囲を抑えて使う
     public readonly NetworkVariable<uint> DefenseVar = new NetworkVariable<uint>(0, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
+    // 2026-12-05 世界共有カード(版 25): この人の世界カードの Lv(WorldCards.Ids の順に 4bit ずつ)。HOST が確かめて合算する(WorldEffects)
+    public readonly NetworkVariable<ulong> WorldCardsVar = new NetworkVariable<ulong>(0, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
+    // HOST の NetPlayer だけが書く: 合算した世界の状態(実効の値・世界の報酬・カードごとの合計 Lv・MONSTER RUSH のゲート)
+    public readonly NetworkVariable<WorldNet> WorldStateVar = new NetworkVariable<WorldNet>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
     public static NetPlayer OfNumber(int pn) { foreach (var p in All) if (p != null && p.IsSpawned && p.PlayerNumber == pn) return p; return null; }
     public static int MaxRemoteWantedLevel() { int m = 0; foreach (var p in All) if (p != null && p.IsSpawned) m = Mathf.Max(m, p.WantedLevelVar.Value); return m; }
     public readonly NetworkVariable<FixedString64Bytes> ParticipantKey = new NetworkVariable<FixedString64Bytes>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
@@ -221,6 +225,8 @@ public class NetPlayer : NetworkBehaviour
         if (CardStateVar.Value != cs) CardStateVar.Value = cs;
         uint dw = gm != null && gm.HasStarted && NetRunLauncher.IsMultiplayerRun ? gm.NetDefenseWord() : 0u;
         if (DefenseVar.Value != dw) DefenseVar.Value = dw;
+        ulong wc = gm != null && gm.HasStarted && NetRunLauncher.IsMultiplayerRun ? WorldEffects.Pack(gm) : 0ul;
+        if (WorldCardsVar.Value != wc) WorldCardsVar.Value = wc;
         if (IsServer)
         {
             bool vs = NetRunLauncher.SelectedMode == MultiplayerGameMode.Versus;

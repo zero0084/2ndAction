@@ -1262,7 +1262,7 @@ public partial class DragonController : MonoBehaviour, IBossBattleDebug
         bossDefeatRegistered = true;
         if (NetPuppet) return; // JOINのパペット: 撃破報酬/ボス戦終了はHOSTとラストヒットの本人が処理する
         RewardLedger.BossTag = RewardLedger.Tag(this, name);
-        if (!NetCombat.RouteBossDefeatReward(NetId) && GameManager.Instance != null) GameManager.Instance.RegisterBossDefeat(mileReward, RunRewards.BossExpFraction(rewardClass));
+        if (!NetCombat.RouteBossDefeatReward(NetId) && GameManager.Instance != null) GameManager.Instance.RegisterBossDefeat(mileReward, RunRewards.BossExpFraction(rewardClass), true, WorldEffects.StampOf(this));
         if (BossManager.Instance != null) BossManager.Instance.OnDragonDefeated();
     }
 

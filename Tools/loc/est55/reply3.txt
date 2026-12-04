@@ -1,0 +1,153 @@
+11430	[ru]	Награды получает тот, кто побеждает усиленных врагов (в CO-OP делятся).
+11431	[ru]	Lv карт мира всех игроков суммируются и усиливают врагов.
+11432	[ru]	HP врагов
+11434	[ru]	Скорость врагов
+11437	[ru]	MILE за победы над врагами +{0}%
+11438	[ru]	EXP за победы над врагами +{0}%
+11439	[ru]	MILE за победы над боссами +{0}%
+11440	[ru]	Получаемый EXP +{0}% (только при активном появлении врагов)
+11441	[ru]	Приостановлено
+11442	[ru]	Неучтён
+11443	[ru]	Ни у кого нет карт мира
+11444	[ru]	Мультиплеер: Lv карт мира всех игроков суммируются и усиливают врагов. Награды получает победивший их игрок (в CO-OP делятся)
+11445	[ru]	Сумма
+11446	[ru]	Эффективно
+11447	[ru]	Карты мира каждого игрока
+11448	[ru]	Усиление мира (мультиплеер)
+11449	[ru]	Коснитесь, чтобы закрыть
+11430	[sw]	Zawadi hupewa anayeshinda maadui walioimarishwa (hugawanywa katika CO-OP).
+11431	[sw]	Lv za kadi za dunia za wachezaji wote hujumlishwa ili kuimarisha maadui.
+11432	[sw]	HP ya maadui
+11434	[sw]	Kasi ya maadui
+11437	[sw]	MILE ya kushinda maadui +{0}%
+11438	[sw]	EXP ya kushinda maadui +{0}%
+11439	[sw]	MILE ya kushinda bosi +{0}%
+11440	[sw]	EXP inayopatikana +{0}% (maadui wanapojitokeza tu)
+11441	[sw]	Imesitishwa
+11442	[sw]	Hajajumuishwa
+11443	[sw]	Hakuna mchezaji mwenye kadi za dunia
+11444	[sw]	Wachezaji wengi: Lv za kadi za dunia za wote hujumlishwa ili kuimarisha maadui. Zawadi kwa anayewashinda (hugawanywa katika CO-OP)
+11445	[sw]	Jumla
+11446	[sw]	Halisi
+11447	[sw]	Kadi za dunia za kila mchezaji
+11448	[sw]	Kuimarisha dunia (wachezaji wengi)
+11449	[sw]	Gusa kufunga
+11430	[ta]	வலுவூட்டப்பட்ட எதிரிகளை வீழ்த்தியவருக்குப் பரிசுகள் (CO-OP-இல் பகிரப்படும்).
+11431	[ta]	அனைவரின் உலக அட்டைகளின் Lv கூட்டப்பட்டு எதிரிகள் வலுவூட்டப்படுவர்.
+11432	[ta]	எதிரிகளின் HP
+11434	[ta]	எதிரிகளின் வேகம்
+11437	[ta]	எதிரி வீழ்த்தல் MILE +{0}%
+11438	[ta]	எதிரி வீழ்த்தல் EXP +{0}%
+11439	[ta]	பாஸ் வீழ்த்தல் MILE +{0}%
+11440	[ta]	பெறும் EXP +{0}% (எதிரிகள் தோன்றும் காலத்தில் மட்டும்)
+11441	[ta]	இடைநிறுத்தம்
+11442	[ta]	சேர்க்கப்படவில்லை
+11443	[ta]	யாரிடமும் உலக அட்டைகள் இல்லை
+11444	[ta]	மல்டிபிளேயர்: அனைவரின் உலக அட்டைகளின் Lv கூட்டப்பட்டு எதிரிகள் வலுவூட்டப்படுவர். வீழ்த்தியவருக்குப் பரிசுகள் (CO-OP-இல் பகிரப்படும்)
+11445	[ta]	மொத்தம்
+11446	[ta]	நிகரம்
+11447	[ta]	ஒவ்வொரு வீரரின் உலக அட்டைகள்
+11448	[ta]	உலக வலுவூட்டல் (மல்டிபிளேயர்)
+11449	[ta]	மூடத் தட்டவும்
+11430	[th]	รางวัลเป็นของผู้ที่กำจัดศัตรูที่เสริมพลังแล้ว (แบ่งกันใน CO-OP)
+11431	[th]	รวม Lv การ์ดโลกของทุกคนเพื่อเสริมพลังศัตรู
+11432	[th]	HP ศัตรู
+11434	[th]	ความเร็วศัตรู
+11437	[th]	MILE จากการกำจัดศัตรู +{0}%
+11438	[th]	EXP จากการกำจัดศัตรู +{0}%
+11439	[th]	MILE จากการกำจัดบอส +{0}%
+11440	[th]	EXP ที่ได้รับ +{0}% (เฉพาะช่วงที่ระบบสร้างศัตรูทำงาน)
+11441	[th]	หยุดชั่วคราว
+11442	[th]	ไม่นับรวม
+11443	[th]	ไม่มีผู้เล่นที่มีการ์ดโลก
+11444	[th]	มัลติเพลเยอร์: รวม Lv การ์ดโลกของทุกคนเพื่อเสริมพลังศัตรู รางวัลเป็นของผู้ที่กำจัดศัตรู (แบ่งกันใน CO-OP)
+11445	[th]	รวม
+11446	[th]	ผลจริง
+11447	[th]	การ์ดโลกของผู้เล่นแต่ละคน
+11448	[th]	การเสริมพลังโลก (มัลติเพลเยอร์)
+11449	[th]	แตะเพื่อปิด
+11430	[tr]	Ödüller güçlendirilmiş düşmanları yenene verilir (CO-OP'ta paylaşılır).
+11431	[tr]	Herkesin dünya kartlarının Lv değerleri toplanarak düşmanlar güçlendirilir.
+11432	[tr]	Düşman HP
+11434	[tr]	Düşman hızı
+11437	[tr]	Düşman yenme MILE'ı +{0}%
+11438	[tr]	Düşman yenme EXP'si +{0}%
+11439	[tr]	Boss yenme MILE'ı +{0}%
+11440	[tr]	Kazanılan EXP +{0}% (yalnızca düşman çıkışı etkinken)
+11441	[tr]	Duraklatıldı
+11442	[tr]	Sayılmıyor
+11443	[tr]	Kimsenin dünya kartı yok
+11444	[tr]	Çok oyunculu: Herkesin dünya kartlarının Lv değerleri toplanarak düşmanlar güçlendirilir. Ödüller düşmanı yenene verilir (CO-OP'ta paylaşılır)
+11445	[tr]	Toplam
+11446	[tr]	Etkin
+11447	[tr]	Her oyuncunun dünya kartları
+11448	[tr]	Dünya güçlendirmesi (çok oyunculu)
+11449	[tr]	Kapatmak için dokun
+11430	[uk]	Нагороди отримує той, хто перемагає посилених ворогів (у CO-OP діляться).
+11431	[uk]	Lv карт світу всіх гравців підсумовуються й посилюють ворогів.
+11432	[uk]	HP ворогів
+11434	[uk]	Швидкість ворогів
+11437	[uk]	MILE за перемоги над ворогами +{0}%
+11438	[uk]	EXP за перемоги над ворогами +{0}%
+11439	[uk]	MILE за перемоги над босами +{0}%
+11440	[uk]	Отримуваний EXP +{0}% (лише за активної появи ворогів)
+11441	[uk]	Призупинено
+11442	[uk]	Неврахований
+11443	[uk]	Ні в кого немає карт світу
+11444	[uk]	Мультиплеєр: Lv карт світу всіх гравців підсумовуються й посилюють ворогів. Нагороди отримує той, хто їх перемагає (у CO-OP діляться)
+11445	[uk]	Сума
+11446	[uk]	Ефективно
+11447	[uk]	Карти світу кожного гравця
+11448	[uk]	Посилення світу (мультиплеєр)
+11449	[uk]	Торкніться, щоб закрити
+11430	[vi]	Thưởng cho người hạ địch đã được cường hóa (chia sẻ trong CO-OP).
+11431	[vi]	Cộng Lv thẻ thế giới của mọi người để cường hóa địch.
+11432	[vi]	HP của địch
+11434	[vi]	Tốc độ của địch
+11437	[vi]	MILE từ hạ địch +{0}%
+11438	[vi]	EXP từ hạ địch +{0}%
+11439	[vi]	MILE từ hạ boss +{0}%
+11440	[vi]	EXP nhận được +{0}% (chỉ khi địch còn được tạo ra)
+11441	[vi]	Tạm dừng
+11442	[vi]	Không tính
+11443	[vi]	Không ai có thẻ thế giới
+11444	[vi]	Đa người chơi: Cộng Lv thẻ thế giới của mọi người để cường hóa địch. Thưởng cho người hạ địch (chia sẻ trong CO-OP)
+11445	[vi]	Tổng
+11446	[vi]	Thực tế
+11447	[vi]	Thẻ thế giới của từng người chơi
+11448	[vi]	Cường hóa thế giới (đa người chơi)
+11449	[vi]	Chạm để đóng
+11430	[zh-Hans]	奖励归击败强化敌人的玩家(CO-OP中分配)。
+11431	[zh-Hans]	合计所有玩家的世界卡牌Lv，强化敌人。
+11432	[zh-Hans]	敌人HP
+11434	[zh-Hans]	敌人行动速度
+11437	[zh-Hans]	击败敌人MILE +{0}%
+11438	[zh-Hans]	击败敌人EXP +{0}%
+11439	[zh-Hans]	击败首领MILE +{0}%
+11440	[zh-Hans]	获得EXP +{0}%(仅在敌人生成期间)
+11441	[zh-Hans]	已暂停
+11442	[zh-Hans]	不计入
+11443	[zh-Hans]	没有玩家持有世界卡牌
+11444	[zh-Hans]	多人: 合计所有玩家的世界卡牌Lv，强化敌人。奖励归击败敌人的玩家(CO-OP中分配)
+11445	[zh-Hans]	合计
+11446	[zh-Hans]	实际
+11447	[zh-Hans]	各玩家的世界卡牌
+11448	[zh-Hans]	世界强化(多人)
+11449	[zh-Hans]	点击关闭
+11430	[zh-Hant]	獎勵歸擊敗強化敵人的玩家(CO-OP中分配)。
+11431	[zh-Hant]	合計所有玩家的世界卡牌Lv，強化敵人。
+11432	[zh-Hant]	敵人HP
+11434	[zh-Hant]	敵人行動速度
+11437	[zh-Hant]	擊敗敵人MILE +{0}%
+11438	[zh-Hant]	擊敗敵人EXP +{0}%
+11439	[zh-Hant]	擊敗首領MILE +{0}%
+11440	[zh-Hant]	獲得EXP +{0}%(僅在敵人生成期間)
+11441	[zh-Hant]	已暫停
+11442	[zh-Hant]	不計入
+11443	[zh-Hant]	沒有玩家持有世界卡牌
+11444	[zh-Hant]	多人: 合計所有玩家的世界卡牌Lv，強化敵人。獎勵歸擊敗敵人的玩家(CO-OP中分配)
+11445	[zh-Hant]	合計
+11446	[zh-Hant]	實際
+11447	[zh-Hant]	各玩家的世界卡牌
+11448	[zh-Hant]	世界強化(多人)
+11449	[zh-Hant]	點擊關閉

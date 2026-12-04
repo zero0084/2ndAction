@@ -1,0 +1,32 @@
+== wc_on1: OK
+  PASS HOST の合算 = 期待値(独立の計算): 28/28 回の記録が一致
+  PASS P1 は Alive → 合算から外さない(tracks tough_enemies9)
+  PASS P2 は Alive → 合算から外さない(tracks greed2,tough_enemies9,monster_rush9,horde4)
+    最後: sum=[greed2,tough_enemies18,monster_rush9,horde4] eff=[2.7, 1.0, 0.0, 0.0, 0.0] rew=[2.9, 1.1, 0, 1.35] contrib=2(model 2) tracks=[P1:tough_enemies9 P2:greed2,tough_enemies9,monster_rush9,horde4]
+  PASS 寄与している人数 2 = 2
+  PASS p2_join.log: HOST と同じ世界の値 22/22
+  PASS P2 確かめられない増加: 2 回とも +1 Lv、間隔 [8.0]
+    受け付けた寄与: {'host': 1, 'start': 2, 'choice': 1, 'unverified': 2}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(6 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(6 体)
+  PASS p2_join.log: HOST と同じ敵の最大 HP 48/48
+  PASS probe 0 maxHp 19 = 出た時の敵HP 19 (hpMul 1)
+  PASS probe 1 maxHp 70 = 出た時の敵HP 70 (hpMul 3.7)
+  PASS P1 kill 0: MILE 倍率 0.5000 = (自分 1.0 + 世界 0.0) / 2人
+  PASS P1 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 2)
+  PASS P1 kill 1: MILE 倍率 1.8500 = (自分 1.0 + 世界 2.7) / 2人
+  PASS P1 kill 1: 世界の報酬が付いた撃破 2 (stamp [2.7, 0.9, 0.0], 分配 2)
+  PASS P1 kill 1: EXP 45.375 = 基本 15.000 × 曲線(1.35+0.9) 45.375
+  PASS P1 kill 2: MILE 倍率 1.9500 = (自分 1.0 + 世界 2.9) / 2人
+  PASS P1 kill 2: 世界の報酬が付いた撃破 2 (stamp [2.9, 1.1, 0.0], 分配 2)
+  PASS P1 kill 2: EXP 46.875 = 基本 15.000 × 曲線(1.35+1.1) 46.875
+  PASS P2 kill 0: MILE 倍率 0.5000 = (自分 1.0 + 世界 0.0) / 2人
+  PASS P2 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 2)
+  PASS P2 kill 1: MILE 倍率 1.8500 = (自分 1.0 + 世界 2.7) / 2人
+  PASS P2 kill 1: 世界の報酬が付いた撃破 2 (stamp [2.7, 0.9, 0.0], 分配 2)
+  PASS P2 kill 1: EXP 45.375 = 基本 15.000 × 曲線(1.35+0.9) 45.375
+  PASS P2 kill 2: MILE 倍率 1.9500 = (自分 1.0 + 世界 2.9) / 2人
+  PASS P2 kill 2: 世界の報酬が付いた撃破 2 (stamp [2.9, 1.1, 0.0], 分配 2)
+  PASS P2 kill 2: EXP 46.875 = 基本 15.000 × 曲線(1.35+1.1) 46.875
+    p1_host.log: ボスのいない記録 29 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    p2_join.log: ボスのいない記録 29 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)

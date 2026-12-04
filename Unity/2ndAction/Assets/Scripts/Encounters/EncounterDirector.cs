@@ -119,12 +119,18 @@ public class EncounterDirector : MonoBehaviour
         get
         {
             var gm = GameManager.Instance;
-            float m = gm != null ? gm.EnemySpawnRateMultiplier : 1f;
-            return Mathf.Clamp(m, Mathf.Max(0.05f, spawnRateMinFrequency), Mathf.Max(spawnRateMinFrequency, spawnRateMaxFrequency));
+            float m = WorldEffects.SpawnMul; // 2026-12-05: マルチは全員の世界カードの合算(HOST)。ソロは GameManager の値のまま
+            return Mathf.Clamp(m, Mathf.Max(0.05f, spawnRateMinFrequency), Mathf.Max(spawnRateMinFrequency, WorldEffects.SpawnMaxFrequency(spawnRateMaxFrequency)));
         }
     }
     float SpawnGapFactor => 1f / Mathf.Max(0.05f, SpawnFrequency);
     public static int SuppressedFrames; // テスト用
+    // 2026-12-05 世界共有カード: 通常の出現を進めているか(ボス戦・安全区間・BONUS ZONE・カウントダウンなどで止まっていない)。
+    //  MONSTER RUSH の世界の獲得 EXP はこの間だけ全員に掛かる(HOST が決めて WorldEffects で同期)。Profile の無いステージはボス戦/安全区間以外を「進行中」とみなす
+    public static bool SpawningOpen = true;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    public static bool QaGateWhenStopped; // 試験用(-netAutoWC)
+#endif
 
     // 統計(自動テスト/デバッグ)
     public readonly List<Record> Recent = new List<Record>();
@@ -317,9 +323,21 @@ public class EncounterDirector : MonoBehaviour
             if (profile != null) Debug.Log($"[ENCOUNTER] Director active for stage={stage} bands={profile.bands.Count} stageFormations={profile.stageFormations.Count}");
         }
         LogTransitions(gm);
-        if (profile == null || !profile.replacesChunkSpawns) { WaitReason = "no profile"; lastCommitTime = Time.time; return; }
+        SpawningOpen = false;
+        if (profile == null || !profile.replacesChunkSpawns)
+        {
+            SpawningOpen = !(BossManager.Instance != null && BossManager.Instance.SpawnsHeld) && !gm.CountdownActive && !gm.ResumeGateActive;
+            WaitReason = "no profile"; lastCommitTime = Time.time; return;
+        }
         if (NetCombat.SuppressLocalEnemySpawn) { WaitReason = "JOIN"; lastCommitTime = Time.time; return; } // JOIN: 敵はHOSTが出す
-        if (tm.enemySpawnChance <= 0f) { WaitReason = "enemySpawnChance 0"; lastCommitTime = Time.time; return; } // 敵の出現そのものを止めている(自動テスト等の既存の切り替え)
+        if (tm.enemySpawnChance <= 0f)
+        {
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            // 2026-12-05 世界共有カードの試験(-netAutoWC): 敵は試験が出す。世界の EXP の扉はボス戦などの通常の条件で開け閉めする
+            if (QaGateWhenStopped) SpawningOpen = !(BossManager.Instance != null && BossManager.Instance.SpawnsHeld) && !gm.CountdownActive && !gm.ResumeGateActive && !gm.IsDistanceInSafeZone(RefDistance);
+#endif
+            WaitReason = "enemySpawnChance 0"; lastCommitTime = Time.time; return; // 敵の出現そのものを止めている(自動テスト等の既存の切り替え)
+        }
 
         // マルチ Phase 3.1(最大8人の予定): 出現の基準は HOST ではなく WorldFront(ALIVEで走っている全員の最前)。
         // HOSTがカード選択で止まっている/DOWN/後方でも、最前の人の前に敵が出続ける。出すのは今まで通りHOSTだけ。
@@ -382,6 +400,7 @@ public class EncounterDirector : MonoBehaviour
             intensityHistory.Add(EncounterIntensity.Rest);
             Debug.Log("[ENCOUNTER] resumed after BONUS ZONE");
         }
+        SpawningOpen = true; // 2026-12-05: ここまで来たら通常の出現が進んでいる(世界の獲得 EXP のゲート)
 
         // 上下ルート分岐の中身は、分岐が出現範囲に入った時点で先に決めて出しておく(通常Encounterの進み具合を
         // 待つと決めるのが遅れ、中身がルートの奥へ押し出されて分岐の手前から見えなくなる)。

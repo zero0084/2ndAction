@@ -1,0 +1,23 @@
+11440	[id]	EXP didapat +{0}% (hanya saat kemunculan musuh aktif)
+11437	[it]	MILE da uccisioni di nemici +{0}%
+11438	[it]	EXP da uccisioni di nemici +{0}%
+11439	[it]	MILE da uccisioni di boss +{0}%
+11437	[km]	MILE ពីការសម្លាប់សត្រូវ +{0}%
+11438	[km]	EXP ពីការសម្លាប់សត្រូវ +{0}%
+11439	[km]	MILE ពីការសម្លាប់បូស +{0}%
+11446	[km]	ពិតប្រាកដ
+11446	[ko]	실제
+11437	[lo]	MILE ລົ້ມສັດຕູ +{0}%
+11438	[lo]	EXP ລົ້ມສັດຕູ +{0}%
+11439	[lo]	MILE ລົ້ມບອສ +{0}%
+11446	[ms]	Berkesan
+11437	[my]	ရန်သူနိုင် MILE +{0}%
+11438	[my]	ရန်သူနိုင် EXP +{0}%
+11439	[my]	ဘော့စ်နိုင် MILE +{0}%
+11440	[my]	ရ EXP +{0}% (ရန်သူများ ဆက်လက်ပေါ်လာချိန်၌သာ)
+11446	[my]	အမှန်
+11440	[pl]	Zdobywany EXP +{0}% (tylko przy aktywnym pojawianiu się wrogów)
+11437	[pt-BR]	MILE por abates de inimigos +{0}%
+11438	[pt-BR]	EXP por abates de inimigos +{0}%
+11439	[pt-BR]	MILE por abates de chefes +{0}%
+11440	[ro]	EXP obținut +{0}% (doar cât timp apar inamici)

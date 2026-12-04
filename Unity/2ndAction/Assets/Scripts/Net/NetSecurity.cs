@@ -14,6 +14,7 @@ public static class NetSecurity
     public const double EscapeSlack = 200.0;     // 脱出の申告: HOST が知っている距離 + これ以上は認めない
     public const int MaxHitsPerSecond = 90;      // 1人の攻撃の要求(多段/属性の追加攻撃を含めた実測より十分上)
     public const float MaxVacuum = 25f, MaxVacuumSeconds = 2f; // 吸い寄せ(竜巻)の速さ/秒数
+    public const float MaxWorldBonus = 200f; // 2026-12-05 世界の報酬(MILE/EXP の枠に足す値。8人 × 世界カード Lv9 の名目の合計でも 130 ほど)
     public const float MaxMileBase = 50000f, MaxExpMul = 20f;  // HOST から届く撃破の報酬の元(ボスは基本×1.5×強さ。異常値と NaN だけ止める)
     public const int MaxBounty = 3000;                          // WANTED の賞金(Lv255 で 2570)
     public const float MaxVersusBonus = 2f;                     // VERSUS の順位/REAPER のボーナス(実際の上限 0.45)

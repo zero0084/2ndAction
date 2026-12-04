@@ -1,0 +1,36 @@
+== wc_b1: OK
+  PASS HOST の合算 = 期待値(独立の計算): 23/23 回の記録が一致
+  PASS P1 は Alive → 合算から外さない(tracks boss_challenge9)
+  PASS P2 は Alive → 合算から外さない(tracks greed2,monster_rush9,boss_challenge9,hell_mode3)
+    最後: sum=[greed2,monster_rush9,boss_challenge18,hell_mode3] eff=[0.36, 1.0, 0.12, 0.0, 1.8] rew=[1.5, 0, 8.1, 1.35] contrib=2(model 2) tracks=[P1:boss_challenge9 P2:greed2,monster_rush9,boss_challenge9,hell_mode3]
+  PASS 寄与している人数 2 = 2
+  PASS p2_join.log: HOST と同じ世界の値 18/18
+    受け付けた寄与: {'host': 1, 'start': 3, 'boss': 1}
+  PASS p1_host.log: 出た後の敵の HP が変わらない(4 体)
+  PASS p2_join.log: 出た後の敵の HP が変わらない(2 体)
+  PASS p2_join.log: HOST と同じ敵の最大 HP 2/2
+  PASS P1 kill 0: MILE 倍率 0.5000 = (自分 1.0 + 世界 0.0) / 2人
+  PASS P1 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 2)
+  PASS P1 kill 1: MILE 倍率 0.5000 = (自分 1.0 + 世界 0.0) / 2人
+  PASS P1 kill 1: 世界の報酬が付いた撃破 2 (stamp [0.0, 0.0, 7.2], 分配 2)
+  PASS P1 kill 1: EXP 35.25 = 基本 15.000 × 曲線(1.35+0.0) 35.250
+  PASS P1 kill 2: MILE 倍率 1.2500 = (自分 1.0 + 世界 1.5) / 2人
+  PASS P1 kill 2: 世界の報酬が付いた撃破 2 (stamp [1.5, 0.0, 8.1], 分配 2)
+  PASS P1 kill 2: EXP 35.25 = 基本 15.000 × 曲線(1.35+0.0) 35.250
+  PASS P2 kill 0: MILE 倍率 0.5000 = (自分 1.0 + 世界 0.0) / 2人
+  PASS P2 kill 0: 世界の報酬が付いた撃破 0 (stamp [0.0, 0.0, 0.0], 分配 2)
+  PASS P2 kill 1: MILE 倍率 0.5000 = (自分 1.0 + 世界 0.0) / 2人
+  PASS P2 kill 1: 世界の報酬が付いた撃破 2 (stamp [0.0, 0.0, 7.2], 分配 2)
+  PASS P2 kill 1: EXP 35.25 = 基本 15.000 × 曲線(1.35+0.0) 35.250
+  PASS P2 kill 2: MILE 倍率 1.2500 = (自分 1.0 + 世界 1.5) / 2人
+  PASS P2 kill 2: 世界の報酬が付いた撃破 2 (stamp [1.5, 0.0, 8.1], 分配 2)
+  PASS P2 kill 2: EXP 35.25 = 基本 15.000 × 曲線(1.35+0.0) 35.250
+  PASS P1 boss: MILE 倍率 4.1000 = (自分 1 + 世界 7.2) / 2人
+  PASS P1 boss: 世界の報酬が付いた撃破 1
+  PASS P2 boss: MILE 倍率 4.1000 = (自分 1 + 世界 7.2) / 2人
+  PASS P2 boss: 世界の報酬が付いた撃破 1
+  PASS p1_host.log: ボス戦の間は扉が閉じる 4/4
+    p1_host.log: ボスのいない記録 19 回のうち扉が閉じていた 1 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+  PASS p2_join.log: ボス戦の間は扉が閉じる 5/5
+    p2_join.log: ボスのいない記録 20 回のうち扉が閉じていた 0 回(ボス撃破の後の報酬/再開の間は閉じたまま)
+    WCBOSSSPAWN t=20.01 id=5 maxHp=519 bossHpMul=2.8 mileReward=137 stamp=0/0/7.2 seq=1
