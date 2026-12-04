@@ -30,11 +30,13 @@ def panel(dr, ox, oy, key, series, ymax, title, keyname):
         pts = [(x0 + (x1 - x0) * float(r['t']) / 40, y1 - (y1 - y0) * min(ymax, float(r[kn])) / ymax) for r in rows if float(r['t']) <= 40]
         if len(pts) > 1: dr.line(pts, fill=col, width=2)
         dr.rectangle([x0 + 8 + idx * 150, y0 + 4, x0 + 22 + idx * 150, y0 + 12], fill=col); dr.text((x0 + 26 + idx * 150, y0 - 2), lab, fill=col, font=FS)
-    if keyname == 'gap' and series[0][0]:
-        le = float(series[0][0][0]['leftEdge'])
-        for v, c, lab, dy in ((le, (150, 150, 160), '画面の左端', -17), (0.9 * le, (200, 150, 60), '引き離された線', 1)):
-            y = y1 - (y1 - y0) * v / ymax
-            if y > y0: dr.line([x0, y, x1, y], fill=c, width=1); dr.text((x1 - 110, y + dy), lab, fill=c, font=FS)
+    if keyname == 'gap':
+        # 2026-12-05 エステルの確認: 画面の左端は一定ではない(前攻撃中はカメラが先読みして広がる)→ 修正後の行の各時点の左端を線で描く
+        #  (以前は最初の 1 点の値で横一直線に引いていて、修正後の間合いが線を超えて見えた。画面外の判定は各フレームの左端+0.6m)
+        ref = series[1][0] if len(series) > 1 and series[1][0] else series[0][0]
+        for f, c, lab in ((1.0, (150, 150, 160), '画面の左端(各時点)'), (0.9, (200, 150, 60), '引き離された線')):
+            pts = [(x0 + (x1 - x0) * float(r['t']) / 40, y1 - (y1 - y0) * min(ymax, f * float(r['leftEdge'])) / ymax) for r in ref if float(r['t']) <= 40]
+            if len(pts) > 1: dr.line(pts, fill=c, width=1); dr.text((x1 - 150, pts[-1][1] + (-17 if f == 1.0 else 1)), lab, fill=c, font=FS)
 img = Image.new('RGB', (PW * 3 + 40, (PH + 20) * 2 + 60), 'white'); dr = ImageDraw.Draw(img)
 dr.text((20, 14), '死神との間合い(m): 修正前(赤、25 秒の試験)と修正後(青、40 秒)。0 に近いほど死神がすぐ後ろ。最初の捕捉で 1.3m', fill=(0, 0, 0), font=F)
 for i, (c, cd, km) in enumerate(panels):
