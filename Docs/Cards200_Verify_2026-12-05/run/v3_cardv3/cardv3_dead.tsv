@@ -1,0 +1,2787 @@
+id	name	char	changed	dead	partial
+speed_up	SPEED UP	swordsman	kmhCap=103		
+speed_down	SPEED DOWN	swordsman	kmhCap=96		
+attack_up	ATTACK UP	swordsman	atkA=0.05		
+jump_power_up	JUMP POWER UP	swordsman	jump=1.03		
+jump_count_up	JUMP COUNT UP	swordsman	jumps=3 mageAlt=1		
+heart_up	HEART UP	swordsman	hearts=6		
+attack_range_up	ATTACK RANGE UP	swordsman	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	swordsman	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	swordsman	air=0.07		
+shield	SHIELD	swordsman	shield=1 shieldRe=22.5		
+exp_up	EXP UP	swordsman	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	swordsman	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	swordsman	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=4 sealed=1		
+heavy_armor	HEAVY ARMOR	swordsman	jump=0.97 hearts=6 fx.HeavyArmorLevel=1		
+greed	GREED	swordsman	kmhCap=104 spawn=1.08		
+pathfinder	PATHFINDER	swordsman	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	swordsman	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	swordsman	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	swordsman	first=0.1		
+executioner	EXECUTIONER	swordsman	mile=1.15		
+treasure_hunter	TREASURE HUNTER	swordsman	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	swordsman	fin=0.07		
+mob_killer	MOB KILLER	swordsman	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	swordsman	ground=0.07		
+tough_enemies	TOUGH ENEMIES	swordsman	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	swordsman	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	swordsman	edge=0.004		
+piercing_blade	PIERCING BLADE	swordsman	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	swordsman	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	swordsman	fx.AerialBladeLevel=1		
+counter	COUNTER	swordsman	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	swordsman	low50=0.04 low25=0.04		
+overheal	OVERHEAL	swordsman	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	swordsman	low50=0.08 steal25=0.05		
+predator	PREDATOR	swordsman	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	swordsman	atkA=0.09 hearts=4 sealed=1		
+iron_will	IRON WILL	swordsman	fullhp=0.05 hearts=6		
+long_haul	LONG HAUL	swordsman	hearts=6 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	swordsman	boss=0.08		
+adrenaline	ADRENALINE	swordsman	lowAS=0.03		
+sky_runner	SKY RUNNER	swordsman	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	swordsman	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	swordsman	mile=1.3 elite=0.04		
+horde	HORDE	swordsman	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	swordsman	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	swordsman	momentum=0.04		
+second_wind	SECOND WIND	swordsman	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	swordsman	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	swordsman	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	swordsman	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	swordsman	dbl=0.03		
+sonic_blade	SONIC BLADE	swordsman	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	swordsman	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	swordsman	mainTempo=1.05		
+long_blade	LONG BLADE	swordsman	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	swordsman	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	swordsman	kmhCap=97 hearts=6 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	swordsman	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	swordsman	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	swordsman	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	swordsman	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	swordsman	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	swordsman	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	swordsman	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	swordsman	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	swordsman	kmhCap=102 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	swordsman	atkA=0.08 kmhCap=97		
+heart_breaker	HEART BREAKER	swordsman	atkA=0.04 hearts=4 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	swordsman	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	swordsman	air=-0.05 ground=0.11		
+skybound	SKYBOUND	swordsman	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	swordsman	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	swordsman	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	swordsman	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	swordsman	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	swordsman	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	swordsman	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	swordsman	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	swordsman	atkA=0.03 kmhCap=102 hearts=6		
+one_more_mile	ONE MORE MILE	swordsman	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	swordsman	atkA=0.12 hearts=4 sealed=1		
+no_turning_back	NO TURNING BACK	swordsman	kmhCap=105 spawn=1.1		
+the_long_road	THE LONG ROAD	swordsman	hearts=6 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	swordsman	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	swordsman	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	swordsman	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	swordsman	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	swordsman	antiair=0.08		
+last_chance	LAST CHANCE	swordsman	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	swordsman	kmhCap=102 hurtInv=0.05		
+hunter	HUNTER	swordsman	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	swordsman	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	swordsman	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	swordsman	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	swordsman	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	swordsman	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	swordsman	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	swordsman	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	swordsman	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	swordsman	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	swordsman	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	swordsman	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	swordsman	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	swordsman	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	swordsman	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	swordsman	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	swordsman	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	swordsman	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	swordsman	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	swordsman	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	swordsman	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	swordsman	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	swordsman	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	swordsman	bossMile=1.12		
+road_pay	ROAD PAY	swordsman	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	swordsman	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	swordsman	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	swordsman	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	swordsman	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	swordsman	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	swordsman	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	swordsman	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	swordsman	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	swordsman	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	swordsman	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	swordsman	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	swordsman	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	swordsman	fx.TrophyHuntLevel=1		
+horizon	HORIZON	swordsman	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	swordsman	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	swordsman	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	swordsman	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	swordsman	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	swordsman	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	swordsman	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	swordsman	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	swordsman	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	swordsman	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	swordsman	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	swordsman	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	swordsman	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	swordsman	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	swordsman	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	swordsman	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	swordsman	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	swordsman	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	swordsman	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	swordsman	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	swordsman	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	swordsman	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	swordsman	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	swordsman	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	swordsman	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	swordsman	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	swordsman	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	swordsman	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	swordsman	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	swordsman	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	swordsman	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	swordsman	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	swordsman	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	swordsman	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	swordsman	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	swordsman	hearts=4 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	swordsman	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	swordsman	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	swordsman	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	swordsman	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	swordsman	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	swordsman	hearts=6 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	swordsman	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	swordsman	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	swordsman	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	swordsman	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	swordsman	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	swordsman	hearts=4 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	swordsman	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	swordsman	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	swordsman	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	swordsman	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	swordsman	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	swordsman	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	swordsman	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	swordsman	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	swordsman	jumps=3 mageAlt=1 hearts=4 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	swordsman	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	swordsman	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	swordsman	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	swordsman	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	swordsman	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	swordsman	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	swordsman	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	swordsman	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	swordsman	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	swordsman	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	swordsman	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	swordsman	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	swordsman	fx.ElementWeaveLevel=1		
+recast	RECAST	swordsman	fx.RecastLevel=1		
+speed_up	SPEED UP	dual_blade	kmhCap=118.45		
+speed_down	SPEED DOWN	dual_blade	kmhCap=110.4		
+attack_up	ATTACK UP	dual_blade	atkA=0.05		
+jump_power_up	JUMP POWER UP	dual_blade	jump=1.03		
+jump_count_up	JUMP COUNT UP	dual_blade	jumps=3 mageAlt=1		
+heart_up	HEART UP	dual_blade	hearts=6		
+attack_range_up	ATTACK RANGE UP	dual_blade	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	dual_blade	tempo=1.373 mainTempo=1.373		
+air_attack_up	AIR ATTACK UP	dual_blade	air=0.07		
+shield	SHIELD	dual_blade	shield=1 shieldRe=22.5		
+exp_up	EXP UP	dual_blade	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	dual_blade	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	dual_blade	atkA=0.06 tempo=1.347 mainTempo=1.347 hearts=4 sealed=1		
+heavy_armor	HEAVY ARMOR	dual_blade	jump=0.97 hearts=6 fx.HeavyArmorLevel=1		
+greed	GREED	dual_blade	kmhCap=119.6 spawn=1.08		
+pathfinder	PATHFINDER	dual_blade	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	dual_blade	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	dual_blade	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	dual_blade	first=0.1		
+executioner	EXECUTIONER	dual_blade	mile=1.15		
+treasure_hunter	TREASURE HUNTER	dual_blade	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	dual_blade	fin=0.07		
+mob_killer	MOB KILLER	dual_blade	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	dual_blade	ground=0.07		
+tough_enemies	TOUGH ENEMIES	dual_blade	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	dual_blade	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	dual_blade	edge=0.004		
+piercing_blade	PIERCING BLADE	dual_blade	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	dual_blade	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	dual_blade	fx.AerialBladeLevel=1		
+counter	COUNTER	dual_blade	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	dual_blade	low50=0.04 low25=0.04		
+overheal	OVERHEAL	dual_blade	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	dual_blade	low50=0.08 steal25=0.05		
+predator	PREDATOR	dual_blade	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	dual_blade	atkA=0.09 hearts=4 sealed=1		
+iron_will	IRON WILL	dual_blade	fullhp=0.05 hearts=6		
+long_haul	LONG HAUL	dual_blade	hearts=6 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	dual_blade	boss=0.08		
+adrenaline	ADRENALINE	dual_blade	lowAS=0.03		
+sky_runner	SKY RUNNER	dual_blade	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	dual_blade	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	dual_blade	mile=1.3 elite=0.04		
+horde	HORDE	dual_blade	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	dual_blade	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	dual_blade	momentum=0.04		
+second_wind	SECOND WIND	dual_blade	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	dual_blade	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	dual_blade	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	dual_blade	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	dual_blade	dbl=0.03		
+sonic_blade	SONIC BLADE	dual_blade	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	dual_blade	atkA=0.09 tempo=1.293 mainTempo=1.293		
+rapid_edge	RAPID EDGE	dual_blade	mainTempo=1.4		
+long_blade	LONG BLADE	dual_blade	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	dual_blade	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	dual_blade	kmhCap=111.55 hearts=6 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	dual_blade	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	dual_blade	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	dual_blade	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	dual_blade	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	dual_blade	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	dual_blade	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	dual_blade	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	dual_blade	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	dual_blade	kmhCap=117.3 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	dual_blade	atkA=0.08 kmhCap=111.55		
+heart_breaker	HEART BREAKER	dual_blade	atkA=0.04 hearts=4 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	dual_blade	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	dual_blade	air=-0.05 ground=0.11		
+skybound	SKYBOUND	dual_blade	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	dual_blade	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	dual_blade	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	dual_blade	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	dual_blade	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	dual_blade	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	dual_blade	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	dual_blade	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	dual_blade	atkA=0.03 kmhCap=117.3 hearts=6		
+one_more_mile	ONE MORE MILE	dual_blade	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	dual_blade	atkA=0.12 hearts=4 sealed=1		
+no_turning_back	NO TURNING BACK	dual_blade	kmhCap=120.75 spawn=1.1		
+the_long_road	THE LONG ROAD	dual_blade	hearts=6 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	dual_blade	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	dual_blade	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	dual_blade	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	dual_blade	combo=0.06 mainTempo=1.36		
+air_strike	AIR STRIKE	dual_blade	antiair=0.08		
+last_chance	LAST CHANCE	dual_blade	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	dual_blade	kmhCap=117.3 hurtInv=0.05		
+hunter	HUNTER	dual_blade	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	dual_blade	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	dual_blade	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	dual_blade	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	dual_blade	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	dual_blade	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	dual_blade	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	dual_blade	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	dual_blade	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	dual_blade	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	dual_blade	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	dual_blade	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	dual_blade	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	dual_blade	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	dual_blade	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	dual_blade	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	dual_blade	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	dual_blade	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	dual_blade	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	dual_blade	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	dual_blade	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	dual_blade	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	dual_blade	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	dual_blade	bossMile=1.12		
+road_pay	ROAD PAY	dual_blade	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	dual_blade	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	dual_blade	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	dual_blade	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	dual_blade	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	dual_blade	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	dual_blade	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	dual_blade	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	dual_blade	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	dual_blade	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	dual_blade	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	dual_blade	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	dual_blade	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	dual_blade	fx.TrophyHuntLevel=1		
+horizon	HORIZON	dual_blade	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	dual_blade	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	dual_blade	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	dual_blade	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	dual_blade	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	dual_blade	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	dual_blade	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	dual_blade	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	dual_blade	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	dual_blade	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	dual_blade	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	dual_blade	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	dual_blade	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	dual_blade	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	dual_blade	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	dual_blade	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	dual_blade	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	dual_blade	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	dual_blade	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	dual_blade	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	dual_blade	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	dual_blade	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	dual_blade	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	dual_blade	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	dual_blade	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	dual_blade	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	dual_blade	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	dual_blade	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	dual_blade	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	dual_blade	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	dual_blade	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	dual_blade	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	dual_blade	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	dual_blade	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	dual_blade	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	dual_blade	hearts=4 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	dual_blade	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	dual_blade	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	dual_blade	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	dual_blade	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	dual_blade	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	dual_blade	hearts=6 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	dual_blade	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	dual_blade	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	dual_blade	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	dual_blade	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	dual_blade	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	dual_blade	hearts=4 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	dual_blade	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	dual_blade	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	dual_blade	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	dual_blade	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	dual_blade	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	dual_blade	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	dual_blade	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	dual_blade	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	dual_blade	jumps=3 mageAlt=1 hearts=4 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	dual_blade	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	dual_blade	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	dual_blade	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	dual_blade	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	dual_blade	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	dual_blade	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	dual_blade	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	dual_blade	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	dual_blade	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	dual_blade	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	dual_blade	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	dual_blade	mainTempo=1.173 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	dual_blade	fx.ElementWeaveLevel=1		
+recast	RECAST	dual_blade	fx.RecastLevel=1		
+speed_up	SPEED UP	noble_lady	kmhCap=97.85		
+speed_down	SPEED DOWN	noble_lady	kmhCap=91.2		
+attack_up	ATTACK UP	noble_lady	atkA=0.05		
+jump_power_up	JUMP POWER UP	noble_lady	jump=1.03		
+jump_count_up	JUMP COUNT UP	noble_lady	jumps=3 mageAlt=1		
+heart_up	HEART UP	noble_lady	hearts=4		
+attack_range_up	ATTACK RANGE UP	noble_lady	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	noble_lady	tempo=0.763 mainTempo=0.763		
+air_attack_up	AIR ATTACK UP	noble_lady	air=0.07		
+shield	SHIELD	noble_lady	shield=1 shieldRe=22.5		
+exp_up	EXP UP	noble_lady	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	noble_lady	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	noble_lady	atkA=0.06 tempo=0.748 mainTempo=0.748 hearts=2 sealed=1		
+heavy_armor	HEAVY ARMOR	noble_lady	jump=0.97 hearts=4 fx.HeavyArmorLevel=1		
+greed	GREED	noble_lady	kmhCap=98.8 spawn=1.08		
+pathfinder	PATHFINDER	noble_lady	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	noble_lady	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	noble_lady	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	noble_lady	first=0.1		
+executioner	EXECUTIONER	noble_lady	mile=1.15		
+treasure_hunter	TREASURE HUNTER	noble_lady	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	noble_lady	fin=0.07		
+mob_killer	MOB KILLER	noble_lady	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	noble_lady	ground=0.07		
+tough_enemies	TOUGH ENEMIES	noble_lady	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	noble_lady	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	noble_lady	edge=0.004		
+piercing_blade	PIERCING BLADE	noble_lady	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	noble_lady	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	noble_lady	fx.AerialBladeLevel=1		
+counter	COUNTER	noble_lady	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	noble_lady	low50=0.04 low25=0.04		
+overheal	OVERHEAL	noble_lady	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	noble_lady	low50=0.08 steal25=0.05		
+predator	PREDATOR	noble_lady	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	noble_lady	atkA=0.09 hearts=2 sealed=1		
+iron_will	IRON WILL	noble_lady	fullhp=0.05 hearts=4		
+long_haul	LONG HAUL	noble_lady	hearts=4 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	noble_lady	boss=0.08		
+adrenaline	ADRENALINE	noble_lady	lowAS=0.03		
+sky_runner	SKY RUNNER	noble_lady	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	noble_lady	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	noble_lady	mile=1.3 elite=0.04		
+horde	HORDE	noble_lady	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	noble_lady	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	noble_lady	momentum=0.04		
+second_wind	SECOND WIND	noble_lady	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	noble_lady	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	noble_lady	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	noble_lady	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	noble_lady	dbl=0.03		
+sonic_blade	SONIC BLADE	noble_lady	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	noble_lady	atkA=0.09 tempo=0.719 mainTempo=0.719		
+rapid_edge	RAPID EDGE	noble_lady	mainTempo=0.778		
+long_blade	LONG BLADE	noble_lady	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	noble_lady	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	noble_lady	kmhCap=92.15 hearts=4 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	noble_lady	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	noble_lady	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	noble_lady	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	noble_lady	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	noble_lady	fin=0.03 down=0.1		DownPct
+air_dominion	AIR DOMINION	noble_lady	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	noble_lady	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	noble_lady	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	noble_lady	kmhCap=96.9 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	noble_lady	atkA=0.08 kmhCap=92.15		
+heart_breaker	HEART BREAKER	noble_lady	atkA=0.04 hearts=2 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	noble_lady	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	noble_lady	air=-0.05 ground=0.11		
+skybound	SKYBOUND	noble_lady	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	noble_lady	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	noble_lady	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	noble_lady	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	noble_lady	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	noble_lady	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	noble_lady	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	noble_lady	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	noble_lady	atkA=0.03 kmhCap=96.9 hearts=4		
+one_more_mile	ONE MORE MILE	noble_lady	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	noble_lady	atkA=0.12 hearts=2 sealed=1		
+no_turning_back	NO TURNING BACK	noble_lady	kmhCap=99.75 spawn=1.1		
+the_long_road	THE LONG ROAD	noble_lady	hearts=4 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	noble_lady	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	noble_lady	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	noble_lady	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	noble_lady	combo=0.06 mainTempo=0.756		
+air_strike	AIR STRIKE	noble_lady	antiair=0.08		
+last_chance	LAST CHANCE	noble_lady	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	noble_lady	kmhCap=96.9 hurtInv=0.05		
+hunter	HUNTER	noble_lady	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	noble_lady	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	noble_lady	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	noble_lady	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	noble_lady	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	noble_lady	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	noble_lady	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	noble_lady	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	noble_lady	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	noble_lady	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	noble_lady	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	noble_lady	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	noble_lady	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	noble_lady	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	noble_lady	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	noble_lady	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	noble_lady	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	noble_lady	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	noble_lady	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	noble_lady	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	noble_lady	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	noble_lady	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	noble_lady	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	noble_lady	bossMile=1.12		
+road_pay	ROAD PAY	noble_lady	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	noble_lady	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	noble_lady	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	noble_lady	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	noble_lady	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	noble_lady	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	noble_lady	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	noble_lady	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	noble_lady	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	noble_lady	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	noble_lady	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	noble_lady	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	noble_lady	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	noble_lady	fx.TrophyHuntLevel=1		
+horizon	HORIZON	noble_lady	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	noble_lady	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	noble_lady	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	noble_lady	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	noble_lady	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	noble_lady	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	noble_lady	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	noble_lady	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	noble_lady	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	noble_lady	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	noble_lady	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	noble_lady	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	noble_lady	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	noble_lady	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	noble_lady	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	noble_lady	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	noble_lady	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	noble_lady	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	noble_lady	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	noble_lady	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	noble_lady	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	noble_lady	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	noble_lady	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	noble_lady	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	noble_lady	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	noble_lady	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	noble_lady	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	noble_lady	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	noble_lady	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	noble_lady	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	noble_lady	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	noble_lady	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	noble_lady	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	noble_lady	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	noble_lady	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	noble_lady	hearts=2 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	noble_lady	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	noble_lady	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	noble_lady	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	noble_lady	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	noble_lady	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	noble_lady	hearts=4 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	noble_lady	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	noble_lady	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	noble_lady	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	noble_lady	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	noble_lady	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	noble_lady	hearts=2 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	noble_lady	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	noble_lady	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	noble_lady	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	noble_lady	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	noble_lady	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	noble_lady	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	noble_lady	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	noble_lady	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	noble_lady	jumps=3 mageAlt=1 hearts=2 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	noble_lady	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	noble_lady	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	noble_lady	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	noble_lady	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	noble_lady	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	noble_lady	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	noble_lady	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	noble_lady	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	noble_lady	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	noble_lady	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	noble_lady	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	noble_lady	mainTempo=0.652 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	noble_lady	fx.ElementWeaveLevel=1		
+recast	RECAST	noble_lady	fx.RecastLevel=1		
+speed_up	SPEED UP	gunslinger	kmhCap=103		
+speed_down	SPEED DOWN	gunslinger	kmhCap=96		
+attack_up	ATTACK UP	gunslinger	atkA=0.05		
+jump_power_up	JUMP POWER UP	gunslinger	jump=1.03		
+jump_count_up	JUMP COUNT UP	gunslinger	jumps=3 mageAlt=1		
+heart_up	HEART UP	gunslinger	hearts=6		
+attack_range_up	ATTACK RANGE UP	gunslinger	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	gunslinger	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	gunslinger	air=0.07		
+shield	SHIELD	gunslinger	shield=1 shieldRe=22.5		
+exp_up	EXP UP	gunslinger	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	gunslinger	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	gunslinger	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=4 sealed=1		
+heavy_armor	HEAVY ARMOR	gunslinger	jump=0.97 hearts=6 fx.HeavyArmorLevel=1		
+greed	GREED	gunslinger	kmhCap=104 spawn=1.08		
+pathfinder	PATHFINDER	gunslinger	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	gunslinger	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	gunslinger	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	gunslinger	first=0.1		
+executioner	EXECUTIONER	gunslinger	mile=1.15		
+treasure_hunter	TREASURE HUNTER	gunslinger	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	gunslinger	fin=0.07		
+mob_killer	MOB KILLER	gunslinger	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	gunslinger	ground=0.07		
+tough_enemies	TOUGH ENEMIES	gunslinger	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	gunslinger	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	gunslinger	edge=0.004		
+piercing_blade	PIERCING BLADE	gunslinger	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	gunslinger	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	gunslinger	fx.AerialBladeLevel=1		
+counter	COUNTER	gunslinger	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	gunslinger	low50=0.04 low25=0.04		
+overheal	OVERHEAL	gunslinger	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	gunslinger	low50=0.08 steal25=0.05		
+predator	PREDATOR	gunslinger	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	gunslinger	atkA=0.09 hearts=4 sealed=1		
+iron_will	IRON WILL	gunslinger	fullhp=0.05 hearts=6		
+long_haul	LONG HAUL	gunslinger	hearts=6 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	gunslinger	boss=0.08		
+adrenaline	ADRENALINE	gunslinger	lowAS=0.03		
+sky_runner	SKY RUNNER	gunslinger	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	gunslinger	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	gunslinger	mile=1.3 elite=0.04		
+horde	HORDE	gunslinger	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	gunslinger	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	gunslinger	momentum=0.04		
+second_wind	SECOND WIND	gunslinger	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	gunslinger	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	gunslinger	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	gunslinger	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	gunslinger	dbl=0.03		
+sonic_blade	SONIC BLADE	gunslinger	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	gunslinger	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	gunslinger	mainTempo=1.05		
+long_blade	LONG BLADE	gunslinger	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	gunslinger	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	gunslinger	kmhCap=97 hearts=6 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	gunslinger	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	gunslinger	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	gunslinger	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	gunslinger	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	gunslinger	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	gunslinger	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	gunslinger	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	gunslinger	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	gunslinger	kmhCap=102 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	gunslinger	atkA=0.08 kmhCap=97		
+heart_breaker	HEART BREAKER	gunslinger	atkA=0.04 hearts=4 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	gunslinger	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	gunslinger	air=-0.05 ground=0.11		
+skybound	SKYBOUND	gunslinger	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	gunslinger	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	gunslinger	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	gunslinger	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	gunslinger	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	gunslinger	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	gunslinger	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	gunslinger	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	gunslinger	atkA=0.03 kmhCap=102 hearts=6		
+one_more_mile	ONE MORE MILE	gunslinger	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	gunslinger	atkA=0.12 hearts=4 sealed=1		
+no_turning_back	NO TURNING BACK	gunslinger	kmhCap=105 spawn=1.1		
+the_long_road	THE LONG ROAD	gunslinger	hearts=6 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	gunslinger	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	gunslinger	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	gunslinger	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	gunslinger	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	gunslinger	antiair=0.08		
+last_chance	LAST CHANCE	gunslinger	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	gunslinger	kmhCap=102 hurtInv=0.05		
+hunter	HUNTER	gunslinger	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	gunslinger	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	gunslinger	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	gunslinger	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	gunslinger	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	gunslinger	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	gunslinger	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	gunslinger	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	gunslinger	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	gunslinger	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	gunslinger	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	gunslinger	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	gunslinger	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	gunslinger	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	gunslinger	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	gunslinger	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	gunslinger	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	gunslinger	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	gunslinger	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	gunslinger	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	gunslinger	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	gunslinger	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	gunslinger	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	gunslinger	bossMile=1.12		
+road_pay	ROAD PAY	gunslinger	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	gunslinger	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	gunslinger	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	gunslinger	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	gunslinger	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	gunslinger	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	gunslinger	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	gunslinger	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	gunslinger	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	gunslinger	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	gunslinger	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	gunslinger	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	gunslinger	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	gunslinger	fx.TrophyHuntLevel=1		
+horizon	HORIZON	gunslinger	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	gunslinger	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	gunslinger	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	gunslinger	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	gunslinger	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	gunslinger	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	gunslinger	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	gunslinger	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	gunslinger	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	gunslinger	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	gunslinger	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	gunslinger	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	gunslinger	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	gunslinger	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	gunslinger	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	gunslinger	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	gunslinger	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	gunslinger	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	gunslinger	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	gunslinger	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	gunslinger	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	gunslinger	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	gunslinger	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	gunslinger	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	gunslinger	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	gunslinger	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	gunslinger	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	gunslinger	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	gunslinger	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	gunslinger	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	gunslinger	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	gunslinger	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	gunslinger	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	gunslinger	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	gunslinger	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	gunslinger	hearts=4 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	gunslinger	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	gunslinger	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	gunslinger	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	gunslinger	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	gunslinger	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	gunslinger	hearts=6 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	gunslinger	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	gunslinger	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	gunslinger	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	gunslinger	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	gunslinger	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	gunslinger	hearts=4 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	gunslinger	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	gunslinger	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	gunslinger	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	gunslinger	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	gunslinger	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	gunslinger	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	gunslinger	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	gunslinger	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	gunslinger	jumps=3 mageAlt=1 hearts=4 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	gunslinger	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	gunslinger	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	gunslinger	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	gunslinger	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	gunslinger	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	gunslinger	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	gunslinger	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	gunslinger	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	gunslinger	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	gunslinger	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	gunslinger	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	gunslinger	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	gunslinger	fx.ElementWeaveLevel=1		
+recast	RECAST	gunslinger	fx.RecastLevel=1		
+speed_up	SPEED UP	dragon_lancer	kmhCap=103		
+speed_down	SPEED DOWN	dragon_lancer	kmhCap=96		
+attack_up	ATTACK UP	dragon_lancer	atkA=0.05		
+jump_power_up	JUMP POWER UP	dragon_lancer	jump=1.03		
+jump_count_up	JUMP COUNT UP	dragon_lancer	jumps=3 mageAlt=1		
+heart_up	HEART UP	dragon_lancer	hearts=6		
+attack_range_up	ATTACK RANGE UP	dragon_lancer	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	dragon_lancer	tempo=0.763 mainTempo=0.763		
+air_attack_up	AIR ATTACK UP	dragon_lancer	air=0.07		
+shield	SHIELD	dragon_lancer	shield=1 shieldRe=22.5		
+exp_up	EXP UP	dragon_lancer	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	dragon_lancer	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	dragon_lancer	atkA=0.06 tempo=0.748 mainTempo=0.748 hearts=4 sealed=1		
+heavy_armor	HEAVY ARMOR	dragon_lancer	jump=0.97 hearts=6 fx.HeavyArmorLevel=1		
+greed	GREED	dragon_lancer	kmhCap=104 spawn=1.08		
+pathfinder	PATHFINDER	dragon_lancer	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	dragon_lancer	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	dragon_lancer	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	dragon_lancer	first=0.1		
+executioner	EXECUTIONER	dragon_lancer	mile=1.15		
+treasure_hunter	TREASURE HUNTER	dragon_lancer	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	dragon_lancer	fin=0.07		
+mob_killer	MOB KILLER	dragon_lancer	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	dragon_lancer	ground=0.07		
+tough_enemies	TOUGH ENEMIES	dragon_lancer	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	dragon_lancer	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	dragon_lancer	edge=0.004		
+piercing_blade	PIERCING BLADE	dragon_lancer	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	dragon_lancer	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	dragon_lancer	fx.AerialBladeLevel=1		
+counter	COUNTER	dragon_lancer	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	dragon_lancer	low50=0.04 low25=0.04		
+overheal	OVERHEAL	dragon_lancer	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	dragon_lancer	low50=0.08 steal25=0.05		
+predator	PREDATOR	dragon_lancer	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	dragon_lancer	atkA=0.09 hearts=4 sealed=1		
+iron_will	IRON WILL	dragon_lancer	fullhp=0.05 hearts=6		
+long_haul	LONG HAUL	dragon_lancer	hearts=6 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	dragon_lancer	boss=0.08		
+adrenaline	ADRENALINE	dragon_lancer	lowAS=0.03		
+sky_runner	SKY RUNNER	dragon_lancer	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	dragon_lancer	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	dragon_lancer	mile=1.3 elite=0.04		
+horde	HORDE	dragon_lancer	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	dragon_lancer	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	dragon_lancer	momentum=0.04		
+second_wind	SECOND WIND	dragon_lancer	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	dragon_lancer	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	dragon_lancer	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	dragon_lancer	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	dragon_lancer	dbl=0.03		
+sonic_blade	SONIC BLADE	dragon_lancer	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	dragon_lancer	atkA=0.09 tempo=0.719 mainTempo=0.719		
+rapid_edge	RAPID EDGE	dragon_lancer	mainTempo=0.778		
+long_blade	LONG BLADE	dragon_lancer	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	dragon_lancer	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	dragon_lancer	kmhCap=97 hearts=6 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	dragon_lancer	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	dragon_lancer	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	dragon_lancer	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	dragon_lancer	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	dragon_lancer	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	dragon_lancer	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	dragon_lancer	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	dragon_lancer	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	dragon_lancer	kmhCap=102 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	dragon_lancer	atkA=0.08 kmhCap=97		
+heart_breaker	HEART BREAKER	dragon_lancer	atkA=0.04 hearts=4 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	dragon_lancer	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	dragon_lancer	air=-0.05 ground=0.11		
+skybound	SKYBOUND	dragon_lancer	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	dragon_lancer	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	dragon_lancer	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	dragon_lancer	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	dragon_lancer	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	dragon_lancer	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	dragon_lancer	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	dragon_lancer	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	dragon_lancer	atkA=0.03 kmhCap=102 hearts=6		
+one_more_mile	ONE MORE MILE	dragon_lancer	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	dragon_lancer	atkA=0.12 hearts=4 sealed=1		
+no_turning_back	NO TURNING BACK	dragon_lancer	kmhCap=105 spawn=1.1		
+the_long_road	THE LONG ROAD	dragon_lancer	hearts=6 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	dragon_lancer	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	dragon_lancer	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	dragon_lancer	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	dragon_lancer	combo=0.06 mainTempo=0.756		
+air_strike	AIR STRIKE	dragon_lancer	antiair=0.08		
+last_chance	LAST CHANCE	dragon_lancer	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	dragon_lancer	kmhCap=102 hurtInv=0.05		
+hunter	HUNTER	dragon_lancer	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	dragon_lancer	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	dragon_lancer	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	dragon_lancer	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	dragon_lancer	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	dragon_lancer	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	dragon_lancer	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	dragon_lancer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	dragon_lancer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	dragon_lancer	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	dragon_lancer	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	dragon_lancer	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	dragon_lancer	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	dragon_lancer	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	dragon_lancer	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	dragon_lancer	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	dragon_lancer	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	dragon_lancer	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	dragon_lancer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	dragon_lancer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	dragon_lancer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	dragon_lancer	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	dragon_lancer	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	dragon_lancer	bossMile=1.12		
+road_pay	ROAD PAY	dragon_lancer	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	dragon_lancer	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	dragon_lancer	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	dragon_lancer	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	dragon_lancer	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	dragon_lancer	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	dragon_lancer	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	dragon_lancer	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	dragon_lancer	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	dragon_lancer	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	dragon_lancer	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	dragon_lancer	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	dragon_lancer	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	dragon_lancer	fx.TrophyHuntLevel=1		
+horizon	HORIZON	dragon_lancer	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	dragon_lancer	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	dragon_lancer	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	dragon_lancer	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	dragon_lancer	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	dragon_lancer	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	dragon_lancer	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	dragon_lancer	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	dragon_lancer	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	dragon_lancer	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	dragon_lancer	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	dragon_lancer	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	dragon_lancer	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	dragon_lancer	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	dragon_lancer	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	dragon_lancer	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	dragon_lancer	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	dragon_lancer	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	dragon_lancer	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	dragon_lancer	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	dragon_lancer	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	dragon_lancer	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	dragon_lancer	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	dragon_lancer	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	dragon_lancer	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	dragon_lancer	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	dragon_lancer	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	dragon_lancer	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	dragon_lancer	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	dragon_lancer	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	dragon_lancer	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	dragon_lancer	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	dragon_lancer	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	dragon_lancer	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	dragon_lancer	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	dragon_lancer	hearts=4 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	dragon_lancer	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	dragon_lancer	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	dragon_lancer	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	dragon_lancer	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	dragon_lancer	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	dragon_lancer	hearts=6 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	dragon_lancer	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	dragon_lancer	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	dragon_lancer	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	dragon_lancer	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	dragon_lancer	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	dragon_lancer	hearts=4 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	dragon_lancer	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	dragon_lancer	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	dragon_lancer	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	dragon_lancer	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	dragon_lancer	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	dragon_lancer	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	dragon_lancer	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	dragon_lancer	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	dragon_lancer	jumps=3 mageAlt=1 hearts=4 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	dragon_lancer	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	dragon_lancer	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	dragon_lancer	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	dragon_lancer	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	dragon_lancer	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	dragon_lancer	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	dragon_lancer	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	dragon_lancer	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	dragon_lancer	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	dragon_lancer	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	dragon_lancer	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	dragon_lancer	mainTempo=0.652 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	dragon_lancer	fx.ElementWeaveLevel=1		
+recast	RECAST	dragon_lancer	fx.RecastLevel=1		
+speed_up	SPEED UP	archer	kmhCap=95.79		
+speed_down	SPEED DOWN	archer	kmhCap=89.28		
+attack_up	ATTACK UP	archer	atkA=0.05		
+jump_power_up	JUMP POWER UP	archer	jump=1.03		
+jump_count_up	JUMP COUNT UP	archer	jumps=3 mageAlt=1		
+heart_up	HEART UP	archer	hearts=6		
+attack_range_up	ATTACK RANGE UP	archer	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	archer	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	archer	air=0.07		
+shield	SHIELD	archer	shield=1 shieldRe=22.5		
+exp_up	EXP UP	archer	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	archer	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	archer	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=4 sealed=1		
+heavy_armor	HEAVY ARMOR	archer	jump=0.97 hearts=6 fx.HeavyArmorLevel=1		
+greed	GREED	archer	kmhCap=96.72 spawn=1.08		
+pathfinder	PATHFINDER	archer	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	archer	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	archer	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	archer	first=0.1		
+executioner	EXECUTIONER	archer	mile=1.15		
+treasure_hunter	TREASURE HUNTER	archer	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	archer	fin=0.07		
+mob_killer	MOB KILLER	archer	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	archer	ground=0.07		
+tough_enemies	TOUGH ENEMIES	archer	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	archer	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	archer	edge=0.004		
+piercing_blade	PIERCING BLADE	archer	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	archer	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	archer	fx.AerialBladeLevel=1		
+counter	COUNTER	archer	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	archer	low50=0.04 low25=0.04		
+overheal	OVERHEAL	archer	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	archer	low50=0.08 steal25=0.05		
+predator	PREDATOR	archer	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	archer	atkA=0.09 hearts=4 sealed=1		
+iron_will	IRON WILL	archer	fullhp=0.05 hearts=6		
+long_haul	LONG HAUL	archer	hearts=6 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	archer	boss=0.08		
+adrenaline	ADRENALINE	archer	lowAS=0.03		
+sky_runner	SKY RUNNER	archer	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	archer	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	archer	mile=1.3 elite=0.04		
+horde	HORDE	archer	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	archer	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	archer	momentum=0.04		
+second_wind	SECOND WIND	archer	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	archer	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	archer	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	archer	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	archer	dbl=0.03		
+sonic_blade	SONIC BLADE	archer	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	archer	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	archer	mainTempo=1.05		
+long_blade	LONG BLADE	archer	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	archer	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	archer	kmhCap=90.21 hearts=6 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	archer	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	archer	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	archer	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	archer	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	archer	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	archer	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	archer	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	archer	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	archer	kmhCap=94.86 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	archer	atkA=0.08 kmhCap=90.21		
+heart_breaker	HEART BREAKER	archer	atkA=0.04 hearts=4 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	archer	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	archer	air=-0.05 ground=0.11		
+skybound	SKYBOUND	archer	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	archer	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	archer	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	archer	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	archer	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	archer	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	archer	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	archer	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	archer	atkA=0.03 kmhCap=94.86 hearts=6		
+one_more_mile	ONE MORE MILE	archer	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	archer	atkA=0.12 hearts=4 sealed=1		
+no_turning_back	NO TURNING BACK	archer	kmhCap=97.65 spawn=1.1		
+the_long_road	THE LONG ROAD	archer	hearts=6 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	archer	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	archer	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	archer	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	archer	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	archer	antiair=0.08		
+last_chance	LAST CHANCE	archer	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	archer	kmhCap=94.86 hurtInv=0.05		
+hunter	HUNTER	archer	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	archer	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	archer	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	archer	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	archer	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	archer	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	archer	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	archer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	archer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	archer	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	archer	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	archer	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	archer	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	archer	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	archer	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	archer	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	archer	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	archer	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	archer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	archer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	archer	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	archer	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	archer	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	archer	bossMile=1.12		
+road_pay	ROAD PAY	archer	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	archer	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	archer	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	archer	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	archer	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	archer	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	archer	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	archer	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	archer	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	archer	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	archer	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	archer	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	archer	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	archer	fx.TrophyHuntLevel=1		
+horizon	HORIZON	archer	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	archer	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	archer	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	archer	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	archer	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	archer	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	archer	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	archer	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	archer	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	archer	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	archer	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	archer	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	archer	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	archer	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	archer	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	archer	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	archer	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	archer	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	archer	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	archer	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	archer	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	archer	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	archer	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	archer	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	archer	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	archer	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	archer	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	archer	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	archer	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	archer	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	archer	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	archer	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	archer	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	archer	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	archer	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	archer	hearts=4 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	archer	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	archer	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	archer	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	archer	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	archer	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	archer	hearts=6 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	archer	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	archer	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	archer	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	archer	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	archer	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	archer	hearts=4 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	archer	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	archer	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	archer	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	archer	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	archer	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	archer	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	archer	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	archer	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	archer	jumps=3 mageAlt=1 hearts=4 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	archer	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	archer	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	archer	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	archer	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	archer	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	archer	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	archer	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	archer	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	archer	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	archer	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	archer	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	archer	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	archer	fx.ElementWeaveLevel=1		
+recast	RECAST	archer	fx.RecastLevel=1		
+speed_up	SPEED UP	mage	kmhCap=103		
+speed_down	SPEED DOWN	mage	kmhCap=96		
+attack_up	ATTACK UP	mage	atkA=0.05		
+jump_power_up	JUMP POWER UP	mage	jump=1.03		
+jump_count_up	JUMP COUNT UP	mage	jumps=3 mageAlt=1		
+heart_up	HEART UP	mage	hearts=5		
+attack_range_up	ATTACK RANGE UP	mage	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	mage	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	mage	air=0.07		
+shield	SHIELD	mage	shield=1 shieldRe=22.5		
+exp_up	EXP UP	mage	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	mage	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	mage	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=3 sealed=1		
+heavy_armor	HEAVY ARMOR	mage	jump=0.97 hearts=5 fx.HeavyArmorLevel=1		
+greed	GREED	mage	kmhCap=104 spawn=1.08		
+pathfinder	PATHFINDER	mage	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	mage	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	mage	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	mage	first=0.1		
+executioner	EXECUTIONER	mage	mile=1.15		
+treasure_hunter	TREASURE HUNTER	mage	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	mage	fin=0.07		
+mob_killer	MOB KILLER	mage	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	mage	ground=0.07		
+tough_enemies	TOUGH ENEMIES	mage	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	mage	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	mage	edge=0.004		
+piercing_blade	PIERCING BLADE	mage	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	mage	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	mage	fx.AerialBladeLevel=1		
+counter	COUNTER	mage	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	mage	low50=0.04 low25=0.04		
+overheal	OVERHEAL	mage	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	mage	low50=0.08 steal25=0.05		
+predator	PREDATOR	mage	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	mage	atkA=0.09 hearts=3 sealed=1		
+iron_will	IRON WILL	mage	fullhp=0.05 hearts=5		
+long_haul	LONG HAUL	mage	hearts=5 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	mage	boss=0.08		
+adrenaline	ADRENALINE	mage	lowAS=0.03		
+sky_runner	SKY RUNNER	mage	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	mage	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	mage	mile=1.3 elite=0.04		
+horde	HORDE	mage	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	mage	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	mage	momentum=0.04		
+second_wind	SECOND WIND	mage	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	mage	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	mage	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	mage	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	mage	dbl=0.03		
+sonic_blade	SONIC BLADE	mage	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	mage	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	mage	mainTempo=1.05		
+long_blade	LONG BLADE	mage	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	mage	air=0.04 fx.SkyMasterLevel=1		SkyMasterLevel
+fortress	FORTRESS	mage	kmhCap=97 hearts=5 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	mage	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	mage	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	mage	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	mage	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	mage	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	mage	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	mage	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	mage	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	mage	kmhCap=102 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	mage	atkA=0.08 kmhCap=97		
+heart_breaker	HEART BREAKER	mage	atkA=0.04 hearts=3 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	mage	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	mage	air=-0.05 ground=0.11		
+skybound	SKYBOUND	mage	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	mage	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	mage	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	mage	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	mage	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	mage	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	mage	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	mage	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	mage	atkA=0.03 kmhCap=102 hearts=5		
+one_more_mile	ONE MORE MILE	mage	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	mage	atkA=0.12 hearts=3 sealed=1		
+no_turning_back	NO TURNING BACK	mage	kmhCap=105 spawn=1.1		
+the_long_road	THE LONG ROAD	mage	hearts=5 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	mage	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	mage	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	mage	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	mage	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	mage	antiair=0.08		
+last_chance	LAST CHANCE	mage	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	mage	kmhCap=102 hurtInv=0.05		
+hunter	HUNTER	mage	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	mage	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	mage	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	mage	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	mage	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	mage	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	mage	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	mage	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	mage	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	mage	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	mage	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	mage	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	mage	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	mage	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	mage	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	mage	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	mage	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	mage	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	mage	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	mage	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	mage	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	mage	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	mage	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	mage	bossMile=1.12		
+road_pay	ROAD PAY	mage	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	mage	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	mage	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	mage	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	mage	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	mage	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	mage	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	mage	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	mage	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	mage	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	mage	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	mage	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	mage	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	mage	fx.TrophyHuntLevel=1		
+horizon	HORIZON	mage	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	mage	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	mage	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	mage	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	mage	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	mage	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	mage	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	mage	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	mage	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	mage	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	mage	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	mage	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	mage	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	mage	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	mage	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	mage	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	mage	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	mage	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	mage	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	mage	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	mage	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	mage	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	mage	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	mage	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	mage	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	mage	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	mage	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	mage	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	mage	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	mage	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	mage	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	mage	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	mage	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	mage	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	mage	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	mage	hearts=3 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	mage	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	mage	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	mage	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	mage	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	mage	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	mage	hearts=5 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	mage	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	mage	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	mage	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	mage	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	mage	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	mage	hearts=3 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	mage	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	mage	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	mage	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	mage	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	mage	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	mage	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	mage	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	mage	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	mage	jumps=3 mageAlt=1 hearts=3 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	mage	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	mage	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	mage	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	mage	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	mage	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	mage	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	mage	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	mage	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	mage	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	mage	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	mage	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	mage	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	mage	fx.ElementWeaveLevel=1		
+recast	RECAST	mage	fx.RecastLevel=1		
+speed_up	SPEED UP	fighter	kmhCap=103		
+speed_down	SPEED DOWN	fighter	kmhCap=96		
+attack_up	ATTACK UP	fighter	atkA=0.05		
+jump_power_up	JUMP POWER UP	fighter	jump=1.03		
+jump_count_up	JUMP COUNT UP	fighter	jumps=3 mageAlt=1		
+heart_up	HEART UP	fighter	hearts=6		
+attack_range_up	ATTACK RANGE UP	fighter	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	fighter	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	fighter	air=0.07		
+shield	SHIELD	fighter	shield=1 shieldRe=22.5		
+exp_up	EXP UP	fighter	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	fighter	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	fighter	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=4 sealed=1		
+heavy_armor	HEAVY ARMOR	fighter	jump=0.97 hearts=6 fx.HeavyArmorLevel=1		
+greed	GREED	fighter	kmhCap=104 spawn=1.08		
+pathfinder	PATHFINDER	fighter	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	fighter	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	fighter	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	fighter	first=0.1		
+executioner	EXECUTIONER	fighter	mile=1.15		
+treasure_hunter	TREASURE HUNTER	fighter	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	fighter	fin=0.07		
+mob_killer	MOB KILLER	fighter	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	fighter	ground=0.07		
+tough_enemies	TOUGH ENEMIES	fighter	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	fighter	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	fighter	edge=0.004		
+piercing_blade	PIERCING BLADE	fighter	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	fighter	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	fighter	fx.AerialBladeLevel=1		
+counter	COUNTER	fighter	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	fighter	low50=0.04 low25=0.04		
+overheal	OVERHEAL	fighter	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	fighter	low50=0.08 steal25=0.05		
+predator	PREDATOR	fighter	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	fighter	atkA=0.09 hearts=4 sealed=1		
+iron_will	IRON WILL	fighter	fullhp=0.05 hearts=6		
+long_haul	LONG HAUL	fighter	hearts=6 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	fighter	boss=0.08		
+adrenaline	ADRENALINE	fighter	lowAS=0.03		
+sky_runner	SKY RUNNER	fighter	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	fighter	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	fighter	mile=1.3 elite=0.04		
+horde	HORDE	fighter	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	fighter	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	fighter	momentum=0.04		
+second_wind	SECOND WIND	fighter	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	fighter	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	fighter	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	fighter	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	fighter	dbl=0.03		
+sonic_blade	SONIC BLADE	fighter	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	fighter	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	fighter	mainTempo=1.05		
+long_blade	LONG BLADE	fighter	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	fighter	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	fighter	kmhCap=97 hearts=6 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	fighter	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	fighter	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	fighter	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	fighter	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	fighter	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	fighter	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	fighter	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	fighter	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	fighter	kmhCap=102 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	fighter	atkA=0.08 kmhCap=97		
+heart_breaker	HEART BREAKER	fighter	atkA=0.04 hearts=4 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	fighter	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	fighter	air=-0.05 ground=0.11		
+skybound	SKYBOUND	fighter	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	fighter	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	fighter	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	fighter	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	fighter	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	fighter	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	fighter	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	fighter	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	fighter	atkA=0.03 kmhCap=102 hearts=6		
+one_more_mile	ONE MORE MILE	fighter	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	fighter	atkA=0.12 hearts=4 sealed=1		
+no_turning_back	NO TURNING BACK	fighter	kmhCap=105 spawn=1.1		
+the_long_road	THE LONG ROAD	fighter	hearts=6 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	fighter	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	fighter	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	fighter	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	fighter	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	fighter	antiair=0.08		
+last_chance	LAST CHANCE	fighter	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	fighter	kmhCap=102 hurtInv=0.05		
+hunter	HUNTER	fighter	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	fighter	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	fighter	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	fighter	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	fighter	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	fighter	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	fighter	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	fighter	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	fighter	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	fighter	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	fighter	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	fighter	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	fighter	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	fighter	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	fighter	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	fighter	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	fighter	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	fighter	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	fighter	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	fighter	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	fighter	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	fighter	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	fighter	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	fighter	bossMile=1.12		
+road_pay	ROAD PAY	fighter	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	fighter	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	fighter	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	fighter	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	fighter	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	fighter	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	fighter	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	fighter	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	fighter	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	fighter	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	fighter	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	fighter	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	fighter	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	fighter	fx.TrophyHuntLevel=1		
+horizon	HORIZON	fighter	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	fighter	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	fighter	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	fighter	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	fighter	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	fighter	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	fighter	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	fighter	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	fighter	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	fighter	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	fighter	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	fighter	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	fighter	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	fighter	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	fighter	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	fighter	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	fighter	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	fighter	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	fighter	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	fighter	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	fighter	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	fighter	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	fighter	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	fighter	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	fighter	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	fighter	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	fighter	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	fighter	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	fighter	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	fighter	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	fighter	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	fighter	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	fighter	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	fighter	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	fighter	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	fighter	hearts=4 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	fighter	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	fighter	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	fighter	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	fighter	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	fighter	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	fighter	hearts=6 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	fighter	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	fighter	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	fighter	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	fighter	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	fighter	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	fighter	hearts=4 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	fighter	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	fighter	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	fighter	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	fighter	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	fighter	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	fighter	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	fighter	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	fighter	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	fighter	jumps=3 mageAlt=1 hearts=4 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	fighter	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	fighter	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	fighter	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	fighter	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	fighter	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	fighter	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	fighter	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	fighter	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	fighter	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	fighter	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	fighter	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	fighter	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	fighter	fx.ElementWeaveLevel=1		
+recast	RECAST	fighter	fx.RecastLevel=1		
+speed_up	SPEED UP	ninja	kmhCap=111.24		
+speed_down	SPEED DOWN	ninja	kmhCap=103.68		
+attack_up	ATTACK UP	ninja	atkA=0.05		
+jump_power_up	JUMP POWER UP	ninja	jump=1.03		
+jump_count_up	JUMP COUNT UP	ninja	jumps=3 mageAlt=1		
+heart_up	HEART UP	ninja	hearts=5		
+attack_range_up	ATTACK RANGE UP	ninja	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	ninja	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	ninja	air=0.07		
+shield	SHIELD	ninja	shield=1 shieldRe=22.5		
+exp_up	EXP UP	ninja	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	ninja	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	ninja	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=3 sealed=1		
+heavy_armor	HEAVY ARMOR	ninja	jump=0.97 hearts=5 fx.HeavyArmorLevel=1		
+greed	GREED	ninja	kmhCap=112.32 spawn=1.08		
+pathfinder	PATHFINDER	ninja	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	ninja	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	ninja	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	ninja	first=0.1		
+executioner	EXECUTIONER	ninja	mile=1.15		
+treasure_hunter	TREASURE HUNTER	ninja	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	ninja	fin=0.07		
+mob_killer	MOB KILLER	ninja	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	ninja	ground=0.07		
+tough_enemies	TOUGH ENEMIES	ninja	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	ninja	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	ninja	edge=0.004		
+piercing_blade	PIERCING BLADE	ninja	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	ninja	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	ninja	fx.AerialBladeLevel=1		
+counter	COUNTER	ninja	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	ninja	low50=0.04 low25=0.04		
+overheal	OVERHEAL	ninja	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	ninja	low50=0.08 steal25=0.05		
+predator	PREDATOR	ninja	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	ninja	atkA=0.09 hearts=3 sealed=1		
+iron_will	IRON WILL	ninja	fullhp=0.05 hearts=5		
+long_haul	LONG HAUL	ninja	hearts=5 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	ninja	boss=0.08		
+adrenaline	ADRENALINE	ninja	lowAS=0.03		
+sky_runner	SKY RUNNER	ninja	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	ninja	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	ninja	mile=1.3 elite=0.04		
+horde	HORDE	ninja	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	ninja	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	ninja	momentum=0.04		
+second_wind	SECOND WIND	ninja	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	ninja	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	ninja	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	ninja	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	ninja	dbl=0.03		
+sonic_blade	SONIC BLADE	ninja	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	ninja	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	ninja	mainTempo=1.05		
+long_blade	LONG BLADE	ninja	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	ninja	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	ninja	kmhCap=104.76 hearts=5 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	ninja	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	ninja	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	ninja	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	ninja	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	ninja	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	ninja	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	ninja	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	ninja	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	ninja	kmhCap=110.16 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	ninja	atkA=0.08 kmhCap=104.76		
+heart_breaker	HEART BREAKER	ninja	atkA=0.04 hearts=3 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	ninja	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	ninja	air=-0.05 ground=0.11		
+skybound	SKYBOUND	ninja	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	ninja	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	ninja	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	ninja	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	ninja	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	ninja	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	ninja	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	ninja	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	ninja	atkA=0.03 kmhCap=110.16 hearts=5		
+one_more_mile	ONE MORE MILE	ninja	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	ninja	atkA=0.12 hearts=3 sealed=1		
+no_turning_back	NO TURNING BACK	ninja	kmhCap=113.4 spawn=1.1		
+the_long_road	THE LONG ROAD	ninja	hearts=5 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	ninja	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	ninja	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	ninja	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	ninja	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	ninja	antiair=0.08		
+last_chance	LAST CHANCE	ninja	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	ninja	kmhCap=110.16 hurtInv=0.05		
+hunter	HUNTER	ninja	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	ninja	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	ninja	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	ninja	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	ninja	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	ninja	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	ninja	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	ninja	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	ninja	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	ninja	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	ninja	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	ninja	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	ninja	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	ninja	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	ninja	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	ninja	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	ninja	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	ninja	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	ninja	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	ninja	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	ninja	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	ninja	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	ninja	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	ninja	bossMile=1.12		
+road_pay	ROAD PAY	ninja	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	ninja	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	ninja	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	ninja	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	ninja	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	ninja	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	ninja	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	ninja	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	ninja	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	ninja	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	ninja	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	ninja	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	ninja	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	ninja	fx.TrophyHuntLevel=1		
+horizon	HORIZON	ninja	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	ninja	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	ninja	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	ninja	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	ninja	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	ninja	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	ninja	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	ninja	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	ninja	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	ninja	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	ninja	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	ninja	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	ninja	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	ninja	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	ninja	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	ninja	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	ninja	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	ninja	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	ninja	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	ninja	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	ninja	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	ninja	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	ninja	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	ninja	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	ninja	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	ninja	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	ninja	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	ninja	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	ninja	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	ninja	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	ninja	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	ninja	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	ninja	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	ninja	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	ninja	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	ninja	hearts=3 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	ninja	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	ninja	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	ninja	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	ninja	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	ninja	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	ninja	hearts=5 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	ninja	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	ninja	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	ninja	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	ninja	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	ninja	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	ninja	hearts=3 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	ninja	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	ninja	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	ninja	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	ninja	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	ninja	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	ninja	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	ninja	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	ninja	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	ninja	jumps=3 mageAlt=1 hearts=3 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	ninja	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	ninja	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	ninja	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	ninja	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	ninja	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	ninja	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	ninja	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	ninja	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	ninja	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	ninja	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	ninja	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	ninja	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	ninja	fx.ElementWeaveLevel=1		
+recast	RECAST	ninja	fx.RecastLevel=1		
+speed_up	SPEED UP	miko	kmhCap=103		
+speed_down	SPEED DOWN	miko	kmhCap=96		
+attack_up	ATTACK UP	miko	atkA=0.05		
+jump_power_up	JUMP POWER UP	miko	jump=1.03		
+jump_count_up	JUMP COUNT UP	miko	jumps=3 mageAlt=1		
+heart_up	HEART UP	miko	hearts=6		
+attack_range_up	ATTACK RANGE UP	miko	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	miko	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	miko	air=0.07		
+shield	SHIELD	miko	shield=1 shieldRe=22.5		
+exp_up	EXP UP	miko	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	miko	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	miko	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=4 sealed=1		
+heavy_armor	HEAVY ARMOR	miko	jump=0.97 hearts=6 fx.HeavyArmorLevel=1		
+greed	GREED	miko	kmhCap=104 spawn=1.08		
+pathfinder	PATHFINDER	miko	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	miko	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	miko	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	miko	first=0.1		
+executioner	EXECUTIONER	miko	mile=1.15		
+treasure_hunter	TREASURE HUNTER	miko	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	miko	fin=0.07		
+mob_killer	MOB KILLER	miko	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	miko	ground=0.07		
+tough_enemies	TOUGH ENEMIES	miko	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	miko	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	miko	edge=0.004		
+piercing_blade	PIERCING BLADE	miko	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	miko	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	miko	fx.AerialBladeLevel=1		
+counter	COUNTER	miko	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	miko	low50=0.04 low25=0.04		
+overheal	OVERHEAL	miko	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	miko	low50=0.08 steal25=0.05		
+predator	PREDATOR	miko	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	miko	atkA=0.09 hearts=4 sealed=1		
+iron_will	IRON WILL	miko	fullhp=0.05 hearts=6		
+long_haul	LONG HAUL	miko	hearts=6 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	miko	boss=0.08		
+adrenaline	ADRENALINE	miko	lowAS=0.03		
+sky_runner	SKY RUNNER	miko	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	miko	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	miko	mile=1.3 elite=0.04		
+horde	HORDE	miko	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	miko	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	miko	momentum=0.04		
+second_wind	SECOND WIND	miko	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	miko	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	miko	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	miko	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	miko	dbl=0.03		
+sonic_blade	SONIC BLADE	miko	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	miko	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	miko	mainTempo=1.05		
+long_blade	LONG BLADE	miko	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	miko	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	miko	kmhCap=97 hearts=6 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	miko	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	miko	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	miko	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	miko	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	miko	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	miko	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	miko	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	miko	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	miko	kmhCap=102 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	miko	atkA=0.08 kmhCap=97		
+heart_breaker	HEART BREAKER	miko	atkA=0.04 hearts=4 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	miko	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	miko	air=-0.05 ground=0.11		
+skybound	SKYBOUND	miko	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	miko	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	miko	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	miko	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	miko	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	miko	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	miko	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	miko	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	miko	atkA=0.03 kmhCap=102 hearts=6		
+one_more_mile	ONE MORE MILE	miko	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	miko	atkA=0.12 hearts=4 sealed=1		
+no_turning_back	NO TURNING BACK	miko	kmhCap=105 spawn=1.1		
+the_long_road	THE LONG ROAD	miko	hearts=6 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	miko	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	miko	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	miko	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	miko	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	miko	antiair=0.08		
+last_chance	LAST CHANCE	miko	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	miko	kmhCap=102 hurtInv=0.05		
+hunter	HUNTER	miko	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	miko	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	miko	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	miko	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	miko	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	miko	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	miko	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	miko	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	miko	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	miko	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	miko	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	miko	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	miko	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	miko	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	miko	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	miko	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	miko	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	miko	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	miko	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	miko	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	miko	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	miko	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	miko	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	miko	bossMile=1.12		
+road_pay	ROAD PAY	miko	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	miko	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	miko	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	miko	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	miko	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	miko	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	miko	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	miko	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	miko	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	miko	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	miko	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	miko	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	miko	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	miko	fx.TrophyHuntLevel=1		
+horizon	HORIZON	miko	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	miko	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	miko	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	miko	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	miko	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	miko	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	miko	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	miko	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	miko	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	miko	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	miko	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	miko	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	miko	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	miko	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	miko	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	miko	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	miko	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	miko	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	miko	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	miko	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	miko	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	miko	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	miko	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	miko	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	miko	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	miko	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	miko	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	miko	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	miko	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	miko	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	miko	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	miko	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	miko	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	miko	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	miko	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	miko	hearts=4 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	miko	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	miko	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	miko	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	miko	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	miko	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	miko	hearts=6 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	miko	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	miko	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	miko	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	miko	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	miko	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	miko	hearts=4 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	miko	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	miko	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	miko	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	miko	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	miko	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	miko	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	miko	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	miko	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	miko	jumps=3 mageAlt=1 hearts=4 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	miko	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	miko	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	miko	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	miko	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	miko	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	miko	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	miko	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	miko	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	miko	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	miko	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	miko	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	miko	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	miko	fx.ElementWeaveLevel=1		
+recast	RECAST	miko	fx.RecastLevel=1		
+speed_up	SPEED UP	vampire	kmhCap=103		
+speed_down	SPEED DOWN	vampire	kmhCap=96		
+attack_up	ATTACK UP	vampire	atkA=0.05		
+jump_power_up	JUMP POWER UP	vampire	jump=1.03		
+jump_count_up	JUMP COUNT UP	vampire	jumps=3 mageAlt=1		
+heart_up	HEART UP	vampire	hearts=6		
+attack_range_up	ATTACK RANGE UP	vampire	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	vampire	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	vampire	air=0.07		
+shield	SHIELD	vampire	shield=1 shieldRe=22.5		
+exp_up	EXP UP	vampire	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	vampire	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	vampire	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=4 sealed=1		
+heavy_armor	HEAVY ARMOR	vampire	jump=0.97 hearts=6 fx.HeavyArmorLevel=1		
+greed	GREED	vampire	kmhCap=104 spawn=1.08		
+pathfinder	PATHFINDER	vampire	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	vampire	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	vampire	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	vampire	first=0.1		
+executioner	EXECUTIONER	vampire	mile=1.15		
+treasure_hunter	TREASURE HUNTER	vampire	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	vampire	fin=0.07		
+mob_killer	MOB KILLER	vampire	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	vampire	ground=0.07		
+tough_enemies	TOUGH ENEMIES	vampire	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	vampire	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	vampire	edge=0.004		
+piercing_blade	PIERCING BLADE	vampire	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	vampire	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	vampire	fx.AerialBladeLevel=1		
+counter	COUNTER	vampire	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	vampire	low50=0.04 low25=0.04		
+overheal	OVERHEAL	vampire	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	vampire	low50=0.08 steal25=0.05		
+predator	PREDATOR	vampire	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	vampire	atkA=0.09 hearts=4 sealed=1		
+iron_will	IRON WILL	vampire	fullhp=0.05 hearts=6		
+long_haul	LONG HAUL	vampire	hearts=6 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	vampire	boss=0.08		
+adrenaline	ADRENALINE	vampire	lowAS=0.03		
+sky_runner	SKY RUNNER	vampire	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	vampire	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	vampire	mile=1.3 elite=0.04		
+horde	HORDE	vampire	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	vampire	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	vampire	momentum=0.04		
+second_wind	SECOND WIND	vampire	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	vampire	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	vampire	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	vampire	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	vampire	dbl=0.03		
+sonic_blade	SONIC BLADE	vampire	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	vampire	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	vampire	mainTempo=1.05		
+long_blade	LONG BLADE	vampire	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	vampire	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	vampire	kmhCap=97 hearts=6 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	vampire	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	vampire	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	vampire	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	vampire	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	vampire	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	vampire	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	vampire	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	vampire	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	vampire	kmhCap=102 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	vampire	atkA=0.08 kmhCap=97		
+heart_breaker	HEART BREAKER	vampire	atkA=0.04 hearts=4 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	vampire	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	vampire	air=-0.05 ground=0.11		
+skybound	SKYBOUND	vampire	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	vampire	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	vampire	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	vampire	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	vampire	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	vampire	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	vampire	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	vampire	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	vampire	atkA=0.03 kmhCap=102 hearts=6		
+one_more_mile	ONE MORE MILE	vampire	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	vampire	atkA=0.12 hearts=4 sealed=1		
+no_turning_back	NO TURNING BACK	vampire	kmhCap=105 spawn=1.1		
+the_long_road	THE LONG ROAD	vampire	hearts=6 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	vampire	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	vampire	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	vampire	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	vampire	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	vampire	antiair=0.08		
+last_chance	LAST CHANCE	vampire	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	vampire	kmhCap=102 hurtInv=0.05		
+hunter	HUNTER	vampire	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	vampire	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	vampire	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	vampire	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	vampire	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	vampire	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	vampire	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	vampire	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	vampire	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	vampire	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	vampire	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	vampire	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	vampire	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	vampire	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	vampire	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	vampire	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	vampire	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	vampire	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	vampire	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	vampire	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	vampire	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	vampire	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	vampire	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	vampire	bossMile=1.12		
+road_pay	ROAD PAY	vampire	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	vampire	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	vampire	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	vampire	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	vampire	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	vampire	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	vampire	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	vampire	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	vampire	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	vampire	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	vampire	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	vampire	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	vampire	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	vampire	fx.TrophyHuntLevel=1		
+horizon	HORIZON	vampire	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	vampire	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	vampire	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	vampire	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	vampire	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	vampire	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	vampire	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	vampire	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	vampire	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	vampire	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	vampire	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	vampire	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	vampire	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	vampire	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	vampire	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	vampire	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	vampire	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	vampire	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	vampire	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	vampire	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	vampire	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	vampire	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	vampire	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	vampire	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	vampire	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	vampire	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	vampire	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	vampire	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	vampire	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	vampire	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	vampire	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	vampire	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	vampire	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	vampire	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	vampire	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	vampire	hearts=4 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	vampire	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	vampire	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	vampire	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	vampire	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	vampire	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	vampire	hearts=6 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	vampire	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	vampire	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	vampire	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	vampire	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	vampire	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	vampire	hearts=4 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	vampire	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	vampire	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	vampire	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	vampire	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	vampire	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	vampire	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	vampire	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	vampire	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	vampire	jumps=3 mageAlt=1 hearts=4 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	vampire	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	vampire	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	vampire	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	vampire	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	vampire	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	vampire	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	vampire	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	vampire	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	vampire	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	vampire	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	vampire	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	vampire	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	vampire	fx.ElementWeaveLevel=1		
+recast	RECAST	vampire	fx.RecastLevel=1		
+speed_up	SPEED UP	dragonkin	kmhCap=97.85		
+speed_down	SPEED DOWN	dragonkin	kmhCap=91.2		
+attack_up	ATTACK UP	dragonkin	atkA=0.05		
+jump_power_up	JUMP POWER UP	dragonkin	jump=1.03		
+jump_count_up	JUMP COUNT UP	dragonkin	jumps=3 mageAlt=1		
+heart_up	HEART UP	dragonkin	hearts=7		
+attack_range_up	ATTACK RANGE UP	dragonkin	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	dragonkin	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	dragonkin	air=0.07		
+shield	SHIELD	dragonkin	shield=1 shieldRe=22.5		
+exp_up	EXP UP	dragonkin	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	dragonkin	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	dragonkin	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=5 sealed=1		
+heavy_armor	HEAVY ARMOR	dragonkin	jump=0.97 hearts=7 fx.HeavyArmorLevel=1		
+greed	GREED	dragonkin	kmhCap=98.8 spawn=1.08		
+pathfinder	PATHFINDER	dragonkin	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	dragonkin	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	dragonkin	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	dragonkin	first=0.1		
+executioner	EXECUTIONER	dragonkin	mile=1.15		
+treasure_hunter	TREASURE HUNTER	dragonkin	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	dragonkin	fin=0.07		
+mob_killer	MOB KILLER	dragonkin	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	dragonkin	ground=0.07		
+tough_enemies	TOUGH ENEMIES	dragonkin	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	dragonkin	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	dragonkin	edge=0.004		
+piercing_blade	PIERCING BLADE	dragonkin	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	dragonkin	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	dragonkin	fx.AerialBladeLevel=1		
+counter	COUNTER	dragonkin	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	dragonkin	low50=0.04 low25=0.04		
+overheal	OVERHEAL	dragonkin	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	dragonkin	low50=0.08 steal25=0.05		
+predator	PREDATOR	dragonkin	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	dragonkin	atkA=0.09 hearts=5 sealed=1		
+iron_will	IRON WILL	dragonkin	fullhp=0.05 hearts=7		
+long_haul	LONG HAUL	dragonkin	hearts=7 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	dragonkin	boss=0.08		
+adrenaline	ADRENALINE	dragonkin	lowAS=0.03		
+sky_runner	SKY RUNNER	dragonkin	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	dragonkin	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	dragonkin	mile=1.3 elite=0.04		
+horde	HORDE	dragonkin	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	dragonkin	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	dragonkin	momentum=0.04		
+second_wind	SECOND WIND	dragonkin	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	dragonkin	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	dragonkin	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	dragonkin	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	dragonkin	dbl=0.03		
+sonic_blade	SONIC BLADE	dragonkin	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	dragonkin	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	dragonkin	mainTempo=1.05		
+long_blade	LONG BLADE	dragonkin	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	dragonkin	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	dragonkin	kmhCap=92.15 hearts=7 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	dragonkin	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	dragonkin	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	dragonkin	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	dragonkin	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	dragonkin	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	dragonkin	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	dragonkin	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	dragonkin	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	dragonkin	kmhCap=96.9 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	dragonkin	atkA=0.08 kmhCap=92.15		
+heart_breaker	HEART BREAKER	dragonkin	atkA=0.04 hearts=5 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	dragonkin	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	dragonkin	air=-0.05 ground=0.11		
+skybound	SKYBOUND	dragonkin	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	dragonkin	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	dragonkin	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	dragonkin	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	dragonkin	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	dragonkin	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	dragonkin	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	dragonkin	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	dragonkin	atkA=0.03 kmhCap=96.9 hearts=7		
+one_more_mile	ONE MORE MILE	dragonkin	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	dragonkin	atkA=0.12 hearts=5 sealed=1		
+no_turning_back	NO TURNING BACK	dragonkin	kmhCap=99.75 spawn=1.1		
+the_long_road	THE LONG ROAD	dragonkin	hearts=7 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	dragonkin	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	dragonkin	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	dragonkin	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	dragonkin	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	dragonkin	antiair=0.08		
+last_chance	LAST CHANCE	dragonkin	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	dragonkin	kmhCap=96.9 hurtInv=0.05		
+hunter	HUNTER	dragonkin	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	dragonkin	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	dragonkin	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	dragonkin	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	dragonkin	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	dragonkin	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	dragonkin	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	dragonkin	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	dragonkin	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	dragonkin	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	dragonkin	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	dragonkin	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	dragonkin	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	dragonkin	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	dragonkin	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	dragonkin	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	dragonkin	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	dragonkin	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	dragonkin	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	dragonkin	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	dragonkin	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	dragonkin	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	dragonkin	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	dragonkin	bossMile=1.12		
+road_pay	ROAD PAY	dragonkin	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	dragonkin	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	dragonkin	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	dragonkin	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	dragonkin	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	dragonkin	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	dragonkin	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	dragonkin	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	dragonkin	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	dragonkin	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	dragonkin	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	dragonkin	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	dragonkin	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	dragonkin	fx.TrophyHuntLevel=1		
+horizon	HORIZON	dragonkin	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	dragonkin	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	dragonkin	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	dragonkin	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	dragonkin	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	dragonkin	shieldRe=23.529 fx.IronHeartLevel=1		
+air_combo	AIR COMBO	dragonkin	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	dragonkin	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	dragonkin	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	dragonkin	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	dragonkin	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	dragonkin	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	dragonkin	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	dragonkin	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	dragonkin	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	dragonkin	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	dragonkin	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	dragonkin	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	dragonkin	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	dragonkin	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	dragonkin	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	dragonkin	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	dragonkin	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	dragonkin	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	dragonkin	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	dragonkin	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	dragonkin	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	dragonkin	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	dragonkin	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	dragonkin	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	dragonkin	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	dragonkin	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	dragonkin	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	dragonkin	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	dragonkin	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	dragonkin	hearts=5 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	dragonkin	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	dragonkin	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	dragonkin	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	dragonkin	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	dragonkin	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	dragonkin	hearts=7 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	dragonkin	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	dragonkin	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	dragonkin	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	dragonkin	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	dragonkin	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	dragonkin	hearts=5 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	dragonkin	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	dragonkin	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	dragonkin	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	dragonkin	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	dragonkin	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	dragonkin	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	dragonkin	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	dragonkin	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	dragonkin	jumps=3 mageAlt=1 hearts=5 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	dragonkin	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	dragonkin	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	dragonkin	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	dragonkin	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	dragonkin	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	dragonkin	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	dragonkin	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	dragonkin	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	dragonkin	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	dragonkin	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	dragonkin	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	dragonkin	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	dragonkin	fx.ElementWeaveLevel=1		
+recast	RECAST	dragonkin	fx.RecastLevel=1		
+speed_up	SPEED UP	luka	kmhCap=111.24		
+speed_down	SPEED DOWN	luka	kmhCap=103.68		
+attack_up	ATTACK UP	luka	atkA=0.05		
+jump_power_up	JUMP POWER UP	luka	jump=1.03		
+jump_count_up	JUMP COUNT UP	luka	jumps=3 mageAlt=1		
+heart_up	HEART UP	luka	hearts=5.5		
+attack_range_up	ATTACK RANGE UP	luka	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	luka	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	luka	air=0.07		
+shield	SHIELD	luka	shield=1 shieldRe=22.5		
+exp_up	EXP UP	luka	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	luka	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	luka	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=3.5 sealed=1		
+heavy_armor	HEAVY ARMOR	luka	jump=0.97 hearts=5.5 fx.HeavyArmorLevel=1		
+greed	GREED	luka	kmhCap=112.32 spawn=1.08		
+pathfinder	PATHFINDER	luka	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	luka	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	luka	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	luka	first=0.1		
+executioner	EXECUTIONER	luka	mile=1.15		
+treasure_hunter	TREASURE HUNTER	luka	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	luka	fin=0.07		
+mob_killer	MOB KILLER	luka	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	luka	ground=0.07		
+tough_enemies	TOUGH ENEMIES	luka	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	luka	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	luka	edge=0.004		
+piercing_blade	PIERCING BLADE	luka	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	luka	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	luka	fx.AerialBladeLevel=1		
+counter	COUNTER	luka	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	luka	low50=0.04 low25=0.04		
+overheal	OVERHEAL	luka	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	luka	low50=0.08 steal25=0.05		
+predator	PREDATOR	luka	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	luka	atkA=0.09 hearts=3.5 sealed=1		
+iron_will	IRON WILL	luka	fullhp=0.05 hearts=5.5		
+long_haul	LONG HAUL	luka	hearts=5.5 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	luka	boss=0.08		
+adrenaline	ADRENALINE	luka	lowAS=0.03		
+sky_runner	SKY RUNNER	luka	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	luka	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	luka	mile=1.3 elite=0.04		
+horde	HORDE	luka	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	luka	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	luka	momentum=0.04		
+second_wind	SECOND WIND	luka	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	luka	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	luka	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	luka	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	luka	dbl=0.03		
+sonic_blade	SONIC BLADE	luka	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	luka	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	luka	mainTempo=1.05		
+long_blade	LONG BLADE	luka	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	luka	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	luka	kmhCap=104.76 hearts=5.5 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	luka	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	luka	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	luka	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	luka	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	luka	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	luka	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	luka	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	luka	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	luka	kmhCap=110.16 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	luka	atkA=0.08 kmhCap=104.76		
+heart_breaker	HEART BREAKER	luka	atkA=0.04 hearts=3.5 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	luka	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	luka	air=-0.05 ground=0.11		
+skybound	SKYBOUND	luka	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	luka	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	luka	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	luka	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	luka	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	luka	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	luka	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	luka	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	luka	atkA=0.03 kmhCap=110.16 hearts=5.5		
+one_more_mile	ONE MORE MILE	luka	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	luka	atkA=0.12 hearts=3.5 sealed=1		
+no_turning_back	NO TURNING BACK	luka	kmhCap=113.4 spawn=1.1		
+the_long_road	THE LONG ROAD	luka	hearts=5.5 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	luka	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	luka	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	luka	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	luka	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	luka	antiair=0.08		
+last_chance	LAST CHANCE	luka	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	luka	kmhCap=110.16 hurtInv=0.05		
+hunter	HUNTER	luka	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	luka	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	luka	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	luka	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	luka	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	luka	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	luka	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	luka	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	luka	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	luka	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	luka	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	luka	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	luka	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	luka	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	luka	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	luka	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	luka	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	luka	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	luka	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	luka	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	luka	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	luka	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	luka	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	luka	bossMile=1.12		
+road_pay	ROAD PAY	luka	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	luka	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	luka	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	luka	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	luka	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	luka	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	luka	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	luka	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	luka	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	luka	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	luka	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	luka	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	luka	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	luka	fx.TrophyHuntLevel=1		
+horizon	HORIZON	luka	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	luka	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	luka	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	luka	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	luka	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	luka	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	luka	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	luka	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	luka	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	luka	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	luka	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	luka	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	luka	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	luka	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	luka	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	luka	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	luka	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	luka	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	luka	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	luka	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	luka	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	luka	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	luka	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	luka	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	luka	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	luka	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	luka	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	luka	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	luka	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	luka	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	luka	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	luka	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	luka	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	luka	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	luka	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	luka	hearts=3.5 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	luka	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	luka	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	luka	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	luka	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	luka	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	luka	hearts=5.5 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	luka	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	luka	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	luka	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	luka	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	luka	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	luka	hearts=3.5 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	luka	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	luka	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	luka	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	luka	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	luka	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	luka	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	luka	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	luka	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	luka	jumps=3 mageAlt=1 hearts=3.5 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	luka	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	luka	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	luka	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	luka	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	luka	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	luka	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	luka	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	luka	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	luka	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	luka	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	luka	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	luka	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	luka	fx.ElementWeaveLevel=1		
+recast	RECAST	luka	fx.RecastLevel=1		
+speed_up	SPEED UP	pentatuttulu	kmhCap=97.85		
+speed_down	SPEED DOWN	pentatuttulu	kmhCap=91.2		
+attack_up	ATTACK UP	pentatuttulu	atkA=0.05		
+jump_power_up	JUMP POWER UP	pentatuttulu	jump=1.03		
+jump_count_up	JUMP COUNT UP	pentatuttulu	jumps=3 mageAlt=1		
+heart_up	HEART UP	pentatuttulu	hearts=6		
+attack_range_up	ATTACK RANGE UP	pentatuttulu	range=1.03 projRange=1.03		
+attack_speed_up	ATTACK SPEED UP	pentatuttulu	tempo=1.03 mainTempo=1.03		
+air_attack_up	AIR ATTACK UP	pentatuttulu	air=0.07		
+shield	SHIELD	pentatuttulu	shield=1 shieldRe=22.5		
+exp_up	EXP UP	pentatuttulu	exp=1.2 expKillMul=1.2		
+vampire	VAMPIRE	pentatuttulu	steal=0.08 fx.HitLifestealPct=0.01		
+berserker	BERSERKER	pentatuttulu	atkA=0.06 tempo=1.01 mainTempo=1.01 hearts=4 sealed=1		
+heavy_armor	HEAVY ARMOR	pentatuttulu	jump=0.97 hearts=6 fx.HeavyArmorLevel=1		
+greed	GREED	pentatuttulu	kmhCap=98.8 spawn=1.08		
+pathfinder	PATHFINDER	pentatuttulu	exp=1.2 expDist=0.2		
+more_enemies	MORE ENEMIES	pentatuttulu	mile=1.03 spawn=1.1		
+brake_attack	BRAKE ATTACK	pentatuttulu	atkA=0.07 fx.BrakeLevel=1		
+first_strike	FIRST STRIKE	pentatuttulu	first=0.1		
+executioner	EXECUTIONER	pentatuttulu	mile=1.15		
+treasure_hunter	TREASURE HUNTER	pentatuttulu	bossMile=1.1 treasure=0.3 distMile=0.05		
+combo_plus	COMBO PLUS	pentatuttulu	fin=0.07		
+mob_killer	MOB KILLER	pentatuttulu	mob=0.05 mile=1.1		
+ground_fighter	GROUND FIGHTER	pentatuttulu	ground=0.07		
+tough_enemies	TOUGH ENEMIES	pentatuttulu	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15		
+fast_enemies	FAST ENEMIES	pentatuttulu	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04		
+combo_edge	COMBO EDGE	pentatuttulu	edge=0.004		
+piercing_blade	PIERCING BLADE	pentatuttulu	fx.PierceLevel=1		
+shockwave	SHOCKWAVE	pentatuttulu	fx.ShockwaveLevel=1		
+aerial_blade	AERIAL BLADE	pentatuttulu	fx.AerialBladeLevel=1		
+counter	COUNTER	pentatuttulu	shield=1 fx.ShieldGuard=1 fx.CounterLevel=1		
+last_stand	LAST STAND	pentatuttulu	low50=0.04 low25=0.04		
+overheal	OVERHEAL	pentatuttulu	heal=2 fx.OverhealLevel=1		
+blood_rush	BLOOD RUSH	pentatuttulu	low50=0.08 steal25=0.05		
+predator	PREDATOR	pentatuttulu	steal=0.04 fx.PredatorLevel=1		
+glass_cannon	GLASS CANNON	pentatuttulu	atkA=0.09 hearts=4 sealed=1		
+iron_will	IRON WILL	pentatuttulu	fullhp=0.05 hearts=6		
+long_haul	LONG HAUL	pentatuttulu	hearts=6 exp=1.15 expKillMul=1.15		
+boss_killer	BOSS KILLER	pentatuttulu	boss=0.08		
+adrenaline	ADRENALINE	pentatuttulu	lowAS=0.03		
+sky_runner	SKY RUNNER	pentatuttulu	air=0.03 jump=1.02		
+monster_rush	MONSTER RUSH	pentatuttulu	exp=1.15 expKillMul=1.15 spawn=1.1		
+elite_enemies	ELITE ENEMIES	pentatuttulu	mile=1.3 elite=0.04		
+horde	HORDE	pentatuttulu	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15		
+boss_challenge	BOSS CHALLENGE	pentatuttulu	bossMile=1.4 bossHp=1.1		
+momentum	MOMENTUM	pentatuttulu	momentum=0.04		
+second_wind	SECOND WIND	pentatuttulu	fx.SecondWindLevel=1		
+chain_explosion	CHAIN EXPLOSION	pentatuttulu	fx.ChainExplosionLevel=1		
+thunder_strike	THUNDER STRIKE	pentatuttulu	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1		
+level_break	LEVEL BREAK	pentatuttulu	exp=1.3 expKillMul=1.3		
+double_attack	DOUBLE ATTACK	pentatuttulu	dbl=0.03		
+sonic_blade	SONIC BLADE	pentatuttulu	fx.SonicBladeLevel=1		
+giant_slayer	GIANT SLAYER	pentatuttulu	atkA=0.09 tempo=0.97 mainTempo=0.97		
+rapid_edge	RAPID EDGE	pentatuttulu	mainTempo=1.05		
+long_blade	LONG BLADE	pentatuttulu	range=1.05 projRange=1.05		
+sky_master	SKY MASTER	pentatuttulu	air=0.04 fx.SkyMasterLevel=1		
+fortress	FORTRESS	pentatuttulu	kmhCap=92.15 hearts=6 kbReduce=0.05		
+perfect_guard	PERFECT GUARD	pentatuttulu	shield=1 fx.ShieldGuard=1 fx.PerfectGuardLevel=1		
+experience_burst	EXPERIENCE BURST	pentatuttulu	expKillMul=1.8 expKill=0.8		
+blood_blade	BLOOD BLADE	pentatuttulu	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1		
+berserk_drive	BERSERK DRIVE	pentatuttulu	low50=0.05 low25=0.05 lowAS=0.02		
+heavy_impact	HEAVY IMPACT	pentatuttulu	fin=0.03 down=0.1		
+air_dominion	AIR DOMINION	pentatuttulu	air=0.03 airDom=0.01		
+combo_master	COMBO MASTER	pentatuttulu	fx.ComboMasterLevel=1		
+high_voltage	HIGH VOLTAGE	pentatuttulu	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17		
+overdrive	OVERDRIVE	pentatuttulu	kmhCap=96.9 overdrive=0.03 odAS=0.02 fx.OverdriveLevel=1		
+reverse_gear	REVERSE GEAR	pentatuttulu	atkA=0.08 kmhCap=92.15		
+heart_breaker	HEART BREAKER	pentatuttulu	atkA=0.04 hearts=4 sealed=1 sealedPct=0.006		
+exp_converter	EXP CONVERTER	pentatuttulu	exp=0.9 expKillMul=0.9 mile=1.3		
+ground_zero	GROUND ZERO	pentatuttulu	air=-0.05 ground=0.11		
+skybound	SKYBOUND	pentatuttulu	air=0.11 ground=-0.05		
+flame_blade	FLAME BLADE	pentatuttulu	fx.BurnChance=0.2 fx.BurnPower=6		
+frost_edge	FROST EDGE	pentatuttulu	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1		
+wind_cutter	WIND CUTTER	pentatuttulu	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9		
+hell_mode	HELL MODE	pentatuttulu	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04		
+boss_rush	BOSS RUSH	pentatuttulu	bossMile=1.5 fx.BossRushLevel=1		
+wanted	WANTED	pentatuttulu	mile=1.35 fx.WantedLevel=1		
+phoenix	PHOENIX	pentatuttulu	phoenix=1 phoenixHp=1 fx.PhoenixLevel=1		
+ultimate	ALMIGHTY	pentatuttulu	atkA=0.03 kmhCap=96.9 hearts=6		
+one_more_mile	ONE MORE MILE	pentatuttulu	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5		
+deaths_contract	DEATH'S CONTRACT	pentatuttulu	atkA=0.12 hearts=4 sealed=1		
+no_turning_back	NO TURNING BACK	pentatuttulu	kmhCap=99.75 spawn=1.1		
+the_long_road	THE LONG ROAD	pentatuttulu	hearts=6 exp=1.4 expKillMul=1.4		
+pandemonium	PANDEMONIUM	pentatuttulu	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02		
+ground_breaker	GROUND BREAKER	pentatuttulu	ground=0.02 fx.GroundBreakerLevel=1		
+flame_counter	FLAME COUNTER	pentatuttulu	shield=1 fx.ShieldGuard=1 fx.FlameCounterLevel=1		
+combo_rush	COMBO RUSH	pentatuttulu	combo=0.06 mainTempo=1.02		
+air_strike	AIR STRIKE	pentatuttulu	antiair=0.08		
+last_chance	LAST CHANCE	pentatuttulu	fx.LastChanceLevel=1		
+close_call	CLOSE CALL	pentatuttulu	kmhCap=96.9 hurtInv=0.05		
+hunter	HUNTER	pentatuttulu	fx.HunterLevel=1		
+burning_soul	BURNING SOUL	pentatuttulu	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08		
+inferno	INFERNO	pentatuttulu	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1		
+ice_prison	ICE PRISON	pentatuttulu	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1		
+absolute_zero	ABSOLUTE ZERO	pentatuttulu	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06		
+chain_lightning	CHAIN LIGHTNING	pentatuttulu	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2		
+thunder_lord	THUNDER LORD	pentatuttulu	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88		
+gale	GALE	pentatuttulu	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05		
+tornado	TORNADO	pentatuttulu	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1		
+scorch	SCORCH	pentatuttulu	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1		
+fire_whirl	FIRE WHIRL	pentatuttulu	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1		
+combustion	COMBUSTION	pentatuttulu	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1		
+permafrost	PERMAFROST	pentatuttulu	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1		
+glacier_guard	GLACIER GUARD	pentatuttulu	shield=1 fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShieldGuard=1 fx.GlacierGuardLevel=1		
+shatter_strike	SHATTER STRIKE	pentatuttulu	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1		
+conductor	CONDUCTOR	pentatuttulu	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1		
+volt_surge	VOLT SURGE	pentatuttulu	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1		
+judgment_bolt	JUDGMENT BOLT	pentatuttulu	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1		
+slipstream	SLIPSTREAM	pentatuttulu	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1		
+updraft	UPDRAFT	pentatuttulu	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1		
+tempest	TEMPEST	pentatuttulu	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1		
+combo_pay	COMBO PAY	pentatuttulu	fx.ComboPayLevel=1		
+hunt_pay	HUNT PAY	pentatuttulu	fx.HuntPayLevel=1		
+boss_pay	BOSS PAY	pentatuttulu	bossMile=1.12		
+road_pay	ROAD PAY	pentatuttulu	fx.RoadPayLevel=1		
+survival_pay	SURVIVAL PAY	pentatuttulu	fx.SurvivalPayLevel=1		
+combo_training	COMBO TRAINING	pentatuttulu	fx.ComboTrainingLevel=1		
+hunt_training	HUNT TRAINING	pentatuttulu	fx.HuntTrainingLevel=1		
+boss_training	BOSS TRAINING	pentatuttulu	fx.BossExpPct=0.15		
+road_training	ROAD TRAINING	pentatuttulu	fx.RoadTrainingLevel=1		
+survival_training	SURVIVAL TRAINING	pentatuttulu	fx.SurvivalTrainingLevel=1		
+danger_bounty	DANGER BOUNTY	pentatuttulu	expKillMul=1.1 expKill=0.1 mile=1.15 fx.DangerBountyLevel=1		
+sky_siege	SKY SIEGE	pentatuttulu	expKillMul=1.15 expKill=0.15 mile=1.08 fx.SkySiegeLevel=1		
+crossroads	CROSSROADS	pentatuttulu	exp=1.08 expKillMul=1.08 mile=1.12 fx.CrossroadsLevel=1		
+high_stakes	HIGH STAKES	pentatuttulu	bossMile=1.35 fx.BossExpPct=0.15 fx.HighStakesLevel=1		
+chain_bounty	CHAIN BOUNTY	pentatuttulu	fx.ChainBountyLevel=1		
+iron_marathon	IRON MARATHON	pentatuttulu	fx.IronMarathonLevel=1		
+trophy_hunt	TROPHY HUNT	pentatuttulu	fx.TrophyHuntLevel=1		
+horizon	HORIZON	pentatuttulu	fx.HorizonLevel=1		
+last_bastion	LAST BASTION	pentatuttulu	fx.LastBastionLevel=1		
+overflow_ward	OVERFLOW WARD	pentatuttulu	fx.OverflowWardLevel=1		
+revenge_armor	REVENGE ARMOR	pentatuttulu	fx.RevengeArmorLevel=1		
+break_feast	BREAK FEAST	pentatuttulu	fx.BreakFeastLevel=1		
+iron_heart	IRON HEART	pentatuttulu	fx.IronHeartLevel=1		
+air_combo	AIR COMBO	pentatuttulu	fx.AirComboLevel=1		
+sky_breaker	SKY BREAKER	pentatuttulu	fx.SkyBreakerLevel=1		
+dive_boost	DIVE BOOST	pentatuttulu	fx.DiveBoostLevel=1		
+launch_master	LAUNCH MASTER	pentatuttulu	fx.LaunchMasterLevel=1		
+sonic_edge	SONIC EDGE	pentatuttulu	fx.SonicEdgeLevel=1		
+second_rise	SECOND RISE	pentatuttulu	fx.SecondRiseLevel=1		
+shield_burst	SHIELD BURST	pentatuttulu	fx.ShieldBurstLevel=1		
+blood_armor	BLOOD ARMOR	pentatuttulu	fx.BloodArmorLevel=1		
+elemental_chaos	ELEMENTAL CHAOS	pentatuttulu	fx.ElementalChaosLevel=1		
+elemental_focus	ELEMENTAL FOCUS	pentatuttulu	fx.ElementalFocusLevel=1		
+break_dominion	BREAK DOMINION	pentatuttulu	fx.BreakDominionLevel=1		
+endless_growth	ENDLESS GROWTH	pentatuttulu	fx.EndlessGrowthLevel=1		
+final_drive	FINAL DRIVE	pentatuttulu	fx.FinalDriveLevel=1		
+last_gamble	LAST GAMBLE	pentatuttulu	exp=1.6 expKillMul=1.6 mile=2 bossMile=2 spawn=1.15 fx.LastGambleLevel=1		
+one_more_chance	ONE MORE CHANCE	pentatuttulu	fx.OneMoreChanceLevel=1		
+follow_blade	FOLLOW BLADE	pentatuttulu	fx.ChaseSwordLevel=1		
+break_seal	BREAK SEAL	pentatuttulu	fx.BreakSealLevel=1		
+cruise_shot	CRUISE SHOT	pentatuttulu	fx.CruiseShotLevel=1		
+crossfire	CROSSFIRE	pentatuttulu	fx.CrossFireLevel=1		
+finish_mark	FINISH MARK	pentatuttulu	fx.PursuitMarkLevel=1		
+intercept_seal	INTERCEPT SEAL	pentatuttulu	fx.InterceptMarkLevel=1		
+crescent_gun	CRESCENT GUN	pentatuttulu	fx.ArcCannonLevel=1		
+siege_pact	SIEGE PACT	pentatuttulu	fx.HeavyGunPactLevel=1		
+vanguard_charm	VANGUARD CHARM	pentatuttulu	fx.VanguardCharmLevel=1		
+herd_splitter	HERD SPLITTER	pentatuttulu	fx.HordePathLevel=1		
+combo_echo	COMBO ECHO	pentatuttulu	fx.ComboLingerLevel=1		
+pierce_tuning	PIERCE TUNING	pentatuttulu	fx.PierceKitLevel=1		
+guard_ring	GUARD RING	pentatuttulu	fx.GuardRingLevel=1		
+shot_ward	SHOT WARD	pentatuttulu	fx.ArrowWardLevel=1		
+steel_cage	STEEL CAGE	pentatuttulu	hearts=4 sealed=1 fx.SteelCagePactLevel=1		
+ward_orbit	WARD ORBIT	pentatuttulu	fx.GuardOrbitLevel=1		
+echo_crystal	ECHO CRYSTAL	pentatuttulu	fx.EchoCrystalLevel=1		
+bloodfrost	BLOODFROST	pentatuttulu	fx.BloodFrostLanceLevel=1		
+ground_anchor	GROUND ANCHOR	pentatuttulu	fx.BraceLevel=1		
+impact_charm	IMPACT CHARM	pentatuttulu	fx.ImpactCharmLevel=1		
+sealed_armor	SEALED ARMOR	pentatuttulu	hearts=6 fx.SealedArmorPactLevel=1		
+mirror_shield	MIRROR SHIELD	pentatuttulu	shield=1 fx.MirrorShieldLevel=1		
+crystal_moon	CRYSTAL MOON	pentatuttulu	fx.CrystalSatelliteLevel=1		
+orbit_pact	ORBIT PACT	pentatuttulu	fx.TightRingPactLevel=1		
+guiding_light	GUIDING LIGHT	pentatuttulu	fx.GuidingArrowLevel=1		
+wind_reader	WIND READER	pentatuttulu	fx.WindReadingLevel=1		
+familiar_pact	FAMILIAR PACT	pentatuttulu	hearts=4 sealed=1 fx.FamiliarPactLevel=1		
+seeker_wings	SEEKER WINGS	pentatuttulu	jumps=3 mageAlt=1 fx.GuidingWingsLevel=1		
+range_mark	RANGE MARK	pentatuttulu	fx.FarStrikeLevel=1		
+return_blade	RETURN BLADE	pentatuttulu	fx.ReturnBladeLevel=1		
+star_rain	STAR RAIN	pentatuttulu	fx.StardustRainLevel=1		
+dive_ward	DIVE WARD	pentatuttulu	fx.DiveGuardLevel=1		
+aegis_wings	AEGIS WINGS	pentatuttulu	jumps=3 mageAlt=1 fx.WardingWingsLevel=1		
+tailwind	TAILWIND	pentatuttulu	fx.TailwindRangeLevel=1		
+landing_wings	LANDING WINGS	pentatuttulu	jumps=3 mageAlt=1 fx.HomecomingWingsLevel=1		
+leap_pact	LEAP PACT	pentatuttulu	jumps=3 mageAlt=1 hearts=4 sealed=1 fx.LeapPactLevel=1		
+cruise_cast	CRUISE CAST	pentatuttulu	fx.CruiseChantLevel=1		
+arcane_lantern	ARCANE LANTERN	pentatuttulu	fx.ArcaneLampLevel=1		
+focus_mark	FOCUS MARK	pentatuttulu	fx.FocusMarkLevel=1		
+split_pact	SPLIT PACT	pentatuttulu	fx.SplitPactLevel=1		
+sword_array	SWORD ARRAY	pentatuttulu	fx.SwordArrayLevel=1		
+shadow_spike	SHADOW SPIKE	pentatuttulu	fx.ShadowStakeLevel=1		
+convergence	CONVERGENCE	pentatuttulu	fx.FocusFireLevel=1		
+synergy_blade	SYNERGY BLADE	pentatuttulu	fx.SynergyEdgeLevel=1		
+deflect_pact	DEFLECT PACT	pentatuttulu	fx.DeflectPactLevel=1		
+arcane_armor	ARCANE ARMOR	pentatuttulu	fx.ArcaneArmorLevel=1		
+retarget_seal	RETARGET SEAL	pentatuttulu	fx.RecallMarkLevel=1		
+casting_pact	CASTING PACT	pentatuttulu	mainTempo=0.88 fx.PriceChantLevel=1		
+element_weave	ELEMENT WEAVE	pentatuttulu	fx.ElementWeaveLevel=1		
+recast	RECAST	pentatuttulu	fx.RecastLevel=1		

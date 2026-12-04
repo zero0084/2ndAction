@@ -1,0 +1,19 @@
+case	kmh	value	note
+SPEED UP Lv1	103.0		at natural 100km/h
+SPEED UP Lv5	115.0		at natural 100km/h
+SPEED UP Lv9	127.0		at natural 100km/h
+GREED Lv9	133.0		at natural 100km/h
+NO TURNING BACK Lv9	137.5		at natural 100km/h
+ALMIGHTY Lv9	118.0		at natural 100km/h
+CLOSE CALL Lv9	118.0		at natural 100km/h
+SPEED UP 9 + GREED 9	145.5		at natural 100km/h
+SPEED UP 9 + GREED 9 + NTB 9	152.2		at natural 100km/h
+Speed特化 Lv5	149.5		at natural 100km/h
+Speed特化 Lv9	160.3		at natural 100km/h
+SPEED DOWN Lv9	64.0		at natural 100km/h
+FORTRESS Lv9	73.0		at natural 100km/h
+REVERSE GEAR Lv9	73.0		at natural 100km/h
+MOMENTUM9+OVERDRIVE9+SONIC9	100	1.00	100km/h: MOMENTUM +0% / OVERDRIVE off / attack x1.00 (state) / SONIC 10 slashes reach 7.0m
+MOMENTUM9+OVERDRIVE9+SONIC9	125	1.42	125km/h: MOMENTUM +18% / OVERDRIVE on at 1.6s / attack x1.42 (state) / SONIC 8 slashes reach 8.4m
+MOMENTUM9+OVERDRIVE9+SONIC9	150	1.49	150km/h: MOMENTUM +36% / OVERDRIVE on at 1.6s / attack x1.49 (state) / SONIC 9 slashes reach 9.8m
+MOMENTUM9+OVERDRIVE9+SONIC9	175	1.51	175km/h: MOMENTUM +41% / OVERDRIVE on at 1.6s / attack x1.51 (state) / SONIC 8 slashes reach 9.8m

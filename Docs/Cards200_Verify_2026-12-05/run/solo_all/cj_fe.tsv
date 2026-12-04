@@ -1,0 +1,201 @@
+id	ready	activated	fe_run_secs	fe_real_secs	remaining_at_start	active_diff	after_diff	offerAllowed
+speed_up	True	True	60.09	10.1	60.0			True
+speed_down	True	True	60.09	10.1	60.0	atkA=0.25 kmhCap=55 tempo=1.15 mainTempo=1.15 hurtInv=0.3		True
+attack_up	True	True	60.09	10.1	60.0			True
+jump_power_up	True	True	60.09	10.1	60.0	air=0.15 jump=1.488		True
+jump_count_up	True	True	60.09	10.1	60.0	air=0.1 jumps=16 mageAlt=5		True
+heart_up	True	True	60.09	10.1	60.0	hearts=19.4 heal=2		True
+attack_range_up	True	True	60.09	10.1	60.0	projRange=2.032		True
+attack_speed_up	True	True	60.09	10.1	60.0	tempo=1.447 mainTempo=1.447		True
+air_attack_up	True	True	60.09	10.1	60.0	air=1.26 jumps=3 mageAlt=1		True
+shield	True	True	60.09	10.1	60.0	shieldRe=8		True
+exp_up	True	True	60.09	10.1	60.0	exp=3.1 expKillMul=3.1		True
+vampire	True	True	60.09	10.1	60.0			True
+berserker	True	True	60.09	10.1	60.0	atkA=0.886 tempo=1.162 mainTempo=1.162		True
+heavy_armor	True	True	60.09	10.1	60.0	jump=0.6 hearts=14 hurtInv=0.3 kbReduce=0.4 fx.HeavyArmorLevel=1.8		True
+greed	True	True	60.09	10.1	60.0			True
+pathfinder	True	True	60.09	10.1	60.0	exp=3.7 expDist=3.6		True
+more_enemies	True	True	60.09	10.1	60.0	mile=1.54 spawn=2.8		True
+brake_attack	True	True	60.09	10.1	60.0	atkA=0.967 fx.BrakeLevel=1.8		True
+first_strike	True	True	60.09	10.1	60.0	first=2.25		True
+executioner	True	True	60.09	10.1	60.0	mile=3.7		True
+treasure_hunter	True	True	60.09	10.1	60.0	bossMile=2.8 treasure=5.4 distMile=0.9		True
+combo_plus	True	True	60.09	10.1	60.0	fin=1.386 fx.ComboMasterLevel=3		True
+mob_killer	True	True	60.09	10.1	60.0	mob=0.9 mile=2.8		True
+ground_fighter	True	True	60.09	10.1	60.0	ground=1.386 fx.GroundBreakerLevel=3		True
+tough_enemies	True	True	60.09	10.1	60.0	expKillMul=1.9 expKill=0.9 mile=3.7 enemyHp=3.7		True
+fast_enemies	True	True	60.09	10.1	60.0	expKillMul=1.81 expKill=0.81 mile=3.43 action=1.6		True
+combo_edge	True	True	60.09	10.1	60.0	edge=0.079		True
+piercing_blade	True	True	60.09	10.1	60.0	fx.PierceLevel=16.2		True
+shockwave	True	True	60.09	10.1	60.0	fx.ShockwaveLevel=16.2		True
+aerial_blade	True	True	60.09	10.1	60.0	fx.AerialBladeLevel=16.2		True
+counter	True	True	60.09	10.1	60.0	fx.ShieldGuard=2 fx.CounterLevel=18		True
+last_stand	True	True	60.09	10.1	60.0	low50=0.72 low25=0.72		True
+overheal	True	True	60.09	10.1	60.0	heal=7 fx.OverhealLevel=2		True
+blood_rush	True	True	60.09	10.1	60.0	low50=1.44 steal25=0.9		True
+predator	True	True	60.09	10.1	60.0	steal=0.72 fx.PredatorLevel=2		True
+glass_cannon	True	True	60.09	10.1	60.0	atkA=1.048		True
+iron_will	True	True	60.09	10.1	60.0	fullhp=0.9 hearts=11		True
+long_haul	True	True	60.09	10.1	60.0	hearts=10.4 exp=3.115 expKillMul=3.115		True
+boss_killer	True	True	60.09	10.1	60.0	boss=1.44		True
+adrenaline	True	True	60.09	10.1	60.0	lowAS=0.54		True
+sky_runner	True	True	60.09	10.1	60.0	air=0.54 jump=1.33 jumps=4 mageAlt=1		True
+monster_rush	True	True	60.09	10.1	60.0	exp=3.25 expKillMul=3.25 spawn=2.8		True
+elite_enemies	True	True	60.09	10.1	60.0	mile=6.4 elite=0.4		True
+horde	True	True	60.09	10.1	60.0	expKillMul=1.81 expKill=0.81 mile=1.81 spawn=3.43		True
+boss_challenge	True	True	60.09	10.1	60.0	bossMile=8.2 bossHp=2.8		True
+momentum	True	True	60.09	10.1	60.0	momentum=0.72		True
+second_wind	True	True	60.09	10.1	60.0	fx.SecondWindLevel=18		True
+chain_explosion	True	True	60.09	10.1	60.0	fx.ChainExplosionLevel=15.3		True
+thunder_strike	True	True	60.09	10.1	60.0			True
+level_break	True	True	60.09	10.1	60.0	exp=4.222 expKillMul=4.222		True
+double_attack	True	True	60.09	10.1	60.0	dbl=0.594		True
+sonic_blade	True	True	60.09	10.1	60.0	fx.SonicBladeLevel=16.2		True
+giant_slayer	True	True	60.09	10.1	60.0	atkA=1.129 tempo=0.6 mainTempo=0.6		True
+rapid_edge	True	True	60.09	10.1	60.0	mainTempo=1.623		True
+long_blade	True	True	60.09	10.1	60.0	range=1.555 projRange=1.555		True
+sky_master	True	True	60.09	10.1	60.0	air=0.648 fx.SkyMasterLevel=16.2		True
+fortress	True	True	60.09	10.1	60.0	kmhCap=55 hearts=21.2 shield=1 kbReduce=0.81		True
+perfect_guard	True	True	60.09	10.1	60.0	fx.ShieldGuard=2 fx.PerfectGuardLevel=18		True
+experience_burst	True	True	60.09	10.1	60.0	expKillMul=5.842 expKill=12.96		True
+blood_blade	True	True	60.09	10.1	60.0	fullhp=0.324 fx.BleedChance=0.846 fx.BleedPower=23.4 fx.BleedLifesteal=0.468 fx.BloodBladeLevel=1.8		True
+berserk_drive	True	True	60.09	10.1	60.0	low50=0.81 low25=0.81 lowAS=0.324		True
+heavy_impact	True	True	60.09	10.1	60.0	fin=0.54 down=1.8		True
+air_dominion	True	True	60.09	10.1	60.0	air=0.54 airDom=0.18		True
+combo_master	True	True	60.09	10.1	60.0	fx.ComboMasterLevel=16.2		True
+high_voltage	True	True	60.09	10.1	60.0	fx.LightningChance=0.198 fx.LightningPower=8.46 fx.LightningDamagePct=0.972 fx.LightningShock=0.594		True
+overdrive	True	True	60.09	10.1	60.0	kmhCap=131.2 overdrive=0.486 odAS=0.324 fx.OverdriveLevel=16.2		True
+reverse_gear	True	True	60.09	10.1	60.0	atkA=1.048 kmhCap=55		True
+heart_breaker	True	True	60.09	10.1	60.0	atkA=0.648 sealedPct=0.097		True
+exp_converter	True	True	60.09	10.1	60.0	mile=6.4		True
+ground_zero	True	True	60.09	10.1	60.0	air=-0.81 ground=1.782		True
+skybound	True	True	60.09	10.1	60.0	air=1.782 ground=-0.81		True
+flame_blade	True	True	60.09	10.1	60.0			True
+frost_edge	True	True	60.09	10.1	60.0	fx.ChillChance=0.936 fx.ChillSlow=0.855 fx.ChillDuration=1.62 fx.FreezeThresholdReduce=1		True
+wind_cutter	True	True	60.09	10.1	60.0	range=1.162 projRange=1.162 fx.WindBladeChance=0.648 fx.WindBladePower=30.6 fx.WindPierce=1		True
+hell_mode	True	True	60.09	10.1	60.0	mile=9.1 bossMile=5.86 spawn=2.296 enemyHp=2.944 action=1.6		True
+boss_rush	True	True	60.09	10.1	60.0	bossMile=10 fx.BossRushLevel=18		True
+wanted	True	True	60.09	10.1	60.0	mile=6.67 fx.WantedLevel=16.2		True
+phoenix	True	True	60.09	10.1	60.0			True
+ultimate	True	True	60.09	10.1	60.0	atkA=0.432 kmhCap=128.8 hearts=13		True
+one_more_mile	True	True	60.09	10.1	60.0	exp=3.34 expKillMul=3.34 mile=8.2 bossMile=8.2		True
+deaths_contract	True	True	60.09	10.1	60.0	atkA=1.264		True
+no_turning_back	True	True	60.09	10.1	60.0	kmhCap=146.8 mile=1.4 spawn=2.44		True
+the_long_road	True	True	60.09	10.1	60.0	hearts=13 exp=4.402 expKillMul=4.402		True
+pandemonium	True	True	60.09	10.1	60.0	mile=9.64 bossMile=9.64 spawn=2.728 enemyHp=3.16 bossHp=2.44 action=1.6 elite=0.288		True
+ground_breaker	True	True	60.09	10.1	60.0	ground=0.324 fx.GroundBreakerLevel=16.2		True
+flame_counter	True	True	60.09	10.1	60.0	fx.ShieldGuard=2 fx.FlameCounterLevel=18		True
+combo_rush	True	True	60.09	10.1	60.0	combo=1.08 mainTempo=1.33		True
+air_strike	True	True	60.09	10.1	60.0	antiair=1.44		True
+last_chance	True	True	60.09	10.1	60.0	fx.LastChanceLevel=18		True
+close_call	True	True	60.09	10.1	60.0	kmhCap=131.2 hurtInv=1.21		True
+hunter	True	True	60.09	10.1	60.0	fx.HunterLevel=18		True
+burning_soul	True	True	60.09	10.1	60.0	fx.BurnChance=0.432 fx.BurnPower=14.4 fx.BurnDuration=4.05 fx.BurnPowerPct=1.296		True
+inferno	True	True	60.09	10.1	60.0	fx.BurnChance=0.432 fx.BurnPower=21.6 fx.InfernoLevel=16.2		True
+ice_prison	True	True	60.09	10.1	60.0	fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.ChillDuration=2.43 fx.FreezeDuration=1.296 fx.FreezeThresholdReduce=5.4		True
+absolute_zero	True	True	60.09	10.1	60.0	fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.FreezeDuration=0.972 fx.FreezeThresholdReduce=1.8 fx.AbsoluteZeroLevel=16.2 fx.IceBreakPct=0.972		True
+chain_lightning	True	True	60.09	10.1	60.0	fx.LightningChance=0.234 fx.LightningPower=10.26 fx.LightningChains=5.4 fx.LightningRange=3.24		True
+thunder_lord	True	True	60.09	10.1	60.0	fx.LightningChance=0.234 fx.LightningPower=13.5 fx.LightningChains=5.4 fx.LightningDamagePct=0.648 fx.LightningSplash=2.736		True
+gale	True	True	60.09	10.1	60.0	fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.WindPierce=5.4 fx.WindRange=6.48 fx.WindSpeedPct=0.81		True
+tornado	True	True	60.09	10.1	60.0	fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.TornadoLevel=16.2		True
+character_ultimate	True	True	60.09	10.1	60.0			True
+scorch	True	True	60.09	10.1	60.0	fx.BurnChance=0.432 fx.BurnPower=14.4 fx.ScorchLevel=16.2		True
+fire_whirl	True	True	60.09	10.1	60.0	fx.BurnChance=0.432 fx.BurnPower=14.4 fx.FireWhirlLevel=16.2		True
+combustion	True	True	60.09	10.1	60.0	fx.BurnChance=0.432 fx.BurnPower=14.4 fx.CombustionLevel=16.2		True
+permafrost	True	True	60.09	10.1	60.0	fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.ChillDuration=2.43 fx.PermafrostLevel=16.2		True
+glacier_guard	True	True	60.09	10.1	60.0	fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.ShieldGuard=1.8 fx.GlacierGuardLevel=16.2		True
+shatter_strike	True	True	60.09	10.1	60.0	fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.ShatterStrikeLevel=16.2		True
+conductor	True	True	60.09	10.1	60.0	fx.LightningChance=0.234 fx.LightningPower=10.26 fx.ConductorLevel=16.2		True
+volt_surge	True	True	60.09	10.1	60.0	fx.LightningChance=0.234 fx.LightningPower=10.26 fx.VoltSurgeLevel=16.2		True
+judgment_bolt	True	True	60.09	10.1	60.0	fx.LightningChance=0.234 fx.LightningPower=10.26 fx.JudgmentLevel=16.2		True
+slipstream	True	True	60.09	10.1	60.0	fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.SlipstreamLevel=16.2		True
+updraft	True	True	60.09	10.1	60.0	fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.UpdraftLevel=16.2		True
+tempest	True	True	60.09	10.1	60.0	fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.TempestLevel=16.2		True
+combo_pay	True	True	60.09	10.1	60.0	fx.ComboPayLevel=13		True
+hunt_pay	True	True	60.09	10.1	60.0	fx.HuntPayLevel=13		True
+boss_pay	True	True	60.09	10.1	60.0	bossMile=2.56		True
+road_pay	True	True	60.09	10.1	60.0	fx.RoadPayLevel=13		True
+survival_pay	True	True	60.09	10.1	60.0	fx.SurvivalPayLevel=13		True
+combo_training	True	True	60.09	10.1	60.0	fx.ComboTrainingLevel=13		True
+hunt_training	True	True	60.09	10.1	60.0	fx.HuntTrainingLevel=13		True
+boss_training	True	True	60.09	10.1	60.0	fx.BossExpPct=1.95		True
+road_training	True	True	60.09	10.1	60.0	fx.RoadTrainingLevel=13		True
+survival_training	True	True	60.09	10.1	60.0	fx.SurvivalTrainingLevel=13		True
+danger_bounty	True	True	60.09	10.1	60.0	expKillMul=2.3 expKill=1.3 mile=2.95 fx.DangerBountyLevel=13		True
+sky_siege	True	True	60.09	10.1	60.0	expKillMul=2.875 expKill=1.95 mile=2.04 fx.SkySiegeLevel=13		True
+crossroads	True	True	60.09	10.1	60.0	exp=2.04 expKillMul=2.04 mile=2.56 fx.CrossroadsLevel=13		True
+high_stakes	True	True	60.09	10.1	60.0	bossMile=5.55 fx.BossExpPct=1.95 fx.HighStakesLevel=13		True
+chain_bounty	True	True	60.09	10.1	60.0	fx.ChainBountyLevel=13		True
+iron_marathon	True	True	60.09	10.1	60.0	fx.IronMarathonLevel=13		True
+trophy_hunt	True	True	60.09	10.1	60.0	fx.TrophyHuntLevel=13		True
+horizon	True	True	60.09	10.3	60.0	exp=2.04 expKillMul=2.04 fx.HorizonLevel=13		True
+last_bastion	True	True	60.09	10.1	60.0	fx.LastBastionLevel=13		True
+overflow_ward	True	True	60.09	10.1	60.0	fx.OverflowWardLevel=13		True
+revenge_armor	True	True	60.09	10.1	60.0	fx.RevengeArmorLevel=13		True
+break_feast	True	True	60.09	10.1	60.0	fx.BreakFeastLevel=13		True
+iron_heart	True	True	60.09	10.1	60.0	fx.IronHeartLevel=13		True
+air_combo	True	True	60.09	10.1	60.0	fx.AirComboLevel=13		True
+sky_breaker	True	True	60.09	10.1	60.0	fx.SkyBreakerLevel=13		True
+dive_boost	True	True	60.09	10.1	60.0	fx.DiveBoostLevel=13		True
+launch_master	True	True	60.09	10.1	60.0	fx.LaunchMasterLevel=13		True
+sonic_edge	True	True	60.09	10.1	60.0	fx.SonicEdgeLevel=13		True
+second_rise	True	True	60.09	10.1	60.0	fx.SecondRiseLevel=13		True
+shield_burst	True	True	60.09	10.1	60.0	fx.ShieldBurstLevel=13		True
+blood_armor	True	True	60.09	10.1	60.0	fx.BloodArmorLevel=13		True
+elemental_chaos	True	True	60.09	10.1	60.0	fx.ElementalChaosLevel=13		True
+elemental_focus	True	True	60.09	10.1	60.0	fx.ElementalFocusLevel=13		True
+break_dominion	True	True	60.09	10.1	60.0	fx.BreakDominionLevel=13		True
+endless_growth	True	True	60.09	10.1	60.0	fx.EndlessGrowthLevel=13		True
+final_drive	True	True	60.09	10.1	60.0	fx.FinalDriveLevel=13		True
+last_gamble	True	True	60.09	10.1	60.0	exp=3.2 expKillMul=3.2 mile=5.333 bossMile=5.333 spawn=1.217 fx.LastGambleLevel=1.444		True
+one_more_chance	True	True	60.09	10.1	60.0	fx.OneMoreChanceLevel=13		True
+follow_blade	True	True	60.09	10.1	60.0	fx.ChaseSwordLevel=13		True
+break_seal	True	True	60.09	10.1	60.0	fx.BreakSealLevel=13		True
+cruise_shot	True	True	60.09	10.1	60.0	fx.CruiseShotLevel=13		True
+crossfire	True	True	60.09	10.1	60.0	fx.CrossFireLevel=13		True
+finish_mark	True	True	60.09	10.1	60.0	fx.PursuitMarkLevel=13		True
+intercept_seal	True	True	60.09	10.1	60.0	fx.InterceptMarkLevel=13		True
+crescent_gun	True	True	60.09	10.1	60.0	fx.ArcCannonLevel=13		True
+siege_pact	True	True	60.09	10.1	60.0	fx.HeavyGunPactLevel=13		True
+vanguard_charm	True	True	60.09	10.1	60.0	fx.VanguardCharmLevel=13		True
+herd_splitter	True	True	60.09	10.1	60.0	fx.HordePathLevel=13		True
+combo_echo	True	True	60.09	10.1	60.0	fx.ComboLingerLevel=13		True
+pierce_tuning	True	True	60.09	10.1	60.0	fx.PierceKitLevel=13		True
+guard_ring	True	True	60.09	10.1	60.0	fx.GuardRingLevel=13		True
+shot_ward	True	True	60.09	10.1	60.0	fx.ArrowWardLevel=13		True
+steel_cage	True	True	60.09	10.1	60.0	fx.SteelCagePactLevel=13		True
+ward_orbit	True	True	60.09	10.1	60.0	fx.GuardOrbitLevel=13		True
+echo_crystal	True	True	60.09	10.1	60.0	fx.EchoCrystalLevel=13		True
+bloodfrost	True	True	60.09	10.1	60.0	fx.BloodFrostLanceLevel=13		True
+ground_anchor	True	True	60.09	10.1	60.0	fx.BraceLevel=13		True
+impact_charm	True	True	60.09	10.1	60.0	fx.ImpactCharmLevel=13		True
+sealed_armor	True	True	60.09	10.1	60.0	hearts=9.3 fx.SealedArmorPactLevel=13		True
+mirror_shield	True	True	60.09	10.1	60.0	fx.MirrorShieldLevel=13		True
+crystal_moon	True	True	60.09	10.1	60.0	fx.CrystalSatelliteLevel=13		True
+orbit_pact	True	True	60.09	10.1	60.0	fx.TightRingPactLevel=13		True
+guiding_light	True	True	60.09	10.1	60.0	fx.GuidingArrowLevel=13		True
+wind_reader	True	True	60.09	10.1	60.0	fx.WindReadingLevel=13		True
+familiar_pact	True	True	60.09	10.1	60.0	fx.FamiliarPactLevel=13		True
+seeker_wings	True	True	60.09	10.1	60.0	fx.GuidingWingsLevel=13		True
+range_mark	True	True	60.09	10.1	60.0	fx.FarStrikeLevel=13		True
+return_blade	True	True	60.09	10.1	60.0	fx.ReturnBladeLevel=13		True
+star_rain	True	True	60.09	10.1	60.0	fx.StardustRainLevel=13		True
+dive_ward	True	True	60.09	10.1	60.0	fx.DiveGuardLevel=13		True
+aegis_wings	True	True	60.09	10.1	60.0	fx.WardingWingsLevel=13		True
+tailwind	True	True	60.09	10.1	60.0	fx.TailwindRangeLevel=13		True
+landing_wings	True	True	60.09	10.1	60.0	fx.HomecomingWingsLevel=13		True
+leap_pact	True	True	60.09	10.1	60.0	jumps=6 mageAlt=2 fx.LeapPactLevel=13		True
+cruise_cast	True	True	60.09	10.1	60.0	fx.CruiseChantLevel=13		True
+arcane_lantern	True	True	60.09	10.1	60.0	fx.ArcaneLampLevel=13		True
+focus_mark	True	True	60.09	10.1	60.0	fx.FocusMarkLevel=13		True
+split_pact	True	True	60.09	10.1	60.0	fx.SplitPactLevel=13		True
+sword_array	True	True	60.09	10.1	60.0	fx.SwordArrayLevel=13		True
+shadow_spike	True	True	60.09	10.1	60.0	fx.ShadowStakeLevel=13		True
+convergence	True	True	60.09	10.1	60.0	fx.FocusFireLevel=13		True
+synergy_blade	True	True	60.09	10.1	60.0	fx.SynergyEdgeLevel=13		True
+deflect_pact	True	True	60.09	10.1	60.0	fx.DeflectPactLevel=13		True
+arcane_armor	True	True	60.09	10.1	60.0	fx.ArcaneArmorLevel=13		True
+retarget_seal	True	True	60.09	10.1	60.0	fx.RecallMarkLevel=13		True
+casting_pact	True	True	60.09	10.1	60.0	mainTempo=0.827 fx.PriceChantLevel=13		True
+element_weave	True	True	60.09	10.1	60.0	fx.ElementWeaveLevel=13		True
+recast	True	True	60.09	10.1	60.0	fx.RecastLevel=13		True

@@ -28,7 +28,7 @@ public partial class NetAutoTest
     bool cjCounting, cjHurtCounting; int cjHurtPhase;
     readonly int[,] cjHurt = new int[3, 9]; // [段, 人]
     readonly List<(EnemyController en, int pn, float ahead)> cjDummies = new List<(EnemyController, int, float)>();
-    float cjExp0; int cjMile0, cjMileAll0; float cjLastFlick; float cjExpPerMeter = 1f; int cjKills0; bool cjSkipHurt;
+    float cjExp0, cjMileX0, cjMileB0; int cjMile0, cjMileAll0; float cjLastFlick; float cjExpPerMeter = 1f; int cjKills0; bool cjSkipHurt;
     bool cjHooked;
 
     bool ParseCardJArg(string a, string next)
@@ -150,6 +150,8 @@ public partial class NetAutoTest
         }
         if (Cj(9.0f, k, "hurt1End")) { cjHurtPhase = 0; cjHurtCounting = false; }
         if (Cj(9.2f, k, "full2")) CjFull(gm, host);
+        // 2026-12-05: JOIN の申告が HOST の数え始めより先に届くと数え漏れる(b1 で 4/150、ゲームは 50->40 と正しく処理)→ HOST は先に数え始める
+        if (!cjSkipHurt && Cj(9.45f, k, "hurt2arm")) { cjHurtCounting = true; cjHurtPhase = 2; }
         if (!cjSkipHurt && Cj(9.7f, k, "hurt2"))
         {
             cjHurtCounting = true; cjHurtPhase = 2;
@@ -169,7 +171,7 @@ public partial class NetAutoTest
         {
             GameManager.BlockExpGain = false;
             typeof(GameManager).GetProperty("Exp").GetSetMethod(true).Invoke(gm, new object[] { 0f });
-            cjExp0 = gm.TotalExpEarned; cjMile0 = gm.RunEnemyMile; cjMileAll0 = gm.RunMile;
+            cjExp0 = gm.TotalExpEarned; cjMile0 = gm.RunEnemyMile; cjMileAll0 = gm.RunMile; cjMileX0 = gm.MileExactDbg[1]; cjMileB0 = gm.MileBaseDbg[1];
             // 2026-12-05: 撃破の EXP だけを見る(走った距離の EXP が混ざって HOST/JOIN の差になっていた)。撃破数も数える
             cjExpPerMeter = gm.expPerMeter; gm.expPerMeter = 0f; cjKills0 = gm.EnemyKillCount;
             if (host)
@@ -184,7 +186,7 @@ public partial class NetAutoTest
         {
             int kn = gm.EnemyKillCount - cjKills0; float ke = gm.TotalExpEarned - cjExp0;
             gm.expPerMeter = cjExpPerMeter;
-            L($"CJKILL {id} {lv} role={role} exp={ke:0.###} mile={gm.RunEnemyMile - cjMile0} mileAll={gm.RunMile - cjMileAll0} kills={kn} expPerKill={(kn > 0 ? ke / kn : 0f):0.###}");
+            L($"CJKILL {id} {lv} role={role} exp={ke:0.###} mile={gm.RunEnemyMile - cjMile0} mileAll={gm.RunMile - cjMileAll0} kills={kn} expPerKill={(kn > 0 ? ke / kn : 0f):0.###} mileExact={gm.MileExactDbg[1] - cjMileX0:0.###} mileBase={gm.MileBaseDbg[1] - cjMileB0:0.###}");
             GameManager.BlockExpGain = true;
             if (host) CjClear();
         }

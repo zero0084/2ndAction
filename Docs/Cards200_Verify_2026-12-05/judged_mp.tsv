@@ -1,0 +1,601 @@
+id	lv	verdict	why	notes
+speed_up	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+speed_up	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+speed_up	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+speed_down	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+speed_down	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+speed_down	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 8/8
+attack_up	1	PASS		1撃 HOST 21.0 / JOIN 21.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 7/7
+attack_up	5	PASS		1撃 HOST 26.0 / JOIN 26.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+attack_up	9	PASS		1撃 HOST 36.0 / JOIN 36.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+jump_power_up	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+jump_power_up	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+jump_power_up	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+jump_count_up	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+jump_count_up	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+jump_count_up	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heart_up	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heart_up	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heart_up	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+attack_range_up	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+attack_range_up	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+attack_range_up	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+attack_speed_up	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+attack_speed_up	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+attack_speed_up	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_attack_up	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_attack_up	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_attack_up	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shield	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shield	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shield	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+exp_up	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 18 / JOIN 18 / MILE 5/5
+exp_up	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 30 / JOIN 30 / MILE 5/5
+exp_up	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 42 / JOIN 42 / MILE 7/7
+vampire	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+vampire	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+vampire	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+berserker	1	PASS		1撃 HOST 21.0 / JOIN 21.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+berserker	5	PASS		1撃 HOST 26.0 / JOIN 26.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+berserker	9	PASS		1撃 HOST 31.0 / JOIN 31.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heavy_armor	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heavy_armor	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heavy_armor	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+greed	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+greed	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+greed	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+pathfinder	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+pathfinder	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+pathfinder	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+more_enemies	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+more_enemies	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 6/6
+more_enemies	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 6/6
+brake_attack	1	PASS		1撃 HOST 21.0 / JOIN 21.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+brake_attack	5	PASS		1撃 HOST 27.0 / JOIN 27.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+brake_attack	9	PASS		1撃 HOST 33.0 / JOIN 33.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+first_strike	1	PASS		1撃 HOST 20.8 / JOIN 20.8 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+first_strike	5	PASS		1撃 HOST 23.5 / JOIN 23.5 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+first_strike	9	PASS		1撃 HOST 24.6 / JOIN 24.6 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+executioner	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 6/6
+executioner	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / MILE 9/9
+executioner	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 12/12
+treasure_hunter	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+treasure_hunter	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+treasure_hunter	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_plus	1	PASS		1撃 HOST 20.3 / JOIN 20.3 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_plus	5	PASS		1撃 HOST 22.2 / JOIN 22.2 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_plus	9	PASS		1撃 HOST 23.1 / JOIN 23.1 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+mob_killer	1	PASS		1撃 HOST 21.0 / JOIN 21.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+mob_killer	5	PASS		1撃 HOST 25.0 / JOIN 25.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 8/8
+mob_killer	9	PASS		1撃 HOST 28.0 / JOIN 28.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 9/9
+ground_fighter	1	PASS		1撃 HOST 21.0 / JOIN 21.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ground_fighter	5	PASS		1撃 HOST 27.0 / JOIN 27.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ground_fighter	9	PASS		1撃 HOST 30.0 / JOIN 30.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+tough_enemies	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15.75 / JOIN 15.75 / MILE 6/6
+tough_enemies	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 18.75 / JOIN 18.75 / MILE 9/9
+tough_enemies	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 21.75 / JOIN 21.75 / MILE 11/11
+fast_enemies	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15.75 / JOIN 15.75 / MILE 6/6
+fast_enemies	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 18.75 / JOIN 18.75 / MILE 9/9
+fast_enemies	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 21.75 / JOIN 21.75 / MILE 12/12
+combo_edge	1	PASS		1撃 HOST 20.5 / JOIN 20.5 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_edge	5	PASS		1撃 HOST 22.3 / JOIN 22.3 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_edge	9	PASS		1撃 HOST 24.1 / JOIN 24.1 / (ソロ 23.2) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+piercing_blade	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+piercing_blade	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+piercing_blade	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shockwave	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shockwave	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shockwave	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+aerial_blade	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+aerial_blade	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+aerial_blade	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+counter	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+counter	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+counter	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_stand	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_stand	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_stand	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+overheal	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+overheal	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+overheal	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+blood_rush	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+blood_rush	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+blood_rush	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+predator	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+predator	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+predator	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+glass_cannon	1	PASS		1撃 HOST 22.0 / JOIN 22.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5 / JOIN の最大HPは HOST の表から約1秒以内に 40 へ(同期の遅れ、その後一致)
+glass_cannon	5	PASS		1撃 HOST 29.0 / JOIN 29.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+glass_cannon	9	PASS		1撃 HOST 34.0 / JOIN 34.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5 / 被弾は最大HPが1ハートで省略
+iron_will	1	PASS		1撃 HOST 21.0 / JOIN 21.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+iron_will	5	PASS		1撃 HOST 25.0 / JOIN 25.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+iron_will	9	PASS		1撃 HOST 28.0 / JOIN 28.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+long_haul	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 17.25 / JOIN 17.25 / MILE 5/5
+long_haul	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 26.25 / JOIN 26.25 / MILE 5/5
+long_haul	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 35.25 / JOIN 35.25 / MILE 5/5
+boss_killer	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_killer	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_killer	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+adrenaline	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+adrenaline	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+adrenaline	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sky_runner	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sky_runner	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sky_runner	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+monster_rush	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 17.25 / JOIN 17.25 / MILE 5/5
+monster_rush	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 26.25 / JOIN 26.25 / MILE 5/5
+monster_rush	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 35.25 / JOIN 35.25 / MILE 5/5
+elite_enemies	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 6/6
+elite_enemies	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 13/13
+elite_enemies	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 30 / JOIN 15 / 精鋭の抽選(倒した相手が精鋭なら EXP×2) / MILE 37/37
+horde	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15.75 / JOIN 15.75 / MILE 5/5
+horde	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 18.75 / JOIN 18.75 / MILE 7/7
+horde	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 21.75 / JOIN 21.75 / MILE 7/7
+boss_challenge	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_challenge	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_challenge	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+momentum	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+momentum	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+momentum	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+second_wind	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+second_wind	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+second_wind	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+chain_explosion	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+chain_explosion	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+chain_explosion	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+thunder_strike	1	PASS		1撃 HOST 18.9 / JOIN 18.9 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+thunder_strike	5	PASS		1撃 HOST 17.2 / JOIN 18.4 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+thunder_strike	9	PASS		1撃 HOST 17.6 / JOIN 18.1 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 7/5 / 整数のMILEは端数の繰り越しで揃わないことがある
+level_break	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 19.5 / JOIN 19.5 / MILE 5/5
+level_break	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 37.5 / JOIN 37.5 / MILE 5/5
+level_break	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 48.75 / JOIN 48.75 / MILE 5/5
+double_attack	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+double_attack	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / MILE 7/7
+double_attack	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 13.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 7/7
+sonic_blade	1	PASS		1撃 HOST 13.4 / JOIN 13.6 / (ソロ 21.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sonic_blade	5	PASS		1撃 HOST 14.4 / JOIN 14.1 / (ソロ 21.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sonic_blade	9	PASS		1撃 HOST 15.0 / JOIN 15.0 / (ソロ 25.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+giant_slayer	1	PASS		1撃 HOST 22.0 / JOIN 22.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+giant_slayer	5	PASS		1撃 HOST 29.0 / JOIN 29.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+giant_slayer	9	PASS		1撃 HOST 36.0 / JOIN 36.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+rapid_edge	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / MILE 5/5
+rapid_edge	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / MILE 5/5
+rapid_edge	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+long_blade	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+long_blade	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+long_blade	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sky_master	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sky_master	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sky_master	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+fortress	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+fortress	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+fortress	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+perfect_guard	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+perfect_guard	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+perfect_guard	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+experience_burst	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 27 / JOIN 27 / MILE 5/5
+experience_burst	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 58.5 / JOIN 58.5 / MILE 5/5
+experience_burst	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 70.35 / JOIN 70.35 / MILE 5/5
+blood_blade	1	PASS		1撃 HOST 12.6 / JOIN 12.2 / (ソロ 11.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+blood_blade	5	PASS		1撃 HOST 14.2 / JOIN 14.2 / (ソロ 12.9) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+blood_blade	9	PASS		1撃 HOST 16.2 / JOIN 16.2 / (ソロ 14.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+berserk_drive	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+berserk_drive	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+berserk_drive	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heavy_impact	1	PASS		1撃 HOST 20.3 / JOIN 20.3 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heavy_impact	5	PASS		1撃 HOST 20.9 / JOIN 20.9 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heavy_impact	9	PASS		1撃 HOST 21.5 / JOIN 21.5 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_dominion	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_dominion	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_dominion	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_master	1	PASS		1撃 HOST 18.1 / JOIN 18.1 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_master	5	PASS		1撃 HOST 19.5 / JOIN 19.5 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_master	9	PASS		1撃 HOST 20.9 / JOIN 20.9 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+high_voltage	1	PASS		1撃 HOST 18.6 / JOIN 20.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+high_voltage	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+high_voltage	9	PASS		1撃 HOST 20.0 / JOIN 17.9 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+overdrive	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+overdrive	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+overdrive	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+reverse_gear	1	PASS		1撃 HOST 22.0 / JOIN 22.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+reverse_gear	5	PASS		1撃 HOST 28.0 / JOIN 28.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+reverse_gear	9	PASS		1撃 HOST 34.0 / JOIN 34.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heart_breaker	1	PASS		1撃 HOST 21.0 / JOIN 21.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heart_breaker	5	PASS		1撃 HOST 25.0 / JOIN 25.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+heart_breaker	9	PASS		1撃 HOST 32.0 / JOIN 32.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+exp_converter	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 13.5 / JOIN 13.5 / MILE 7/7
+exp_converter	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 7.5 / JOIN 7.5 / MILE 12/12
+exp_converter	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 3.75 / JOIN 3.75 / MILE 19/19
+ground_zero	1	PASS		1撃 HOST 22.0 / JOIN 22.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ground_zero	5	PASS		1撃 HOST 29.0 / JOIN 29.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ground_zero	9	PASS		1撃 HOST 33.0 / JOIN 33.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+skybound	1	PASS		1撃 HOST 19.0 / JOIN 19.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+skybound	5	PASS		1撃 HOST 15.0 / JOIN 15.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+skybound	9	PASS		1撃 HOST 11.0 / JOIN 11.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+flame_blade	1	PASS		1撃 HOST 13.5 / JOIN 14.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 18.2) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+flame_blade	5	PASS		1撃 HOST 14.7 / JOIN 14.6 / (ソロ 11.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+flame_blade	9	PASS		1撃 HOST 16.8 / JOIN 16.8 / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+frost_edge	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+frost_edge	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+frost_edge	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+wind_cutter	1	PASS		1撃 HOST 17.9 / JOIN 20.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+wind_cutter	5	PASS		1撃 HOST 18.1 / JOIN 19.5 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 18.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+wind_cutter	9	PASS		1撃 HOST 19.2 / JOIN 19.2 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+hell_mode	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 7/7
+hell_mode	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 18/18
+hell_mode	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 27/27
+boss_rush	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_rush	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_rush	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+wanted	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 7/7
+wanted	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 14/14
+wanted	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 21/21
+phoenix	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+phoenix	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+phoenix	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ultimate	1	PASS		1撃 HOST 21.0 / JOIN 21.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ultimate	5	PASS		1撃 HOST 23.0 / JOIN 23.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ultimate	9	PASS		1撃 HOST 25.0 / JOIN 25.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+one_more_mile	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 18 / JOIN 18 / MILE 7/7
+one_more_mile	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 30 / JOIN 30 / MILE 18/18
+one_more_mile	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 42 / JOIN 42 / MILE 27/27
+deaths_contract	1	PASS		1撃 HOST 22.0 / JOIN 22.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+deaths_contract	5	PASS		1撃 HOST 32.0 / JOIN 32.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+deaths_contract	9	PASS		1撃 HOST 38.0 / JOIN 38.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5 / 被弾は最大HPが1ハートで省略
+no_turning_back	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+no_turning_back	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+no_turning_back	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+the_long_road	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 21 / JOIN 21 / MILE 5/5
+the_long_road	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 43.5 / JOIN 43.5 / MILE 5/5
+the_long_road	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 55.5 / JOIN 55.5 / MILE 5/5
+pandemonium	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 8/8
+pandemonium	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 30 / 精鋭の抽選(倒した相手が精鋭なら EXP×2) / MILE 40/40
+pandemonium	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 32/32
+ground_breaker	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ground_breaker	5	PASS		1撃 HOST 22.0 / JOIN 22.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ground_breaker	9	PASS		1撃 HOST 24.0 / JOIN 24.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+flame_counter	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+flame_counter	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+flame_counter	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_rush	1	PASS		1撃 HOST 20.3 / JOIN 20.3 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_rush	5	PASS		1撃 HOST 22.0 / JOIN 22.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_rush	9	PASS		1撃 HOST 23.0 / JOIN 23.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_strike	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_strike	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_strike	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_chance	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_chance	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_chance	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+close_call	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+close_call	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+close_call	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+hunter	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+hunter	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+hunter	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+burning_soul	1	PASS		1撃 HOST 20.0 / JOIN 13.1 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+burning_soul	5	PASS		1撃 HOST 13.7 / JOIN 20.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+burning_soul	9	PASS		1撃 HOST 15.1 / JOIN 15.3 / (ソロ 18.2) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+inferno	1	PASS		1撃 HOST 14.3 / JOIN 14.3 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+inferno	5	PASS		1撃 HOST 14.4 / JOIN 14.9 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+inferno	9	PASS		1撃 HOST 16.9 / JOIN 18.2 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ice_prison	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ice_prison	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ice_prison	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+absolute_zero	1	PASS		1撃 HOST 20.1 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+absolute_zero	5	PASS		1撃 HOST 20.9 / JOIN 21.2 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+absolute_zero	9	PASS		1撃 HOST 23.8 / JOIN 22.7 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+chain_lightning	1	PASS		1撃 HOST 17.5 / JOIN 18.8 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+chain_lightning	5	PASS		1撃 HOST 20.0 / JOIN 16.8 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+chain_lightning	9	PASS		1撃 HOST 12.4 / JOIN 18.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+thunder_lord	1	PASS		1撃 HOST 20.0 / JOIN 18.8 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+thunder_lord	5	PASS		1撃 HOST 14.5 / JOIN 18.9 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+thunder_lord	9	PASS		1撃 HOST 17.9 / JOIN 19.2 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+gale	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+gale	5	PASS		1撃 HOST 18.7 / JOIN 18.7 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+gale	9	PASS		1撃 HOST 19.6 / JOIN 18.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 19.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+tornado	1	PASS		1撃 HOST 16.7 / JOIN 17.4 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+tornado	5	PASS		1撃 HOST 16.2 / JOIN 15.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 8/5 / 整数のMILEは端数の繰り越しで揃わないことがある
+tornado	9	PASS		1撃 HOST 18.0 / JOIN 18.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 12.9) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+character_ultimate	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+character_ultimate	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+character_ultimate	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+scorch	1	PASS		1撃 HOST 16.1 / JOIN 17.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 16.9) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+scorch	5	PASS		1撃 HOST 15.5 / JOIN 18.5 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 13.6) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+scorch	9	PASS		1撃 HOST 17.5 / JOIN 20.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+fire_whirl	1	PASS		1撃 HOST 12.6 / JOIN 16.2 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+fire_whirl	5	PASS		1撃 HOST 14.2 / JOIN 13.9 / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+fire_whirl	9	PASS		1撃 HOST 13.9 / JOIN 14.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combustion	1	PASS		1撃 HOST 14.6 / JOIN 14.6 / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combustion	5	PASS		1撃 HOST 20.0 / JOIN 17.3 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 11.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combustion	9	PASS		1撃 HOST 11.9 / JOIN 16.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+permafrost	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+permafrost	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+permafrost	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+glacier_guard	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+glacier_guard	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+glacier_guard	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shatter_strike	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shatter_strike	5	PASS		1撃 HOST 21.5 / JOIN 21.5 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shatter_strike	9	PASS		1撃 HOST 25.1 / JOIN 22.8 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+conductor	1	PASS		1撃 HOST 19.5 / JOIN 18.9 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+conductor	5	PASS		1撃 HOST 19.4 / JOIN 20.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+conductor	9	PASS		1撃 HOST 21.5 / JOIN 21.5 / (ソロ 26.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+volt_surge	1	PASS		1撃 HOST 18.7 / JOIN 17.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+volt_surge	5	PASS		1撃 HOST 19.3 / JOIN 20.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+volt_surge	9	PASS		1撃 HOST 16.8 / JOIN 17.7 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+judgment_bolt	1	PASS		1撃 HOST 19.3 / JOIN 20.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+judgment_bolt	5	PASS		1撃 HOST 20.0 / JOIN 19.3 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+judgment_bolt	9	PASS		1撃 HOST 19.4 / JOIN 18.2 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+slipstream	1	PASS		1撃 HOST 20.0 / JOIN 18.1 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 18.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+slipstream	5	PASS		1撃 HOST 17.6 / JOIN 16.8 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 19.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+slipstream	9	PASS		1撃 HOST 17.9 / JOIN 18.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 19.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+updraft	1	PASS		1撃 HOST 17.4 / JOIN 20.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+updraft	5	PASS		1撃 HOST 16.8 / JOIN 17.6 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+updraft	9	PASS		1撃 HOST 18.3 / JOIN 17.7 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 19.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+tempest	1	PASS		1撃 HOST 16.2 / JOIN 20.0 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+tempest	5	PASS		1撃 HOST 16.9 / JOIN 18.3 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 15.9) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+tempest	9	PASS		1撃 HOST 16.8 / JOIN 15.9 / 確率の発動(落雷等)が数に混ざるので総量は揃わない / (ソロ 16.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_pay	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_pay	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_pay	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+hunt_pay	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+hunt_pay	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+hunt_pay	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_pay	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_pay	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_pay	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+road_pay	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+road_pay	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+road_pay	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+survival_pay	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+survival_pay	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+survival_pay	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_training	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_training	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_training	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+hunt_training	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+hunt_training	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 165 / 10体ごとの EXP がこの1体で出た(HOST と JOIN で累計の撃破数が違う) / MILE 5/5
+hunt_training	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_training	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_training	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+boss_training	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+road_training	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+road_training	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+road_training	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+survival_training	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+survival_training	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+survival_training	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+danger_bounty	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 16.5 / JOIN 16.5 / MILE 5/6
+danger_bounty	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 22.5 / JOIN 22.5 / MILE 9/9
+danger_bounty	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 28.5 / JOIN 28.5 / MILE 12/11
+sky_siege	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 17.25 / JOIN 17.25 / MILE 5/6
+sky_siege	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 26.25 / JOIN 26.25 / MILE 7/7
+sky_siege	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 35.25 / JOIN 35.25 / MILE 9/8
+crossroads	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 16.2 / JOIN 16.2 / MILE 5/6
+crossroads	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 21 / JOIN 21 / MILE 8/8
+crossroads	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 25.8 / JOIN 25.8 / MILE 11/10
+high_stakes	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+high_stakes	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5 / ボスの被弾の増分はハート単位で端数を確率で切り上げ(期待値どおり)→ HOST と JOIN で1ハート違うことがある
+high_stakes	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5 / ボスの被弾の増分はハート単位で端数を確率で切り上げ(期待値どおり)→ HOST と JOIN で1ハート違うことがある
+chain_bounty	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+chain_bounty	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+chain_bounty	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+iron_marathon	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+iron_marathon	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+iron_marathon	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+trophy_hunt	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+trophy_hunt	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+trophy_hunt	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+horizon	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+horizon	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+horizon	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_bastion	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_bastion	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_bastion	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+overflow_ward	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+overflow_ward	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+overflow_ward	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+revenge_armor	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+revenge_armor	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+revenge_armor	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+break_feast	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+break_feast	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+break_feast	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+iron_heart	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+iron_heart	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+iron_heart	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_combo	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_combo	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+air_combo	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sky_breaker	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sky_breaker	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sky_breaker	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+dive_boost	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+dive_boost	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+dive_boost	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+launch_master	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+launch_master	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+launch_master	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sonic_edge	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sonic_edge	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sonic_edge	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+second_rise	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+second_rise	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+second_rise	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shield_burst	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shield_burst	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shield_burst	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+blood_armor	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+blood_armor	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+blood_armor	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+elemental_chaos	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+elemental_chaos	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+elemental_chaos	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+elemental_focus	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+elemental_focus	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+elemental_focus	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+break_dominion	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+break_dominion	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+break_dominion	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+endless_growth	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+endless_growth	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+endless_growth	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+final_drive	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+final_drive	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+final_drive	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_gamble	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_gamble	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+last_gamble	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+one_more_chance	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+one_more_chance	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+one_more_chance	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+follow_blade	1	PASS		1撃 HOST 15.6 / JOIN 14.8 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+follow_blade	5	PASS		1撃 HOST 16.1 / JOIN 16.1 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+follow_blade	9	PASS		1撃 HOST 17.2 / JOIN 17.5 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+break_seal	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+break_seal	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+break_seal	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+cruise_shot	1	PASS		1撃 HOST 16.9 / JOIN 16.9 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+cruise_shot	5	PASS		1撃 HOST 19.4 / JOIN 17.9 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 14.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+cruise_shot	9	PASS		1撃 HOST 18.6 / JOIN 18.6 / (ソロ 14.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+crossfire	1	PASS		1撃 HOST 16.4 / JOIN 16.4 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+crossfire	5	PASS		1撃 HOST 18.1 / JOIN 17.9 / (ソロ 15.4) / MILE 5/5
+crossfire	9	PASS		1撃 HOST 19.0 / JOIN 18.7 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+finish_mark	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+finish_mark	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+finish_mark	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+intercept_seal	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+intercept_seal	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+intercept_seal	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+crescent_gun	1	PASS		1撃 HOST 17.6 / JOIN 17.6 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+crescent_gun	5	PASS		1撃 HOST 18.4 / JOIN 18.4 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+crescent_gun	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 13.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+siege_pact	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+siege_pact	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+siege_pact	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+vanguard_charm	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+vanguard_charm	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+vanguard_charm	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+herd_splitter	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+herd_splitter	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+herd_splitter	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_echo	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_echo	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+combo_echo	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+pierce_tuning	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+pierce_tuning	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+pierce_tuning	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+guard_ring	1	PASS		1撃 HOST 16.2 / JOIN 14.9 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+guard_ring	5	PASS		1撃 HOST 13.9 / JOIN 13.9 / (ソロ 9.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+guard_ring	9	PASS		1撃 HOST 14.8 / JOIN 14.8 / (ソロ 9.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shot_ward	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shot_ward	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shot_ward	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+steel_cage	1	PASS		1撃 HOST 12.0 / JOIN 12.2 / (ソロ 9.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5 / JOIN の最大HPは HOST の表から約1秒以内に 40 へ(同期の遅れ、その後一致)
+steel_cage	5	PASS		1撃 HOST 14.1 / JOIN 14.5 / (ソロ 9.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+steel_cage	9	PASS		1撃 HOST 16.8 / JOIN 16.9 / (ソロ 9.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ward_orbit	1	PASS		1撃 HOST 11.7 / JOIN 12.5 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 9.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ward_orbit	5	PASS		1撃 HOST 12.8 / JOIN 13.5 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 9.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ward_orbit	9	PASS		1撃 HOST 14.1 / JOIN 14.5 / (ソロ 9.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+echo_crystal	1	PASS		1撃 HOST 17.8 / JOIN 17.8 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+echo_crystal	5	PASS		1撃 HOST 18.1 / JOIN 18.1 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+echo_crystal	9	PASS		1撃 HOST 19.1 / JOIN 19.1 / (ソロ 14.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+bloodfrost	1	PASS		1撃 HOST 12.8 / JOIN 12.8 / (ソロ 11.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+bloodfrost	5	PASS		1撃 HOST 12.8 / JOIN 12.8 / (ソロ 11.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+bloodfrost	9	PASS		1撃 HOST 14.1 / JOIN 14.1 / (ソロ 10.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ground_anchor	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ground_anchor	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+ground_anchor	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+impact_charm	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+impact_charm	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+impact_charm	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sealed_armor	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sealed_armor	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sealed_armor	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+mirror_shield	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+mirror_shield	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+mirror_shield	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+crystal_moon	1	PASS		1撃 HOST 16.0 / JOIN 15.3 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 14.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+crystal_moon	5	PASS		1撃 HOST 16.2 / JOIN 15.6 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 14.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+crystal_moon	9	PASS		1撃 HOST 16.7 / JOIN 16.1 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 14.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+orbit_pact	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 11.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+orbit_pact	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 11.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+orbit_pact	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 11.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+guiding_light	1	PASS		1撃 HOST 15.1 / JOIN 15.1 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+guiding_light	5	PASS		1撃 HOST 15.8 / JOIN 15.8 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+guiding_light	9	PASS		1撃 HOST 16.9 / JOIN 16.9 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+wind_reader	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+wind_reader	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+wind_reader	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+familiar_pact	1	PASS		1撃 HOST 16.7 / JOIN 16.7 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+familiar_pact	5	PASS		1撃 HOST 16.5 / JOIN 16.5 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+familiar_pact	9	PASS		1撃 HOST 17.0 / JOIN 17.0 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+seeker_wings	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+seeker_wings	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+seeker_wings	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+range_mark	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+range_mark	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+range_mark	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+return_blade	1	PASS		1撃 HOST 16.7 / JOIN 16.7 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+return_blade	5	PASS		1撃 HOST 17.3 / JOIN 17.3 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+return_blade	9	PASS		1撃 HOST 18.4 / JOIN 18.4 / (ソロ 13.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+star_rain	1	PASS		1撃 HOST 17.2 / JOIN 17.2 / (ソロ 18.2) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+star_rain	5	PASS		1撃 HOST 16.4 / JOIN 16.9 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+star_rain	9	PASS		1撃 HOST 16.2 / JOIN 16.2 / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+dive_ward	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+dive_ward	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+dive_ward	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+aegis_wings	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+aegis_wings	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+aegis_wings	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+tailwind	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+tailwind	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+tailwind	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+landing_wings	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+landing_wings	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+landing_wings	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+leap_pact	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+leap_pact	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+leap_pact	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+cruise_cast	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+cruise_cast	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+cruise_cast	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+arcane_lantern	1	PASS		1撃 HOST 19.1 / JOIN 18.3 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+arcane_lantern	5	PASS		1撃 HOST 18.8 / JOIN 18.8 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+arcane_lantern	9	PASS		1撃 HOST 19.3 / JOIN 19.1 / (ソロ 20.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+focus_mark	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+focus_mark	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+focus_mark	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+split_pact	1	PASS		1撃 HOST 18.0 / JOIN 18.0 / (ソロ 13.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+split_pact	5	PASS		1撃 HOST 18.0 / JOIN 18.0 / (ソロ 13.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+split_pact	9	PASS		1撃 HOST 18.0 / JOIN 18.0 / (ソロ 13.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sword_array	1	PASS		1撃 HOST 14.3 / JOIN 15.2 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sword_array	5	PASS		1撃 HOST 15.4 / JOIN 16.8 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+sword_array	9	PASS		1撃 HOST 17.0 / JOIN 17.9 / 自動攻撃(武器)の当たる数で平均が揺れる(±15%以内。状態の一致で確認) / (ソロ 14.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shadow_spike	1	PASS		1撃 HOST 18.1 / JOIN 18.1 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shadow_spike	5	PASS		1撃 HOST 19.5 / JOIN 19.5 / (ソロ 15.4) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+shadow_spike	9	PASS		1撃 HOST 21.3 / JOIN 21.3 / (ソロ 14.3) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+convergence	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 9.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+convergence	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 9.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+convergence	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 9.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+synergy_blade	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+synergy_blade	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 22.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+synergy_blade	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 24.9) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+deflect_pact	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+deflect_pact	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+deflect_pact	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+arcane_armor	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 11.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+arcane_armor	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 11.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+arcane_armor	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 11.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+retarget_seal	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+retarget_seal	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+retarget_seal	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+casting_pact	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 15.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+casting_pact	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 15.0) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+casting_pact	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 13.8) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+element_weave	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 10.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+element_weave	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 12.5) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+element_weave	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 11.1) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+recast	1	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+recast	5	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5
+recast	9	PASS		1撃 HOST 20.0 / JOIN 20.0 / (ソロ 16.7) / 撃破EXP HOST 15 / JOIN 15 / MILE 5/5

@@ -1,0 +1,844 @@
+[cardj] 200 cards, Lv 1/5/9, only SPF
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.37
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.37
+[cardj] speed_up Lv1: 103.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.37
+[cardj] speed_up Lv5: 115.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 6 6 0.38
+[cardj] speed_up Lv9: 127.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.37
+[cardj] speed_down Lv1: 96.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.37
+[cardj] speed_down Lv5: 80.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.35
+[cardj] speed_down Lv9: 64.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 6 6 0.35
+[cardj] attack_up Lv1: 100.0km/h dealt 210 (10 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.32
+[cardj] attack_up Lv5: 100.0km/h dealt 260 (10 hits) low 208 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.33
+[cardj] attack_up Lv9: 100.0km/h dealt 360 (10 hits) low 288 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 6 6 0.00
+[cardj] jump_power_up Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.37
+[cardj] jump_power_up Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.32
+[cardj] jump_power_up Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.33
+[cardj] jump_count_up Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 6 6 0.33
+[cardj] jump_count_up Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.33
+[cardj] jump_count_up Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.32
+[cardj] heart_up Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.28
+[cardj] heart_up Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.33
+[cardj] heart_up Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.25
+[cardj] attack_range_up Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.32
+[cardj] attack_range_up Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 6 6 0.33
+[cardj] attack_range_up Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 7 7 0.30
+[cardj] attack_speed_up Lv1: 100.5km/h dealt 200 (10 hits) low 180 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 6 6 0.07
+[cardj] attack_speed_up Lv5: 100.0km/h dealt 240 (12 hits) low 180 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.25
+[cardj] attack_speed_up Lv9: 100.0km/h dealt 260 (13 hits) low 200 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.899 6 6 0.18
+[cardj] air_attack_up Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.30
+[cardj] air_attack_up Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 6 6 0.30
+[cardj] air_attack_up Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 7 7 0.38
+[cardj] shield Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.27
+[cardj] shield Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh2->1:inv0.00 heavy:16->0:Ignored:sh1->0:inv0.00 | kill killed 15.999 7 7 0.33
+[cardj] shield Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh3->2:inv0.00 heavy:16->0:Ignored:sh2->1:inv0.00 | kill killed 15.95 6 6 0.35
+[cardj] exp_up Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 19.08 7 7 0.35
+[cardj] exp_up Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 31.9 6 6 0.32
+[cardj] exp_up Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 44.662 7 7 0.40
+[cardj] vampire Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 1 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.28
+[cardj] vampire Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 4 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 7 7 0.37
+[cardj] vampire Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 7 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.33
+[cardj] berserker Lv1: 100.0km/h dealt 210 (10 hits) low 189 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.996 7 7 0.10
+[cardj] berserker Lv5: 100.0km/h dealt 286 (11 hits) low 234 heal 0 | hit:9->9:Hit:sh0->0:inv0.00 heavy:9->9:Hit:sh0->0:inv0.00 | kill killed 15.9 6 6 0.17
+[cardj] berserker Lv9: 100.0km/h dealt 341 (11 hits) low 279 heal 0 | hit:6->6:Hit:sh0->0:inv0.00 heavy:6->6:Hit:sh0->0:inv0.00 | kill killed 15 7 7 0.00
+[cardj] heavy_armor Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.25
+[cardj] heavy_armor Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->10:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.32
+[cardj] heavy_armor Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->10:Hit:sh0->0:inv0.00 | kill killed 16 6 6 0.30
+[cardj] greed Lv1: 104.7km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.32
+[cardj] greed Lv5: 120.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 6 6 0.28
+[cardj] greed Lv9: 133.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 7 7 0.35
+[cardj] pathfinder Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.14 6 6 0.27
+[cardj] pathfinder Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.898 7 7 0.33
+[cardj] pathfinder Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 17.598 7 7 0.32
+[cardj] more_enemies Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.25
+[cardj] more_enemies Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.995 8 8 0.30
+[cardj] more_enemies Lv9: 100.1km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 9 9 0.40
+[cardj] brake_attack Lv1: 100.0km/h dealt 210 (10 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 7 7 0.28
+[cardj] brake_attack Lv5: 100.0km/h dealt 270 (10 hits) low 216 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.32
+[cardj] brake_attack Lv9: 100.0km/h dealt 330 (10 hits) low 264 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 7 7 0.00
+[cardj] first_strike Lv1: 100.0km/h dealt 208 (10 hits) low 166 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.27
+[cardj] first_strike Lv5: 100.0km/h dealt 236 (10 hits) low 187 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.33
+[cardj] first_strike Lv9: 100.0km/h dealt 248 (10 hits) low 196 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.27
+[cardj] executioner Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.32
+[cardj] executioner Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 12 12 0.35
+[cardj] executioner Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 16 16 0.33
+[cardj] 20/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 7 7 0.28
+[cardj] treasure_hunter Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 7 7 0.33
+[cardj] treasure_hunter Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 7 7 0.33
+[cardj] treasure_hunter Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 7 7 0.33
+[cardj] combo_plus Lv1: 100.0km/h dealt 203 (10 hits) low 162 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.899 7 7 0.30
+[cardj] combo_plus Lv5: 100.0km/h dealt 221 (10 hits) low 174 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.33
+[cardj] combo_plus Lv9: 100.0km/h dealt 230 (10 hits) low 180 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 7 7 0.00
+[cardj] mob_killer Lv1: 100.0km/h dealt 210 (10 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.899 8 8 0.32
+[cardj] mob_killer Lv5: 100.0km/h dealt 250 (10 hits) low 200 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.999 11 11 0.30
+[cardj] mob_killer Lv9: 100.7km/h dealt 280 (10 hits) low 224 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 13 13 0.33
+[cardj] ground_fighter Lv1: 100.0km/h dealt 210 (10 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.33
+[cardj] ground_fighter Lv5: 100.0km/h dealt 270 (10 hits) low 216 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.33
+[cardj] ground_fighter Lv9: 100.0km/h dealt 300 (10 hits) low 240 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 7 7 0.00
+[cardj] tough_enemies Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.699 8 8 0.35
+[cardj] tough_enemies Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 19.75 12 12 0.30
+[cardj] tough_enemies Lv9: 100.7km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 22.699 17 17 0.33
+[cardj] fast_enemies Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.699 8 8 0.32
+[cardj] fast_enemies Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 19.699 12 12 0.25
+[cardj] fast_enemies Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 22.65 16 16 0.32
+[cardj] combo_edge Lv1: 100.0km/h dealt 203 (10 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 7 7 0.33
+[cardj] combo_edge Lv5: 100.0km/h dealt 218 (10 hits) low 192 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.33
+[cardj] combo_edge Lv9: 100.0km/h dealt 232 (10 hits) low 216 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.28
+[cardj] piercing_blade Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 7 7 0.33
+[cardj] piercing_blade Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.32
+[cardj] piercing_blade Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.899 7 7 0.28
+[cardj] shockwave Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.35
+[cardj] shockwave Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.28
+[cardj] shockwave Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 8 8 0.30
+[cardj] aerial_blade Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 7 7 0.35
+[cardj] aerial_blade Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 8 8 0.27
+[cardj] aerial_blade Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 7 7 0.30
+[cardj] counter Lv1: 100.7km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 8 8 0.37
+[cardj] counter Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 7 7 0.25
+[cardj] counter Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 8 8 0.35
+[cardj] last_stand Lv1: 100.0km/h dealt 200 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 7 7 0.33
+[cardj] last_stand Lv5: 100.0km/h dealt 200 (10 hits) low 224 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.32
+[cardj] last_stand Lv9: 100.0km/h dealt 200 (10 hits) low 248 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.33
+[cardj] overheal Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.30
+[cardj] overheal Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.28
+[cardj] overheal Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.28
+[cardj] blood_rush Lv1: 100.0km/h dealt 200 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 7 7 0.32
+[cardj] blood_rush Lv5: 100.0km/h dealt 200 (10 hits) low 224 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 8 8 0.30
+[cardj] blood_rush Lv9: 100.7km/h dealt 200 (10 hits) low 248 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 7 7 0.28
+[cardj] predator Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.38
+[cardj] predator Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.28
+[cardj] predator Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.30
+[cardj] glass_cannon Lv1: 100.0km/h dealt 220 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.95 7 7 0.33
+[cardj] glass_cannon Lv5: 100.0km/h dealt 290 (10 hits) low 232 heal 0 | hit:6->6:Hit:sh0->0:inv0.00 heavy:6->6:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.23
+[cardj] glass_cannon Lv9: 100.0km/h dealt 340 (10 hits) low 272 heal 0 | skipped:maxHpOneHeart | kill killed 15 7 7 0.00
+[cardj] iron_will Lv1: 100.0km/h dealt 210 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.27
+[cardj] iron_will Lv5: 100.0km/h dealt 250 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 15.949 7 7 0.35
+[cardj] iron_will Lv9: 100.0km/h dealt 280 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 16 8 8 0.40
+[cardj] long_haul Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00 | kill killed 18.341 7 7 0.32
+[cardj] long_haul Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 27.913 8 8 0.35
+[cardj] long_haul Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 37.486 7 7 0.33
+[cardj] boss_killer Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.35
+[cardj] boss_killer Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.22
+[cardj] boss_killer Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.37
+[cardj] adrenaline Lv1: 100.0km/h dealt 200 (10 hits) low 180 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.981 8 8 0.10
+[cardj] adrenaline Lv5: 100.0km/h dealt 200 (10 hits) low 200 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.27
+[cardj] adrenaline Lv9: 100.0km/h dealt 200 (10 hits) low 220 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.28
+[cardj] 40/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.33
+[cardj] sky_runner Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.32
+[cardj] sky_runner Lv5: 100.9km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.30
+[cardj] sky_runner Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 8 8 0.33
+[cardj] monster_rush Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 18.344 8 8 0.32
+[cardj] monster_rush Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 27.826 8 8 0.37
+[cardj] monster_rush Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 37.479 8 8 0.32
+[cardj] elite_enemies Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.901 11 11 0.33
+[cardj] elite_enemies Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.999 20 20 0.33
+[cardj] elite_enemies Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 30.987 89 89 0.33
+[cardj] horde Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.7 8 8 0.27
+[cardj] horde Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 19.699 10 10 0.27
+[cardj] horde Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 22.7 12 12 0.35
+[cardj] boss_challenge Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.35
+[cardj] boss_challenge Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.33
+[cardj] boss_challenge Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 8 8 0.32
+[cardj] momentum Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 8 8 0.33
+[cardj] momentum Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.32
+[cardj] momentum Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.30
+[cardj] second_wind Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.33
+[cardj] second_wind Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.33
+[cardj] second_wind Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.32
+[cardj] chain_explosion Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.999 8 8 0.37
+[cardj] chain_explosion Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.28
+[cardj] chain_explosion Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.25
+[cardj] thunder_strike Lv1: 100.0km/h dealt 200 (10 hits) low 164 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 8 8 0.33
+[cardj] thunder_strike Lv5: 100.0km/h dealt 208 (10 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.899 8 8 0.32
+[cardj] thunder_strike Lv9: 100.0km/h dealt 250 (10 hits) low 200 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 8 8 0.00
+[cardj] level_break Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 20.799 8 8 0.35
+[cardj] level_break Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 39.751 8 8 0.30
+[cardj] level_break Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 51.835 9 9 0.32
+[cardj] double_attack Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.33
+[cardj] double_attack Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.899 9 9 0.38
+[cardj] double_attack Lv9: 100.0km/h dealt 300 (15 hits) low 220 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.899 8 8 0.28
+[cardj] sonic_blade Lv1: 100.0km/h dealt 260 (12 hits) low 202 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 9 9 0.27
+[cardj] sonic_blade Lv5: 100.0km/h dealt 280 (13 hits) low 216 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.28
+[cardj] sonic_blade Lv9: 100.0km/h dealt 300 (12 hits) low 230 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 9 9 0.33
+[cardj] giant_slayer Lv1: 100.0km/h dealt 220 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 8 8 0.38
+[cardj] giant_slayer Lv5: 100.0km/h dealt 261 (9 hits) low 203 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 9 9 0.13
+[cardj] giant_slayer Lv9: 100.0km/h dealt 288 (8 hits) low 216 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 8 8 0.00
+[cardj] rapid_edge Lv1: 100.0km/h dealt 220 (11 hits) low 180 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 9 9 0.17
+[cardj] rapid_edge Lv5: 100.0km/h dealt 240 (12 hits) low 200 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.25
+[cardj] rapid_edge Lv9: 100.0km/h dealt 280 (14 hits) low 200 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.001 9 9 0.18
+[cardj] long_blade Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.37
+[cardj] long_blade Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 9 9 0.35
+[cardj] long_blade Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.30
+[cardj] sky_master Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 9 9 0.33
+[cardj] sky_master Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.9 8 8 0.32
+[cardj] sky_master Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 9 9 0.30
+[cardj] fortress Lv1: 97.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00 | kill killed 15.95 8 8 0.32
+[cardj] fortress Lv5: 85.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 15.9 9 9 0.33
+[cardj] fortress Lv9: 73.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 15.949 8 8 0.28
+[cardj] perfect_guard Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->0:Ignored:sh0->0:inv0.00 | kill killed 15.951 9 9 0.30
+[cardj] perfect_guard Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->0:Ignored:sh0->0:inv0.00 | kill killed 15.949 8 8 0.32
+[cardj] perfect_guard Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->0:Ignored:sh0->0:inv0.00 | kill killed 15.95 9 9 0.20
+[cardj] experience_burst Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 27.951 8 8 0.37
+[cardj] experience_burst Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 59.451 9 9 0.37
+[cardj] experience_burst Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 71.301 8 8 0.37
+[cardj] blood_blade Lv1: 100.0km/h dealt 214 (17 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] blood_blade Lv5: 100.0km/h dealt 248 (17 hits) low 176 heal 3 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 8 8 0.37
+[cardj] blood_blade Lv9: 100.0km/h dealt 282 (17 hits) low 190 heal 8 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 9 9 0.37
+[cardj] 60/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 8 8 0.37
+[cardj] berserk_drive Lv1: 100.0km/h dealt 200 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.25
+[cardj] berserk_drive Lv5: 100.0km/h dealt 200 (10 hits) low 261 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.95 9 9 0.25
+[cardj] berserk_drive Lv9: 100.0km/h dealt 200 (10 hits) low 320 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.30
+[cardj] heavy_impact Lv1: 100.0km/h dealt 203 (10 hits) low 162 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] heavy_impact Lv5: 100.0km/h dealt 209 (10 hits) low 166 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] heavy_impact Lv9: 100.0km/h dealt 215 (10 hits) low 170 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 9 9 0.37
+[cardj] air_dominion Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.001 9 9 0.38
+[cardj] air_dominion Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] air_dominion Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] combo_master Lv1: 100.0km/h dealt 236 (10 hits) low 184 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 9 9 0.00
+[cardj] combo_master Lv5: 100.0km/h dealt 254 (10 hits) low 196 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 9 9 0.00
+[cardj] combo_master Lv9: 100.0km/h dealt 272 (10 hits) low 208 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 9 9 0.00
+[cardj] high_voltage Lv1: 100.0km/h dealt 201 (10 hits) low 161 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] high_voltage Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.002 9 9 0.38
+[cardj] high_voltage Lv9: 100.0km/h dealt 204 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] overdrive Lv1: 102.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 9 9 0.37
+[cardj] overdrive Lv5: 110.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] overdrive Lv9: 118.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] reverse_gear Lv1: 97.0km/h dealt 220 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] reverse_gear Lv5: 85.0km/h dealt 280 (10 hits) low 224 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] reverse_gear Lv9: 73.0km/h dealt 340 (10 hits) low 272 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 9 9 0.00
+[cardj] heart_breaker Lv1: 100.0km/h dealt 210 (10 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] heart_breaker Lv5: 100.0km/h dealt 250 (10 hits) low 200 heal 0 | hit:9->9:Hit:sh0->0:inv0.00 heavy:9->9:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] heart_breaker Lv9: 100.0km/h dealt 320 (10 hits) low 256 heal 0 | hit:6->6:Hit:sh0->0:inv0.00 heavy:6->6:Hit:sh0->0:inv0.00 | kill killed 15 9 9 0.00
+[cardj] exp_converter Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 14.355 11 11 0.37
+[cardj] exp_converter Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 7.976 23 23 0.37
+[cardj] exp_converter Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 4 33 33 0.38
+[cardj] ground_zero Lv1: 100.0km/h dealt 220 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] ground_zero Lv5: 100.0km/h dealt 290 (10 hits) low 232 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] ground_zero Lv9: 100.0km/h dealt 330 (10 hits) low 264 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 9 9 0.00
+[cardj] skybound Lv1: 100.0km/h dealt 190 (10 hits) low 152 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] skybound Lv5: 100.0km/h dealt 150 (10 hits) low 120 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] skybound Lv9: 100.0km/h dealt 110 (10 hits) low 88 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 17.152 9 9 0.78
+[cardj] flame_blade Lv1: 100.0km/h dealt 203 (11 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 9 9 0.37
+[cardj] flame_blade Lv5: 100.0km/h dealt 244 (17 hits) low 186 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 9 9 0.37
+[cardj] flame_blade Lv9: 100.0km/h dealt 273 (16 hits) low 220 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] frost_edge Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] frost_edge Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] frost_edge Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] wind_cutter Lv1: 100.0km/h dealt 218 (12 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] wind_cutter Lv5: 100.0km/h dealt 226 (12 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] wind_cutter Lv9: 100.0km/h dealt 268 (14 hits) low 228 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] hell_mode Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 14 14 0.37
+[cardj] hell_mode Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 34 34 0.37
+[cardj] hell_mode Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 52 52 0.37
+[cardj] boss_rush Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] boss_rush Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] boss_rush Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] wanted Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 13 13 0.37
+[cardj] wanted Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 26 26 0.37
+[cardj] wanted Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 40 40 0.37
+[cardj] phoenix Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] phoenix Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] phoenix Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] ultimate Lv1: 102.0km/h dealt 210 (10 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] ultimate Lv5: 110.0km/h dealt 230 (10 hits) low 184 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] ultimate Lv9: 118.0km/h dealt 250 (10 hits) low 200 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] one_more_mile Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 19.14 14 14 0.37
+[cardj] one_more_mile Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 31.898 33 33 0.37
+[cardj] one_more_mile Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 44.662 52 52 0.37
+[cardj] 80/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] deaths_contract Lv1: 100.0km/h dealt 220 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.951 9 9 0.37
+[cardj] deaths_contract Lv5: 100.0km/h dealt 320 (10 hits) low 256 heal 0 | hit:6->6:Hit:sh0->0:inv0.00 heavy:6->6:Hit:sh0->0:inv0.00 | kill killed 15 10 10 0.00
+[cardj] deaths_contract Lv9: 100.0km/h dealt 380 (10 hits) low 304 heal 0 | skipped:maxHpOneHeart | kill killed 15 9 9 0.00
+[cardj] no_turning_back Lv1: 105.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] no_turning_back Lv5: 125.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 9 9 0.38
+[cardj] no_turning_back Lv9: 137.5km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] the_long_road Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:19->19:Hit:sh0->0:inv0.00 | kill killed 22.334 9 9 0.37
+[cardj] the_long_road Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 46.408 10 10 0.38
+[cardj] the_long_road Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:20->20:Hit:sh0->0:inv0.00 | kill killed 59.021 9 9 0.37
+[cardj] pandemonium Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 16 16 0.37
+[cardj] pandemonium Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 40 40 0.37
+[cardj] pandemonium Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 31.002 192 192 0.38
+[cardj] ground_breaker Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] ground_breaker Lv5: 100.0km/h dealt 220 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] ground_breaker Lv9: 100.0km/h dealt 240 (10 hits) low 192 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 10 10 0.38
+[cardj] flame_counter Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] flame_counter Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] flame_counter Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] combo_rush Lv1: 100.0km/h dealt 203 (10 hits) low 183 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.07
+[cardj] combo_rush Lv5: 100.0km/h dealt 244 (11 hits) low 198 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.20
+[cardj] combo_rush Lv9: 100.0km/h dealt 276 (12 hits) low 207 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.23
+[cardj] air_strike Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] air_strike Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] air_strike Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] last_chance Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] last_chance Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] last_chance Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] close_call Lv1: 102.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] close_call Lv5: 110.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] close_call Lv9: 118.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] hunter Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] hunter Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] hunter Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] burning_soul Lv1: 100.0km/h dealt 206 (13 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] burning_soul Lv5: 100.0km/h dealt 200 (10 hits) low 184 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 10 10 0.38
+[cardj] burning_soul Lv9: 100.0km/h dealt 207 (11 hits) low 192 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] inferno Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] inferno Lv5: 100.0km/h dealt 200 (10 hits) low 173 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 10 10 0.38
+[cardj] inferno Lv9: 100.0km/h dealt 200 (10 hits) low 192 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] ice_prison Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] ice_prison Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] ice_prison Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] absolute_zero Lv1: 100.0km/h dealt 204 (10 hits) low 164 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] absolute_zero Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] absolute_zero Lv9: 100.0km/h dealt 240 (10 hits) low 190 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] chain_lightning Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] chain_lightning Lv5: 100.0km/h dealt 200 (10 hits) low 163 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] chain_lightning Lv9: 100.0km/h dealt 205 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] thunder_lord Lv1: 100.0km/h dealt 203 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] thunder_lord Lv5: 100.0km/h dealt 205 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] thunder_lord Lv9: 100.0km/h dealt 200 (10 hits) low 178 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] gale Lv1: 100.0km/h dealt 200 (10 hits) low 166 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] gale Lv5: 100.0km/h dealt 220 (12 hits) low 170 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] gale Lv9: 100.0km/h dealt 228 (12 hits) low 188 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] tornado Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] tornado Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] tornado Lv9: 100.0km/h dealt 524 (22 hits) low 238 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] character_ultimate Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] character_ultimate Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] character_ultimate Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] 100/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] scorch Lv1: 100.0km/h dealt 207 (12 hits) low 170 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] scorch Lv5: 100.0km/h dealt 253 (17 hits) low 185 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] scorch Lv9: 100.0km/h dealt 224 (12 hits) low 218 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] fire_whirl Lv1: 100.0km/h dealt 206 (13 hits) low 172 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] fire_whirl Lv5: 100.0km/h dealt 218 (16 hits) low 178 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.002 10 10 0.38
+[cardj] fire_whirl Lv9: 100.0km/h dealt 224 (16 hits) low 172 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] combustion Lv1: 100.0km/h dealt 212 (16 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] combustion Lv5: 100.0km/h dealt 221 (17 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.002 10 10 0.38
+[cardj] combustion Lv9: 100.0km/h dealt 225 (16 hits) low 172 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] permafrost Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] permafrost Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] permafrost Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] glacier_guard Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] glacier_guard Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] glacier_guard Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] shatter_strike Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] shatter_strike Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] shatter_strike Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] conductor Lv1: 100.0km/h dealt 205 (10 hits) low 166 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] conductor Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] conductor Lv9: 100.0km/h dealt 279 (10 hits) low 203 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] volt_surge Lv1: 100.0km/h dealt 200 (10 hits) low 162 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] volt_surge Lv5: 100.0km/h dealt 202 (10 hits) low 162 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] volt_surge Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] judgment_bolt Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] judgment_bolt Lv5: 100.0km/h dealt 200 (10 hits) low 164 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] judgment_bolt Lv9: 100.0km/h dealt 200 (10 hits) low 163 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] slipstream Lv1: 100.0km/h dealt 206 (11 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] slipstream Lv5: 100.0km/h dealt 210 (11 hits) low 180 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] slipstream Lv9: 100.0km/h dealt 228 (12 hits) low 188 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] updraft Lv1: 100.0km/h dealt 200 (10 hits) low 166 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] updraft Lv5: 100.0km/h dealt 200 (10 hits) low 170 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 10 10 0.02
+[cardj] updraft Lv9: 100.0km/h dealt 228 (12 hits) low 174 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 11 11 0.02
+[cardj] tempest Lv1: 100.0km/h dealt 200 (10 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] tempest Lv5: 100.0km/h dealt 238 (15 hits) low 174 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] tempest Lv9: 100.0km/h dealt 260 (16 hits) low 190 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] combo_pay Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 12 0.37
+[cardj] combo_pay Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 15 0.37
+[cardj] combo_pay Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 20 0.37
+[cardj] hunt_pay Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] hunt_pay Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] hunt_pay Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] boss_pay Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] boss_pay Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 10 10 0.38
+[cardj] boss_pay Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] road_pay Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] road_pay Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 11 11 0.38
+[cardj] road_pay Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] survival_pay Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] survival_pay Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] survival_pay Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] combo_training Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 35.949 10 10 0.37
+[cardj] combo_training Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 115.951 11 11 0.37
+[cardj] combo_training Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 180.951 10 10 0.37
+[cardj] hunt_training Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] hunt_training Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 10 10 0.37
+[cardj] hunt_training Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] boss_training Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] boss_training Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] boss_training Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] 120/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] road_training Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] road_training Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] road_training Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] survival_training Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] survival_training Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] survival_training Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] danger_bounty Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 17.451 12 12 0.37
+[cardj] danger_bounty Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 23.451 18 18 0.37
+[cardj] danger_bounty Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 29.451 25 25 0.37
+[cardj] sky_siege Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 18.201 11 11 0.37
+[cardj] sky_siege Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 27.201 15 15 0.37
+[cardj] sky_siege Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 36.201 18 18 0.37
+[cardj] crossroads Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 17.226 12 12 0.37
+[cardj] crossroads Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 22.334 17 17 0.37
+[cardj] crossroads Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 27.433 22 22 0.37
+[cardj] high_stakes Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] high_stakes Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] high_stakes Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] chain_bounty Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 18.201 12 12 0.37
+[cardj] chain_bounty Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 27.201 19 19 0.37
+[cardj] chain_bounty Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 36.201 24 24 0.37
+[cardj] iron_marathon Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] iron_marathon Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 10 10 0.37
+[cardj] iron_marathon Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] trophy_hunt Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] trophy_hunt Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 11 11 0.38
+[cardj] trophy_hunt Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] horizon Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.588 11 11 0.37
+[cardj] horizon Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 19.201 13 13 0.38
+[cardj] horizon Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 21.691 15 15 0.37
+[cardj] last_bastion Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] last_bastion Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] last_bastion Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] overflow_ward Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] overflow_ward Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] overflow_ward Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] revenge_armor Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] revenge_armor Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] revenge_armor Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] break_feast Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] break_feast Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] break_feast Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] iron_heart Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] iron_heart Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] iron_heart Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] air_combo Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] air_combo Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] air_combo Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] sky_breaker Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] sky_breaker Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] sky_breaker Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] dive_boost Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] dive_boost Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] dive_boost Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] launch_master Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] launch_master Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] launch_master Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] sonic_edge Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] sonic_edge Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] sonic_edge Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] 140/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 11 11 0.38
+[cardj] second_rise Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] second_rise Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] second_rise Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.002 11 11 0.38
+[cardj] shield_burst Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] shield_burst Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] shield_burst Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] blood_armor Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] blood_armor Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] blood_armor Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.38
+[cardj] elemental_chaos Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.002 11 11 0.40
+[cardj] elemental_chaos Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] elemental_chaos Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] elemental_focus Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 11 11 0.38
+[cardj] elemental_focus Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] elemental_focus Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] break_dominion Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] break_dominion Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] break_dominion Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] endless_growth Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] endless_growth Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] endless_growth Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] final_drive Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] final_drive Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] final_drive Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] last_gamble Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 25.517 22 22 0.37
+[cardj] last_gamble Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 35.094 33 33 0.37
+[cardj] last_gamble Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 44.657 44 44 0.37
+[cardj] one_more_chance Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] one_more_chance Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] one_more_chance Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] follow_blade Lv1: 100.0km/h dealt 230 (10 hits) low 184 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] follow_blade Lv5: 100.0km/h dealt 245 (10 hits) low 196 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] follow_blade Lv9: 100.0km/h dealt 260 (10 hits) low 208 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 12 12 0.38
+[cardj] break_seal Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] break_seal Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 12 12 0.37
+[cardj] break_seal Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.002 11 11 0.38
+[cardj] cruise_shot Lv1: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 12 12 0.37
+[cardj] cruise_shot Lv5: 100.0km/h dealt 244 (14 hits) low 182 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] cruise_shot Lv9: 100.0km/h dealt 260 (14 hits) low 190 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 12 12 0.37
+[cardj] crossfire Lv1: 100.0km/h dealt 234 (12 hits) low 177 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] crossfire Lv5: 100.0km/h dealt 275 (13 hits) low 185 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] crossfire Lv9: 100.0km/h dealt 296 (13 hits) low 224 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] finish_mark Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] finish_mark Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 11 11 0.37
+[cardj] finish_mark Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.951 12 12 0.37
+[cardj] intercept_seal Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] intercept_seal Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] intercept_seal Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] crescent_gun Lv1: 100.0km/h dealt 240 (13 hits) low 180 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] crescent_gun Lv5: 100.0km/h dealt 260 (13 hits) low 190 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] crescent_gun Lv9: 100.0km/h dealt 300 (15 hits) low 200 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] (helpers:siege_pact) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] siege_pact Lv1: 100.0km/h dealt 216 (12 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] siege_pact Lv5: 100.0km/h dealt 218 (12 hits) low 169 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] siege_pact Lv9: 100.0km/h dealt 220 (12 hits) low 170 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] vanguard_charm Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] vanguard_charm Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] vanguard_charm Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] herd_splitter Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] herd_splitter Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.38
+[cardj] herd_splitter Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] 160/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] combo_echo Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 12 12 0.38
+[cardj] combo_echo Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] combo_echo Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] (helpers:pierce_tuning) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] pierce_tuning Lv1: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] pierce_tuning Lv5: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] pierce_tuning Lv9: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] guard_ring Lv1: 100.0km/h dealt 224 (16 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] guard_ring Lv5: 100.0km/h dealt 266 (21 hits) low 208 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] guard_ring Lv9: 100.0km/h dealt 288 (21 hits) low 224 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] shot_ward Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] shot_ward Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] shot_ward Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] steel_cage Lv1: 100.0km/h dealt 255 (21 hits) low 205 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] steel_cage Lv5: 100.0km/h dealt 308 (22 hits) low 232 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] steel_cage Lv9: 100.0km/h dealt 368 (22 hits) low 286 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.297 11 11 0.13
+[cardj] ward_orbit Lv1: 100.0km/h dealt 255 (21 hits) low 205 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] ward_orbit Lv5: 100.0km/h dealt 277 (21 hits) low 216 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.004 11 11 0.38
+[cardj] ward_orbit Lv9: 100.0km/h dealt 299 (21 hits) low 241 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] echo_crystal Lv1: 100.0km/h dealt 224 (13 hits) low 168 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] echo_crystal Lv5: 100.0km/h dealt 236 (13 hits) low 172 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 12 12 0.38
+[cardj] echo_crystal Lv9: 100.0km/h dealt 264 (14 hits) low 192 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] bloodfrost Lv1: 100.0km/h dealt 228 (17 hits) low 169 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] bloodfrost Lv5: 100.0km/h dealt 240 (17 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] bloodfrost Lv9: 100.0km/h dealt 285 (19 hits) low 187 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16.004 12 12 0.38
+[cardj] ground_anchor Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] ground_anchor Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] ground_anchor Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 11 11 0.38
+[cardj] impact_charm Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] impact_charm Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] impact_charm Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] sealed_armor Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->9:Hit:sh0->0:inv0.00 heavy:19->17:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] sealed_armor Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->9:Hit:sh0->0:inv0.00 heavy:20->18:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] sealed_armor Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->8:Hit:sh0->0:inv0.00 heavy:20->17:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.35
+[cardj] mirror_shield Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] mirror_shield Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 11 11 0.37
+[cardj] mirror_shield Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->0:Ignored:sh1->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] crystal_moon Lv1: 100.0km/h dealt 212 (14 hits) low 169 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 11 11 0.37
+[cardj] crystal_moon Lv5: 100.0km/h dealt 216 (14 hits) low 172 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] crystal_moon Lv9: 100.0km/h dealt 224 (14 hits) low 178 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] (helpers:orbit_pact) Lv0: 100.0km/h dealt 224 (16 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] orbit_pact Lv1: 100.0km/h dealt 240 (17 hits) low 185 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] orbit_pact Lv5: 100.0km/h dealt 245 (18 hits) low 180 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] orbit_pact Lv9: 100.0km/h dealt 254 (18 hits) low 190 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] guiding_light Lv1: 100.0km/h dealt 230 (10 hits) low 184 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] guiding_light Lv5: 100.0km/h dealt 240 (10 hits) low 192 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] guiding_light Lv9: 100.0km/h dealt 255 (10 hits) low 204 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] (helpers:wind_reader) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] wind_reader Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] wind_reader Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] wind_reader Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] familiar_pact Lv1: 100.0km/h dealt 212 (12 hits) low 166 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] familiar_pact Lv5: 100.0km/h dealt 218 (12 hits) low 169 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] familiar_pact Lv9: 100.0km/h dealt 236 (13 hits) low 172 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] seeker_wings Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] seeker_wings Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] seeker_wings Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] (helpers:range_mark) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] range_mark Lv1: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] range_mark Lv5: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] range_mark Lv9: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] return_blade Lv1: 100.0km/h dealt 232 (13 hits) low 176 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] return_blade Lv5: 100.0km/h dealt 246 (13 hits) low 183 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] return_blade Lv9: 100.0km/h dealt 290 (15 hits) low 190 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.40
+[cardj] 180/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] star_rain Lv1: 100.0km/h dealt 205 (11 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] star_rain Lv5: 100.0km/h dealt 214 (12 hits) low 174 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] star_rain Lv9: 100.0km/h dealt 248 (16 hits) low 184 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] dive_ward Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] dive_ward Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] dive_ward Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] aegis_wings Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] aegis_wings Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] aegis_wings Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] (helpers:tailwind) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] tailwind Lv1: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] tailwind Lv5: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.38
+[cardj] tailwind Lv9: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] landing_wings Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] landing_wings Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] landing_wings Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] leap_pact Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] leap_pact Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] leap_pact Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:13->13:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] (helpers:cruise_cast) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] cruise_cast Lv1: 100.0km/h dealt 221 (12 hits) low 174 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] cruise_cast Lv5: 100.0km/h dealt 221 (13 hits) low 174 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] cruise_cast Lv9: 100.0km/h dealt 228 (13 hits) low 174 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] arcane_lantern Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] arcane_lantern Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] arcane_lantern Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 12 12 0.38
+[cardj] (helpers:focus_mark) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] focus_mark Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] focus_mark Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 12 12 0.38
+[cardj] focus_mark Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] (helpers:split_pact) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] split_pact Lv1: 100.0km/h dealt 244 (13 hits) low 171 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] split_pact Lv5: 100.0km/h dealt 245 (13 hits) low 171 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] split_pact Lv9: 100.0km/h dealt 229 (13 hits) low 171 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] sword_array Lv1: 100.0km/h dealt 235 (16 hits) low 175 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] sword_array Lv5: 100.0km/h dealt 249 (16 hits) low 195 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] sword_array Lv9: 100.0km/h dealt 245 (14 hits) low 187 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] shadow_spike Lv1: 100.0km/h dealt 236 (13 hits) low 184 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] shadow_spike Lv5: 100.0km/h dealt 254 (13 hits) low 214 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] shadow_spike Lv9: 100.0km/h dealt 296 (14 hits) low 232 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] (helpers:convergence) Lv0: 100.0km/h dealt 245 (18 hits) low 183 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] convergence Lv1: 100.0km/h dealt 275 (21 hits) low 193 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] convergence Lv5: 100.0km/h dealt 290 (21 hits) low 198 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] convergence Lv9: 100.0km/h dealt 305 (21 hits) low 203 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] (helpers:synergy_blade) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 13 13 0.37
+[cardj] synergy_blade Lv1: 100.0km/h dealt 266 (12 hits) low 182 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] synergy_blade Lv5: 100.0km/h dealt 293 (12 hits) low 191 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 13 13 0.37
+[cardj] synergy_blade Lv9: 100.0km/h dealt 320 (12 hits) low 200 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] deflect_pact Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 13 13 0.37
+[cardj] deflect_pact Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] deflect_pact Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 13 13 0.37
+[cardj] (helpers:arcane_armor) Lv0: 100.0km/h dealt 245 (18 hits) low 183 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] arcane_armor Lv1: 100.0km/h dealt 245 (18 hits) low 183 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 13 13 0.37
+[cardj] arcane_armor Lv5: 100.0km/h dealt 245 (18 hits) low 183 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] arcane_armor Lv9: 100.0km/h dealt 245 (18 hits) low 183 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 13 13 0.37
+[cardj] (helpers:retarget_seal) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] retarget_seal Lv1: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 13 13 0.37
+[cardj] retarget_seal Lv5: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] retarget_seal Lv9: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 13 13 0.37
+[cardj] (helpers:casting_pact) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] casting_pact Lv1: 100.0km/h dealt 204 (12 hits) low 156 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 13 13 0.32
+[cardj] casting_pact Lv5: 100.0km/h dealt 207 (12 hits) low 158 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.32
+[cardj] casting_pact Lv9: 100.0km/h dealt 216 (13 hits) low 158 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 13 13 0.32
+[cardj] (helpers:element_weave) Lv0: 100.0km/h dealt 221 (12 hits) low 179 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] element_weave Lv1: 100.0km/h dealt 247 (19 hits) low 179 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 13 13 0.37
+[cardj] element_weave Lv5: 100.0km/h dealt 229 (16 hits) low 186 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj] element_weave Lv9: 100.0km/h dealt 239 (18 hits) low 173 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 13 13 0.37
+[cardj] (helpers:recast) Lv0: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] recast Lv1: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 13 13 0.37
+[cardj] recast Lv5: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.949 12 12 0.37
+[cardj] recast Lv9: 100.0km/h dealt 221 (12 hits) low 167 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 16 13 13 0.38
+[cardj] 200/200 done
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15.953 12 12 0.37
+[cardj:FE] speed_up: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] speed_down: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] attack_up: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] jump_power_up: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] jump_count_up: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] heart_up: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] attack_range_up: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] attack_speed_up: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] air_attack_up: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] shield: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] exp_up: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] vampire: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] berserker: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] heavy_armor: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] greed: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] pathfinder: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] more_enemies: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] brake_attack: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] first_strike: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] executioner: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] treasure_hunter: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] combo_plus: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] mob_killer: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] ground_fighter: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] tough_enemies: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] fast_enemies: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] combo_edge: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] piercing_blade: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] shockwave: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] aerial_blade: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] counter: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] last_stand: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] overheal: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] blood_rush: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] predator: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] glass_cannon: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] iron_will: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] long_haul: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] boss_killer: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] adrenaline: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] sky_runner: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] monster_rush: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] elite_enemies: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] horde: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] boss_challenge: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] momentum: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] second_wind: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] chain_explosion: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] thunder_strike: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] level_break: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] double_attack: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] sonic_blade: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] giant_slayer: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] rapid_edge: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] long_blade: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] sky_master: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] fortress: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] perfect_guard: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] experience_burst: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] blood_blade: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] berserk_drive: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] heavy_impact: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] air_dominion: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] combo_master: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] high_voltage: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] overdrive: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] reverse_gear: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] heart_breaker: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] exp_converter: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] ground_zero: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] skybound: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] flame_blade: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] frost_edge: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] wind_cutter: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] hell_mode: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] boss_rush: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] wanted: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] phoenix: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] ultimate: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] one_more_mile: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] deaths_contract: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] no_turning_back: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] the_long_road: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] pandemonium: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] ground_breaker: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] flame_counter: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] combo_rush: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] air_strike: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] last_chance: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] close_call: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] hunter: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] burning_soul: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] inferno: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] ice_prison: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] absolute_zero: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] chain_lightning: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] thunder_lord: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] gale: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] tornado: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] character_ultimate: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] scorch: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] fire_whirl: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] combustion: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] permafrost: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] glacier_guard: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] shatter_strike: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] conductor: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] volt_surge: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] judgment_bolt: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] slipstream: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] updraft: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] tempest: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] combo_pay: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] hunt_pay: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] boss_pay: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] road_pay: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] survival_pay: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] combo_training: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] hunt_training: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] boss_training: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] road_training: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] survival_training: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] danger_bounty: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] sky_siege: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] crossroads: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] high_stakes: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] chain_bounty: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] iron_marathon: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] trophy_hunt: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] horizon: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] last_bastion: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] overflow_ward: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] revenge_armor: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] break_feast: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] iron_heart: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] air_combo: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] sky_breaker: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] dive_boost: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] launch_master: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] sonic_edge: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] second_rise: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] shield_burst: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] blood_armor: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] elemental_chaos: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] elemental_focus: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] break_dominion: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] endless_growth: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] final_drive: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] last_gamble: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] one_more_chance: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] follow_blade: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] break_seal: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] cruise_shot: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] crossfire: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] finish_mark: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] intercept_seal: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] crescent_gun: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] siege_pact: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] vanguard_charm: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] herd_splitter: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] combo_echo: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] pierce_tuning: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] guard_ring: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] shot_ward: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] steel_cage: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] ward_orbit: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] echo_crystal: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] bloodfrost: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] ground_anchor: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] impact_charm: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] sealed_armor: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] mirror_shield: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] crystal_moon: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] orbit_pact: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] guiding_light: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] wind_reader: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] familiar_pact: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] seeker_wings: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] range_mark: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] return_blade: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] star_rain: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] dive_ward: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] aegis_wings: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] tailwind: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] landing_wings: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] leap_pact: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] cruise_cast: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] arcane_lantern: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] focus_mark: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] split_pact: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] sword_array: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] shadow_spike: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] convergence: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] synergy_blade: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] deflect_pact: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] arcane_armor: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] retarget_seal: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] casting_pact: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] element_weave: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj:FE] recast: ready=True act=True run 60.1s (start 60.0) after=[]
+[cardj] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

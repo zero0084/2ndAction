@@ -1,0 +1,601 @@
+id	name	rarity	map	category	lv	expected	spec_conf	solo_state	solo_kmh	solo_dealt	solo_hits	solo_per_hit	solo_weapon	solo_element	solo_counters	solo_low_dealt	solo_low_heal	solo_hurt	solo_kill_exp	solo_kill_mile	solo_helpers	mp_dmg	mp_dmg_same	mp_ratio	mp_hurt	mp_hurt_same	mp_hurtJ	mp_kill_H	mp_kill_J	mp_state_H	mp_state_J	mp_cnt_H	mp_cnt_J	mp_fe_H	mp_fe_J
+speed_up	SPEED UP	1	共通	constant-stat	1	+3% (自然上限100km/hで103km/h)	HIGH																												
+speed_up	SPEED UP	1	共通	constant-stat	5	+15% (115km/h)	HIGH																												
+speed_up	SPEED UP	1	共通	constant-stat	9	+27% (127km/h)	HIGH																												
+speed_down	SPEED DOWN	1	共通	constant-stat	1	-4% (96km/h)	HIGH																												
+speed_down	SPEED DOWN	1	共通	constant-stat	5	-20% (80km/h)	HIGH																												
+speed_down	SPEED DOWN	1	共通	constant-stat	9	-36% (64km/h)	HIGH																												
+attack_up	ATTACK UP	1	共通	constant-stat	1	+5%	MED																												
+attack_up	ATTACK UP	1	共通	constant-stat	5	未規定(Lv3=+15%とLv9=+80%の間。Lv係数表は仕様に無い)	MED																												
+attack_up	ATTACK UP	1	共通	constant-stat	9	+80% (×1.80、A枠+80%まではそのまま)	MED																												
+jump_power_up	JUMP POWER UP	1	共通	constant-stat	1	×1.03	HIGH																												
+jump_power_up	JUMP POWER UP	1	共通	constant-stat	5	×1.15	HIGH																												
+jump_power_up	JUMP POWER UP	1	共通	constant-stat	9	×1.27	HIGH																												
+jump_count_up	JUMP COUNT UP	2	共通	constant-stat	1	+1回 (黒剣士で計3回)	HIGH																												
+jump_count_up	JUMP COUNT UP	2	共通	constant-stat	5	+5回 (計7回)	HIGH																												
+jump_count_up	JUMP COUNT UP	2	共通	constant-stat	9	+9回 (計11回)	HIGH																												
+heart_up	HEART UP	3	共通	constant-stat	1	+1ハート (黒剣士 5→6)	HIGH																												
+heart_up	HEART UP	3	共通	constant-stat	5	+5ハート (10)	HIGH																												
+heart_up	HEART UP	3	共通	constant-stat	9	+9ハート (14)	HIGH																												
+attack_range_up	ATTACK RANGE UP	1	共通	constant-stat	1	×1.03	HIGH																												
+attack_range_up	ATTACK RANGE UP	1	共通	constant-stat	5	×1.15	HIGH																												
+attack_range_up	ATTACK RANGE UP	1	共通	constant-stat	9	×1.27	HIGH																												
+attack_speed_up	ATTACK SPEED UP	1	共通	constant-stat	1	×1.03	HIGH																												
+attack_speed_up	ATTACK SPEED UP	1	共通	constant-stat	5	×1.15	HIGH																												
+attack_speed_up	ATTACK SPEED UP	1	共通	constant-stat	9	×1.27	HIGH																												
+air_attack_up	AIR ATTACK UP	2	共通	conditional	1	+7%	HIGH																												
+air_attack_up	AIR ATTACK UP	2	共通	conditional	5	+35%	HIGH																												
+air_attack_up	AIR ATTACK UP	2	共通	conditional	9	+63%	HIGH																												
+shield	SHIELD	2	自然洞窟	defense-heal-revive	1	最大1 | 回復22.5秒	HIGH																												
+shield	SHIELD	2	自然洞窟	defense-heal-revive	5	最大2 | 回復16.5秒	HIGH																												
+shield	SHIELD	2	自然洞窟	defense-heal-revive	9	最大3 | 回復10.5秒	HIGH																												
+exp_up	EXP UP	1	共通	reward-economy	1	EXP ×1.20	HIGH																												
+exp_up	EXP UP	1	共通	reward-economy	5	EXP ×2.00	HIGH																												
+exp_up	EXP UP	1	共通	reward-economy	9	EXP ×2.80 (+180%は曲線の1:1区間)	HIGH																												
+vampire	VAMPIRE	2	自然洞窟	element	1	命中吸収1% | 撃破回復8%	MED																												
+vampire	VAMPIRE	2	自然洞窟	element	5	命中吸収3% | 撃破回復24% (直線補間)	MED																												
+vampire	VAMPIRE	2	自然洞窟	element	9	命中吸収5% | 撃破回復40%	MED																												
+berserker	BERSERKER	3	荒野街道	constant-stat	1	攻撃+6% | 攻撃速度+1% | 封印1	HIGH																												
+berserker	BERSERKER	3	荒野街道	constant-stat	5	攻撃+30% | +5% | 封印2	HIGH																												
+berserker	BERSERKER	3	荒野街道	constant-stat	9	攻撃+54% | +9% | 封印3	HIGH																												
+heavy_armor	HEAVY ARMOR	3	共通	defense-heal-revive	1	最大HP+1 | ジャンプ-3% | 軽減あり	HIGH																												
+heavy_armor	HEAVY ARMOR	3	共通	defense-heal-revive	5	+3 | -15% | 軽減あり	HIGH																												
+heavy_armor	HEAVY ARMOR	3	共通	defense-heal-revive	9	+5 | -27% | 軽減あり	HIGH																												
+greed	GREED	3	共通	constant-stat	1	速度+4% (104km/h) | 出現×1.08	HIGH																												
+greed	GREED	3	共通	constant-stat	5	+20% (120km/h) | ×1.40	HIGH																												
+greed	GREED	3	共通	constant-stat	9	+36% raw (曲線後133km/h) | ×1.72	HIGH																												
+pathfinder	PATHFINDER	2	共通	reward-economy	1	距離EXP +20%	HIGH																												
+pathfinder	PATHFINDER	2	共通	reward-economy	5	+100%	HIGH																												
+pathfinder	PATHFINDER	2	共通	reward-economy	9	+180%	HIGH																												
+more_enemies	MORE ENEMIES	1	共通	reward-economy	1	出現×1.10 | 撃破MILE×1.03	HIGH																												
+more_enemies	MORE ENEMIES	1	共通	reward-economy	5	×1.50 | ×1.15	HIGH																												
+more_enemies	MORE ENEMIES	1	共通	reward-economy	9	×1.90 | ×1.27	HIGH																												
+brake_attack	BRAKE ATTACK	2	荒野街道	constant-stat	1	攻撃+7%	HIGH																												
+brake_attack	BRAKE ATTACK	2	荒野街道	constant-stat	5	+35%	HIGH																												
+brake_attack	BRAKE ATTACK	2	荒野街道	constant-stat	9	+63%	HIGH																												
+first_strike	FIRST STRIKE	2	荒野街道	conditional	1	初撃+10%	HIGH																												
+first_strike	FIRST STRIKE	2	荒野街道	conditional	5	+50%	HIGH																												
+first_strike	FIRST STRIKE	2	荒野街道	conditional	9	+90%	HIGH																												
+executioner	EXECUTIONER	2	共通	reward-economy	1	撃破MILE×1.15	HIGH																												
+executioner	EXECUTIONER	2	共通	reward-economy	5	×1.75	HIGH																												
+executioner	EXECUTIONER	2	共通	reward-economy	9	×2.35	HIGH																												
+treasure_hunter	TREASURE HUNTER	2	共通	reward-economy	1	宝+30% | ボス×1.10 | 距離+5%	HIGH																												
+treasure_hunter	TREASURE HUNTER	2	共通	reward-economy	5	+150% | ×1.50 | +25%	HIGH																												
+treasure_hunter	TREASURE HUNTER	2	共通	reward-economy	9	+270% | ×1.90 | +45%	HIGH																												
+combo_plus	COMBO PLUS	2	荒野街道	conditional	1	締め+7%	HIGH																												
+combo_plus	COMBO PLUS	2	荒野街道	conditional	5	+35%	HIGH																												
+combo_plus	COMBO PLUS	2	荒野街道	conditional	9	+63%	HIGH																												
+mob_killer	MOB KILLER	2	共通	conditional	1	雑魚へ+5% | 撃破MILE×1.10	HIGH																												
+mob_killer	MOB KILLER	2	共通	conditional	5	+25% | ×1.50	HIGH																												
+mob_killer	MOB KILLER	2	共通	conditional	9	+45% | ×1.90	HIGH																												
+ground_fighter	GROUND FIGHTER	2	荒野街道	conditional	1	地上+7%	HIGH																												
+ground_fighter	GROUND FIGHTER	2	荒野街道	conditional	5	+35%	HIGH																												
+ground_fighter	GROUND FIGHTER	2	荒野街道	conditional	9	+63%	HIGH																												
+tough_enemies	TOUGH ENEMIES	2	共通	reward-economy	1	雑魚HP×1.15 | MILE×1.15 | 撃破EXP+5%	HIGH																												
+tough_enemies	TOUGH ENEMIES	2	共通	reward-economy	5	×1.75 | ×1.75 | +25%	HIGH																												
+tough_enemies	TOUGH ENEMIES	2	共通	reward-economy	9	×2.35 | ×2.35 | +45%	HIGH																												
+fast_enemies	FAST ENEMIES	2	共通	reward-economy	1	行動×1.04 | MILE×1.15 | EXP+5%	HIGH																												
+fast_enemies	FAST ENEMIES	2	共通	reward-economy	5	×1.20 | ×1.75 | +25%	HIGH																												
+fast_enemies	FAST ENEMIES	2	共通	reward-economy	9	×1.36 | ×2.35 | +45%	HIGH																												
+combo_edge	COMBO EDGE	3	荒野街道	conditional	1	1ヒットごと+0.4% (10ヒットで+4%)	HIGH																												
+combo_edge	COMBO EDGE	3	荒野街道	conditional	5	+2% (最大+20%)	HIGH																												
+combo_edge	COMBO EDGE	3	荒野街道	conditional	9	+3.6% (最大+36%)	HIGH																												
+piercing_blade	PIERCING BLADE	3	荒野街道	auto-attack	1	飛び道具 貫通+1 | 近接の数/威力: 未規定	MED																												
+piercing_blade	PIERCING BLADE	3	荒野街道	auto-attack	5	貫通+2 | 未規定	MED																												
+piercing_blade	PIERCING BLADE	3	荒野街道	auto-attack	9	貫通+3 | 未規定	MED																												
+shockwave	SHOCKWAVE	3	荒野街道	auto-attack	1	威力/範囲 未規定	LOW																												
+shockwave	SHOCKWAVE	3	荒野街道	auto-attack	5	未規定	LOW																												
+shockwave	SHOCKWAVE	3	荒野街道	auto-attack	9	未規定	LOW																												
+aerial_blade	AERIAL BLADE	3	天空回廊	auto-attack	1	未規定	LOW																												
+aerial_blade	AERIAL BLADE	3	天空回廊	auto-attack	5	未規定	LOW																												
+aerial_blade	AERIAL BLADE	3	天空回廊	auto-attack	9	未規定	LOW																												
+counter	COUNTER	3	自然洞窟	defense-heal-revive	1	Shield1保証 | 反撃の威力 未規定	LOW																												
+counter	COUNTER	3	自然洞窟	defense-heal-revive	5	未規定	LOW																												
+counter	COUNTER	3	自然洞窟	defense-heal-revive	9	未規定	LOW																												
+last_stand	LAST STAND	3	自然洞窟	conditional	1	≤50%: +4% | ≤25%: 計+8%	HIGH																												
+last_stand	LAST STAND	3	自然洞窟	conditional	5	+20% | 計+40%	HIGH																												
+last_stand	LAST STAND	3	自然洞窟	conditional	9	+36% | 計+72%	HIGH																												
+overheal	OVERHEAL	3	自然洞窟	defense-heal-revive	1	回復+1ハート	MED																												
+overheal	OVERHEAL	3	自然洞窟	defense-heal-revive	5	+2ハート (段の境界は未記載。3Lvごとと推定)	MED																												
+overheal	OVERHEAL	3	自然洞窟	defense-heal-revive	9	回復+3ハート	MED																												
+blood_rush	BLOOD RUSH	3	自然洞窟	element	1	≤50%攻撃+8% | ≤25%吸収+5%	MED																												
+blood_rush	BLOOD RUSH	3	自然洞窟	element	5	+40% | +25%	MED																												
+blood_rush	BLOOD RUSH	3	自然洞窟	element	9	+72% | +45%	MED																												
+predator	PREDATOR	3	自然洞窟	element	1	吸収確率+4%	MED																												
+predator	PREDATOR	3	自然洞窟	element	5	+20% (直線補間)	MED																												
+predator	PREDATOR	3	自然洞窟	element	9	+36%	MED																												
+glass_cannon	GLASS CANNON	3	荒野街道	constant-stat	1	攻撃+9% | 封印1	HIGH																												
+glass_cannon	GLASS CANNON	3	荒野街道	constant-stat	5	+45% | 封印3	HIGH																												
+glass_cannon	GLASS CANNON	3	荒野街道	constant-stat	9	+81% raw(A枠後80.5%) | 封印5 (V3実測は最大HP下限で4)	HIGH																												
+iron_will	IRON WILL	3	自然洞窟	conditional	1	満HP時+5% | 最大HP+1	HIGH																												
+iron_will	IRON WILL	3	自然洞窟	conditional	5	+25% | +2	HIGH																												
+iron_will	IRON WILL	3	自然洞窟	conditional	9	+45% | +3	HIGH																												
+long_haul	LONG HAUL	3	共通	reward-economy	1	EXP×1.15 | 最大HP+1	HIGH																												
+long_haul	LONG HAUL	3	共通	reward-economy	5	×1.75 | +2	HIGH																												
+long_haul	LONG HAUL	3	共通	reward-economy	9	×2.35 raw | +3	HIGH																												
+boss_killer	BOSS KILLER	3	共通	conditional	1	ボスへ+8%	HIGH																												
+boss_killer	BOSS KILLER	3	共通	conditional	5	+40%	HIGH																												
+boss_killer	BOSS KILLER	3	共通	conditional	9	+72%	HIGH																												
+adrenaline	ADRENALINE	3	自然洞窟	conditional	1	≤50%: +3% | ≤25%: +6%	HIGH																												
+adrenaline	ADRENALINE	3	自然洞窟	conditional	5	+15% | +30%	HIGH																												
+adrenaline	ADRENALINE	3	自然洞窟	conditional	9	+27% | +54%	HIGH																												
+sky_runner	SKY RUNNER	3	天空回廊	constant-stat	1	ジャンプ×1.02 | 空中+3%	HIGH																												
+sky_runner	SKY RUNNER	3	天空回廊	constant-stat	5	×1.10 | +15%	HIGH																												
+sky_runner	SKY RUNNER	3	天空回廊	constant-stat	9	×1.18 | +27%	HIGH																												
+monster_rush	MONSTER RUSH	3	共通	reward-economy	1	出現×1.10 | EXP×1.15	HIGH																												
+monster_rush	MONSTER RUSH	3	共通	reward-economy	5	×1.50 | ×1.75	HIGH																												
+monster_rush	MONSTER RUSH	3	共通	reward-economy	9	×1.90 | ×2.35	HIGH																												
+elite_enemies	ELITE ENEMIES	3	共通	reward-economy	1	精鋭4% | 撃破MILE×1.30	HIGH																												
+elite_enemies	ELITE ENEMIES	3	共通	reward-economy	5	20% | ×2.50	HIGH																												
+elite_enemies	ELITE ENEMIES	3	共通	reward-economy	9	36% | ×3.70	HIGH																												
+horde	HORDE	3	共通	reward-economy	1	出現×1.15 | MILE×1.05 | EXP+5%	HIGH																												
+horde	HORDE	3	共通	reward-economy	5	×1.75 | ×1.25 | +25%	HIGH																												
+horde	HORDE	3	共通	reward-economy	9	×2.35 raw(上限×2.0) | ×1.45 | +45%	HIGH																												
+boss_challenge	BOSS CHALLENGE	3	荒野街道	reward-economy	1	ボスHP×1.10 | ボスMILE×1.40	HIGH																												
+boss_challenge	BOSS CHALLENGE	3	荒野街道	reward-economy	5	×1.50 | ×3.00	HIGH																												
+boss_challenge	BOSS CHALLENGE	3	荒野街道	reward-economy	9	×1.90 | ×4.60	HIGH																												
+momentum	MOMENTUM	4	天空回廊	conditional	1	150km/hで+4%	HIGH																												
+momentum	MOMENTUM	4	天空回廊	conditional	5	+20%	HIGH																												
+momentum	MOMENTUM	4	天空回廊	conditional	9	+36% (V3実測: 125km/h +18% / 175km/h +41%)	HIGH																												
+second_wind	SECOND WIND	4	自然洞窟	defense-heal-revive	1	回復1ハート | CD 10,000m	HIGH																												
+second_wind	SECOND WIND	4	自然洞窟	defense-heal-revive	5	2ハート | CD 8,000m	HIGH																												
+second_wind	SECOND WIND	4	自然洞窟	defense-heal-revive	9	3ハート | CD 6,000m	HIGH																												
+chain_explosion	CHAIN EXPLOSION	4	荒野街道	auto-attack	1	威力/範囲 未規定	LOW																												
+chain_explosion	CHAIN EXPLOSION	4	荒野街道	auto-attack	5	未規定	LOW																												
+chain_explosion	CHAIN EXPLOSION	4	荒野街道	auto-attack	9	未規定	LOW																												
+thunder_strike	THUNDER STRIKE	2	天空回廊	element	1	確率8% | 威力9 | 13回ごと	MED																												
+thunder_strike	THUNDER STRIKE	2	天空回廊	element	5	16% | 15 | 9回ごと (直線補間)	MED																												
+thunder_strike	THUNDER STRIKE	2	天空回廊	element	9	24% | 21 | 5回ごと	MED																												
+level_break	LEVEL BREAK	4	共通	reward-economy	1	EXP×1.30	HIGH																												
+level_break	LEVEL BREAK	4	共通	reward-economy	5	×2.50	HIGH																												
+level_break	LEVEL BREAK	4	共通	reward-economy	9	×3.70 raw (+270%→曲線後+225%)	HIGH																												
+double_attack	DOUBLE ATTACK	4	荒野街道	auto-attack	1	追加の1撃 3%	HIGH																												
+double_attack	DOUBLE ATTACK	4	荒野街道	auto-attack	5	15%	HIGH																												
+double_attack	DOUBLE ATTACK	4	荒野街道	auto-attack	9	27%	HIGH																												
+sonic_blade	SONIC BLADE	4	天空回廊	auto-attack	1	最大到達8.2m	MED																												
+sonic_blade	SONIC BLADE	4	天空回廊	auto-attack	5	9.0m	MED																												
+sonic_blade	SONIC BLADE	4	天空回廊	auto-attack	9	9.8m (V3実測 150km/hで9.8m)	MED																												
+giant_slayer	GIANT SLAYER	4	荒野街道	constant-stat	1	攻撃+9% | 攻撃速度×0.97	HIGH																												
+giant_slayer	GIANT SLAYER	4	荒野街道	constant-stat	5	+45% | ×0.85	HIGH																												
+giant_slayer	GIANT SLAYER	4	荒野街道	constant-stat	9	+81% raw(A枠後80.5%) | ×0.73	HIGH																												
+rapid_edge	RAPID EDGE	4	荒野街道	constant-stat	1	主攻撃×1.05	HIGH																												
+rapid_edge	RAPID EDGE	4	荒野街道	constant-stat	5	×1.25	HIGH																												
+rapid_edge	RAPID EDGE	4	荒野街道	constant-stat	9	+45% raw(曲線後×1.375)	HIGH																												
+long_blade	LONG BLADE	4	荒野街道	constant-stat	1	×1.05	HIGH																												
+long_blade	LONG BLADE	4	荒野街道	constant-stat	5	×1.25	HIGH																												
+long_blade	LONG BLADE	4	荒野街道	constant-stat	9	+45% raw(曲線後×1.375)	HIGH																												
+sky_master	SKY MASTER	4	天空回廊	conditional	1	空中+4% | 取り戻し1回	HIGH																												
+sky_master	SKY MASTER	4	天空回廊	conditional	5	+20% | 2回	HIGH																												
+sky_master	SKY MASTER	4	天空回廊	conditional	9	+36% | 3回	HIGH																												
+fortress	FORTRESS	4	自然洞窟	defense-heal-revive	1	最大HP+1 | のけぞり-5% | 速度-3% (97km/h)	HIGH																												
+fortress	FORTRESS	4	自然洞窟	defense-heal-revive	5	+5 | -25% | -15% (85km/h)	HIGH																												
+fortress	FORTRESS	4	自然洞窟	defense-heal-revive	9	+9 | -45% | -27% (73km/h)	HIGH																												
+perfect_guard	PERFECT GUARD	4	自然洞窟	defense-heal-revive	1	無敵0.5秒	HIGH																												
+perfect_guard	PERFECT GUARD	4	自然洞窟	defense-heal-revive	5	0.9秒	HIGH																												
+perfect_guard	PERFECT GUARD	4	自然洞窟	defense-heal-revive	9	1.3秒	HIGH																												
+experience_burst	EXPERIENCE BURST	4	共通	reward-economy	1	撃破EXP+80%	HIGH																												
+experience_burst	EXPERIENCE BURST	4	共通	reward-economy	5	+400%	HIGH																												
+experience_burst	EXPERIENCE BURST	4	共通	reward-economy	9	+720% raw(曲線後 約+369%)	HIGH																												
+blood_blade	BLOOD BLADE	3	自然洞窟	element	1	出血15% | 基礎5/秒 | 吸収10% | 満HP+2%	MED																												
+blood_blade	BLOOD BLADE	3	自然洞窟	element	5	31% | 9/秒 | 18% | +10% (直線補間)	MED																												
+blood_blade	BLOOD BLADE	3	自然洞窟	element	9	47% | 13/秒 | 26% | +18%	MED																												
+berserk_drive	BERSERK DRIVE	4	自然洞窟	conditional	1	≤50%: 攻撃+5% 速度+2% | ≤25%: 攻撃計+10% 速度+4%	HIGH																												
+berserk_drive	BERSERK DRIVE	4	自然洞窟	conditional	5	+25%/+10% | 計+50%/+20%	HIGH																												
+berserk_drive	BERSERK DRIVE	4	自然洞窟	conditional	9	+45%/+18% | 計+90%/+36%	HIGH																												
+heavy_impact	HEAVY IMPACT	4	荒野街道	conditional	1	下/叩きつけ+10% | 締め+3%	HIGH																												
+heavy_impact	HEAVY IMPACT	4	荒野街道	conditional	5	+50% | +15%	HIGH																												
+heavy_impact	HEAVY IMPACT	4	荒野街道	conditional	9	+90% | +27%	HIGH																												
+air_dominion	AIR DOMINION	4	天空回廊	conditional	1	空中+3% | 連続+1%/回(最大+4%)	HIGH																												
+air_dominion	AIR DOMINION	4	天空回廊	conditional	5	+15% | +5%/回(最大+20%)	HIGH																												
+air_dominion	AIR DOMINION	4	天空回廊	conditional	9	+27% | +9%/回(最大+36%)	HIGH																												
+combo_master	COMBO MASTER	4	荒野街道	auto-attack	1	未規定	LOW																												
+combo_master	COMBO MASTER	4	荒野街道	auto-attack	5	未規定	LOW																												
+combo_master	COMBO MASTER	4	荒野街道	auto-attack	9	未規定	LOW																												
+high_voltage	HIGH VOLTAGE	3	天空回廊	element	1	倍率+6% | 確率3% | 停止0.17秒 | 威力2.3	MED																												
+high_voltage	HIGH VOLTAGE	3	天空回廊	element	5	+30% | 7% | 0.25秒 | 3.5 (直線補間)	MED																												
+high_voltage	HIGH VOLTAGE	3	天空回廊	element	9	+54% | 11% | 0.33秒 | 4.7	MED																												
+overdrive	OVERDRIVE	4	天空回廊	conditional	1	発動3.0秒 | 攻撃+3% | 攻撃速度+2% | 速度+2% (102km/h)	HIGH																												
+overdrive	OVERDRIVE	4	天空回廊	conditional	5	2.4秒 | +15% | +10% | +10% (110km/h)	HIGH																												
+overdrive	OVERDRIVE	4	天空回廊	conditional	9	1.8秒 | +27% | +18% | +18% (118km/h)	HIGH																												
+reverse_gear	REVERSE GEAR	4	荒野街道	constant-stat	1	攻撃+8% | 速度-3% (97km/h)	HIGH																												
+reverse_gear	REVERSE GEAR	4	荒野街道	constant-stat	5	+40% | -15% (85km/h)	HIGH																												
+reverse_gear	REVERSE GEAR	4	荒野街道	constant-stat	9	+72% | -27% (73km/h)	HIGH																												
+heart_breaker	HEART BREAKER	4	荒野街道	constant-stat	1	攻撃+4% | 封印1つごと+0.6% | 封印1	HIGH																												
+heart_breaker	HEART BREAKER	4	荒野街道	constant-stat	5	+20% | +3% | 封印2	HIGH																												
+heart_breaker	HEART BREAKER	4	荒野街道	constant-stat	9	+36% | +5.4% | 封印3	HIGH																												
+exp_converter	EXP CONVERTER	4	共通	reward-economy	1	EXP×0.90 | 撃破MILE×1.30	HIGH																												
+exp_converter	EXP CONVERTER	4	共通	reward-economy	5	×0.50 | ×2.50	HIGH																												
+exp_converter	EXP CONVERTER	4	共通	reward-economy	9	×0.25(下限) | ×3.70	HIGH																												
+ground_zero	GROUND ZERO	4	荒野街道	conditional	1	地上+11% | 空中-5%	HIGH																												
+ground_zero	GROUND ZERO	4	荒野街道	conditional	5	+55% | -25%	HIGH																												
+ground_zero	GROUND ZERO	4	荒野街道	conditional	9	+99% | -45%	HIGH																												
+skybound	SKYBOUND	4	天空回廊	conditional	1	空中+11% | 地上-5%	HIGH																												
+skybound	SKYBOUND	4	天空回廊	conditional	5	+55% | -25%	HIGH																												
+skybound	SKYBOUND	4	天空回廊	conditional	9	+99% | -45%	HIGH																												
+flame_blade	FLAME BLADE	2	荒野街道	element	1	炎上確率20% | 基礎6/秒	MED																												
+flame_blade	FLAME BLADE	2	荒野街道	element	5	36% | 12/秒 (直線補間)	MED																												
+flame_blade	FLAME BLADE	2	荒野街道	element	9	52% | 18/秒	MED																												
+frost_edge	FROST EDGE	2	自然洞窟	element	1	冷え20% | 減速27.5% | 時間+0.1秒	MED																												
+frost_edge	FROST EDGE	2	自然洞窟	element	5	36% | 37.5% | +0.5秒 (直線補間)	MED																												
+frost_edge	FROST EDGE	2	自然洞窟	element	9	52% | 47.5% | +0.9秒	MED																												
+wind_cutter	WIND CUTTER	2	天空回廊	element	1	風刃12% | 威力9 | 範囲+1%	MED																												
+wind_cutter	WIND CUTTER	2	天空回廊	element	5	24% | 13 | +5% (直線補間)	MED																												
+wind_cutter	WIND CUTTER	2	天空回廊	element	9	36% | 17 | +9%	MED																												
+hell_mode	HELL MODE	4	共通	reward-economy	1	HP×1.12 | 行動×1.04 | 出現×1.08 | MILE×1.50 | ボスMILE×1.30	HIGH																												
+hell_mode	HELL MODE	4	共通	reward-economy	5	×1.60 | ×1.20 | ×1.40 | ×3.50 | ×2.50	HIGH																												
+hell_mode	HELL MODE	4	共通	reward-economy	9	×2.08 | ×1.36 | ×1.72 | ×5.50 | ×3.70	HIGH																												
+boss_rush	BOSS RUSH	4	荒野街道	reward-economy	1	追加確率8% | ボスMILE×1.50	HIGH																												
+boss_rush	BOSS RUSH	4	荒野街道	reward-economy	5	40% | ×3.50	HIGH																												
+boss_rush	BOSS RUSH	4	荒野街道	reward-economy	9	72% | ×5.50	HIGH																												
+wanted	WANTED	4	共通	reward-economy	1	間隔3,000m | 賞金90 | 撃破MILE×1.35	HIGH																												
+wanted	WANTED	4	共通	reward-economy	5	2,400m | 210 | ×2.75	HIGH																												
+wanted	WANTED	4	共通	reward-economy	9	1,800m | 330 | ×4.15	HIGH																												
+phoenix	PHOENIX	5	共通	defense-heal-revive	1	復活HP1ハート | 無敵2秒	HIGH																												
+phoenix	PHOENIX	5	共通	defense-heal-revive	5	3ハート	HIGH																												
+phoenix	PHOENIX	5	共通	defense-heal-revive	9	5ハート	HIGH																												
+ultimate	ALMIGHTY	5	終焉ノ路	constant-stat	1	攻撃+3% | 最大HP+1 | 速度+2% (102km/h)	HIGH																												
+ultimate	ALMIGHTY	5	終焉ノ路	constant-stat	5	+15% | +3 | +10% (110km/h)	HIGH																												
+ultimate	ALMIGHTY	5	終焉ノ路	constant-stat	9	+27% | +5 | +18% (118km/h)	HIGH																												
+one_more_mile	ONE MORE MILE	5	終焉ノ路	reward-economy	1	MILE×1.50 | ボスMILE×1.50 | EXP×1.20	HIGH																												
+one_more_mile	ONE MORE MILE	5	終焉ノ路	reward-economy	5	×3.50 | ×3.50 | ×2.00	HIGH																												
+one_more_mile	ONE MORE MILE	5	終焉ノ路	reward-economy	9	×5.50 | ×5.50 | ×2.80	HIGH																												
+deaths_contract	DEATH'S CONTRACT	5	終焉ノ路	constant-stat	1	攻撃+12% | 封印1	HIGH																												
+deaths_contract	DEATH'S CONTRACT	5	終焉ノ路	constant-stat	5	+60% | 封印3	HIGH																												
+deaths_contract	DEATH'S CONTRACT	5	終焉ノ路	constant-stat	9	+108% raw(A枠後+94%) | 封印5	HIGH																												
+no_turning_back	NO TURNING BACK	5	天空回廊	constant-stat	1	速度+5% (105km/h) | 出現×1.10	HIGH																												
+no_turning_back	NO TURNING BACK	5	天空回廊	constant-stat	5	+25% (125km/h) | ×1.50	HIGH																												
+no_turning_back	NO TURNING BACK	5	天空回廊	constant-stat	9	+45% raw(137.5km/h) | ×1.90	HIGH																												
+the_long_road	THE LONG ROAD	5	共通	reward-economy	1	EXP×1.40 | 最大HP+1	HIGH																												
+the_long_road	THE LONG ROAD	5	共通	reward-economy	5	×3.00 | +3	HIGH																												
+the_long_road	THE LONG ROAD	5	共通	reward-economy	9	×4.60 raw(+360%→曲線後+270%) | +5	HIGH																												
+pandemonium	PANDEMONIUM	5	終焉ノ路	reward-economy	1	MILE×1.60 | ボスMILE×1.60 | 出現×1.12 | 雑魚HP×1.15 | ボスHP×1.10 | 行動×1.05 | 精鋭2%	MED																												
+pandemonium	PANDEMONIUM	5	終焉ノ路	reward-economy	5	×4.00 | ×4.00 | ×1.60 | ×1.75 | ×1.50 | ×1.25 | 10%	MED																												
+pandemonium	PANDEMONIUM	5	終焉ノ路	reward-economy	9	×6.40 | ×6.40 | ×2.08 raw(上限×2.0) | ×2.35 | ×1.90 | ×1.45 | 18%	MED																												
+ground_breaker	GROUND BREAKER	3	荒野街道	auto-attack	1	地上+2% | 衝撃波 未規定	LOW																												
+ground_breaker	GROUND BREAKER	3	荒野街道	auto-attack	5	+10% | 未規定	LOW																												
+ground_breaker	GROUND BREAKER	3	荒野街道	auto-attack	9	+18% | 未規定	LOW																												
+flame_counter	FLAME COUNTER	3	自然洞窟	element	1	反撃24 | 炎上5/秒	MED																												
+flame_counter	FLAME COUNTER	3	自然洞窟	element	5	40 | 9/秒 (直線補間)	MED																												
+flame_counter	FLAME COUNTER	3	自然洞窟	element	9	56 | 13/秒	MED																												
+combo_rush	COMBO RUSH	3	荒野街道	conditional	1	連撃中+6% | 主攻撃速度×1.02	HIGH																												
+combo_rush	COMBO RUSH	3	荒野街道	conditional	5	+30% | ×1.10	HIGH																												
+combo_rush	COMBO RUSH	3	荒野街道	conditional	9	+54% | ×1.18	HIGH																												
+air_strike	AIR STRIKE	3	天空回廊	conditional	1	空中の敵へ+8%	HIGH																												
+air_strike	AIR STRIKE	3	天空回廊	conditional	5	+40%	HIGH																												
+air_strike	AIR STRIKE	3	天空回廊	conditional	9	+72%	HIGH																												
+last_chance	LAST CHANCE	3	自然洞窟	defense-heal-revive	1	無敵1.15秒	HIGH																												
+last_chance	LAST CHANCE	3	自然洞窟	defense-heal-revive	5	1.75秒	HIGH																												
+last_chance	LAST CHANCE	3	自然洞窟	defense-heal-revive	9	2.35秒	HIGH																												
+close_call	CLOSE CALL	3	天空回廊	constant-stat	1	速度+2% (102km/h) | 無敵+0.05秒	HIGH																												
+close_call	CLOSE CALL	3	天空回廊	constant-stat	5	+10% (110km/h) | +0.25秒	HIGH																												
+close_call	CLOSE CALL	3	天空回廊	constant-stat	9	+18% (118km/h) | +0.45秒	HIGH																												
+hunter	HUNTER	3	荒野街道	conditional	1	踏み込み+4% | 接近+3%	HIGH																												
+hunter	HUNTER	3	荒野街道	conditional	5	+20% | +15%	HIGH																												
+hunter	HUNTER	3	荒野街道	conditional	9	+36% | +27%	HIGH																												
+burning_soul	BURNING SOUL	3	荒野街道	element	1	威力+8% | 時間+0.25秒 | 確率8% | 基礎4	MED																												
+burning_soul	BURNING SOUL	3	荒野街道	element	5	+40% | +1.25秒 | 16% | 6 (直線補間)	MED																												
+burning_soul	BURNING SOUL	3	荒野街道	element	9	+72% | +2.25秒 | 24% | 8	MED																												
+inferno	INFERNO	4	荒野街道	element	1	延焼10.5(表11)・半径2.32m・2段 | 確率8% | 基礎4	HIGH																												
+inferno	INFERNO	4	荒野街道	element	5	延焼20.5・半径2.8m・3段 | 16% | 8 (直線補間)	HIGH																												
+inferno	INFERNO	4	荒野街道	element	9	延焼30.5(表31)・半径3.28m・4段 | 24% | 12	HIGH																												
+ice_prison	ICE PRISON	3	自然洞窟	element	1	回数-1 | 凍結+0.08秒 | 冷え8% | 冷気+0.15秒	MED																												
+ice_prison	ICE PRISON	3	自然洞窟	element	5	-2 | +0.40秒 | 16% | +0.75秒	MED																												
+ice_prison	ICE PRISON	3	自然洞窟	element	9	-3 | +0.72秒 | 24% | +1.35秒	MED																												
+absolute_zero	ABSOLUTE ZERO	4	自然洞窟	element	1	攻撃+3% | 砕け16 | BREAK+6% | 凍結+0.06秒 | 冷え8%	HIGH																												
+absolute_zero	ABSOLUTE ZERO	4	自然洞窟	element	5	+15% | 32 | +30% | +0.30秒 | 16%	HIGH																												
+absolute_zero	ABSOLUTE ZERO	4	自然洞窟	element	9	+27% | 48 | +54% | +0.54秒 | 24%	HIGH																												
+chain_lightning	CHAIN LIGHTNING	3	天空回廊	element	1	連鎖1 | 距離+0.2m | 確率5% | 威力3.3	MED																												
+chain_lightning	CHAIN LIGHTNING	3	天空回廊	element	5	2 | +1.0m | 9% | 4.5 (直線補間)	MED																												
+chain_lightning	CHAIN LIGHTNING	3	天空回廊	element	9	3 | +1.8m | 13% | 5.7	MED																												
+thunder_lord	THUNDER LORD	4	天空回廊	element	1	威力+4% | 連鎖1 | 範囲0.88m | 確率5% | 威力3.5	MED																												
+thunder_lord	THUNDER LORD	4	天空回廊	element	5	+20% | 2 | 1.2m | 9% | 5.5 (直線補間)	MED																												
+thunder_lord	THUNDER LORD	4	天空回廊	element	9	+36% | 3 | 1.52m | 13% | 7.5	MED																												
+gale	GALE	3	天空回廊	element	1	速さ+5% | 射程+0.4m | 貫通+1 | 確率6% | 威力6	MED																												
+gale	GALE	3	天空回廊	element	5	+25% | +2.0m | +2 | 14% | 10 (直線補間)	MED																												
+gale	GALE	3	天空回廊	element	9	+45% | +3.6m | +3 | 22% | 14	MED																												
+tornado	TORNADO	4	天空回廊	element	1	6.25(表6)×3回 | 半径1.5m | 引き寄せ0.29m | 確率6%	MED																												
+tornado	TORNADO	4	天空回廊	element	5	11.25×(回数未規定:3〜5) | 1.9m | 0.45m | 14%	MED																												
+tornado	TORNADO	4	天空回廊	element	9	16.25(表16)×5回 | 2.3m | 0.61m | 22%	MED																												
+character_ultimate	ULTIMATE	5	終焉ノ路	other	1	突破300m | ボス20% | BUFF5秒 攻撃+10% 攻速+8% 走速+6% | Gauge×1.00	HIGH																												
+character_ultimate	ULTIMATE	5	終焉ノ路	other	5	600m | 30% | 8秒 +15% +12% +9% | ×1.16	HIGH																												
+character_ultimate	ULTIMATE	5	終焉ノ路	other	9	1000m | 40% | 12秒 +20% +15% +12% | ×1.32	HIGH																												
+scorch	SCORCH	2	荒野街道	element	1	炎上中の敵へ+6% | 炎上8% | 基礎4	MED																												
+scorch	SCORCH	2	荒野街道	element	5	+22% | 16% | 6 (直線補間)	MED																												
+scorch	SCORCH	2	荒野街道	element	9	+38% | 24% | 8	MED																												
+fire_whirl	FIRE WHIRL	3	荒野街道	element	1	移る15%/秒 | 距離1.6m | 風刃で半径1.6m	MED																												
+fire_whirl	FIRE WHIRL	3	荒野街道	element	5	27% | 1.8m | 2.0m (直線補間)	MED																												
+fire_whirl	FIRE WHIRL	3	荒野街道	element	9	39% | 2.0m | 2.4m	MED																												
+combustion	COMBUSTION	4	荒野街道	element	1	威力18 | 半径2.3m	MED																												
+combustion	COMBUSTION	4	荒野街道	element	5	34 | 2.7m (直線補間)	MED																												
+combustion	COMBUSTION	4	荒野街道	element	9	50 | 3.1m	MED																												
+permafrost	PERMAFROST	2	自然洞窟	element	1	1重ごと+3.5% | 冷え時間+0.15秒	MED																												
+permafrost	PERMAFROST	2	自然洞窟	element	5	+5.5% | +0.75秒 (直線補間)	MED																												
+permafrost	PERMAFROST	2	自然洞窟	element	9	+7.5% | +1.35秒	MED																												
+glacier_guard	GLACIER GUARD	3	自然洞窟	element	1	回復の間隔19秒	MED																												
+glacier_guard	GLACIER GUARD	3	自然洞窟	element	5	15秒 (直線補間)	MED																												
+glacier_guard	GLACIER GUARD	3	自然洞窟	element	9	11秒	MED																												
+shatter_strike	SHATTER STRIKE	4	自然洞窟	element	1	威力30 | ボスBREAK+6%	MED																												
+shatter_strike	SHATTER STRIKE	4	自然洞窟	element	5	54 | +10% (直線補間)	MED																												
+shatter_strike	SHATTER STRIKE	4	自然洞窟	element	9	78 | +14%	MED																												
+conductor	CONDUCTOR	2	天空回廊	element	1	帯電中+6% | 冷えた敵への落雷+8% | 落雷5% | 威力3.3	MED																												
+conductor	CONDUCTOR	2	天空回廊	element	5	+22% | +24% | 9% | 4.5 (直線補間)	MED																												
+conductor	CONDUCTOR	2	天空回廊	element	9	+38% | +40% | 13% | 5.7	MED																												
+volt_surge	VOLT SURGE	3	天空回廊	element	1	追加落雷の威力65%(落雷比)	MED																												
+volt_surge	VOLT SURGE	3	天空回廊	element	5	85% (直線補間)	MED																												
+volt_surge	VOLT SURGE	3	天空回廊	element	9	105%	MED																												
+judgment_bolt	JUDGMENT BOLT	4	天空回廊	element	1	必要10回 | ×2.2 | BREAK+4%	MED																												
+judgment_bolt	JUDGMENT BOLT	4	天空回廊	element	5	8回 | ×3.0 | +6% (直線補間)	MED																												
+judgment_bolt	JUDGMENT BOLT	4	天空回廊	element	9	6回 | ×3.8 | +8%	MED																												
+slipstream	SLIPSTREAM	2	天空回廊	element	1	最大で威力+14% | 確率+1.5%	MED																												
+slipstream	SLIPSTREAM	2	天空回廊	element	5	+30% | +3.5% (直線補間)	MED																												
+slipstream	SLIPSTREAM	2	天空回廊	element	9	+46% | +5.5%	MED																												
+updraft	UPDRAFT	3	天空回廊	element	1	空中の敵へ+6% | 追撃7.5	MED																												
+updraft	UPDRAFT	3	天空回廊	element	5	+22% | 13.5 (直線補間)	MED																												
+updraft	UPDRAFT	3	天空回廊	element	9	+38% | 19.5	MED																												
+tempest	TEMPEST	4	天空回廊	element	1	2本 | 後の風刃30%	MED																												
+tempest	TEMPEST	4	天空回廊	element	5	2本 | 42% (直線補間)	MED																												
+tempest	TEMPEST	4	天空回廊	element	9	3本 | 54%	MED																												
+combo_pay	COMBO PAY	1	共通	reward-economy	1	10HITごと+1 MILE	LOW																												
+combo_pay	COMBO PAY	1	共通	reward-economy	5	未規定	LOW																												
+combo_pay	COMBO PAY	1	共通	reward-economy	9	未規定	LOW																												
+hunt_pay	HUNT PAY	1	共通	reward-economy	1	10体ごと+1 MILE	LOW																												
+hunt_pay	HUNT PAY	1	共通	reward-economy	5	未規定	LOW																												
+hunt_pay	HUNT PAY	1	共通	reward-economy	9	未規定	LOW																												
+boss_pay	BOSS PAY	1	共通	reward-economy	1	ボスMILE+12%	MED																												
+boss_pay	BOSS PAY	1	共通	reward-economy	5	+60%	MED																												
+boss_pay	BOSS PAY	1	共通	reward-economy	9	+108%	MED																												
+road_pay	ROAD PAY	1	共通	reward-economy	1	1kmごと+2 MILE	LOW																												
+road_pay	ROAD PAY	1	共通	reward-economy	5	未規定	LOW																												
+road_pay	ROAD PAY	1	共通	reward-economy	9	未規定	LOW																												
+survival_pay	SURVIVAL PAY	1	共通	reward-economy	1	30秒ごと+1 MILE	LOW																												
+survival_pay	SURVIVAL PAY	1	共通	reward-economy	5	未規定	LOW																												
+survival_pay	SURVIVAL PAY	1	共通	reward-economy	9	未規定	LOW																												
+combo_training	COMBO TRAINING	1	共通	reward-economy	1	未規定	LOW																												
+combo_training	COMBO TRAINING	1	共通	reward-economy	5	未規定	LOW																												
+combo_training	COMBO TRAINING	1	共通	reward-economy	9	未規定	LOW																												
+hunt_training	HUNT TRAINING	1	共通	reward-economy	1	未規定	LOW																												
+hunt_training	HUNT TRAINING	1	共通	reward-economy	5	未規定	LOW																												
+hunt_training	HUNT TRAINING	1	共通	reward-economy	9	未規定	LOW																												
+boss_training	BOSS TRAINING	1	共通	reward-economy	1	ボスEXP+15%	MED																												
+boss_training	BOSS TRAINING	1	共通	reward-economy	5	+75%	MED																												
+boss_training	BOSS TRAINING	1	共通	reward-economy	9	+135%	MED																												
+road_training	ROAD TRAINING	1	共通	reward-economy	1	未規定	LOW																												
+road_training	ROAD TRAINING	1	共通	reward-economy	5	未規定	LOW																												
+road_training	ROAD TRAINING	1	共通	reward-economy	9	未規定	LOW																												
+survival_training	SURVIVAL TRAINING	1	共通	reward-economy	1	未規定	LOW																												
+survival_training	SURVIVAL TRAINING	1	共通	reward-economy	5	未規定	LOW																												
+survival_training	SURVIVAL TRAINING	1	共通	reward-economy	9	未規定	LOW																												
+danger_bounty	DANGER BOUNTY	3	共通	reward-economy	1	未規定	LOW																												
+danger_bounty	DANGER BOUNTY	3	共通	reward-economy	5	未規定	LOW																												
+danger_bounty	DANGER BOUNTY	3	共通	reward-economy	9	未規定	LOW																												
+sky_siege	SKY SIEGE	3	共通	reward-economy	1	未規定	LOW																												
+sky_siege	SKY SIEGE	3	共通	reward-economy	5	未規定	LOW																												
+sky_siege	SKY SIEGE	3	共通	reward-economy	9	未規定	LOW																												
+crossroads	CROSSROADS	3	共通	reward-economy	1	未規定	LOW																												
+crossroads	CROSSROADS	3	共通	reward-economy	5	未規定	LOW																												
+crossroads	CROSSROADS	3	共通	reward-economy	9	未規定	LOW																												
+high_stakes	HIGH STAKES	3	共通	reward-economy	1	未規定	LOW																												
+high_stakes	HIGH STAKES	3	共通	reward-economy	5	未規定	LOW																												
+high_stakes	HIGH STAKES	3	共通	reward-economy	9	未規定	LOW																												
+chain_bounty	CHAIN BOUNTY	4	共通	reward-economy	1	未規定	LOW																												
+chain_bounty	CHAIN BOUNTY	4	共通	reward-economy	5	未規定	LOW																												
+chain_bounty	CHAIN BOUNTY	4	共通	reward-economy	9	未規定	LOW																												
+iron_marathon	IRON MARATHON	4	共通	reward-economy	1	未規定	LOW																												
+iron_marathon	IRON MARATHON	4	共通	reward-economy	5	未規定	LOW																												
+iron_marathon	IRON MARATHON	4	共通	reward-economy	9	未規定	LOW																												
+trophy_hunt	TROPHY HUNT	4	共通	reward-economy	1	未規定	LOW																												
+trophy_hunt	TROPHY HUNT	4	共通	reward-economy	5	未規定	LOW																												
+trophy_hunt	TROPHY HUNT	4	共通	reward-economy	9	未規定	LOW																												
+horizon	HORIZON	4	共通	reward-economy	1	未規定	LOW																												
+horizon	HORIZON	4	共通	reward-economy	5	未規定	LOW																												
+horizon	HORIZON	4	共通	reward-economy	9	未規定	LOW																												
+last_bastion	LAST BASTION	3	自然洞窟	defense-heal-revive	1	一時シールド1 | 再発動90秒	HIGH																												
+last_bastion	LAST BASTION	3	自然洞窟	defense-heal-revive	5	2 | 75秒	HIGH																												
+last_bastion	LAST BASTION	3	自然洞窟	defense-heal-revive	9	3 | 60秒	HIGH																												
+overflow_ward	OVERFLOW WARD	4	自然洞窟	defense-heal-revive	1	超過30%を変換 | 最大1枚	HIGH																												
+overflow_ward	OVERFLOW WARD	4	自然洞窟	defense-heal-revive	5	50% | 2枚	HIGH																												
+overflow_ward	OVERFLOW WARD	4	自然洞窟	defense-heal-revive	9	70% | 3枚	HIGH																												
+revenge_armor	REVENGE ARMOR	3	自然洞窟	defense-heal-revive	1	3秒 | 攻撃+20%	HIGH																												
+revenge_armor	REVENGE ARMOR	3	自然洞窟	defense-heal-revive	5	4秒 | +30%	HIGH																												
+revenge_armor	REVENGE ARMOR	3	自然洞窟	defense-heal-revive	9	5秒 | +40%	HIGH																												
+break_feast	BREAK FEAST	3	自然洞窟	defense-heal-revive	1	回復1ハート	HIGH																												
+break_feast	BREAK FEAST	3	自然洞窟	defense-heal-revive	5	2ハート	HIGH																												
+break_feast	BREAK FEAST	3	自然洞窟	defense-heal-revive	9	3ハート	HIGH																												
+iron_heart	IRON HEART	4	自然洞窟	defense-heal-revive	1	+2%/ハート | 上限+30%	HIGH																												
+iron_heart	IRON HEART	4	自然洞窟	defense-heal-revive	5	+3% | +40%	HIGH																												
+iron_heart	IRON HEART	4	自然洞窟	defense-heal-revive	9	+4% | +50%	HIGH																												
+air_combo	AIR COMBO	2	天空回廊	conditional	1	5回で+10%	HIGH																												
+air_combo	AIR COMBO	2	天空回廊	conditional	5	4回で+18%	HIGH																												
+air_combo	AIR COMBO	2	天空回廊	conditional	9	3回で+26%	HIGH																												
+sky_breaker	SKY BREAKER	3	天空回廊	conditional	1	BREAK+15%	HIGH																												
+sky_breaker	SKY BREAKER	3	天空回廊	conditional	5	+35%	HIGH																												
+sky_breaker	SKY BREAKER	3	天空回廊	conditional	9	+55%	HIGH																												
+dive_boost	DIVE BOOST	3	天空回廊	conditional	1	速度+10% | 攻撃+15%	HIGH																												
+dive_boost	DIVE BOOST	3	天空回廊	conditional	5	+18% | +27%	HIGH																												
+dive_boost	DIVE BOOST	3	天空回廊	conditional	9	+26% | +39%	HIGH																												
+launch_master	LAUNCH MASTER	3	天空回廊	conditional	1	攻撃+12% | 落下10%遅く	HIGH																												
+launch_master	LAUNCH MASTER	3	天空回廊	conditional	5	+28% | 20%	HIGH																												
+launch_master	LAUNCH MASTER	3	天空回廊	conditional	9	+44% | 30%	HIGH																												
+sonic_edge	SONIC EDGE	4	天空回廊	conditional	1	攻撃+15% | BREAK+10%	HIGH																												
+sonic_edge	SONIC EDGE	4	天空回廊	conditional	5	+31% | +26%	HIGH																												
+sonic_edge	SONIC EDGE	4	天空回廊	conditional	9	+47% | +42%	HIGH																												
+second_rise	SECOND RISE	4	終焉ノ路	defense-heal-revive	1	回復30% | +20%	HIGH																												
+second_rise	SECOND RISE	4	終焉ノ路	defense-heal-revive	5	45% | +30%	HIGH																												
+second_rise	SECOND RISE	4	終焉ノ路	defense-heal-revive	9	60% | +40%	HIGH																												
+shield_burst	SHIELD BURST	4	終焉ノ路	auto-attack	1	攻撃力の300% | BREAK+5% | 6秒に1回	HIGH																												
+shield_burst	SHIELD BURST	4	終焉ノ路	auto-attack	5	500% | +10% | 4.5秒	HIGH																												
+shield_burst	SHIELD BURST	4	終焉ノ路	auto-attack	9	700% | +15% | 3秒	HIGH																												
+blood_armor	BLOOD ARMOR	4	終焉ノ路	defense-heal-revive	1	超過50% | 最大1ハート | 出血+10%	HIGH																												
+blood_armor	BLOOD ARMOR	4	終焉ノ路	defense-heal-revive	5	75% | 2 | +20%	HIGH																												
+blood_armor	BLOOD ARMOR	4	終焉ノ路	defense-heal-revive	9	100% | 3 | +30%	HIGH																												
+elemental_chaos	ELEMENTAL CHAOS	4	終焉ノ路	map-rule	1	2種+6% | 3種+12% | 4種+20% | 5種+30%	HIGH																												
+elemental_chaos	ELEMENTAL CHAOS	4	終焉ノ路	map-rule	5	+8% | +16% | +26% | +40%	HIGH																												
+elemental_chaos	ELEMENTAL CHAOS	4	終焉ノ路	map-rule	9	+10% | +20% | +32% | +50%	HIGH																												
+elemental_focus	ELEMENTAL FOCUS	4	終焉ノ路	map-rule	1	威力+30% | 確率+10%	HIGH																												
+elemental_focus	ELEMENTAL FOCUS	4	終焉ノ路	map-rule	5	+50% | +20%	HIGH																												
+elemental_focus	ELEMENTAL FOCUS	4	終焉ノ路	map-rule	9	+70% | +30%	HIGH																												
+break_dominion	BREAK DOMINION	4	終焉ノ路	conditional	1	攻撃+15% | 属性+10% | MILE/EXP+10%	HIGH																												
+break_dominion	BREAK DOMINION	4	終焉ノ路	conditional	5	+31% | +26% | +26%	HIGH																												
+break_dominion	BREAK DOMINION	4	終焉ノ路	conditional	9	+47% | +42% | +42%	HIGH																												
+endless_growth	ENDLESS GROWTH	3	終焉ノ路	conditional	1	1体ごと+0.2% | 上限+15%	HIGH																												
+endless_growth	ENDLESS GROWTH	3	終焉ノ路	conditional	5	+0.3% | +27%	HIGH																												
+endless_growth	ENDLESS GROWTH	3	終焉ノ路	conditional	9	+0.4% | +40%	HIGH																												
+final_drive	FINAL DRIVE	5	終焉ノ路	conditional	1	速度+10% | 攻撃+30% | BREAK+20%	HIGH																												
+final_drive	FINAL DRIVE	5	終焉ノ路	conditional	5	+15% | +50% | +40%	HIGH																												
+final_drive	FINAL DRIVE	5	終焉ノ路	conditional	9	+20% | +70% | +60%	HIGH																												
+last_gamble	LAST GAMBLE	5	終焉ノ路	map-rule	1	MILE+100% | EXP+60%	HIGH																												
+last_gamble	LAST GAMBLE	5	終焉ノ路	map-rule	5	+200% | +120%	HIGH																												
+last_gamble	LAST GAMBLE	5	終焉ノ路	map-rule	9	+300% | +180%	HIGH																												
+one_more_chance	ONE MORE CHANCE	5	終焉ノ路	defense-heal-revive	1	攻撃+40% | 速度+15% | BREAK+30%	HIGH																												
+one_more_chance	ONE MORE CHANCE	5	終焉ノ路	defense-heal-revive	5	+70% | +22% | +55%	HIGH																												
+one_more_chance	ONE MORE CHANCE	5	終焉ノ路	defense-heal-revive	9	+100% | +30% | +80%	HIGH																												
+follow_blade	FOLLOW BLADE	1	荒野街道	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+follow_blade	FOLLOW BLADE	1	荒野街道	auto-attack	5	未規定	LOW																												
+follow_blade	FOLLOW BLADE	1	荒野街道	auto-attack	9	未規定	LOW																												
+break_seal	BREAK SEAL	1	荒野街道	conditional	1	数値の仕様なし(req01は定性のみ)	LOW																												
+break_seal	BREAK SEAL	1	荒野街道	conditional	5	未規定	LOW																												
+break_seal	BREAK SEAL	1	荒野街道	conditional	9	未規定	LOW																												
+cruise_shot	CRUISE SHOT	2	荒野街道	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+cruise_shot	CRUISE SHOT	2	荒野街道	auto-attack	5	未規定	LOW																												
+cruise_shot	CRUISE SHOT	2	荒野街道	auto-attack	9	未規定	LOW																												
+crossfire	CROSSFIRE	4	荒野街道	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+crossfire	CROSSFIRE	4	荒野街道	auto-attack	5	未規定	LOW																												
+crossfire	CROSSFIRE	4	荒野街道	auto-attack	9	未規定	LOW																												
+finish_mark	FINISH MARK	1	荒野街道	conditional	1	数値の仕様なし(req01は定性のみ)	LOW																												
+finish_mark	FINISH MARK	1	荒野街道	conditional	5	未規定	LOW																												
+finish_mark	FINISH MARK	1	荒野街道	conditional	9	未規定	LOW																												
+intercept_seal	INTERCEPT SEAL	1	荒野街道	conditional	1	数値の仕様なし(req01は定性のみ)	LOW																												
+intercept_seal	INTERCEPT SEAL	1	荒野街道	conditional	5	未規定	LOW																												
+intercept_seal	INTERCEPT SEAL	1	荒野街道	conditional	9	未規定	LOW																												
+crescent_gun	CRESCENT GUN	2	荒野街道	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+crescent_gun	CRESCENT GUN	2	荒野街道	auto-attack	5	未規定	LOW																												
+crescent_gun	CRESCENT GUN	2	荒野街道	auto-attack	9	未規定	LOW																												
+siege_pact	SIEGE PACT	3	荒野街道	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+siege_pact	SIEGE PACT	3	荒野街道	other	5	未規定	LOW																												
+siege_pact	SIEGE PACT	3	荒野街道	other	9	未規定	LOW																												
+vanguard_charm	VANGUARD CHARM	1	荒野街道	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+vanguard_charm	VANGUARD CHARM	1	荒野街道	defense-heal-revive	5	未規定	LOW																												
+vanguard_charm	VANGUARD CHARM	1	荒野街道	defense-heal-revive	9	未規定	LOW																												
+herd_splitter	HERD SPLITTER	2	荒野街道	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+herd_splitter	HERD SPLITTER	2	荒野街道	other	5	未規定	LOW																												
+herd_splitter	HERD SPLITTER	2	荒野街道	other	9	未規定	LOW																												
+combo_echo	COMBO ECHO	1	荒野街道	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+combo_echo	COMBO ECHO	1	荒野街道	other	5	未規定	LOW																												
+combo_echo	COMBO ECHO	1	荒野街道	other	9	未規定	LOW																												
+pierce_tuning	PIERCE TUNING	1	荒野街道	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+pierce_tuning	PIERCE TUNING	1	荒野街道	other	5	未規定	LOW																												
+pierce_tuning	PIERCE TUNING	1	荒野街道	other	9	未規定	LOW																												
+guard_ring	GUARD RING	1	自然洞窟	auto-attack	1	刃1枚(威力は未規定)	LOW																												
+guard_ring	GUARD RING	1	自然洞窟	auto-attack	5	未規定(1〜2枚)	LOW																												
+guard_ring	GUARD RING	1	自然洞窟	auto-attack	9	刃2枚	LOW																												
+shot_ward	SHOT WARD	1	自然洞窟	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+shot_ward	SHOT WARD	1	自然洞窟	defense-heal-revive	5	未規定	LOW																												
+shot_ward	SHOT WARD	1	自然洞窟	defense-heal-revive	9	未規定	LOW																												
+steel_cage	STEEL CAGE	3	自然洞窟	auto-attack	1	刃3枚 | 威力5 | 封印1ハート	HIGH																												
+steel_cage	STEEL CAGE	3	自然洞窟	auto-attack	5	刃3枚 | 威力9 | 封印1ハート	HIGH																												
+steel_cage	STEEL CAGE	3	自然洞窟	auto-attack	9	刃3枚 | 威力14 | 封印1ハート	HIGH																												
+ward_orbit	WARD ORBIT	4	自然洞窟	auto-attack	1	刃2枚(威力・間隔は未規定)	LOW																												
+ward_orbit	WARD ORBIT	4	自然洞窟	auto-attack	5	刃2枚	LOW																												
+ward_orbit	WARD ORBIT	4	自然洞窟	auto-attack	9	刃2枚	LOW																												
+echo_crystal	ECHO CRYSTAL	2	自然洞窟	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+echo_crystal	ECHO CRYSTAL	2	自然洞窟	auto-attack	5	未規定	LOW																												
+echo_crystal	ECHO CRYSTAL	2	自然洞窟	auto-attack	9	未規定	LOW																												
+bloodfrost	BLOODFROST	4	自然洞窟	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+bloodfrost	BLOODFROST	4	自然洞窟	auto-attack	5	未規定	LOW																												
+bloodfrost	BLOODFROST	4	自然洞窟	auto-attack	9	未規定	LOW																												
+ground_anchor	GROUND ANCHOR	1	自然洞窟	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+ground_anchor	GROUND ANCHOR	1	自然洞窟	defense-heal-revive	5	未規定	LOW																												
+ground_anchor	GROUND ANCHOR	1	自然洞窟	defense-heal-revive	9	未規定	LOW																												
+impact_charm	IMPACT CHARM	1	自然洞窟	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+impact_charm	IMPACT CHARM	1	自然洞窟	defense-heal-revive	5	未規定	LOW																												
+impact_charm	IMPACT CHARM	1	自然洞窟	defense-heal-revive	9	未規定	LOW																												
+sealed_armor	SEALED ARMOR	3	自然洞窟	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+sealed_armor	SEALED ARMOR	3	自然洞窟	defense-heal-revive	5	未規定	LOW																												
+sealed_armor	SEALED ARMOR	3	自然洞窟	defense-heal-revive	9	未規定	LOW																												
+mirror_shield	MIRROR SHIELD	4	自然洞窟	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+mirror_shield	MIRROR SHIELD	4	自然洞窟	defense-heal-revive	5	未規定	LOW																												
+mirror_shield	MIRROR SHIELD	4	自然洞窟	defense-heal-revive	9	未規定	LOW																												
+crystal_moon	CRYSTAL MOON	4	自然洞窟	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+crystal_moon	CRYSTAL MOON	4	自然洞窟	auto-attack	5	未規定	LOW																												
+crystal_moon	CRYSTAL MOON	4	自然洞窟	auto-attack	9	未規定	LOW																												
+orbit_pact	ORBIT PACT	3	自然洞窟	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+orbit_pact	ORBIT PACT	3	自然洞窟	other	5	未規定	LOW																												
+orbit_pact	ORBIT PACT	3	自然洞窟	other	9	未規定	LOW																												
+guiding_light	GUIDING LIGHT	1	天空回廊	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+guiding_light	GUIDING LIGHT	1	天空回廊	auto-attack	5	未規定	LOW																												
+guiding_light	GUIDING LIGHT	1	天空回廊	auto-attack	9	未規定	LOW																												
+wind_reader	WIND READER	1	天空回廊	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+wind_reader	WIND READER	1	天空回廊	other	5	未規定	LOW																												
+wind_reader	WIND READER	1	天空回廊	other	9	未規定	LOW																												
+familiar_pact	FAMILIAR PACT	3	天空回廊	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+familiar_pact	FAMILIAR PACT	3	天空回廊	auto-attack	5	未規定	LOW																												
+familiar_pact	FAMILIAR PACT	3	天空回廊	auto-attack	9	未規定	LOW																												
+seeker_wings	SEEKER WINGS	4	天空回廊	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+seeker_wings	SEEKER WINGS	4	天空回廊	auto-attack	5	未規定	LOW																												
+seeker_wings	SEEKER WINGS	4	天空回廊	auto-attack	9	未規定	LOW																												
+range_mark	RANGE MARK	1	天空回廊	conditional	1	数値の仕様なし(req01は定性のみ)	LOW																												
+range_mark	RANGE MARK	1	天空回廊	conditional	5	未規定	LOW																												
+range_mark	RANGE MARK	1	天空回廊	conditional	9	未規定	LOW																												
+return_blade	RETURN BLADE	2	天空回廊	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+return_blade	RETURN BLADE	2	天空回廊	auto-attack	5	未規定	LOW																												
+return_blade	RETURN BLADE	2	天空回廊	auto-attack	9	未規定	LOW																												
+star_rain	STAR RAIN	2	天空回廊	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+star_rain	STAR RAIN	2	天空回廊	auto-attack	5	未規定	LOW																												
+star_rain	STAR RAIN	2	天空回廊	auto-attack	9	未規定	LOW																												
+dive_ward	DIVE WARD	1	天空回廊	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+dive_ward	DIVE WARD	1	天空回廊	defense-heal-revive	5	未規定	LOW																												
+dive_ward	DIVE WARD	1	天空回廊	defense-heal-revive	9	未規定	LOW																												
+aegis_wings	AEGIS WINGS	4	天空回廊	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+aegis_wings	AEGIS WINGS	4	天空回廊	defense-heal-revive	5	未規定	LOW																												
+aegis_wings	AEGIS WINGS	4	天空回廊	defense-heal-revive	9	未規定	LOW																												
+tailwind	TAILWIND	1	天空回廊	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+tailwind	TAILWIND	1	天空回廊	other	5	未規定	LOW																												
+tailwind	TAILWIND	1	天空回廊	other	9	未規定	LOW																												
+landing_wings	LANDING WINGS	4	天空回廊	conditional	1	数値の仕様なし(req01は定性のみ)	LOW																												
+landing_wings	LANDING WINGS	4	天空回廊	conditional	5	未規定	LOW																												
+landing_wings	LANDING WINGS	4	天空回廊	conditional	9	未規定	LOW																												
+leap_pact	LEAP PACT	3	天空回廊	constant-stat	1	数値の仕様なし(req01は定性のみ)	LOW																												
+leap_pact	LEAP PACT	3	天空回廊	constant-stat	5	未規定	LOW																												
+leap_pact	LEAP PACT	3	天空回廊	constant-stat	9	未規定	LOW																												
+cruise_cast	CRUISE CAST	4	天空回廊	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+cruise_cast	CRUISE CAST	4	天空回廊	other	5	未規定	LOW																												
+cruise_cast	CRUISE CAST	4	天空回廊	other	9	未規定	LOW																												
+arcane_lantern	ARCANE LANTERN	1	終焉ノ路	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+arcane_lantern	ARCANE LANTERN	1	終焉ノ路	auto-attack	5	未規定	LOW																												
+arcane_lantern	ARCANE LANTERN	1	終焉ノ路	auto-attack	9	未規定	LOW																												
+focus_mark	FOCUS MARK	1	終焉ノ路	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+focus_mark	FOCUS MARK	1	終焉ノ路	other	5	未規定	LOW																												
+focus_mark	FOCUS MARK	1	終焉ノ路	other	9	未規定	LOW																												
+split_pact	SPLIT PACT	3	終焉ノ路	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+split_pact	SPLIT PACT	3	終焉ノ路	other	5	未規定	LOW																												
+split_pact	SPLIT PACT	3	終焉ノ路	other	9	未規定	LOW																												
+sword_array	SWORD ARRAY	4	終焉ノ路	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+sword_array	SWORD ARRAY	4	終焉ノ路	auto-attack	5	未規定	LOW																												
+sword_array	SWORD ARRAY	4	終焉ノ路	auto-attack	9	未規定	LOW																												
+shadow_spike	SHADOW SPIKE	2	終焉ノ路	auto-attack	1	数値の仕様なし(req01は定性のみ)	LOW																												
+shadow_spike	SHADOW SPIKE	2	終焉ノ路	auto-attack	5	未規定	LOW																												
+shadow_spike	SHADOW SPIKE	2	終焉ノ路	auto-attack	9	未規定	LOW																												
+convergence	CONVERGENCE	4	終焉ノ路	conditional	1	数値の仕様なし(req01は定性のみ)	LOW																												
+convergence	CONVERGENCE	4	終焉ノ路	conditional	5	未規定	LOW																												
+convergence	CONVERGENCE	4	終焉ノ路	conditional	9	未規定	LOW																												
+synergy_blade	SYNERGY BLADE	4	終焉ノ路	conditional	1	数値の仕様なし(req01は定性のみ)	LOW																												
+synergy_blade	SYNERGY BLADE	4	終焉ノ路	conditional	5	未規定	LOW																												
+synergy_blade	SYNERGY BLADE	4	終焉ノ路	conditional	9	未規定	LOW																												
+deflect_pact	DEFLECT PACT	3	終焉ノ路	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+deflect_pact	DEFLECT PACT	3	終焉ノ路	defense-heal-revive	5	未規定	LOW																												
+deflect_pact	DEFLECT PACT	3	終焉ノ路	defense-heal-revive	9	未規定	LOW																												
+arcane_armor	ARCANE ARMOR	4	終焉ノ路	defense-heal-revive	1	数値の仕様なし(req01は定性のみ)	LOW																												
+arcane_armor	ARCANE ARMOR	4	終焉ノ路	defense-heal-revive	5	未規定	LOW																												
+arcane_armor	ARCANE ARMOR	4	終焉ノ路	defense-heal-revive	9	未規定	LOW																												
+retarget_seal	RETARGET SEAL	1	終焉ノ路	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+retarget_seal	RETARGET SEAL	1	終焉ノ路	other	5	未規定	LOW																												
+retarget_seal	RETARGET SEAL	1	終焉ノ路	other	9	未規定	LOW																												
+casting_pact	CASTING PACT	3	終焉ノ路	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+casting_pact	CASTING PACT	3	終焉ノ路	other	5	未規定	LOW																												
+casting_pact	CASTING PACT	3	終焉ノ路	other	9	未規定	LOW																												
+element_weave	ELEMENT WEAVE	4	終焉ノ路	element	1	数値の仕様なし(req01は定性のみ)	LOW																												
+element_weave	ELEMENT WEAVE	4	終焉ノ路	element	5	未規定	LOW																												
+element_weave	ELEMENT WEAVE	4	終焉ノ路	element	9	未規定	LOW																												
+recast	RECAST	2	終焉ノ路	other	1	数値の仕様なし(req01は定性のみ)	LOW																												
+recast	RECAST	2	終焉ノ路	other	5	未規定	LOW																												
+recast	RECAST	2	終焉ノ路	other	9	未規定	LOW																												

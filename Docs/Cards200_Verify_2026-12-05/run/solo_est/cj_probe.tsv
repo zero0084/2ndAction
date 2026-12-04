@@ -1,0 +1,12 @@
+id	lv	helpers	kmh_meas	kmh_state	dealt	hits	main_per_hit	weapon	element	counters	low_dealt	low_hits	low_main_per_hit	low_heal	low_counters	hurt	kill	kill_exp	kill_mile	kill_mile_all	kill_secs	kill_mile_exact	kill_mile_base
+(none)	0		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	15	6	6	0.37	6	6
+(none)	0		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	15	6	6	0.38	6	6
+exp_converter	1		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	13.5	7	7	0.37	7.8	6
+exp_converter	2		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	12	10	10	0.37	9.6	6
+exp_converter	3		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	10.5	11	11	0.37	11.4	6
+exp_converter	4		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	9	14	14	0.37	13.2	6
+exp_converter	5		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	7.5	15	15	0.37	15	6
+exp_converter	6		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	6	16	16	0.37	16.8	6
+exp_converter	7		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	4.5	19	19	0.37	18.6	6
+exp_converter	8		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	3.75	20	20	0.37	20.4	6
+exp_converter	9		100.0	100.0	200	10	20.0	0	0		160	8	20.0	0		hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00	killed	3.75	23	23	0.37	22.2	6

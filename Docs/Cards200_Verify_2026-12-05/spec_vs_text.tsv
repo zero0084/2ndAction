@@ -1,0 +1,601 @@
+id	name	confidence	lv	spec	impl	spec_nums_missing_in_impl	verdict
+speed_up	SPEED UP	HIGH	1	+3% (自然上限100km/hで103km/h)	移動速度 +3%		MATCH
+speed_up	SPEED UP	HIGH	5	+15% (115km/h)	移動速度 +15%		MATCH
+speed_up	SPEED UP	HIGH	9	+27% (127km/h)	移動速度 +27%		MATCH
+speed_down	SPEED DOWN	HIGH	1	-4% (96km/h)	移動速度 -4%		MATCH
+speed_down	SPEED DOWN	HIGH	5	-20% (80km/h)	移動速度 -20%		MATCH
+speed_down	SPEED DOWN	HIGH	9	-36% (64km/h)	移動速度 -36%		MATCH
+attack_up	ATTACK UP	MED	1	+5%	攻撃力 +5%		MATCH
+attack_up	ATTACK UP	MED	5	未規定(Lv3=+15%とLv9=+80%の間。Lv係数表は仕様に無い)	攻撃力 +31%		MATCH
+attack_up	ATTACK UP	MED	9	+80% (×1.80、A枠+80%まではそのまま)	攻撃力 +80%		MATCH
+jump_power_up	JUMP POWER UP	HIGH	1	×1.03	ジャンプ力 +3%		MATCH
+jump_power_up	JUMP POWER UP	HIGH	5	×1.15	ジャンプ力 +15%		MATCH
+jump_power_up	JUMP POWER UP	HIGH	9	×1.27	ジャンプ力 +27%		MATCH
+jump_count_up	JUMP COUNT UP	HIGH	1	+1回 (黒剣士で計3回)	ジャンプ回数 +1		MATCH
+jump_count_up	JUMP COUNT UP	HIGH	5	+5回 (計7回)	ジャンプ回数 +5		MATCH
+jump_count_up	JUMP COUNT UP	HIGH	9	+9回 (計11回)	ジャンプ回数 +9		MATCH
+heart_up	HEART UP	HIGH	1	+1ハート (黒剣士 5→6)	最大HP(ハート) +1		MATCH
+heart_up	HEART UP	HIGH	5	+5ハート (10)	最大HP(ハート) +5		MATCH
+heart_up	HEART UP	HIGH	9	+9ハート (14)	最大HP(ハート) +9		MATCH
+attack_range_up	ATTACK RANGE UP	HIGH	1	×1.03	攻撃範囲 +3%		MATCH
+attack_range_up	ATTACK RANGE UP	HIGH	5	×1.15	攻撃範囲 +15%		MATCH
+attack_range_up	ATTACK RANGE UP	HIGH	9	×1.27	攻撃範囲 +27%		MATCH
+attack_speed_up	ATTACK SPEED UP	HIGH	1	×1.03	攻撃速度 +3%		MATCH
+attack_speed_up	ATTACK SPEED UP	HIGH	5	×1.15	攻撃速度 +15%		MATCH
+attack_speed_up	ATTACK SPEED UP	HIGH	9	×1.27	攻撃速度 +27%		MATCH
+air_attack_up	AIR ATTACK UP	HIGH	1	+7%	空中での攻撃力 +7%		MATCH
+air_attack_up	AIR ATTACK UP	HIGH	5	+35%	空中での攻撃力 +35%		MATCH
+air_attack_up	AIR ATTACK UP	HIGH	9	+63%	空中での攻撃力 +63%		MATCH
+shield	SHIELD	HIGH	1	最大1 | 回復22.5秒	Shieldの最大数 +1 / Shield回復の短縮(秒) +1.5	22.5	DIFF
+shield	SHIELD	HIGH	5	最大2 | 回復16.5秒	Shieldの最大数 +2 / Shield回復の短縮(秒) +7.5	16.5	DIFF
+shield	SHIELD	HIGH	9	最大3 | 回復10.5秒	Shieldの最大数 +3 / Shield回復の短縮(秒) +13.5	10.5	DIFF
+exp_up	EXP UP	HIGH	1	EXP ×1.20	獲得EXP +20%		MATCH
+exp_up	EXP UP	HIGH	5	EXP ×2.00	獲得EXP +100%		MATCH
+exp_up	EXP UP	HIGH	9	EXP ×2.80 (+180%は曲線の1:1区間)	獲得EXP +180%		MATCH
+vampire	VAMPIRE	MED	1	命中吸収1% | 撃破回復8%	命中時の吸収 +1% / 吸収確率 +8%		MATCH
+vampire	VAMPIRE	MED	5	命中吸収3% | 撃破回復24% (直線補間)	命中時の吸収 +3% / 吸収確率 +24%		MATCH
+vampire	VAMPIRE	MED	9	命中吸収5% | 撃破回復40%	命中時の吸収 +5% / 吸収確率 +40%		MATCH
+berserker	BERSERKER	HIGH	1	攻撃+6% | 攻撃速度+1% | 封印1	攻撃力 +6% / 攻撃速度 +1% / 封印するハート +1		MATCH
+berserker	BERSERKER	HIGH	5	攻撃+30% | +5% | 封印2	攻撃力 +30% / 攻撃速度 +5% / 封印するハート +2		MATCH
+berserker	BERSERKER	HIGH	9	攻撃+54% | +9% | 封印3	攻撃力 +54% / 攻撃速度 +9% / 封印するハート +3		MATCH
+heavy_armor	HEAVY ARMOR	HIGH	1	最大HP+1 | ジャンプ-3% | 軽減あり	最大HP(ハート) +1 / ハート2つ以上の被弾をハート1つ分軽く / ジャンプ力 -3%		MATCH
+heavy_armor	HEAVY ARMOR	HIGH	5	+3 | -15% | 軽減あり	最大HP(ハート) +3 / ハート2つ以上の被弾をハート1つ分軽く / ジャンプ力 -15%		MATCH
+heavy_armor	HEAVY ARMOR	HIGH	9	+5 | -27% | 軽減あり	最大HP(ハート) +5 / ハート2つ以上の被弾をハート1つ分軽く / ジャンプ力 -27%		MATCH
+greed	GREED	HIGH	1	速度+4% (104km/h) | 出現×1.08	移動速度 +4% / 敵の出現頻度 +8%		MATCH
+greed	GREED	HIGH	5	+20% (120km/h) | ×1.40	移動速度 +20% / 敵の出現頻度 +40%		MATCH
+greed	GREED	HIGH	9	+36% raw (曲線後133km/h) | ×1.72	移動速度 +36% / 敵の出現頻度 +72%		MATCH
+pathfinder	PATHFINDER	HIGH	1	距離EXP +20%	走行距離EXP +20%		MATCH
+pathfinder	PATHFINDER	HIGH	5	+100%	走行距離EXP +100%		MATCH
+pathfinder	PATHFINDER	HIGH	9	+180%	走行距離EXP +180%		MATCH
+more_enemies	MORE ENEMIES	HIGH	1	出現×1.10 | 撃破MILE×1.03	敵の出現頻度 +10% / 敵撃破・BONUSのMILE +3%		MATCH
+more_enemies	MORE ENEMIES	HIGH	5	×1.50 | ×1.15	敵の出現頻度 +50% / 敵撃破・BONUSのMILE +15%		MATCH
+more_enemies	MORE ENEMIES	HIGH	9	×1.90 | ×1.27	敵の出現頻度 +90% / 敵撃破・BONUSのMILE +27%		MATCH
+brake_attack	BRAKE ATTACK	HIGH	1	攻撃+7%	攻撃力 +7% / 前後攻撃後0.4秒間 移動速度-10%		MATCH
+brake_attack	BRAKE ATTACK	HIGH	5	+35%	攻撃力 +35% / 前後攻撃後0.4秒間 移動速度-10%		MATCH
+brake_attack	BRAKE ATTACK	HIGH	9	+63%	攻撃力 +63% / 前後攻撃後0.4秒間 移動速度-10%		MATCH
+first_strike	FIRST STRIKE	HIGH	1	初撃+10%	初撃 +10%		MATCH
+first_strike	FIRST STRIKE	HIGH	5	+50%	初撃 +50%		MATCH
+first_strike	FIRST STRIKE	HIGH	9	+90%	初撃 +90%		MATCH
+executioner	EXECUTIONER	HIGH	1	撃破MILE×1.15	敵撃破・BONUSのMILE +15%		MATCH
+executioner	EXECUTIONER	HIGH	5	×1.75	敵撃破・BONUSのMILE +75%		MATCH
+executioner	EXECUTIONER	HIGH	9	×2.35	敵撃破・BONUSのMILE +135%		MATCH
+treasure_hunter	TREASURE HUNTER	HIGH	1	宝+30% | ボス×1.10 | 距離+5%	宝・報酬のMILE +30% / ボス撃破MILE +10% / 走行距離MILE +5%		MATCH
+treasure_hunter	TREASURE HUNTER	HIGH	5	+150% | ×1.50 | +25%	宝・報酬のMILE +150% / ボス撃破MILE +50% / 走行距離MILE +25%		MATCH
+treasure_hunter	TREASURE HUNTER	HIGH	9	+270% | ×1.90 | +45%	宝・報酬のMILE +270% / ボス撃破MILE +90% / 走行距離MILE +45%		MATCH
+combo_plus	COMBO PLUS	HIGH	1	締め+7%	連続攻撃の締め +7%		MATCH
+combo_plus	COMBO PLUS	HIGH	5	+35%	連続攻撃の締め +35%		MATCH
+combo_plus	COMBO PLUS	HIGH	9	+63%	連続攻撃の締め +63%		MATCH
+mob_killer	MOB KILLER	HIGH	1	雑魚へ+5% | 撃破MILE×1.10	雑魚への攻撃力 +5% / 敵撃破・BONUSのMILE +10%		MATCH
+mob_killer	MOB KILLER	HIGH	5	+25% | ×1.50	雑魚への攻撃力 +25% / 敵撃破・BONUSのMILE +50%		MATCH
+mob_killer	MOB KILLER	HIGH	9	+45% | ×1.90	雑魚への攻撃力 +45% / 敵撃破・BONUSのMILE +90%		MATCH
+ground_fighter	GROUND FIGHTER	HIGH	1	地上+7%	地上での攻撃力 +7%		MATCH
+ground_fighter	GROUND FIGHTER	HIGH	5	+35%	地上での攻撃力 +35%		MATCH
+ground_fighter	GROUND FIGHTER	HIGH	9	+63%	地上での攻撃力 +63%		MATCH
+tough_enemies	TOUGH ENEMIES	HIGH	1	雑魚HP×1.15 | MILE×1.15 | 撃破EXP+5%	敵HP +15% / 敵撃破・BONUSのMILE +15% / 敵撃破EXP +5%		MATCH
+tough_enemies	TOUGH ENEMIES	HIGH	5	×1.75 | ×1.75 | +25%	敵HP +75% / 敵撃破・BONUSのMILE +75% / 敵撃破EXP +25%		MATCH
+tough_enemies	TOUGH ENEMIES	HIGH	9	×2.35 | ×2.35 | +45%	敵HP +135% / 敵撃破・BONUSのMILE +135% / 敵撃破EXP +45%		MATCH
+fast_enemies	FAST ENEMIES	HIGH	1	行動×1.04 | MILE×1.15 | EXP+5%	敵の行動速度 +4% / 敵撃破・BONUSのMILE +15% / 敵撃破EXP +5%		MATCH
+fast_enemies	FAST ENEMIES	HIGH	5	×1.20 | ×1.75 | +25%	敵の行動速度 +20% / 敵撃破・BONUSのMILE +75% / 敵撃破EXP +25%		MATCH
+fast_enemies	FAST ENEMIES	HIGH	9	×1.36 | ×2.35 | +45%	敵の行動速度 +36% / 敵撃破・BONUSのMILE +135% / 敵撃破EXP +45%		MATCH
+combo_edge	COMBO EDGE	HIGH	1	1ヒットごと+0.4% (10ヒットで+4%)	連続HITごとの攻撃力 +0.4%	1.0	DIFF
+combo_edge	COMBO EDGE	HIGH	5	+2% (最大+20%)	連続HITごとの攻撃力 +2%		MATCH
+combo_edge	COMBO EDGE	HIGH	9	+3.6% (最大+36%)	連続HITごとの攻撃力 +3.6%		MATCH
+piercing_blade	PIERCING BLADE	MED	1	飛び道具 貫通+1 | 近接の数/威力: 未規定	近接: 後方1体へ追加攻撃 威力8 / 飛び道具 貫通+1		MATCH
+piercing_blade	PIERCING BLADE	MED	5	貫通+2 | 未規定	近接: 後方2体へ追加攻撃 威力11 / 飛び道具 貫通+2		MATCH
+piercing_blade	PIERCING BLADE	MED	9	貫通+3 | 未規定	近接: 後方4体へ追加攻撃 威力14 / 飛び道具 貫通+3		MATCH
+shockwave	SHOCKWAVE	LOW	1	威力/範囲 未規定	衝撃波 威力6・幅1.9m(飛び道具は半径1.1m)		NO_SPEC
+shockwave	SHOCKWAVE	LOW	5	未規定	衝撃波 威力8・幅2.4m(飛び道具は半径1.4m)		NO_SPEC
+shockwave	SHOCKWAVE	LOW	9	未規定	衝撃波 威力11・幅2.9m(飛び道具は半径1.7m)		NO_SPEC
+aerial_blade	AERIAL BLADE	LOW	1	未規定	空中の追い斬り 威力7・半径1.5m		NO_SPEC
+aerial_blade	AERIAL BLADE	LOW	5	未規定	空中の追い斬り 威力10・半径1.7m		NO_SPEC
+aerial_blade	AERIAL BLADE	LOW	9	未規定	空中の追い斬り 威力13・半径1.9m		NO_SPEC
+counter	COUNTER	LOW	1	Shield1保証 | 反撃の威力 未規定	Shield で防いだ時の反撃 威力25・範囲3m / このカードだけでも Shield を1つ持てる		NO_SPEC
+counter	COUNTER	LOW	5	未規定	Shield で防いだ時の反撃 威力45・範囲3m / このカードだけでも Shield を1つ持てる		NO_SPEC
+counter	COUNTER	LOW	9	未規定	Shield で防いだ時の反撃 威力65・範囲3m / このカードだけでも Shield を1つ持てる		NO_SPEC
+last_stand	LAST STAND	HIGH	1	≤50%: +4% | ≤25%: 計+8%	HP50%以下の攻撃 +4% / HP25%以下の攻撃 +4%	8.0	DIFF
+last_stand	LAST STAND	HIGH	5	+20% | 計+40%	HP50%以下の攻撃 +20% / HP25%以下の攻撃 +20%	40.0	DIFF
+last_stand	LAST STAND	HIGH	9	+36% | 計+72%	HP50%以下の攻撃 +36% / HP25%以下の攻撃 +36%	72.0	DIFF
+overheal	OVERHEAL	MED	1	回復+1ハート	回復量(ハート) +1 / 満タンで溢れた回復は Shield 1つに(最大数+1まで)		MATCH
+overheal	OVERHEAL	MED	5	+2ハート (段の境界は未記載。3Lvごとと推定)	回復量(ハート) +2 / 満タンで溢れた回復は Shield 1つに(最大数+1まで)		MATCH
+overheal	OVERHEAL	MED	9	回復+3ハート	回復量(ハート) +3 / 満タンで溢れた回復は Shield 1つに(最大数+1まで)		MATCH
+blood_rush	BLOOD RUSH	MED	1	≤50%攻撃+8% | ≤25%吸収+5%	HP50%以下の攻撃 +8% / HP25%以下の吸収確率 +5%		MATCH
+blood_rush	BLOOD RUSH	MED	5	+40% | +25%	HP50%以下の攻撃 +40% / HP25%以下の吸収確率 +25%		MATCH
+blood_rush	BLOOD RUSH	MED	9	+72% | +45%	HP50%以下の攻撃 +72% / HP25%以下の吸収確率 +45%		MATCH
+predator	PREDATOR	MED	1	吸収確率+4%	吸収確率 +4% / ボス命中時にも撃破時の1/4の確率で回復・ボスへの命中による吸収量2倍		MATCH
+predator	PREDATOR	MED	5	+20% (直線補間)	吸収確率 +20% / ボス命中時にも撃破時の1/4の確率で回復・ボスへの命中による吸収量2倍		MATCH
+predator	PREDATOR	MED	9	+36%	吸収確率 +36% / ボス命中時にも撃破時の1/4の確率で回復・ボスへの命中による吸収量2倍		MATCH
+glass_cannon	GLASS CANNON	HIGH	1	攻撃+9% | 封印1	攻撃力 +9% / 封印するハート +1		MATCH
+glass_cannon	GLASS CANNON	HIGH	5	+45% | 封印3	攻撃力 +45% / 封印するハート +3		MATCH
+glass_cannon	GLASS CANNON	HIGH	9	+81% raw(A枠後80.5%) | 封印5 (V3実測は最大HP下限で4)	攻撃力 +81% / 封印するハート +5		MATCH
+iron_will	IRON WILL	HIGH	1	満HP時+5% | 最大HP+1	満HPの攻撃 +5% / 最大HP(ハート) +1		MATCH
+iron_will	IRON WILL	HIGH	5	+25% | +2	満HPの攻撃 +25% / 最大HP(ハート) +2		MATCH
+iron_will	IRON WILL	HIGH	9	+45% | +3	満HPの攻撃 +45% / 最大HP(ハート) +3		MATCH
+long_haul	LONG HAUL	HIGH	1	EXP×1.15 | 最大HP+1	獲得EXP +15% / 最大HP(ハート) +1		MATCH
+long_haul	LONG HAUL	HIGH	5	×1.75 | +2	獲得EXP +75% / 最大HP(ハート) +2		MATCH
+long_haul	LONG HAUL	HIGH	9	×2.35 raw | +3	獲得EXP +135% / 最大HP(ハート) +3		MATCH
+boss_killer	BOSS KILLER	HIGH	1	ボスへ+8%	ボスへの攻撃 +8%		MATCH
+boss_killer	BOSS KILLER	HIGH	5	+40%	ボスへの攻撃 +40%		MATCH
+boss_killer	BOSS KILLER	HIGH	9	+72%	ボスへの攻撃 +72%		MATCH
+adrenaline	ADRENALINE	HIGH	1	≤50%: +3% | ≤25%: +6%	HP50%以下の攻撃速度 +3%	25.0 6.0	DIFF
+adrenaline	ADRENALINE	HIGH	5	+15% | +30%	HP50%以下の攻撃速度 +15%	30.0	DIFF
+adrenaline	ADRENALINE	HIGH	9	+27% | +54%	HP50%以下の攻撃速度 +27%	54.0	DIFF
+sky_runner	SKY RUNNER	HIGH	1	ジャンプ×1.02 | 空中+3%	空中での攻撃力 +3% / ジャンプ力 +2%		MATCH
+sky_runner	SKY RUNNER	HIGH	5	×1.10 | +15%	空中での攻撃力 +15% / ジャンプ力 +10%		MATCH
+sky_runner	SKY RUNNER	HIGH	9	×1.18 | +27%	空中での攻撃力 +27% / ジャンプ力 +18%		MATCH
+monster_rush	MONSTER RUSH	HIGH	1	出現×1.10 | EXP×1.15	敵の出現頻度 +10% / 獲得EXP +15%		MATCH
+monster_rush	MONSTER RUSH	HIGH	5	×1.50 | ×1.75	敵の出現頻度 +50% / 獲得EXP +75%		MATCH
+monster_rush	MONSTER RUSH	HIGH	9	×1.90 | ×2.35	敵の出現頻度 +90% / 獲得EXP +135%		MATCH
+elite_enemies	ELITE ENEMIES	HIGH	1	精鋭4% | 撃破MILE×1.30	精鋭の出現率 +4% / 敵撃破・BONUSのMILE +30%		MATCH
+elite_enemies	ELITE ENEMIES	HIGH	5	20% | ×2.50	精鋭の出現率 +20% / 敵撃破・BONUSのMILE +150%		MATCH
+elite_enemies	ELITE ENEMIES	HIGH	9	36% | ×3.70	精鋭の出現率 +36% / 敵撃破・BONUSのMILE +270%		MATCH
+horde	HORDE	HIGH	1	出現×1.15 | MILE×1.05 | EXP+5%	敵の出現頻度 +15% / 敵撃破・BONUSのMILE +5% / 敵撃破EXP +5%		MATCH
+horde	HORDE	HIGH	5	×1.75 | ×1.25 | +25%	敵の出現頻度 +75% / 敵撃破・BONUSのMILE +25% / 敵撃破EXP +25%		MATCH
+horde	HORDE	HIGH	9	×2.35 raw(上限×2.0) | ×1.45 | +45%	敵の出現頻度 +135% / 敵撃破・BONUSのMILE +45% / 敵撃破EXP +45%		MATCH
+boss_challenge	BOSS CHALLENGE	HIGH	1	ボスHP×1.10 | ボスMILE×1.40	ボスHP +10% / ボス撃破MILE +40%		MATCH
+boss_challenge	BOSS CHALLENGE	HIGH	5	×1.50 | ×3.00	ボスHP +50% / ボス撃破MILE +200%		MATCH
+boss_challenge	BOSS CHALLENGE	HIGH	9	×1.90 | ×4.60	ボスHP +90% / ボス撃破MILE +360%		MATCH
+momentum	MOMENTUM	HIGH	1	150km/hで+4%	150km/hでの攻撃 +4%		MATCH
+momentum	MOMENTUM	HIGH	5	+20%	150km/hでの攻撃 +20%		MATCH
+momentum	MOMENTUM	HIGH	9	+36% (V3実測: 125km/h +18% / 175km/h +41%)	150km/hでの攻撃 +36%		MATCH
+second_wind	SECOND WIND	HIGH	1	回復1ハート | CD 10,000m	被弾でHP30%以下 → ハート1回復・再発動まで10,000m		MATCH
+second_wind	SECOND WIND	HIGH	5	2ハート | CD 8,000m	被弾でHP30%以下 → ハート2回復・再発動まで8,000m		MATCH
+second_wind	SECOND WIND	HIGH	9	3ハート | CD 6,000m	被弾でHP30%以下 → ハート3回復・再発動まで6,000m		MATCH
+chain_explosion	CHAIN EXPLOSION	LOW	1	威力/範囲 未規定	撃破時の爆発 威力9・半径1.7m(連鎖は3段まで)		NO_SPEC
+chain_explosion	CHAIN EXPLOSION	LOW	5	未規定	撃破時の爆発 威力14・半径2m(連鎖は3段まで)		NO_SPEC
+chain_explosion	CHAIN EXPLOSION	LOW	9	未規定	撃破時の爆発 威力19・半径2.3m(連鎖は3段まで)		NO_SPEC
+thunder_strike	THUNDER STRIKE	MED	1	確率8% | 威力9 | 13回ごと	落雷確率 +8% / 落雷の威力 +9 / 命中13回ごとに必ず落雷		MATCH
+thunder_strike	THUNDER STRIKE	MED	5	16% | 15 | 9回ごと (直線補間)	落雷確率 +16% / 落雷の威力 +15 / 命中9回ごとに必ず落雷		MATCH
+thunder_strike	THUNDER STRIKE	MED	9	24% | 21 | 5回ごと	落雷確率 +24% / 落雷の威力 +21 / 命中5回ごとに必ず落雷		MATCH
+level_break	LEVEL BREAK	HIGH	1	EXP×1.30	獲得EXP +30%		MATCH
+level_break	LEVEL BREAK	HIGH	5	×2.50	獲得EXP +150%		MATCH
+level_break	LEVEL BREAK	HIGH	9	×3.70 raw (+270%→曲線後+225%)	獲得EXP +270%		MATCH
+double_attack	DOUBLE ATTACK	HIGH	1	追加の1撃 3%	追加攻撃の確率 +3%	1.0	DIFF
+double_attack	DOUBLE ATTACK	HIGH	5	15%	追加攻撃の確率 +15%		MATCH
+double_attack	DOUBLE ATTACK	HIGH	9	27%	追加攻撃の確率 +27%		MATCH
+sonic_blade	SONIC BLADE	MED	1	最大到達8.2m	飛ぶ斬撃 威力6・基本飛距離3.2m(速度で延長)	8.2	DIFF
+sonic_blade	SONIC BLADE	MED	5	9.0m	飛ぶ斬撃 威力8・基本飛距離4m(速度で延長)	9.0	DIFF
+sonic_blade	SONIC BLADE	MED	9	9.8m (V3実測 150km/hで9.8m)	飛ぶ斬撃 威力10・基本飛距離4.8m(速度で延長)	9.8	DIFF
+giant_slayer	GIANT SLAYER	HIGH	1	攻撃+9% | 攻撃速度×0.97	攻撃力 +9% / 攻撃速度 -3%		MATCH
+giant_slayer	GIANT SLAYER	HIGH	5	+45% | ×0.85	攻撃力 +45% / 攻撃速度 -15%		MATCH
+giant_slayer	GIANT SLAYER	HIGH	9	+81% raw(A枠後80.5%) | ×0.73	攻撃力 +81% / 攻撃速度 -27%		MATCH
+rapid_edge	RAPID EDGE	HIGH	1	主攻撃×1.05	前攻撃・後攻撃の速度 +5%		MATCH
+rapid_edge	RAPID EDGE	HIGH	5	×1.25	前攻撃・後攻撃の速度 +25%		MATCH
+rapid_edge	RAPID EDGE	HIGH	9	+45% raw(曲線後×1.375)	前攻撃・後攻撃の速度 +45%		MATCH
+long_blade	LONG BLADE	HIGH	1	×1.05	攻撃範囲 +5%		MATCH
+long_blade	LONG BLADE	HIGH	5	×1.25	攻撃範囲 +25%		MATCH
+long_blade	LONG BLADE	HIGH	9	+45% raw(曲線後×1.375)	攻撃範囲 +45%		MATCH
+sky_master	SKY MASTER	HIGH	1	空中+4% | 取り戻し1回	空中での攻撃力 +4% / 空中攻撃命中でジャンプ回復(着地まで1回)	1.0	DIFF
+sky_master	SKY MASTER	HIGH	5	+20% | 2回	空中での攻撃力 +20% / 空中攻撃命中でジャンプ回復(着地まで2回)	2.0	DIFF
+sky_master	SKY MASTER	HIGH	9	+36% | 3回	空中での攻撃力 +36% / 空中攻撃命中でジャンプ回復(着地まで3回)	3.0	DIFF
+fortress	FORTRESS	HIGH	1	最大HP+1 | のけぞり-5% | 速度-3% (97km/h)	最大HP(ハート) +1 / のけぞりの軽減 +5% / 移動速度 -3%		MATCH
+fortress	FORTRESS	HIGH	5	+5 | -25% | -15% (85km/h)	最大HP(ハート) +5 / のけぞりの軽減 +25% / 移動速度 -15%		MATCH
+fortress	FORTRESS	HIGH	9	+9 | -45% | -27% (73km/h)	最大HP(ハート) +9 / のけぞりの軽減 +45% / 移動速度 -27%		MATCH
+perfect_guard	PERFECT GUARD	HIGH	1	無敵0.5秒	Shield で防いだ後の無敵 0.5秒 / このカードだけでも Shield を1つ持てる		MATCH
+perfect_guard	PERFECT GUARD	HIGH	5	0.9秒	Shield で防いだ後の無敵 0.9秒 / このカードだけでも Shield を1つ持てる		MATCH
+perfect_guard	PERFECT GUARD	HIGH	9	1.3秒	Shield で防いだ後の無敵 1.3秒 / このカードだけでも Shield を1つ持てる		MATCH
+experience_burst	EXPERIENCE BURST	HIGH	1	撃破EXP+80%	敵撃破EXP +80%		MATCH
+experience_burst	EXPERIENCE BURST	HIGH	5	+400%	敵撃破EXP +400%		MATCH
+experience_burst	EXPERIENCE BURST	HIGH	9	+720% raw(曲線後 約+369%)	敵撃破EXP +720%		MATCH
+blood_blade	BLOOD BLADE	MED	1	出血15% | 基礎5/秒 | 吸収10% | 満HP+2%	出血確率 +15% / 出血の威力 +5 / 出血の吸収 +10% / HP満タンの時 出血の確率×2 / 満HPの攻撃 +2%		MATCH
+blood_blade	BLOOD BLADE	MED	5	31% | 9/秒 | 18% | +10% (直線補間)	出血確率 +31% / 出血の威力 +9 / 出血の吸収 +18% / HP満タンの時 出血の確率×2 / 満HPの攻撃 +10%		MATCH
+blood_blade	BLOOD BLADE	MED	9	47% | 13/秒 | 26% | +18%	出血確率 +47% / 出血の威力 +13 / 出血の吸収 +26% / HP満タンの時 出血の確率×2 / 満HPの攻撃 +18%		MATCH
+berserk_drive	BERSERK DRIVE	HIGH	1	≤50%: 攻撃+5% 速度+2% | ≤25%: 攻撃計+10% 速度+4%	HP50%以下の攻撃 +5% / HP25%以下の攻撃 +5% / HP50%以下の攻撃速度 +2%	10.0 4.0	DIFF
+berserk_drive	BERSERK DRIVE	HIGH	5	+25%/+10% | 計+50%/+20%	HP50%以下の攻撃 +25% / HP25%以下の攻撃 +25% / HP50%以下の攻撃速度 +10%	20.0	DIFF
+berserk_drive	BERSERK DRIVE	HIGH	9	+45%/+18% | 計+90%/+36%	HP50%以下の攻撃 +45% / HP25%以下の攻撃 +45% / HP50%以下の攻撃速度 +18%	90.0 36.0	DIFF
+heavy_impact	HEAVY IMPACT	HIGH	1	下/叩きつけ+10% | 締め+3%	下攻撃・叩きつけ +10% / 連続攻撃の締め +3%		MATCH
+heavy_impact	HEAVY IMPACT	HIGH	5	+50% | +15%	下攻撃・叩きつけ +50% / 連続攻撃の締め +15%		MATCH
+heavy_impact	HEAVY IMPACT	HIGH	9	+90% | +27%	下攻撃・叩きつけ +90% / 連続攻撃の締め +27%		MATCH
+air_dominion	AIR DOMINION	HIGH	1	空中+3% | 連続+1%/回(最大+4%)	空中での攻撃力 +3% / 着地まで空中で当てるごとの攻撃力 +1%		MATCH
+air_dominion	AIR DOMINION	HIGH	5	+15% | +5%/回(最大+20%)	空中での攻撃力 +15% / 着地まで空中で当てるごとの攻撃力 +5%		MATCH
+air_dominion	AIR DOMINION	HIGH	9	+27% | +9%/回(最大+36%)	空中での攻撃力 +27% / 着地まで空中で当てるごとの攻撃力 +9%		MATCH
+combo_master	COMBO MASTER	LOW	1	未規定	連続攻撃の締めの衝撃 威力12・幅2.3m		NO_SPEC
+combo_master	COMBO MASTER	LOW	5	未規定	連続攻撃の締めの衝撃 威力18・幅2.7m		NO_SPEC
+combo_master	COMBO MASTER	LOW	9	未規定	連続攻撃の締めの衝撃 威力24・幅3.1m		NO_SPEC
+high_voltage	HIGH VOLTAGE	MED	1	倍率+6% | 確率3% | 停止0.17秒 | 威力2.3	落雷ダメージ倍率 +6% / 落雷確率 +3% / 落雷の停止(秒) +0.17 / 落雷の威力 +2.3		MATCH
+high_voltage	HIGH VOLTAGE	MED	5	+30% | 7% | 0.25秒 | 3.5 (直線補間)	落雷ダメージ倍率 +30% / 落雷確率 +7% / 落雷の停止(秒) +0.25 / 落雷の威力 +3.5		MATCH
+high_voltage	HIGH VOLTAGE	MED	9	+54% | 11% | 0.33秒 | 4.7	落雷ダメージ倍率 +54% / 落雷確率 +11% / 落雷の停止(秒) +0.33 / 落雷の威力 +4.7		MATCH
+overdrive	OVERDRIVE	HIGH	1	発動3.0秒 | 攻撃+3% | 攻撃速度+2% | 速度+2% (102km/h)	OVERDRIVE中の攻撃 +3% / OVERDRIVE中の攻撃速度 +2% / 移動速度 +2% / 115km/h以上を維持 → OVERDRIVE発動まで3秒		MATCH
+overdrive	OVERDRIVE	HIGH	5	2.4秒 | +15% | +10% | +10% (110km/h)	OVERDRIVE中の攻撃 +15% / OVERDRIVE中の攻撃速度 +10% / 移動速度 +10% / 115km/h以上を維持 → OVERDRIVE発動まで2.4秒		MATCH
+overdrive	OVERDRIVE	HIGH	9	1.8秒 | +27% | +18% | +18% (118km/h)	OVERDRIVE中の攻撃 +27% / OVERDRIVE中の攻撃速度 +18% / 移動速度 +18% / 115km/h以上を維持 → OVERDRIVE発動まで1.8秒		MATCH
+reverse_gear	REVERSE GEAR	HIGH	1	攻撃+8% | 速度-3% (97km/h)	攻撃力 +8% / 移動速度 -3%		MATCH
+reverse_gear	REVERSE GEAR	HIGH	5	+40% | -15% (85km/h)	攻撃力 +40% / 移動速度 -15%		MATCH
+reverse_gear	REVERSE GEAR	HIGH	9	+72% | -27% (73km/h)	攻撃力 +72% / 移動速度 -27%		MATCH
+heart_breaker	HEART BREAKER	HIGH	1	攻撃+4% | 封印1つごと+0.6% | 封印1	攻撃力 +4% / 封印1つごとの攻撃 +0.6% / 封印するハート +1		MATCH
+heart_breaker	HEART BREAKER	HIGH	5	+20% | +3% | 封印2	攻撃力 +20% / 封印1つごとの攻撃 +3% / 封印するハート +2		MATCH
+heart_breaker	HEART BREAKER	HIGH	9	+36% | +5.4% | 封印3	攻撃力 +36% / 封印1つごとの攻撃 +5.4% / 封印するハート +3		MATCH
+exp_converter	EXP CONVERTER	HIGH	1	EXP×0.90 | 撃破MILE×1.30	敵撃破・BONUSのMILE +30% / 獲得EXP -10%		MATCH
+exp_converter	EXP CONVERTER	HIGH	5	×0.50 | ×2.50	敵撃破・BONUSのMILE +150% / 獲得EXP -50%		MATCH
+exp_converter	EXP CONVERTER	HIGH	9	×0.25(下限) | ×3.70	敵撃破・BONUSのMILE +270% / 獲得EXP -90%	0.25	DIFF
+ground_zero	GROUND ZERO	HIGH	1	地上+11% | 空中-5%	地上での攻撃力 +11% / 空中での攻撃力 -5%		MATCH
+ground_zero	GROUND ZERO	HIGH	5	+55% | -25%	地上での攻撃力 +55% / 空中での攻撃力 -25%		MATCH
+ground_zero	GROUND ZERO	HIGH	9	+99% | -45%	地上での攻撃力 +99% / 空中での攻撃力 -45%		MATCH
+skybound	SKYBOUND	HIGH	1	空中+11% | 地上-5%	空中での攻撃力 +11% / 地上での攻撃力 -5%		MATCH
+skybound	SKYBOUND	HIGH	5	+55% | -25%	空中での攻撃力 +55% / 地上での攻撃力 -25%		MATCH
+skybound	SKYBOUND	HIGH	9	+99% | -45%	空中での攻撃力 +99% / 地上での攻撃力 -45%		MATCH
+flame_blade	FLAME BLADE	MED	1	炎上確率20% | 基礎6/秒	炎上確率 +20% / 炎上の基礎威力 +6		MATCH
+flame_blade	FLAME BLADE	MED	5	36% | 12/秒 (直線補間)	炎上確率 +36% / 炎上の基礎威力 +12		MATCH
+flame_blade	FLAME BLADE	MED	9	52% | 18/秒	炎上確率 +52% / 炎上の基礎威力 +18		MATCH
+frost_edge	FROST EDGE	MED	1	冷え20% | 減速27.5% | 時間+0.1秒	冷えの確率 +20% / 冷えによる減速 +27.5% / 冷気の時間 +0.1		MATCH
+frost_edge	FROST EDGE	MED	5	36% | 37.5% | +0.5秒 (直線補間)	冷えの確率 +36% / 冷えによる減速 +37.5% / 冷気の時間 +0.5		MATCH
+frost_edge	FROST EDGE	MED	9	52% | 47.5% | +0.9秒	冷えの確率 +52% / 冷えによる減速 +47.5% / 冷気の時間 +0.9		MATCH
+wind_cutter	WIND CUTTER	MED	1	風刃12% | 威力9 | 範囲+1%	風刃確率 +12% / 風刃の威力 +9 / 攻撃範囲 +1%		MATCH
+wind_cutter	WIND CUTTER	MED	5	24% | 13 | +5% (直線補間)	風刃確率 +24% / 風刃の威力 +13 / 攻撃範囲 +5%		MATCH
+wind_cutter	WIND CUTTER	MED	9	36% | 17 | +9%	風刃確率 +36% / 風刃の威力 +17 / 攻撃範囲 +9%		MATCH
+hell_mode	HELL MODE	HIGH	1	HP×1.12 | 行動×1.04 | 出現×1.08 | MILE×1.50 | ボスMILE×1.30	敵撃破・BONUSのMILE +50% / 敵HP +12% / 敵の行動速度 +4% / 敵の出現頻度 +8% / ボス撃破MILE +30%		MATCH
+hell_mode	HELL MODE	HIGH	5	×1.60 | ×1.20 | ×1.40 | ×3.50 | ×2.50	敵撃破・BONUSのMILE +250% / 敵HP +60% / 敵の行動速度 +20% / 敵の出現頻度 +40% / ボス撃破MILE +150%		MATCH
+hell_mode	HELL MODE	HIGH	9	×2.08 | ×1.36 | ×1.72 | ×5.50 | ×3.70	敵撃破・BONUSのMILE +450% / 敵HP +108% / 敵の行動速度 +36% / 敵の出現頻度 +72% / ボス撃破MILE +270%		MATCH
+boss_rush	BOSS RUSH	HIGH	1	追加確率8% | ボスMILE×1.50	ボス撃破MILE +50% / ボスがもう1体加わる確率 8%		MATCH
+boss_rush	BOSS RUSH	HIGH	5	40% | ×3.50	ボス撃破MILE +250% / ボスがもう1体加わる確率 40%		MATCH
+boss_rush	BOSS RUSH	HIGH	9	72% | ×5.50	ボス撃破MILE +450% / ボスがもう1体加わる確率 72%		MATCH
+wanted	WANTED	HIGH	1	間隔3,000m | 賞金90 | 撃破MILE×1.35	敵撃破・BONUSのMILE +35% / 賞金首 3,000mごと・HP×3.3・撃破で90 MILE		MATCH
+wanted	WANTED	HIGH	5	2,400m | 210 | ×2.75	敵撃破・BONUSのMILE +175% / 賞金首 2,400mごと・HP×4.5・撃破で210 MILE		MATCH
+wanted	WANTED	HIGH	9	1,800m | 330 | ×4.15	敵撃破・BONUSのMILE +315% / 賞金首 1,800mごと・HP×5.7・撃破で330 MILE		MATCH
+phoenix	PHOENIX	HIGH	1	復活HP1ハート | 無敵2秒	復活時のHP ハート1(2秒無敵)	2.0	DIFF
+phoenix	PHOENIX	HIGH	5	3ハート	復活時のHP ハート3(2秒無敵)		MATCH
+phoenix	PHOENIX	HIGH	9	5ハート	復活時のHP ハート5(2秒無敵)		MATCH
+ultimate	ALMIGHTY	HIGH	1	攻撃+3% | 最大HP+1 | 速度+2% (102km/h)	攻撃力 +3% / 最大HP(ハート) +1 / 移動速度 +2%		MATCH
+ultimate	ALMIGHTY	HIGH	5	+15% | +3 | +10% (110km/h)	攻撃力 +15% / 最大HP(ハート) +3 / 移動速度 +10%		MATCH
+ultimate	ALMIGHTY	HIGH	9	+27% | +5 | +18% (118km/h)	攻撃力 +27% / 最大HP(ハート) +5 / 移動速度 +18%		MATCH
+one_more_mile	ONE MORE MILE	HIGH	1	MILE×1.50 | ボスMILE×1.50 | EXP×1.20	敵撃破・BONUSのMILE +50% / ボス撃破MILE +50% / 獲得EXP +20%		MATCH
+one_more_mile	ONE MORE MILE	HIGH	5	×3.50 | ×3.50 | ×2.00	敵撃破・BONUSのMILE +250% / ボス撃破MILE +250% / 獲得EXP +100%		MATCH
+one_more_mile	ONE MORE MILE	HIGH	9	×5.50 | ×5.50 | ×2.80	敵撃破・BONUSのMILE +450% / ボス撃破MILE +450% / 獲得EXP +180%		MATCH
+deaths_contract	DEATH'S CONTRACT	HIGH	1	攻撃+12% | 封印1	攻撃力 +12% / 封印するハート +1		MATCH
+deaths_contract	DEATH'S CONTRACT	HIGH	5	+60% | 封印3	攻撃力 +60% / 封印するハート +3		MATCH
+deaths_contract	DEATH'S CONTRACT	HIGH	9	+108% raw(A枠後+94%) | 封印5	攻撃力 +108% / 封印するハート +5		MATCH
+no_turning_back	NO TURNING BACK	HIGH	1	速度+5% (105km/h) | 出現×1.10	移動速度 +5% / 敵の出現頻度 +10%		MATCH
+no_turning_back	NO TURNING BACK	HIGH	5	+25% (125km/h) | ×1.50	移動速度 +25% / 敵の出現頻度 +50%		MATCH
+no_turning_back	NO TURNING BACK	HIGH	9	+45% raw(137.5km/h) | ×1.90	移動速度 +45% / 敵の出現頻度 +90%		MATCH
+the_long_road	THE LONG ROAD	HIGH	1	EXP×1.40 | 最大HP+1	獲得EXP +40% / 最大HP(ハート) +1		MATCH
+the_long_road	THE LONG ROAD	HIGH	5	×3.00 | +3	獲得EXP +200% / 最大HP(ハート) +3		MATCH
+the_long_road	THE LONG ROAD	HIGH	9	×4.60 raw(+360%→曲線後+270%) | +5	獲得EXP +360% / 最大HP(ハート) +5		MATCH
+pandemonium	PANDEMONIUM	MED	1	MILE×1.60 | ボスMILE×1.60 | 出現×1.12 | 雑魚HP×1.15 | ボスHP×1.10 | 行動×1.05 | 精鋭2%	敵撃破・BONUSのMILE +60% / ボス撃破MILE +60% / 敵HP +15% / 敵の行動速度 +5% / 敵の出現頻度 +12% / ボスHP +10% / 精鋭の出現率 +2%		MATCH
+pandemonium	PANDEMONIUM	MED	5	×4.00 | ×4.00 | ×1.60 | ×1.75 | ×1.50 | ×1.25 | 10%	敵撃破・BONUSのMILE +300% / ボス撃破MILE +300% / 敵HP +75% / 敵の行動速度 +25% / 敵の出現頻度 +60% / ボスHP +50% / 精鋭の出現率 +10%		MATCH
+pandemonium	PANDEMONIUM	MED	9	×6.40 | ×6.40 | ×2.08 raw(上限×2.0) | ×2.35 | ×1.90 | ×1.45 | 18%	敵撃破・BONUSのMILE +540% / ボス撃破MILE +540% / 敵HP +135% / 敵の行動速度 +45% / 敵の出現頻度 +108% / ボスHP +90% / 精鋭の出現率 +18%		MATCH
+ground_breaker	GROUND BREAKER	LOW	1	地上+2% | 衝撃波 未規定	地上の衝撃波 威力7・長さ5.4m / 地上での攻撃力 +2%		NO_SPEC
+ground_breaker	GROUND BREAKER	LOW	5	+10% | 未規定	地上の衝撃波 威力11・長さ7m / 地上での攻撃力 +10%		NO_SPEC
+ground_breaker	GROUND BREAKER	LOW	9	+18% | 未規定	地上の衝撃波 威力15・長さ8.6m / 地上での攻撃力 +18%		NO_SPEC
+flame_counter	FLAME COUNTER	MED	1	反撃24 | 炎上5/秒	Shield で防いだ時の炎の反撃 威力24・炎上 毎秒5 / このカードだけでも Shield を1つ持てる		MATCH
+flame_counter	FLAME COUNTER	MED	5	40 | 9/秒 (直線補間)	Shield で防いだ時の炎の反撃 威力40・炎上 毎秒9 / このカードだけでも Shield を1つ持てる		MATCH
+flame_counter	FLAME COUNTER	MED	9	56 | 13/秒	Shield で防いだ時の炎の反撃 威力56・炎上 毎秒13 / このカードだけでも Shield を1つ持てる		MATCH
+combo_rush	COMBO RUSH	HIGH	1	連撃中+6% | 主攻撃速度×1.02	連撃中 +6% / 前攻撃・後攻撃の速度 +2%		MATCH
+combo_rush	COMBO RUSH	HIGH	5	+30% | ×1.10	連撃中 +30% / 前攻撃・後攻撃の速度 +10%		MATCH
+combo_rush	COMBO RUSH	HIGH	9	+54% | ×1.18	連撃中 +54% / 前攻撃・後攻撃の速度 +18%		MATCH
+air_strike	AIR STRIKE	HIGH	1	空中の敵へ+8%	空中の敵への攻撃 +8%		MATCH
+air_strike	AIR STRIKE	HIGH	5	+40%	空中の敵への攻撃 +40%		MATCH
+air_strike	AIR STRIKE	HIGH	9	+72%	空中の敵への攻撃 +72%		MATCH
+last_chance	LAST CHANCE	HIGH	1	無敵1.15秒	被弾でハート1つ以下 → 無敵1.15秒		MATCH
+last_chance	LAST CHANCE	HIGH	5	1.75秒	被弾でハート1つ以下 → 無敵1.75秒		MATCH
+last_chance	LAST CHANCE	HIGH	9	2.35秒	被弾でハート1つ以下 → 無敵2.35秒		MATCH
+close_call	CLOSE CALL	HIGH	1	速度+2% (102km/h) | 無敵+0.05秒	移動速度 +2% / 被弾後の無敵(秒) +0.05		MATCH
+close_call	CLOSE CALL	HIGH	5	+10% (110km/h) | +0.25秒	移動速度 +10% / 被弾後の無敵(秒) +0.25		MATCH
+close_call	CLOSE CALL	HIGH	9	+18% (118km/h) | +0.45秒	移動速度 +18% / 被弾後の無敵(秒) +0.45		MATCH
+hunter	HUNTER	HIGH	1	踏み込み+4% | 接近+3%	ボス戦 踏み込み+4%・6m超のボスへの接近速度+3%		MATCH
+hunter	HUNTER	HIGH	5	+20% | +15%	ボス戦 踏み込み+20%・6m超のボスへの接近速度+15%		MATCH
+hunter	HUNTER	HIGH	9	+36% | +27%	ボス戦 踏み込み+36%・6m超のボスへの接近速度+27%		MATCH
+burning_soul	BURNING SOUL	MED	1	威力+8% | 時間+0.25秒 | 確率8% | 基礎4	炎上の基礎威力 +8% / 炎上の時間 +0.25 / 炎上確率 +8% / 炎上の基礎威力 +4		MATCH
+burning_soul	BURNING SOUL	MED	5	+40% | +1.25秒 | 16% | 6 (直線補間)	炎上の基礎威力 +40% / 炎上の時間 +1.25 / 炎上確率 +16% / 炎上の基礎威力 +6		MATCH
+burning_soul	BURNING SOUL	MED	9	+72% | +2.25秒 | 24% | 8	炎上の基礎威力 +72% / 炎上の時間 +2.25 / 炎上確率 +24% / 炎上の基礎威力 +8		MATCH
+inferno	INFERNO	HIGH	1	延焼10.5(表11)・半径2.32m・2段 | 確率8% | 基礎4	炎上中の敵を撃破 → 延焼 威力11・半径2.3m / 炎上確率 +8% / 炎上の基礎威力 +4	10.5 2.0	DIFF
+inferno	INFERNO	HIGH	5	延焼20.5・半径2.8m・3段 | 16% | 8 (直線補間)	炎上中の敵を撃破 → 延焼 威力21・半径2.8m / 炎上確率 +16% / 炎上の基礎威力 +8	20.5 3.0	DIFF
+inferno	INFERNO	HIGH	9	延焼30.5(表31)・半径3.28m・4段 | 24% | 12	炎上中の敵を撃破 → 延焼 威力31・半径3.3m / 炎上確率 +24% / 炎上の基礎威力 +12	30.5 4.0	DIFF
+ice_prison	ICE PRISON	MED	1	回数-1 | 凍結+0.08秒 | 冷え8% | 冷気+0.15秒	凍結に必要な回数の減少 +1 / 凍結の時間 +0.08 / 冷えの確率 +8% / 冷えによる減速 +20% / 冷気の時間 +0.15		MATCH
+ice_prison	ICE PRISON	MED	5	-2 | +0.40秒 | 16% | +0.75秒	凍結に必要な回数の減少 +2 / 凍結の時間 +0.4 / 冷えの確率 +16% / 冷えによる減速 +20% / 冷気の時間 +0.75		MATCH
+ice_prison	ICE PRISON	MED	9	-3 | +0.72秒 | 24% | +1.35秒	凍結に必要な回数の減少 +3 / 凍結の時間 +0.72 / 冷えの確率 +24% / 冷えによる減速 +20% / 冷気の時間 +1.35		MATCH
+absolute_zero	ABSOLUTE ZERO	HIGH	1	攻撃+3% | 砕け16 | BREAK+6% | 凍結+0.06秒 | 冷え8%	冷えた/凍結した敵への攻撃+3%・凍結時の砕け 威力16 / 冷え・凍結中のボスへのBREAK蓄積量 +6% / 凍結の時間 +0.06 / 凍結に必要な回数の減少 +1 / 冷えの確率 +8% / 冷えによる減速 +20%		MATCH
+absolute_zero	ABSOLUTE ZERO	HIGH	5	+15% | 32 | +30% | +0.30秒 | 16%	冷えた/凍結した敵への攻撃+15%・凍結時の砕け 威力32 / 冷え・凍結中のボスへのBREAK蓄積量 +30% / 凍結の時間 +0.3 / 凍結に必要な回数の減少 +1 / 冷えの確率 +16% / 冷えによる減速 +20%		MATCH
+absolute_zero	ABSOLUTE ZERO	HIGH	9	+27% | 48 | +54% | +0.54秒 | 24%	冷えた/凍結した敵への攻撃+27%・凍結時の砕け 威力48 / 冷え・凍結中のボスへのBREAK蓄積量 +54% / 凍結の時間 +0.54 / 凍結に必要な回数の減少 +1 / 冷えの確率 +24% / 冷えによる減速 +20%		MATCH
+chain_lightning	CHAIN LIGHTNING	MED	1	連鎖1 | 距離+0.2m | 確率5% | 威力3.3	連鎖数 +1 / 連鎖の距離 +0.2 / 落雷確率 +5% / 落雷の威力 +3.3		MATCH
+chain_lightning	CHAIN LIGHTNING	MED	5	2 | +1.0m | 9% | 4.5 (直線補間)	連鎖数 +2 / 連鎖の距離 +1 / 落雷確率 +9% / 落雷の威力 +4.5		MATCH
+chain_lightning	CHAIN LIGHTNING	MED	9	3 | +1.8m | 13% | 5.7	連鎖数 +3 / 連鎖の距離 +1.8 / 落雷確率 +13% / 落雷の威力 +5.7		MATCH
+thunder_lord	THUNDER LORD	MED	1	威力+4% | 連鎖1 | 範囲0.88m | 確率5% | 威力3.5	落雷ダメージ倍率 +4% / 連鎖数 +1 / 落雷の範囲(m) +0.88 / 落雷確率 +5% / 落雷の威力 +3.5		MATCH
+thunder_lord	THUNDER LORD	MED	5	+20% | 2 | 1.2m | 9% | 5.5 (直線補間)	落雷ダメージ倍率 +20% / 連鎖数 +2 / 落雷の範囲(m) +1.2 / 落雷確率 +9% / 落雷の威力 +5.5		MATCH
+thunder_lord	THUNDER LORD	MED	9	+36% | 3 | 1.52m | 13% | 7.5	落雷ダメージ倍率 +36% / 連鎖数 +3 / 落雷の範囲(m) +1.52 / 落雷確率 +13% / 落雷の威力 +7.5		MATCH
+gale	GALE	MED	1	速さ+5% | 射程+0.4m | 貫通+1 | 確率6% | 威力6	風刃の速さ +5% / 風刃の射程 +0.4 / 貫通数 +1 / 風刃確率 +6% / 風刃の威力 +6		MATCH
+gale	GALE	MED	5	+25% | +2.0m | +2 | 14% | 10 (直線補間)	風刃の速さ +25% / 風刃の射程 +2 / 貫通数 +2 / 風刃確率 +14% / 風刃の威力 +10		MATCH
+gale	GALE	MED	9	+45% | +3.6m | +3 | 22% | 14	風刃の速さ +45% / 風刃の射程 +3.6 / 貫通数 +3 / 風刃確率 +22% / 風刃の威力 +14		MATCH
+tornado	TORNADO	MED	1	6.25(表6)×3回 | 半径1.5m | 引き寄せ0.29m | 確率6%	竜巻：威力6×3回・半径1.5m・1回ごとに0.29m引き寄せ / 風刃確率 +6% / 風刃の威力 +6	6.25	DIFF
+tornado	TORNADO	MED	5	11.25×(回数未規定:3〜5) | 1.9m | 0.45m | 14%	竜巻：威力11×4回・半径1.9m・1回ごとに0.45m引き寄せ / 風刃確率 +14% / 風刃の威力 +10	11.25	DIFF
+tornado	TORNADO	MED	9	16.25(表16)×5回 | 2.3m | 0.61m | 22%	竜巻：威力16×5回・半径2.3m・1回ごとに0.61m引き寄せ / 風刃確率 +22% / 風刃の威力 +14	16.25	DIFF
+character_ultimate	ULTIMATE	HIGH	1	突破300m | ボス20% | BUFF5秒 攻撃+10% 攻速+8% 走速+6% | Gauge×1.00	前進300m・ボスへ最大HPの20%ダメージ・強化5秒	10.0 8.0 6.0 1.0	DIFF
+character_ultimate	ULTIMATE	HIGH	5	600m | 30% | 8秒 +15% +12% +9% | ×1.16	前進600m・ボスへ最大HPの30%ダメージ・強化8秒	15.0 12.0 9.0 1.16	DIFF
+character_ultimate	ULTIMATE	HIGH	9	1000m | 40% | 12秒 +20% +15% +12% | ×1.32	前進1000m・ボスへ最大HPの40%ダメージ・強化12秒	20.0 15.0 1.32	DIFF
+scorch	SCORCH	MED	1	炎上中の敵へ+6% | 炎上8% | 基礎4	炎上中の敵への攻撃+6% / 炎上確率 +8% / 炎上の基礎威力 +4		MATCH
+scorch	SCORCH	MED	5	+22% | 16% | 6 (直線補間)	炎上中の敵への攻撃+22% / 炎上確率 +16% / 炎上の基礎威力 +6		MATCH
+scorch	SCORCH	MED	9	+38% | 24% | 8	炎上中の敵への攻撃+38% / 炎上確率 +24% / 炎上の基礎威力 +8		MATCH
+fire_whirl	FIRE WHIRL	MED	1	移る15%/秒 | 距離1.6m | 風刃で半径1.6m	炎上が1.6m以内の敵へ移る(1秒ごとに15%)・風刃が炎を運ぶ 半径1.6m / 炎上確率 +8% / 炎上の基礎威力 +4	15.0	DIFF
+fire_whirl	FIRE WHIRL	MED	5	27% | 1.8m | 2.0m (直線補間)	炎上が1.8m以内の敵へ移る(1秒ごとに27%)・風刃が炎を運ぶ 半径2m / 炎上確率 +16% / 炎上の基礎威力 +6	27.0	DIFF
+fire_whirl	FIRE WHIRL	MED	9	39% | 2.0m | 2.4m	炎上が2m以内の敵へ移る(1秒ごとに39%)・風刃が炎を運ぶ 半径2.4m / 炎上確率 +24% / 炎上の基礎威力 +8	39.0	DIFF
+combustion	COMBUSTION	MED	1	威力18 | 半径2.3m	炎上を4回重ねると爆発 威力18・半径2.3m / 炎上確率 +8% / 炎上の基礎威力 +4		MATCH
+combustion	COMBUSTION	MED	5	34 | 2.7m (直線補間)	炎上を4回重ねると爆発 威力34・半径2.7m / 炎上確率 +16% / 炎上の基礎威力 +6		MATCH
+combustion	COMBUSTION	MED	9	50 | 3.1m	炎上を4回重ねると爆発 威力50・半径3.1m / 炎上確率 +24% / 炎上の基礎威力 +8		MATCH
+permafrost	PERMAFROST	MED	1	1重ごと+3.5% | 冷え時間+0.15秒	冷えの2回目以降、1回ごとに減速+3.5%(最大3回分) / 冷気の時間 +0.15 / 冷えの確率 +8% / 冷えによる減速 +20%		MATCH
+permafrost	PERMAFROST	MED	5	+5.5% | +0.75秒 (直線補間)	冷えの2回目以降、1回ごとに減速+5.5%(最大3回分) / 冷気の時間 +0.75 / 冷えの確率 +16% / 冷えによる減速 +20%		MATCH
+permafrost	PERMAFROST	MED	9	+7.5% | +1.35秒	冷えの2回目以降、1回ごとに減速+7.5%(最大3回分) / 冷気の時間 +1.35 / 冷えの確率 +24% / 冷えによる減速 +20%		MATCH
+glacier_guard	GLACIER GUARD	MED	1	回復の間隔19秒	凍結/冷え3回でShieldが1つ回復(19秒に1回) / このカードだけでも Shield を1つ持てる / 冷えの確率 +8% / 冷えによる減速 +20%	19.0	DIFF
+glacier_guard	GLACIER GUARD	MED	5	15秒 (直線補間)	凍結/冷え3回でShieldが1つ回復(15秒に1回) / このカードだけでも Shield を1つ持てる / 冷えの確率 +16% / 冷えによる減速 +20%	15.0	DIFF
+glacier_guard	GLACIER GUARD	MED	9	11秒	凍結/冷え3回でShieldが1つ回復(11秒に1回) / このカードだけでも Shield を1つ持てる / 冷えの確率 +24% / 冷えによる減速 +20%	11.0	DIFF
+shatter_strike	SHATTER STRIKE	MED	1	威力30 | ボスBREAK+6%	凍結/冷え3回以上の敵を砕く 威力30・ボスはBREAK+6% / 冷えの確率 +8% / 冷えによる減速 +20%		MATCH
+shatter_strike	SHATTER STRIKE	MED	5	54 | +10% (直線補間)	凍結/冷え3回以上の敵を砕く 威力54・ボスはBREAK+10% / 冷えの確率 +16% / 冷えによる減速 +20%		MATCH
+shatter_strike	SHATTER STRIKE	MED	9	78 | +14%	凍結/冷え3回以上の敵を砕く 威力78・ボスはBREAK+14% / 冷えの確率 +24% / 冷えによる減速 +20%		MATCH
+conductor	CONDUCTOR	MED	1	帯電中+6% | 冷えた敵への落雷+8% | 落雷5% | 威力3.3	帯電中の敵への攻撃+6%・冷えた敵への落雷+8% / 落雷確率 +5% / 落雷の威力 +3.3		MATCH
+conductor	CONDUCTOR	MED	5	+22% | +24% | 9% | 4.5 (直線補間)	帯電中の敵への攻撃+22%・冷えた敵への落雷+24% / 落雷確率 +9% / 落雷の威力 +4.5		MATCH
+conductor	CONDUCTOR	MED	9	+38% | +40% | 13% | 5.7	帯電中の敵への攻撃+38%・冷えた敵への落雷+40% / 落雷確率 +13% / 落雷の威力 +5.7		MATCH
+volt_surge	VOLT SURGE	MED	1	追加落雷の威力65%(落雷比)	1回の攻撃の命中3回ごとに落雷(威力65%・最大3本) / 落雷確率 +5% / 落雷の威力 +3.3	65.0	DIFF
+volt_surge	VOLT SURGE	MED	5	85% (直線補間)	1回の攻撃の命中3回ごとに落雷(威力85%・最大3本) / 落雷確率 +9% / 落雷の威力 +4.5	85.0	DIFF
+volt_surge	VOLT SURGE	MED	9	105%	1回の攻撃の命中3回ごとに落雷(威力105%・最大3本) / 落雷確率 +13% / 落雷の威力 +5.7	105.0	DIFF
+judgment_bolt	JUDGMENT BOLT	MED	1	必要10回 | ×2.2 | BREAK+4%	落雷10回で大落雷 威力×2.2・ボスはBREAK+4% / 落雷確率 +5% / 落雷の威力 +3.3		MATCH
+judgment_bolt	JUDGMENT BOLT	MED	5	8回 | ×3.0 | +6% (直線補間)	落雷8回で大落雷 威力×3・ボスはBREAK+6% / 落雷確率 +9% / 落雷の威力 +4.5		MATCH
+judgment_bolt	JUDGMENT BOLT	MED	9	6回 | ×3.8 | +8%	落雷6回で大落雷 威力×3.8・ボスはBREAK+8% / 落雷確率 +13% / 落雷の威力 +5.7		MATCH
+slipstream	SLIPSTREAM	MED	1	最大で威力+14% | 確率+1.5%	速いほど風刃が強い 最大で威力+14%・確率+1.5%(120km/h) / 風刃確率 +6% / 風刃の威力 +6		MATCH
+slipstream	SLIPSTREAM	MED	5	+30% | +3.5% (直線補間)	速いほど風刃が強い 最大で威力+30%・確率+3.5%(120km/h) / 風刃確率 +14% / 風刃の威力 +10		MATCH
+slipstream	SLIPSTREAM	MED	9	+46% | +5.5%	速いほど風刃が強い 最大で威力+46%・確率+5.5%(120km/h) / 風刃確率 +22% / 風刃の威力 +14		MATCH
+updraft	UPDRAFT	MED	1	空中の敵へ+6% | 追撃7.5	空中の敵への攻撃+6%・空中で当てると風の追撃 威力7.5 / 風刃確率 +6% / 風刃の威力 +6		MATCH
+updraft	UPDRAFT	MED	5	+22% | 13.5 (直線補間)	空中の敵への攻撃+22%・空中で当てると風の追撃 威力13.5 / 風刃確率 +14% / 風刃の威力 +10		MATCH
+updraft	UPDRAFT	MED	9	+38% | 19.5	空中の敵への攻撃+38%・空中で当てると風の追撃 威力19.5 / 風刃確率 +22% / 風刃の威力 +14		MATCH
+tempest	TEMPEST	MED	1	2本 | 後の風刃30%	風刃が2本続けて飛ぶ(後の風刃は威力30%) / 風刃確率 +6% / 風刃の威力 +6	30.0	DIFF
+tempest	TEMPEST	MED	5	2本 | 42% (直線補間)	風刃が2本続けて飛ぶ(後の風刃は威力42%) / 風刃確率 +14% / 風刃の威力 +10	42.0	DIFF
+tempest	TEMPEST	MED	9	3本 | 54%	風刃が3本続けて飛ぶ(後の風刃は威力54%) / 風刃確率 +22% / 風刃の威力 +14	54.0	DIFF
+combo_pay	COMBO PAY	LOW	1	10HITごと+1 MILE	10HITごとに +1 MILE		NO_SPEC
+combo_pay	COMBO PAY	LOW	5	未規定	10HITごとに +5 MILE		NO_SPEC
+combo_pay	COMBO PAY	LOW	9	未規定	10HITごとに +9 MILE		NO_SPEC
+hunt_pay	HUNT PAY	LOW	1	10体ごと+1 MILE	雑魚10体撃破ごとに +1 MILE		NO_SPEC
+hunt_pay	HUNT PAY	LOW	5	未規定	雑魚10体撃破ごとに +5 MILE		NO_SPEC
+hunt_pay	HUNT PAY	LOW	9	未規定	雑魚10体撃破ごとに +9 MILE		NO_SPEC
+boss_pay	BOSS PAY	MED	1	ボスMILE+12%	ボス撃破MILE +12%		MATCH
+boss_pay	BOSS PAY	MED	5	+60%	ボス撃破MILE +60%		MATCH
+boss_pay	BOSS PAY	MED	9	+108%	ボス撃破MILE +108%		MATCH
+road_pay	ROAD PAY	LOW	1	1kmごと+2 MILE	1kmごとに +2 MILE		NO_SPEC
+road_pay	ROAD PAY	LOW	5	未規定	1kmごとに +10 MILE		NO_SPEC
+road_pay	ROAD PAY	LOW	9	未規定	1kmごとに +18 MILE		NO_SPEC
+survival_pay	SURVIVAL PAY	LOW	1	30秒ごと+1 MILE	30秒ごとに +1 MILE		NO_SPEC
+survival_pay	SURVIVAL PAY	LOW	5	未規定	30秒ごとに +5 MILE		NO_SPEC
+survival_pay	SURVIVAL PAY	LOW	9	未規定	30秒ごとに +9 MILE		NO_SPEC
+combo_training	COMBO TRAINING	LOW	1	未規定	10HITごとに EXP+20		NO_SPEC
+combo_training	COMBO TRAINING	LOW	5	未規定	10HITごとに EXP+100		NO_SPEC
+combo_training	COMBO TRAINING	LOW	9	未規定	10HITごとに EXP+180		NO_SPEC
+hunt_training	HUNT TRAINING	LOW	1	未規定	雑魚10体撃破ごとに EXP+30		NO_SPEC
+hunt_training	HUNT TRAINING	LOW	5	未規定	雑魚10体撃破ごとに EXP+150		NO_SPEC
+hunt_training	HUNT TRAINING	LOW	9	未規定	雑魚10体撃破ごとに EXP+270		NO_SPEC
+boss_training	BOSS TRAINING	MED	1	ボスEXP+15%	ボス撃破EXP +15%		MATCH
+boss_training	BOSS TRAINING	MED	5	+75%	ボス撃破EXP +75%		MATCH
+boss_training	BOSS TRAINING	MED	9	+135%	ボス撃破EXP +135%		MATCH
+road_training	ROAD TRAINING	LOW	1	未規定	1kmごとに EXP+100		NO_SPEC
+road_training	ROAD TRAINING	LOW	5	未規定	1kmごとに EXP+500		NO_SPEC
+road_training	ROAD TRAINING	LOW	9	未規定	1kmごとに EXP+900		NO_SPEC
+survival_training	SURVIVAL TRAINING	LOW	1	未規定	30秒ごとに EXP+30		NO_SPEC
+survival_training	SURVIVAL TRAINING	LOW	5	未規定	30秒ごとに EXP+150		NO_SPEC
+survival_training	SURVIVAL TRAINING	LOW	9	未規定	30秒ごとに EXP+270		NO_SPEC
+danger_bounty	DANGER BOUNTY	LOW	1	未規定	雑魚が高火力敵になる確率 +3% / 敵撃破・BONUSのMILE +15% / 敵撃破EXP +10%		NO_SPEC
+danger_bounty	DANGER BOUNTY	LOW	5	未規定	雑魚が高火力敵になる確率 +15% / 敵撃破・BONUSのMILE +75% / 敵撃破EXP +50%		NO_SPEC
+danger_bounty	DANGER BOUNTY	LOW	9	未規定	雑魚が高火力敵になる確率 +27% / 敵撃破・BONUSのMILE +135% / 敵撃破EXP +90%		NO_SPEC
+sky_siege	SKY SIEGE	LOW	1	未規定	空中雑魚の出現 +5%・空の敵がいる組 ×1.1 / 敵撃破EXP +15% / 敵撃破・BONUSのMILE +8%		NO_SPEC
+sky_siege	SKY SIEGE	LOW	5	未規定	空中雑魚の出現 +25%・空の敵がいる組 ×1.5 / 敵撃破EXP +75% / 敵撃破・BONUSのMILE +40%		NO_SPEC
+sky_siege	SKY SIEGE	LOW	9	未規定	空中雑魚の出現 +45%・空の敵がいる組 ×1.9 / 敵撃破EXP +135% / 敵撃破・BONUSのMILE +72%		NO_SPEC
+crossroads	CROSSROADS	LOW	1	未規定	判断イベントが46kmから・間隔×0.95 / 敵撃破・BONUSのMILE +12% / 獲得EXP +8%		NO_SPEC
+crossroads	CROSSROADS	LOW	5	未規定	判断イベントが30kmから・間隔×0.75 / 敵撃破・BONUSのMILE +60% / 獲得EXP +40%		NO_SPEC
+crossroads	CROSSROADS	LOW	9	未規定	判断イベントが14kmから・間隔×0.55 / 敵撃破・BONUSのMILE +108% / 獲得EXP +72%		NO_SPEC
+high_stakes	HIGH STAKES	LOW	1	未規定	ボスから受けるダメージ +10% / ボス撃破MILE +35% / ボス撃破EXP +15%		NO_SPEC
+high_stakes	HIGH STAKES	LOW	5	未規定	ボスから受けるダメージ +50% / ボス撃破MILE +175% / ボス撃破EXP +75%		NO_SPEC
+high_stakes	HIGH STAKES	LOW	9	未規定	ボスから受けるダメージ +90% / ボス撃破MILE +315% / ボス撃破EXP +135%		NO_SPEC
+chain_bounty	CHAIN BOUNTY	LOW	1	未規定	10HIT以上の連続ヒット中の撃破 MILE・EXP +15%		NO_SPEC
+chain_bounty	CHAIN BOUNTY	LOW	5	未規定	10HIT以上の連続ヒット中の撃破 MILE・EXP +75%		NO_SPEC
+chain_bounty	CHAIN BOUNTY	LOW	9	未規定	10HIT以上の連続ヒット中の撃破 MILE・EXP +135%		NO_SPEC
+iron_marathon	IRON MARATHON	LOW	1	未規定	被弾せずに1kmごとに +3 MILE・EXP+150		NO_SPEC
+iron_marathon	IRON MARATHON	LOW	5	未規定	被弾せずに1kmごとに +15 MILE・EXP+750		NO_SPEC
+iron_marathon	IRON MARATHON	LOW	9	未規定	被弾せずに1kmごとに +27 MILE・EXP+1350		NO_SPEC
+trophy_hunt	TROPHY HUNT	LOW	1	未規定	ボス撃破で 雑魚1体につき +0.2 MILE・EXP+3(最大100体)		NO_SPEC
+trophy_hunt	TROPHY HUNT	LOW	5	未規定	ボス撃破で 雑魚1体につき +1 MILE・EXP+15(最大100体)		NO_SPEC
+trophy_hunt	TROPHY HUNT	LOW	9	未規定	ボス撃破で 雑魚1体につき +1.8 MILE・EXP+27(最大100体)		NO_SPEC
+horizon	HORIZON	LOW	1	未規定	10kmごとに MILE・EXP +2%(100kmで最大+20%)		NO_SPEC
+horizon	HORIZON	LOW	5	未規定	10kmごとに MILE・EXP +10%(100kmで最大+100%)		NO_SPEC
+horizon	HORIZON	LOW	9	未規定	10kmごとに MILE・EXP +18%(100kmで最大+180%)		NO_SPEC
+last_bastion	LAST BASTION	HIGH	1	一時シールド1 | 再発動90秒	HP30%以下で一時シールド1枚(8秒)・再発動まで90秒		MATCH
+last_bastion	LAST BASTION	HIGH	5	2 | 75秒	HP30%以下で一時シールド2枚(8秒)・再発動まで75秒		MATCH
+last_bastion	LAST BASTION	HIGH	9	3 | 60秒	HP30%以下で一時シールド3枚(8秒)・再発動まで60秒		MATCH
+overflow_ward	OVERFLOW WARD	HIGH	1	超過30%を変換 | 最大1枚	超過した回復の30%を一時シールドへ(最大1枚・20秒で消える)	1.0	DIFF
+overflow_ward	OVERFLOW WARD	HIGH	5	50% | 2枚	超過した回復の50%を一時シールドへ(最大2枚・20秒で消える)	2.0	DIFF
+overflow_ward	OVERFLOW WARD	HIGH	9	70% | 3枚	超過した回復の70%を一時シールドへ(最大3枚・20秒で消える)	3.0	DIFF
+revenge_armor	REVENGE ARMOR	HIGH	1	3秒 | 攻撃+20%	ハート2つ以上の被弾の後3秒 被ダメージ-1ハート・攻撃+20%		MATCH
+revenge_armor	REVENGE ARMOR	HIGH	5	4秒 | +30%	ハート2つ以上の被弾の後4秒 被ダメージ-1ハート・攻撃+30%		MATCH
+revenge_armor	REVENGE ARMOR	HIGH	9	5秒 | +40%	ハート2つ以上の被弾の後5秒 被ダメージ-1ハート・攻撃+40%		MATCH
+break_feast	BREAK FEAST	HIGH	1	回復1ハート	BREAKさせるとハート1回復(20秒に1回)		MATCH
+break_feast	BREAK FEAST	HIGH	5	2ハート	BREAKさせるとハート2回復(20秒に1回)		MATCH
+break_feast	BREAK FEAST	HIGH	9	3ハート	BREAKさせるとハート3回復(20秒に1回)		MATCH
+iron_heart	IRON HEART	HIGH	1	+2%/ハート | 上限+30%	5ハートを超えた最大HP 1つにつき回復量・Shieldの回復+2%(上限+30%)	30.0	DIFF
+iron_heart	IRON HEART	HIGH	5	+3% | +40%	5ハートを超えた最大HP 1つにつき回復量・Shieldの回復+3%(上限+40%)	40.0	DIFF
+iron_heart	IRON HEART	HIGH	9	+4% | +50%	5ハートを超えた最大HP 1つにつき回復量・Shieldの回復+4%(上限+50%)	50.0	DIFF
+air_combo	AIR COMBO	HIGH	1	5回で+10%	着地せずに5回当てると3秒 攻撃+10%		MATCH
+air_combo	AIR COMBO	HIGH	5	4回で+18%	着地せずに4回当てると3秒 攻撃+18%		MATCH
+air_combo	AIR COMBO	HIGH	9	3回で+26%	着地せずに3回当てると3秒 攻撃+26%		MATCH
+sky_breaker	SKY BREAKER	HIGH	1	BREAK+15%	空中の攻撃のBREAKの溜まり+15%		MATCH
+sky_breaker	SKY BREAKER	HIGH	5	+35%	空中の攻撃のBREAKの溜まり+35%		MATCH
+sky_breaker	SKY BREAKER	HIGH	9	+55%	空中の攻撃のBREAKの溜まり+55%		MATCH
+dive_boost	DIVE BOOST	HIGH	1	速度+10% | 攻撃+15%	急降下の着地の後2.5秒 移動速度+10%・攻撃+15%		MATCH
+dive_boost	DIVE BOOST	HIGH	5	+18% | +27%	急降下の着地の後2.5秒 移動速度+18%・攻撃+27%		MATCH
+dive_boost	DIVE BOOST	HIGH	9	+26% | +39%	急降下の着地の後2.5秒 移動速度+26%・攻撃+39%		MATCH
+launch_master	LAUNCH MASTER	HIGH	1	攻撃+12% | 落下10%遅く	打ち上げた敵への空中の攻撃+12%・落下が10%ゆっくり		MATCH
+launch_master	LAUNCH MASTER	HIGH	5	+28% | 20%	打ち上げた敵への空中の攻撃+28%・落下が20%ゆっくり		MATCH
+launch_master	LAUNCH MASTER	HIGH	9	+44% | 30%	打ち上げた敵への空中の攻撃+44%・落下が30%ゆっくり		MATCH
+sonic_edge	SONIC EDGE	HIGH	1	攻撃+15% | BREAK+10%	130km/h以上で攻撃+15%・BREAKの溜まり+10%		MATCH
+sonic_edge	SONIC EDGE	HIGH	5	+31% | +26%	130km/h以上で攻撃+31%・BREAKの溜まり+26%		MATCH
+sonic_edge	SONIC EDGE	HIGH	9	+47% | +42%	130km/h以上で攻撃+47%・BREAKの溜まり+42%		MATCH
+second_rise	SECOND RISE	HIGH	1	回復30% | +20%	1ランに1回 HP25%以下で最大HPの30%回復・8秒 攻撃・移動速度+20%		MATCH
+second_rise	SECOND RISE	HIGH	5	45% | +30%	1ランに1回 HP25%以下で最大HPの45%回復・8秒 攻撃・移動速度+30%		MATCH
+second_rise	SECOND RISE	HIGH	9	60% | +40%	1ランに1回 HP25%以下で最大HPの60%回復・8秒 攻撃・移動速度+40%		MATCH
+shield_burst	SHIELD BURST	HIGH	1	攻撃力の300% | BREAK+5% | 6秒に1回	Shieldが壊れると周囲3mに攻撃力の300%・ボスのBREAK+5%(6秒に1回)	6.0 1.0	DIFF
+shield_burst	SHIELD BURST	HIGH	5	500% | +10% | 4.5秒	Shieldが壊れると周囲3mに攻撃力の500%・ボスのBREAK+10%(4.5秒に1回)	4.5	DIFF
+shield_burst	SHIELD BURST	HIGH	9	700% | +15% | 3秒	Shieldが壊れると周囲3mに攻撃力の700%・ボスのBREAK+15%(3秒に1回)		MATCH
+blood_armor	BLOOD ARMOR	HIGH	1	超過50% | 最大1ハート | 出血+10%	吸収の超過の50%を血の盾へ(最大ハート1)・血の盾がある間 出血の確率+10%	1.0	DIFF
+blood_armor	BLOOD ARMOR	HIGH	5	75% | 2 | +20%	吸収の超過の75%を血の盾へ(最大ハート2)・血の盾がある間 出血の確率+20%	2.0	DIFF
+blood_armor	BLOOD ARMOR	HIGH	9	100% | 3 | +30%	吸収の超過の100%を血の盾へ(最大ハート3)・血の盾がある間 出血の確率+30%	3.0	DIFF
+elemental_chaos	ELEMENTAL CHAOS	HIGH	1	2種+6% | 3種+12% | 4種+20% | 5種+30%	デッキの属性 2/3/4/5種で属性の確率・威力+6/12/20/30%		MATCH
+elemental_chaos	ELEMENTAL CHAOS	HIGH	5	+8% | +16% | +26% | +40%	デッキの属性 2/3/4/5種で属性の確率・威力+8/16/26/40%		MATCH
+elemental_chaos	ELEMENTAL CHAOS	HIGH	9	+10% | +20% | +32% | +50%	デッキの属性 2/3/4/5種で属性の確率・威力+10/20/32/50%		MATCH
+elemental_focus	ELEMENTAL FOCUS	HIGH	1	威力+30% | 確率+10%	デッキの属性が1種類なら威力+30%・確率+10%(2種類なら半分)		MATCH
+elemental_focus	ELEMENTAL FOCUS	HIGH	5	+50% | +20%	デッキの属性が1種類なら威力+50%・確率+20%(2種類なら半分)		MATCH
+elemental_focus	ELEMENTAL FOCUS	HIGH	9	+70% | +30%	デッキの属性が1種類なら威力+70%・確率+30%(2種類なら半分)		MATCH
+break_dominion	BREAK DOMINION	HIGH	1	攻撃+15% | 属性+10% | MILE/EXP+10%	BREAK中の敵へ攻撃+15%・属性の威力+10%・撃破のMILE/EXP+10%		MATCH
+break_dominion	BREAK DOMINION	HIGH	5	+31% | +26% | +26%	BREAK中の敵へ攻撃+31%・属性の威力+26%・撃破のMILE/EXP+26%		MATCH
+break_dominion	BREAK DOMINION	HIGH	9	+47% | +42% | +42%	BREAK中の敵へ攻撃+47%・属性の威力+42%・撃破のMILE/EXP+42%		MATCH
+endless_growth	ENDLESS GROWTH	HIGH	1	1体ごと+0.2% | 上限+15%	撃破ごとに攻撃+0.2%(上限+15%)	1.0 15.0	DIFF
+endless_growth	ENDLESS GROWTH	HIGH	5	+0.3% | +27%	撃破ごとに攻撃+0.3%(上限+27%)	27.0	DIFF
+endless_growth	ENDLESS GROWTH	HIGH	9	+0.4% | +40%	撃破ごとに攻撃+0.4%(上限+40%)	40.0	DIFF
+final_drive	FINAL DRIVE	HIGH	1	速度+10% | 攻撃+30% | BREAK+20%	80km以降 移動速度+10%・攻撃+30%・BREAKの溜まり+20%		MATCH
+final_drive	FINAL DRIVE	HIGH	5	+15% | +50% | +40%	80km以降 移動速度+15%・攻撃+50%・BREAKの溜まり+40%		MATCH
+final_drive	FINAL DRIVE	HIGH	9	+20% | +70% | +60%	80km以降 移動速度+20%・攻撃+70%・BREAKの溜まり+60%		MATCH
+last_gamble	LAST GAMBLE	HIGH	1	MILE+100% | EXP+60%	敵の攻撃が30%でハート+1・高火力敵+10%・判断イベントの間隔-30% / 敵撃破・BONUSのMILE +100% / ボス撃破MILE +100% / 獲得EXP +60% / 敵の出現頻度 +15%		MATCH
+last_gamble	LAST GAMBLE	HIGH	5	+200% | +120%	敵の攻撃が30%でハート+1・高火力敵+10%・判断イベントの間隔-30% / 敵撃破・BONUSのMILE +200% / ボス撃破MILE +200% / 獲得EXP +120% / 敵の出現頻度 +15%		MATCH
+last_gamble	LAST GAMBLE	HIGH	9	+300% | +180%	敵の攻撃が30%でハート+1・高火力敵+10%・判断イベントの間隔-30% / 敵撃破・BONUSのMILE +300% / ボス撃破MILE +300% / 獲得EXP +180% / 敵の出現頻度 +15%		MATCH
+one_more_chance	ONE MORE CHANCE	HIGH	1	攻撃+40% | 速度+15% | BREAK+30%	1ランに1回 倒れずハート1つで残る→10秒 攻撃+40%・移動速度+15%・BREAK+30%		MATCH
+one_more_chance	ONE MORE CHANCE	HIGH	5	+70% | +22% | +55%	1ランに1回 倒れずハート1つで残る→10秒 攻撃+70%・移動速度+22%・BREAK+55%		MATCH
+one_more_chance	ONE MORE CHANCE	HIGH	9	+100% | +30% | +80%	1ランに1回 倒れずハート1つで残る→10秒 攻撃+100%・移動速度+30%・BREAK+80%		MATCH
+follow_blade	FOLLOW BLADE	LOW	1	数値の仕様なし(req01は定性のみ)	主攻撃で小剣 威力6・0.45秒に1回		NO_SPEC
+follow_blade	FOLLOW BLADE	LOW	5	未規定	主攻撃で小剣 威力9・0.45秒に1回		NO_SPEC
+follow_blade	FOLLOW BLADE	LOW	9	未規定	主攻撃で小剣 威力12・0.45秒に1回		NO_SPEC
+break_seal	BREAK SEAL	LOW	1	数値の仕様なし(req01は定性のみ)	地上の主攻撃のBREAKの溜まり+10%		NO_SPEC
+break_seal	BREAK SEAL	LOW	5	未規定	地上の主攻撃のBREAKの溜まり+20%		NO_SPEC
+break_seal	BREAK SEAL	LOW	9	未規定	地上の主攻撃のBREAKの溜まり+30%		NO_SPEC
+cruise_shot	CRUISE SHOT	LOW	1	数値の仕様なし(req01は定性のみ)	1.6秒ごとに直進弾 威力7		NO_SPEC
+cruise_shot	CRUISE SHOT	LOW	5	未規定	1.3秒ごとに直進弾 威力11		NO_SPEC
+cruise_shot	CRUISE SHOT	LOW	9	未規定	1秒ごとに直進弾 威力15		NO_SPEC
+crossfire	CROSSFIRE	LOW	1	数値の仕様なし(req01は定性のみ)	2秒ごとに 直進弾 威力9+追尾弾 威力8		NO_SPEC
+crossfire	CROSSFIRE	LOW	5	未規定	1.7秒ごとに 直進弾 威力13+追尾弾 威力12		NO_SPEC
+crossfire	CROSSFIRE	LOW	9	未規定	1.4秒ごとに 直進弾 威力17+追尾弾 威力15		NO_SPEC
+finish_mark	FINISH MARK	LOW	1	数値の仕様なし(req01は定性のみ)	HP30%以下の敵へ 主攻撃+15%		NO_SPEC
+finish_mark	FINISH MARK	LOW	5	未規定	HP35%以下の敵へ 主攻撃+27%		NO_SPEC
+finish_mark	FINISH MARK	LOW	9	未規定	HP40%以下の敵へ 主攻撃+39%		NO_SPEC
+intercept_seal	INTERCEPT SEAL	LOW	1	数値の仕様なし(req01は定性のみ)	攻撃中の敵へ 主攻撃+12%		NO_SPEC
+intercept_seal	INTERCEPT SEAL	LOW	5	未規定	攻撃中の敵へ 主攻撃+24%		NO_SPEC
+intercept_seal	INTERCEPT SEAL	LOW	9	未規定	攻撃中の敵へ 主攻撃+36%		NO_SPEC
+crescent_gun	CRESCENT GUN	LOW	1	数値の仕様なし(req01は定性のみ)	2.4秒ごとに砲弾 爆発 威力10・半径1.4m		NO_SPEC
+crescent_gun	CRESCENT GUN	LOW	5	未規定	2.1秒ごとに砲弾 爆発 威力15・半径1.7m		NO_SPEC
+crescent_gun	CRESCENT GUN	LOW	9	未規定	1.8秒ごとに砲弾 爆発 威力20・半径2m		NO_SPEC
+siege_pact	SIEGE PACT	LOW	1	数値の仕様なし(req01は定性のみ)	直進/砲弾/往復の威力+20%・貫通+1・間隔+25%		NO_SPEC
+siege_pact	SIEGE PACT	LOW	5	未規定	直進/砲弾/往復の威力+35%・貫通+1・間隔+25%		NO_SPEC
+siege_pact	SIEGE PACT	LOW	9	未規定	直進/砲弾/往復の威力+50%・貫通+2・間隔+25%		NO_SPEC
+vanguard_charm	VANGUARD CHARM	LOW	1	数値の仕様なし(req01は定性のみ)	当てた敵からの接触/近接 2秒 -15%		NO_SPEC
+vanguard_charm	VANGUARD CHARM	LOW	5	未規定	当てた敵からの接触/近接 2.5秒 -25%		NO_SPEC
+vanguard_charm	VANGUARD CHARM	LOW	9	未規定	当てた敵からの接触/近接 3秒 -35%		NO_SPEC
+herd_splitter	HERD SPLITTER	LOW	1	数値の仕様なし(req01は定性のみ)	撃破で半径2mの雑魚を2体まで押しのける		NO_SPEC
+herd_splitter	HERD SPLITTER	LOW	5	未規定	撃破で半径2.5mの雑魚を3体まで押しのける		NO_SPEC
+herd_splitter	HERD SPLITTER	LOW	9	未規定	撃破で半径3mの雑魚を4体まで押しのける		NO_SPEC
+combo_echo	COMBO ECHO	LOW	1	数値の仕様なし(req01は定性のみ)	連続ヒットの猶予+0.3秒		NO_SPEC
+combo_echo	COMBO ECHO	LOW	5	未規定	連続ヒットの猶予+0.6秒		NO_SPEC
+combo_echo	COMBO ECHO	LOW	9	未規定	連続ヒットの猶予+0.9秒		NO_SPEC
+pierce_tuning	PIERCE TUNING	LOW	1	数値の仕様なし(req01は定性のみ)	カードの直進弾の貫通+1		NO_SPEC
+pierce_tuning	PIERCE TUNING	LOW	5	未規定	カードの直進弾の貫通+2		NO_SPEC
+pierce_tuning	PIERCE TUNING	LOW	9	未規定	カードの直進弾の貫通+3		NO_SPEC
+guard_ring	GUARD RING	LOW	1	刃1枚(威力は未規定)	回る刃1枚 威力4		NO_SPEC
+guard_ring	GUARD RING	LOW	5	未規定(1〜2枚)	回る刃2枚 威力6		NO_SPEC
+guard_ring	GUARD RING	LOW	9	刃2枚	回る刃2枚 威力8		NO_SPEC
+shot_ward	SHOT WARD	LOW	1	数値の仕様なし(req01は定性のみ)	敵の飛び道具のダメージ-10%		NO_SPEC
+shot_ward	SHOT WARD	LOW	5	未規定	敵の飛び道具のダメージ-20%		NO_SPEC
+shot_ward	SHOT WARD	LOW	9	未規定	敵の飛び道具のダメージ-30%		NO_SPEC
+steel_cage	STEEL CAGE	HIGH	1	刃3枚 | 威力5 | 封印1ハート	回る刃3枚 威力5・ハート1つ封印 / 封印するハート +1		MATCH
+steel_cage	STEEL CAGE	HIGH	5	刃3枚 | 威力9 | 封印1ハート	回る刃3枚 威力9・ハート1つ封印 / 封印するハート +1		MATCH
+steel_cage	STEEL CAGE	HIGH	9	刃3枚 | 威力14 | 封印1ハート	回る刃3枚 威力14・ハート1つ封印 / 封印するハート +1		MATCH
+ward_orbit	WARD ORBIT	LOW	1	刃2枚(威力・間隔は未規定)	回る刃2枚 威力5・6秒ごとに敵の弾を1発消す		NO_SPEC
+ward_orbit	WARD ORBIT	LOW	5	刃2枚	回る刃2枚 威力7・5秒ごとに敵の弾を1発消す		NO_SPEC
+ward_orbit	WARD ORBIT	LOW	9	刃2枚	回る刃2枚 威力9・4秒ごとに敵の弾を1発消す		NO_SPEC
+echo_crystal	ECHO CRYSTAL	LOW	1	数値の仕様なし(req01は定性のみ)	1.8秒ごとに結晶 威力8・1回跳ねる		NO_SPEC
+echo_crystal	ECHO CRYSTAL	LOW	5	未規定	1.5秒ごとに結晶 威力12・1回跳ねる		NO_SPEC
+echo_crystal	ECHO CRYSTAL	LOW	9	未規定	1.2秒ごとに結晶 威力16・1回跳ねる		NO_SPEC
+bloodfrost	BLOODFROST	LOW	1	数値の仕様なし(req01は定性のみ)	2.6秒ごとに槍 威力9・冷え+出血		NO_SPEC
+bloodfrost	BLOODFROST	LOW	5	未規定	2.2秒ごとに槍 威力14・冷え+出血		NO_SPEC
+bloodfrost	BLOODFROST	LOW	9	未規定	1.8秒ごとに槍 威力19・冷え+出血		NO_SPEC
+ground_anchor	GROUND ANCHOR	LOW	1	数値の仕様なし(req01は定性のみ)	地上の被弾の押し戻し-25%・立て直し-0%		NO_SPEC
+ground_anchor	GROUND ANCHOR	LOW	5	未規定	地上の被弾の押し戻し-45%・立て直し-10%		NO_SPEC
+ground_anchor	GROUND ANCHOR	LOW	9	未規定	地上の被弾の押し戻し-65%・立て直し-20%		NO_SPEC
+impact_charm	IMPACT CHARM	LOW	1	数値の仕様なし(req01は定性のみ)	壁/障害物のダメージ-20%		NO_SPEC
+impact_charm	IMPACT CHARM	LOW	5	未規定	壁/障害物のダメージ-35%		NO_SPEC
+impact_charm	IMPACT CHARM	LOW	9	未規定	壁/障害物のダメージ-50%		NO_SPEC
+sealed_armor	SEALED ARMOR	LOW	1	数値の仕様なし(req01は定性のみ)	受けるダメージ-8%・回復-30% / 最大HP(ハート) +1		NO_SPEC
+sealed_armor	SEALED ARMOR	LOW	5	未規定	受けるダメージ-12%・回復-30% / 最大HP(ハート) +2		NO_SPEC
+sealed_armor	SEALED ARMOR	LOW	9	未規定	受けるダメージ-16%・回復-30% / 最大HP(ハート) +3		NO_SPEC
+mirror_shield	MIRROR SHIELD	LOW	1	数値の仕様なし(req01は定性のみ)	Shield+1・防いだ弾を撃ち返す 威力10 / Shieldの最大数 +1		NO_SPEC
+mirror_shield	MIRROR SHIELD	LOW	5	未規定	Shield+1・防いだ弾を撃ち返す 威力15 / Shieldの最大数 +1		NO_SPEC
+mirror_shield	MIRROR SHIELD	LOW	9	未規定	Shield+1・防いだ弾を撃ち返す 威力20 / Shieldの最大数 +1		NO_SPEC
+crystal_moon	CRYSTAL MOON	LOW	1	数値の仕様なし(req01は定性のみ)	回る結晶 威力3・Shieldで防ぐと次の主攻撃+50%と衝撃		NO_SPEC
+crystal_moon	CRYSTAL MOON	LOW	5	未規定	回る結晶 威力4・Shieldで防ぐと次の主攻撃+75%と衝撃		NO_SPEC
+crystal_moon	CRYSTAL MOON	LOW	9	未規定	回る結晶 威力6・Shieldで防ぐと次の主攻撃+100%と衝撃		NO_SPEC
+orbit_pact	ORBIT PACT	LOW	1	数値の仕様なし(req01は定性のみ)	回る刃の威力+20%・当たる間隔-25%・半径-20%		NO_SPEC
+orbit_pact	ORBIT PACT	LOW	5	未規定	回る刃の威力+35%・当たる間隔-25%・半径-20%		NO_SPEC
+orbit_pact	ORBIT PACT	LOW	9	未規定	回る刃の威力+50%・当たる間隔-25%・半径-20%		NO_SPEC
+guiding_light	GUIDING LIGHT	LOW	1	数値の仕様なし(req01は定性のみ)	主攻撃で追尾弾 威力6・0.5秒に1回		NO_SPEC
+guiding_light	GUIDING LIGHT	LOW	5	未規定	主攻撃で追尾弾 威力8・0.5秒に1回		NO_SPEC
+guiding_light	GUIDING LIGHT	LOW	9	未規定	主攻撃で追尾弾 威力11・0.5秒に1回		NO_SPEC
+wind_reader	WIND READER	LOW	1	数値の仕様なし(req01は定性のみ)	カードの追尾弾の曲がりやすさ+25%		NO_SPEC
+wind_reader	WIND READER	LOW	5	未規定	カードの追尾弾の曲がりやすさ+45%		NO_SPEC
+wind_reader	WIND READER	LOW	9	未規定	カードの追尾弾の曲がりやすさ+65%		NO_SPEC
+familiar_pact	FAMILIAR PACT	LOW	1	数値の仕様なし(req01は定性のみ)	2.4秒ごとに追尾魔法2発 威力6・ハート1つ封印 / 封印するハート +1		NO_SPEC
+familiar_pact	FAMILIAR PACT	LOW	5	未規定	2秒ごとに追尾魔法2発 威力9・ハート1つ封印 / 封印するハート +1		NO_SPEC
+familiar_pact	FAMILIAR PACT	LOW	9	未規定	1.6秒ごとに追尾魔法2発 威力12・ハート1つ封印 / 封印するハート +1		NO_SPEC
+seeker_wings	SEEKER WINGS	LOW	1	数値の仕様なし(req01は定性のみ)	空中ジャンプ+1・空中の主攻撃で追尾魔法 威力6 / ジャンプ回数 +1		NO_SPEC
+seeker_wings	SEEKER WINGS	LOW	5	未規定	空中ジャンプ+1・空中の主攻撃で追尾魔法 威力9 / ジャンプ回数 +1		NO_SPEC
+seeker_wings	SEEKER WINGS	LOW	9	未規定	空中ジャンプ+1・空中の主攻撃で追尾魔法 威力12 / ジャンプ回数 +1		NO_SPEC
+range_mark	RANGE MARK	LOW	1	数値の仕様なし(req01は定性のみ)	3.5m以上離れた敵へ+8%		NO_SPEC
+range_mark	RANGE MARK	LOW	5	未規定	3.5m以上離れた敵へ+16%		NO_SPEC
+range_mark	RANGE MARK	LOW	9	未規定	3.5m以上離れた敵へ+24%		NO_SPEC
+return_blade	RETURN BLADE	LOW	1	数値の仕様なし(req01は定性のみ)	2.2秒ごとに往復の刃 威力9(行き/帰り)		NO_SPEC
+return_blade	RETURN BLADE	LOW	5	未規定	1.9秒ごとに往復の刃 威力13(行き/帰り)		NO_SPEC
+return_blade	RETURN BLADE	LOW	9	未規定	1.6秒ごとに往復の刃 威力17(行き/帰り)		NO_SPEC
+star_rain	STAR RAIN	LOW	1	数値の仕様なし(req01は定性のみ)	3秒ごとに光の矢3本 威力5		NO_SPEC
+star_rain	STAR RAIN	LOW	5	未規定	2.6秒ごとに光の矢4本 威力7		NO_SPEC
+star_rain	STAR RAIN	LOW	9	未規定	2.2秒ごとに光の矢5本 威力8		NO_SPEC
+dive_ward	DIVE WARD	LOW	1	数値の仕様なし(req01は定性のみ)	下攻撃の降下中 敵の攻撃-25%		NO_SPEC
+dive_ward	DIVE WARD	LOW	5	未規定	下攻撃の降下中 敵の攻撃-40%		NO_SPEC
+dive_ward	DIVE WARD	LOW	9	未規定	下攻撃の降下中 敵の攻撃-55%		NO_SPEC
+aegis_wings	AEGIS WINGS	LOW	1	数値の仕様なし(req01は定性のみ)	空中ジャンプ+1・離陸後の最初の空中の被弾-30% / ジャンプ回数 +1		NO_SPEC
+aegis_wings	AEGIS WINGS	LOW	5	未規定	空中ジャンプ+1・離陸後の最初の空中の被弾-45% / ジャンプ回数 +1		NO_SPEC
+aegis_wings	AEGIS WINGS	LOW	9	未規定	空中ジャンプ+1・離陸後の最初の空中の被弾-60% / ジャンプ回数 +1		NO_SPEC
+tailwind	TAILWIND	LOW	1	数値の仕様なし(req01は定性のみ)	カードの弾の飛距離+15%		NO_SPEC
+tailwind	TAILWIND	LOW	5	未規定	カードの弾の飛距離+30%		NO_SPEC
+tailwind	TAILWIND	LOW	9	未規定	カードの弾の飛距離+45%		NO_SPEC
+landing_wings	LANDING WINGS	LOW	1	数値の仕様なし(req01は定性のみ)	空中ジャンプ+1・空中で当てて着地 → 次の地上の主攻撃のBREAK+20% / ジャンプ回数 +1		NO_SPEC
+landing_wings	LANDING WINGS	LOW	5	未規定	空中ジャンプ+1・空中で当てて着地 → 次の地上の主攻撃のBREAK+35% / ジャンプ回数 +1		NO_SPEC
+landing_wings	LANDING WINGS	LOW	9	未規定	空中ジャンプ+1・空中で当てて着地 → 次の地上の主攻撃のBREAK+50% / ジャンプ回数 +1		NO_SPEC
+leap_pact	LEAP PACT	LOW	1	数値の仕様なし(req01は定性のみ)	空中ジャンプ+1・空中の攻撃範囲+10%・ハート1つ封印 / 封印するハート +1 / ジャンプ回数 +1		NO_SPEC
+leap_pact	LEAP PACT	LOW	5	未規定	空中ジャンプ+2・空中の攻撃範囲+20%・ハート1つ封印 / 封印するハート +1 / ジャンプ回数 +2		NO_SPEC
+leap_pact	LEAP PACT	LOW	9	未規定	空中ジャンプ+3・空中の攻撃範囲+30%・ハート1つ封印 / 封印するハート +1 / ジャンプ回数 +3		NO_SPEC
+cruise_cast	CRUISE CAST	LOW	1	数値の仕様なし(req01は定性のみ)	自動のカードの間隔-8%・飛距離+10%		NO_SPEC
+cruise_cast	CRUISE CAST	LOW	5	未規定	自動のカードの間隔-14%・飛距離+20%		NO_SPEC
+cruise_cast	CRUISE CAST	LOW	9	未規定	自動のカードの間隔-20%・飛距離+30%		NO_SPEC
+arcane_lantern	ARCANE LANTERN	LOW	1	数値の仕様なし(req01は定性のみ)	1.8秒ごとに追尾の魔法球 威力7		NO_SPEC
+arcane_lantern	ARCANE LANTERN	LOW	5	未規定	1.5秒ごとに追尾の魔法球 威力11		NO_SPEC
+arcane_lantern	ARCANE LANTERN	LOW	9	未規定	1.2秒ごとに追尾の魔法球 威力15		NO_SPEC
+focus_mark	FOCUS MARK	LOW	1	数値の仕様なし(req01は定性のみ)	主攻撃で3秒の印・印の敵へカードの弾+10%		NO_SPEC
+focus_mark	FOCUS MARK	LOW	5	未規定	主攻撃で4秒の印・印の敵へカードの弾+20%		NO_SPEC
+focus_mark	FOCUS MARK	LOW	9	未規定	主攻撃で5秒の印・印の敵へカードの弾+30%		NO_SPEC
+split_pact	SPLIT PACT	LOW	1	数値の仕様なし(req01は定性のみ)	カードの弾に分身1発 威力40%・主攻撃-10%		NO_SPEC
+split_pact	SPLIT PACT	LOW	5	未規定	カードの弾に分身1発 威力50%・主攻撃-10%		NO_SPEC
+split_pact	SPLIT PACT	LOW	9	未規定	カードの弾に分身1発 威力60%・主攻撃-10%		NO_SPEC
+sword_array	SWORD ARRAY	LOW	1	数値の仕様なし(req01は定性のみ)	回る剣2本 威力5・3秒ごとに追尾の剣 威力10		NO_SPEC
+sword_array	SWORD ARRAY	LOW	5	未規定	回る剣2本 威力7・2.5秒ごとに追尾の剣 威力14		NO_SPEC
+sword_array	SWORD ARRAY	LOW	9	未規定	回る剣2本 威力9・2秒ごとに追尾の剣 威力18		NO_SPEC
+shadow_spike	SHADOW SPIKE	LOW	1	数値の仕様なし(req01は定性のみ)	主攻撃の印 → 影の剣 威力12・1.2秒に1回		NO_SPEC
+shadow_spike	SHADOW SPIKE	LOW	5	未規定	主攻撃の印 → 影の剣 威力18・1秒に1回		NO_SPEC
+shadow_spike	SHADOW SPIKE	LOW	9	未規定	主攻撃の印 → 影の剣 威力24・0.8秒に1回		NO_SPEC
+convergence	CONVERGENCE	LOW	1	数値の仕様なし(req01は定性のみ)	2種類のカードの弾が重なると追撃 威力10		NO_SPEC
+convergence	CONVERGENCE	LOW	5	未規定	2種類のカードの弾が重なると追撃 威力15		NO_SPEC
+convergence	CONVERGENCE	LOW	9	未規定	2種類のカードの弾が重なると追撃 威力20		NO_SPEC
+synergy_blade	SYNERGY BLADE	LOW	1	数値の仕様なし(req01は定性のみ)	主攻撃とカードの弾の連携 → 次の主攻撃+25%		NO_SPEC
+synergy_blade	SYNERGY BLADE	LOW	5	未規定	主攻撃とカードの弾の連携 → 次の主攻撃+40%		NO_SPEC
+synergy_blade	SYNERGY BLADE	LOW	9	未規定	主攻撃とカードの弾の連携 → 次の主攻撃+55%		NO_SPEC
+deflect_pact	DEFLECT PACT	LOW	1	数値の仕様なし(req01は定性のみ)	飛び道具-15%・体当たり+20%		NO_SPEC
+deflect_pact	DEFLECT PACT	LOW	5	未規定	飛び道具-25%・体当たり+20%		NO_SPEC
+deflect_pact	DEFLECT PACT	LOW	9	未規定	飛び道具-35%・体当たり+20%		NO_SPEC
+arcane_armor	ARCANE ARMOR	LOW	1	数値の仕様なし(req01は定性のみ)	カードの弾12回で装甲 → 次の被弾-40%		NO_SPEC
+arcane_armor	ARCANE ARMOR	LOW	5	未規定	カードの弾10回で装甲 → 次の被弾-55%		NO_SPEC
+arcane_armor	ARCANE ARMOR	LOW	9	未規定	カードの弾8回で装甲 → 次の被弾-70%		NO_SPEC
+retarget_seal	RETARGET SEAL	LOW	1	数値の仕様なし(req01は定性のみ)	追尾弾の探し直し1回		NO_SPEC
+retarget_seal	RETARGET SEAL	LOW	5	未規定	追尾弾の探し直し2回		NO_SPEC
+retarget_seal	RETARGET SEAL	LOW	9	未規定	追尾弾の探し直し2回		NO_SPEC
+casting_pact	CASTING PACT	LOW	1	数値の仕様なし(req01は定性のみ)	自動のカードの威力+15%・間隔-10%・主攻撃の速さ-12% / 前攻撃・後攻撃の速度 -12%		NO_SPEC
+casting_pact	CASTING PACT	LOW	5	未規定	自動のカードの威力+25%・間隔-15%・主攻撃の速さ-12% / 前攻撃・後攻撃の速度 -12%		NO_SPEC
+casting_pact	CASTING PACT	LOW	9	未規定	自動のカードの威力+35%・間隔-20%・主攻撃の速さ-12% / 前攻撃・後攻撃の速度 -12%		NO_SPEC
+element_weave	ELEMENT WEAVE	LOW	1	数値の仕様なし(req01は定性のみ)	カードの弾に属性(持っている属性)確率25%		NO_SPEC
+element_weave	ELEMENT WEAVE	LOW	5	未規定	カードの弾に属性(持っている属性)確率40%		NO_SPEC
+element_weave	ELEMENT WEAVE	LOW	9	未規定	カードの弾に属性(持っている属性)確率55%		NO_SPEC
+recast	RECAST	LOW	1	数値の仕様なし(req01は定性のみ)	外れた弾 → 次の発射の待ち-15%		NO_SPEC
+recast	RECAST	LOW	5	未規定	外れた弾 → 次の発射の待ち-25%		NO_SPEC
+recast	RECAST	LOW	9	未規定	外れた弾 → 次の発射の待ち-35%		NO_SPEC

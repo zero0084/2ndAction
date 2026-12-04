@@ -1,0 +1,328 @@
+== T: 99枚 × Lv1/5/9(黒剣士、カードの処理そのまま) ==
+[T] wrote cardv3_levels.tsv (199 cards)
+[T] ATTACK UP Lv9 spec: 5%/Lv x factor 16.0 = raw 80% -> curve 80% -> x1.80
+[T] SPEED UP Lv9 127.0km/h (spec 127) / ATTACK UP Lv9 x1.80 (1.80) / ATTACK SPEED UP Lv9 tempo x1.27 (1.27) / RANGE Lv9 x1.27 (1.27) / JUMP Lv9 x1.27 (1.27) / HEART UP Lv9 maxHP 140 (50+90)
+[T] all speed cards Lv9 160 km/h (no 200+), SPEED DOWN Lv9 64 km/h
+== D: 死にカード監査(99枚 × 12キャラ、Lv1) ==
+[D] dead (card x char) = 0  / partial (some effect not usable by that char) = 2
+== H: HP犠牲 / HEART UP の取得順 ==
+[H1] HEART UP 9 then risk x4: maxHP 10 (before seal 140) sealed 13 heartUpLv 9 atkA x2.50 skippedPicks 5 levels berserker:9/paid3,glass_cannon:9/paid5,heart_breaker:9/paid3,deaths_contract:4/paid2
+[H1] at floor: any risk card still offered = False
+[H2] risk first: maxHP 10 sealed 4 atk x1.72 → then HEART UP 9: maxHP 100 sealed 4 atk x1.72 heartUpLv 9
+[H3] DEATH'S CONTRACT Lv9 at start: paid 4 atk x1.88 → +HEART UP 3: paid 5 atk x1.94 maxHP 30
+== X: 12キャラ × 主要カード ==
+== P: 追加攻撃 / 属性 / 防御 / 復活 ==
+[P:swordsman] SHOCKWAVE: shockwave +1 (0.1s)
+[P:swordsman] PIERCING BLADE: pierce +2 (0.0s)
+[P:swordsman] AERIAL BLADE: aerial +1 (0.2s)
+[P:swordsman] COMBO MASTER: combomaster +1 (1.0s)
+[P:swordsman] GROUND BREAKER: groundbreaker +1 (2.5s)
+[P:swordsman] SONIC BLADE: sonic +1 (0.4s)
+[P:swordsman] DOUBLE ATTACK: double +3 (0.9s)
+[P:swordsman] CHAIN EXPLOSION: chainexplosion +2 (0.4s)
+[P:swordsman] FLAME BLADE: burn +1 (0.0s)
+[P:swordsman] INFERNO(+FLAME): inferno +2 (0.1s)
+[P:swordsman] INFERNO(単体): burn +2 (0.0s)
+[P:swordsman] BURNING SOUL(単体): burn +2 (0.0s)
+[P:swordsman] FROST EDGE: chill +1 (0.0s)
+[P:swordsman] ICE PRISON(+FROST): freeze +2 (0.5s)
+[P:swordsman] ABSOLUTE ZERO(+FROST): shatter +2 (0.4s)
+[P:swordsman] ICE PRISON(単体): chill +2 (0.0s)
+[P:swordsman] ABSOLUTE ZERO(単体): chill +2 (0.0s)
+[P:swordsman] THUNDER STRIKE: lightning +1 (0.5s)
+[P:swordsman] HIGH VOLTAGE(単体): lightning +2 (0.0s)
+[P:swordsman] CHAIN LIGHTNING(+THUNDER): chain +3 (0.0s)
+[P:swordsman] CHAIN LIGHTNING(単体): lightning +2 (0.0s)
+[P:swordsman] THUNDER LORD(単体): lightning +2 (0.0s)
+[P:swordsman] WIND CUTTER: wind +1 (0.4s)
+[P:swordsman] GALE(単体): wind +1 (0.2s)
+[P:swordsman] TORNADO(+WIND): tornado +1 (0.0s)
+[P:swordsman] TORNADO(単体): wind +1 (0.4s)
+[P:swordsman] BLOOD BLADE: bleed +3 (0.0s)
+[P:swordsman] VAMPIRE: lifesteal +1 (0.0s)
+[P:swordsman] counter Lv5: shield 1 → blocked=Ignored lives 50->50 counterProcs 1 invincible False
+[P:swordsman] flame_counter Lv5: shield 1 → blocked=Ignored lives 50->50 counterProcs 1 invincible False
+[P:swordsman] perfect_guard Lv5: shield 1 → blocked=Ignored lives 50->50 counterProcs 0 invincible True
+[P:swordsman] SHIELD Lv1: after block 0, after recharge 1 (cap 1, recharge 0.5s, lives 50, y 1.4, last damage '' 282.4s ago)
+[P:swordsman] OVERHEAL: full-HP heal → shield 0->1
+[P:swordsman] SECOND WIND Lv5: 20 -hit-> 30 (healed), again -> 10 (cooldown 8026m)
+[P:swordsman] LAST CHANCE: at 1 heart invincible=True, next hit Ignored, re-armed while still at 1 heart=False, after healing+time=True
+[P:swordsman] PHOENIX Lv5: charge 1 → lethal hit Hit, revived HP 30 (3 hearts), level after 0, offered again True, re-taken charge 1 Lv1
+[P:gunslinger] SHOCKWAVE: shockwave +1 (0.1s)
+[P:gunslinger] PIERCING BLADE: pierce +1 (0.4s)
+[P:gunslinger] AERIAL BLADE: aerial +1 (0.2s)
+[P:gunslinger] COMBO MASTER: combomaster +1 (1.1s)
+[P:gunslinger] GROUND BREAKER: groundbreaker +1 (1.7s)
+[P:gunslinger] SONIC BLADE: sonic +1 (0.4s)
+[P:gunslinger] DOUBLE ATTACK: double +1 (0.1s)
+[P:gunslinger] CHAIN EXPLOSION: chainexplosion +1 (0.8s)
+[P:gunslinger] FLAME BLADE: burn +1 (0.3s)
+[P:gunslinger] INFERNO(+FLAME): inferno +1 (0.9s)
+[P:gunslinger] INFERNO(単体): burn +1 (0.3s)
+[P:gunslinger] BURNING SOUL(単体): burn +1 (0.4s)
+[P:gunslinger] FROST EDGE: chill +1 (0.8s)
+[P:gunslinger] ICE PRISON(+FROST): freeze +1 (0.8s)
+[P:gunslinger] ABSOLUTE ZERO(+FROST): shatter +1 (0.8s)
+[P:gunslinger] ICE PRISON(単体): chill +1 (0.4s)
+[P:gunslinger] ABSOLUTE ZERO(単体): chill +1 (0.4s)
+[P:gunslinger] THUNDER STRIKE: lightning +1 (0.4s)
+[P:gunslinger] HIGH VOLTAGE(単体): lightning +1 (0.4s)
+[P:gunslinger] CHAIN LIGHTNING(+THUNDER): chain +3 (0.4s)
+[P:gunslinger] CHAIN LIGHTNING(単体): lightning +1 (0.4s)
+[P:gunslinger] THUNDER LORD(単体): lightning +1 (0.4s)
+[P:gunslinger] WIND CUTTER: wind +1 (1.3s)
+[P:gunslinger] GALE(単体): wind +1 (0.4s)
+[P:gunslinger] TORNADO(+WIND): tornado +1 (0.0s)
+[P:gunslinger] TORNADO(単体): wind +1 (0.4s)
+[P:gunslinger] BLOOD BLADE: bleed +1 (0.0s)
+[P:gunslinger] VAMPIRE: lifesteal +1 (0.4s)
+[P:gunslinger] counter Lv5: shield 1 → blocked=Ignored lives 50->50 counterProcs 1 invincible False
+[P:gunslinger] flame_counter Lv5: shield 1 → blocked=Ignored lives 50->50 counterProcs 1 invincible False
+[P:gunslinger] perfect_guard Lv5: shield 1 → blocked=Ignored lives 50->50 counterProcs 0 invincible True
+[P:gunslinger] SHIELD Lv1: after block 0, after recharge 1 (cap 1, recharge 0.5s, lives 50, y 1.5, last damage 'Enemy:Enemy' 3.3s ago)
+[P:gunslinger] OVERHEAL: full-HP heal → shield 0->1
+[P:gunslinger] SECOND WIND Lv5: 20 -hit-> 30 (healed), again -> 10 (cooldown 8027m)
+[P:gunslinger] LAST CHANCE: at 1 heart invincible=True, next hit Ignored, re-armed while still at 1 heart=False, after healing+time=True
+[P:gunslinger] PHOENIX Lv5: charge 1 → lethal hit Hit, revived HP 30 (3 hearts), level after 0, offered again True, re-taken charge 1 Lv1
+[P:mage] SHOCKWAVE: shockwave +1 (0.2s)
+[P:mage] PIERCING BLADE: pierce +3 (0.0s)
+[P:mage] DIAG AERIAL BLADE: pos=(21.6,1.3) grounded=False reacting=False timeScale=1.00 reasons=(none) lives=980 alive=4 dx=[1.6,2.3,3.2,4.1] attacking=True combo=0 hitsTotal=0
+[P:mage] AERIAL BLADE: aerial +0 (8.0s)
+[P:mage] COMBO MASTER: combomaster +1 (0.8s)
+[P:mage] GROUND BREAKER: groundbreaker +1 (1.1s)
+[P:mage] SONIC BLADE: sonic +1 (0.2s)
+[P:mage] DOUBLE ATTACK: double +1 (1.3s)
+[P:mage] CHAIN EXPLOSION: chainexplosion +1 (0.6s)
+[P:mage] FLAME BLADE: burn +1 (0.5s)
+[P:mage] INFERNO(+FLAME): inferno +1 (0.4s)
+[P:mage] INFERNO(単体): burn +1 (0.0s)
+[P:mage] BURNING SOUL(単体): burn +2 (0.0s)
+[P:mage] FROST EDGE: chill +1 (0.0s)
+[P:mage] ICE PRISON(+FROST): freeze +1 (0.2s)
+[P:mage] ABSOLUTE ZERO(+FROST): shatter +1 (0.4s)
+[P:mage] ICE PRISON(単体): chill +1 (0.0s)
+[P:mage] ABSOLUTE ZERO(単体): chill +1 (0.0s)
+[P:mage] THUNDER STRIKE: lightning +1 (0.4s)
+[P:mage] HIGH VOLTAGE(単体): lightning +1 (0.0s)
+[P:mage] CHAIN LIGHTNING(+THUNDER): chain +3 (0.0s)
+[P:mage] CHAIN LIGHTNING(単体): lightning +1 (0.0s)
+[P:mage] THUNDER LORD(単体): lightning +1 (0.0s)
+[P:mage] WIND CUTTER: wind +1 (0.3s)
+[P:mage] GALE(単体): wind +1 (0.4s)
+[P:mage] TORNADO(+WIND): tornado +1 (0.0s)
+[P:mage] TORNADO(単体): wind +1 (0.4s)
+[P:mage] BLOOD BLADE: bleed +2 (0.0s)
+[P:mage] VAMPIRE: lifesteal +1 (0.0s)
+[P:mage] counter Lv5: shield 1 → blocked=Ignored lives 40->40 counterProcs 1 invincible False
+[P:mage] flame_counter Lv5: shield 1 → blocked=Ignored lives 40->40 counterProcs 1 invincible False
+[P:mage] perfect_guard Lv5: shield 1 → blocked=Ignored lives 40->40 counterProcs 0 invincible True
+[P:mage] SHIELD Lv1: after block 0, after recharge 1 (cap 1, recharge 0.5s, lives 40, y -1.1, last damage 'Enemy:Enemy' 3.1s ago)
+[P:mage] OVERHEAL: full-HP heal → shield 0->1
+[P:mage] SECOND WIND Lv5: 16 -hit-> 26 (healed), again -> 6 (cooldown 8044m)
+[P:mage] LAST CHANCE: at 1 heart invincible=True, next hit Ignored, re-armed while still at 1 heart=False, after healing+time=True
+[P:mage] PHOENIX Lv5: charge 1 → lethal hit Hit, revived HP 30 (3 hearts), level after 0, offered again True, re-taken charge 1 Lv1
+[P:mage] AERIAL BLADE: aerial +1 (0.1s)
+[P:mage] retry AERIAL BLADE: +1
+[P:fighter] SHOCKWAVE: shockwave +1 (0.1s)
+[P:fighter] PIERCING BLADE: pierce +3 (0.2s)
+[P:fighter] AERIAL BLADE: aerial +1 (0.0s)
+[P:fighter] COMBO MASTER: combomaster +1 (2.3s)
+[P:fighter] GROUND BREAKER: groundbreaker +1 (1.3s)
+[P:fighter] SONIC BLADE: sonic +1 (0.5s)
+[P:fighter] DOUBLE ATTACK: double +1 (2.6s)
+[P:fighter] CHAIN EXPLOSION: chainexplosion +1 (0.7s)
+[P:fighter] FLAME BLADE: burn +1 (0.4s)
+[P:fighter] INFERNO(+FLAME): inferno +2 (0.5s)
+[P:fighter] INFERNO(単体): burn +1 (0.4s)
+[P:fighter] BURNING SOUL(単体): burn +1 (0.2s)
+[P:fighter] FROST EDGE: chill +1 (0.4s)
+[P:fighter] ICE PRISON(+FROST): freeze +1 (0.4s)
+[P:fighter] ABSOLUTE ZERO(+FROST): shatter +2 (0.4s)
+[P:fighter] ICE PRISON(単体): chill +1 (0.2s)
+[P:fighter] ABSOLUTE ZERO(単体): chill +1 (0.2s)
+[P:fighter] THUNDER STRIKE: lightning +1 (0.6s)
+[P:fighter] HIGH VOLTAGE(単体): lightning +1 (0.3s)
+[P:fighter] CHAIN LIGHTNING(+THUNDER): chain +3 (0.4s)
+[P:fighter] CHAIN LIGHTNING(単体): lightning +1 (0.2s)
+[P:fighter] THUNDER LORD(単体): lightning +1 (0.2s)
+[P:fighter] WIND CUTTER: wind +1 (0.4s)
+[P:fighter] GALE(単体): wind +1 (0.3s)
+[P:fighter] TORNADO(+WIND): tornado +1 (0.0s)
+[P:fighter] TORNADO(単体): wind +1 (0.3s)
+[P:fighter] BLOOD BLADE: bleed +1 (0.0s)
+[P:fighter] VAMPIRE: lifesteal +1 (0.1s)
+[P:fighter] counter Lv5: shield 1 → blocked=Ignored lives 50->50 counterProcs 1 invincible False
+[P:fighter] flame_counter Lv5: shield 1 → blocked=Ignored lives 50->50 counterProcs 1 invincible False
+[P:fighter] perfect_guard Lv5: shield 1 → blocked=Ignored lives 50->50 counterProcs 0 invincible True
+[P:fighter] SHIELD Lv1: after block 0, after recharge 1 (cap 1, recharge 0.5s, lives 50, y -0.8, last damage 'Enemy:Enemy' 3.1s ago)
+[P:fighter] OVERHEAL: full-HP heal → shield 0->1
+[P:fighter] SECOND WIND Lv5: 20 -hit-> 30 (healed), again -> 10 (cooldown 8029m)
+[P:fighter] LAST CHANCE: at 1 heart invincible=True, next hit Ignored, re-armed while still at 1 heart=False, after healing+time=True
+[P:fighter] PHOENIX Lv5: charge 1 → lethal hit Hit, revived HP 30 (3 hearts), level after 0, offered again True, re-taken charge 1 Lv1
+== S: 速度 ==
+[S] SPEED UP Lv1: 103.0 km/h
+[S] SPEED UP Lv5: 115.0 km/h
+[S] SPEED UP Lv9: 127.0 km/h
+[S] GREED Lv9: 133.0 km/h
+[S] NO TURNING BACK Lv9: 137.5 km/h
+[S] ALMIGHTY Lv9: 118.0 km/h
+[S] CLOSE CALL Lv9: 118.0 km/h
+[S] SPEED UP 9 + GREED 9: 145.5 km/h
+[S] SPEED UP 9 + GREED 9 + NTB 9: 152.2 km/h
+[S] Speed特化 Lv5: 149.5 km/h
+[S] Speed特化 Lv9: 160.3 km/h
+[S] SPEED DOWN Lv9: 64.0 km/h
+[S] FORTRESS Lv9: 73.0 km/h
+[S] REVERSE GEAR Lv9: 73.0 km/h
+[S] 100km/h: MOMENTUM +0% / OVERDRIVE off / attack x1.00 (state) / SONIC 10 slashes reach 7.0m
+[S] 125km/h: MOMENTUM +18% / OVERDRIVE on at 1.6s / attack x1.42 (state) / SONIC 8 slashes reach 8.4m
+[S] 150km/h: MOMENTUM +36% / OVERDRIVE on at 1.6s / attack x1.49 (state) / SONIC 9 slashes reach 9.8m
+[S] 175km/h: MOMENTUM +41% / OVERDRIVE on at 1.6s / attack x1.51 (state) / SONIC 8 slashes reach 9.8m
+== B: DPS / ボス ==
+[B:swordsman] none       dps    48.0  x1.00  (1 hit x1.00, hits 24, gap 0.0m, player y 0.0)
+[B:swordsman] mix5       dps    79.0  x1.65  (1 hit x1.30, hits 27, gap 1.5m, player y -1.5)
+[B:swordsman] mix9       dps   139.4  x2.90  (1 hit x1.80, hits 32, gap 0.4m, player y -1.1)
+[B:swordsman] attack9    dps   395.8  x8.25  (1 hit x3.95, hits 40, gap 0.4m, player y -0.4)
+[B:swordsman] extreme9   dps   254.1  x5.29  (1 hit x6.05, hits 21, gap 0.4m, player y 0.3)
+[B:swordsman] boss9      dps   224.4  x4.68  (1 hit x3.30, hits 30, gap 0.4m, player y 0.9)
+[B:swordsman] fire9      dps   255.8  x5.33  (1 hit x1.80, hits 48, gap 0.4m, player y 1.6)
+[B:swordsman] lightning9 dps   346.2  x7.21  (1 hit x1.80, hits 39, gap 0.4m, player y 2.3)
+[B:swordsman] wind9      dps   398.6  x8.30  (1 hit x1.80, hits 72, gap 0.4m, player y 2.2)
+[B:swordsman] speed9     dps   128.2  x2.67  (1 hit x1.25, hits 45, gap 0.4m, player y 1.5)
+[B:dual_blade] none       dps    32.0  x1.00  (1 hit x1.00, hits 32, gap 0.3m, player y 0.3)
+[B:dual_blade] mix5       dps    53.6  x1.68  (1 hit x1.30, hits 38, gap 0.4m, player y 1.0)
+[B:dual_blade] mix9       dps    80.8  x2.53  (1 hit x1.80, hits 40, gap 0.6m, player y 0.7)
+[B:dual_blade] attack9    dps   219.0  x6.84  (1 hit x4.00, hits 44, gap 0.4m, player y 0.4)
+[B:dual_blade] extreme9   dps   170.8  x5.34  (1 hit x6.10, hits 28, gap 0.4m, player y 1.1)
+[B:dual_blade] boss9      dps   148.4  x4.64  (1 hit x3.30, hits 42, gap 0.3m, player y 1.5)
+[B:dual_blade] fire9      dps   227.8  x7.12  (1 hit x1.80, hits 61, gap 1.2m, player y 0.3)
+[B:dual_blade] lightning9 dps   221.1  x6.91  (1 hit x1.80, hits 52, gap 0.2m, player y 0.0)
+[B:dual_blade] wind9      dps   181.6  x5.68  (1 hit x1.80, hits 66, gap 0.8m, player y 0.8)
+[B:dual_blade] speed9     dps    95.0  x2.97  (1 hit x1.30, hits 56, gap 0.4m, player y 1.5)
+[B:noble_lady] none       dps    28.8  x1.00  (1 hit x1.60, hits 18, gap 0.0m, player y 0.0)
+[B:noble_lady] mix5       dps    50.4  x1.75  (1 hit x2.10, hits 21, gap 0.0m, player y 0.0)
+[B:noble_lady] mix9       dps    78.6  x2.73  (1 hit x2.90, hits 23, gap 0.0m, player y 0.0)
+[B:noble_lady] attack9    dps   217.1  x7.54  (1 hit x6.40, hits 27, gap 0.0m, player y 0.0)
+[B:noble_lady] extreme9   dps   156.8  x5.44  (1 hit x9.80, hits 16, gap 0.8m, player y 0.8)
+[B:noble_lady] boss9      dps   140.2  x4.87  (1 hit x5.30, hits 23, gap 0.4m, player y 1.5)
+[B:noble_lady] fire9      dps   213.7  x7.42  (1 hit x2.90, hits 42, gap 0.0m, player y 1.5)
+[B:noble_lady] lightning9 dps   220.8  x7.67  (1 hit x2.90, hits 27, gap 0.0m, player y 1.5)
+[B:noble_lady] wind9      dps   185.1  x6.43  (1 hit x2.90, hits 52, gap 0.6m, player y 2.3)
+[B:noble_lady] speed9     dps    92.4  x3.21  (1 hit x2.10, hits 34, gap 0.4m, player y 3.0)
+[B:dragon_lancer] none       dps    72.2  x1.00  (1 hit x1.00, hits 14, gap 1.4m, player y -1.4)
+[B:dragon_lancer] mix5       dps   167.1  x2.31  (1 hit x1.30, hits 22, gap 0.1m, player y -1.5)
+[B:dragon_lancer] mix9       dps    65.4  x0.91  (1 hit x1.80, hits 6, gap 1.3m, player y -3.0)
+[B:dragon_lancer] attack9    dps   744.7  x10.31  (1 hit x3.95, hits 29, gap 0.4m, player y -2.6)
+[B:dragon_lancer] extreme9   dps   531.9  x7.37  (1 hit x6.05, hits 17, gap 0.4m, player y -1.9)
+[B:dragon_lancer] boss9      dps   385.8  x5.34  (1 hit x3.30, hits 20, gap 0.4m, player y -1.2)
+[B:dragon_lancer] fire9      dps   363.6  x5.04  (1 hit x1.80, hits 41, gap 0.4m, player y -0.6)
+[B:dragon_lancer] lightning9 dps   664.2  x9.20  (1 hit x1.80, hits 32, gap 0.4m, player y 0.1)
+[B:dragon_lancer] wind9      dps   238.0  x3.30  (1 hit x1.80, hits 32, gap 1.1m, player y 1.5)
+[B:dragon_lancer] speed9     dps   216.9  x3.00  (1 hit x1.28, hits 47, gap 0.4m, player y 1.9)
+[B:fighter] none       dps    85.2  x1.00  (1 hit x1.00, hits 31, gap 0.5m, player y -0.4)
+[B:fighter] mix5       dps   126.4  x1.48  (1 hit x1.30, hits 32, gap 0.8m, player y -1.5)
+[B:fighter] mix9       dps   208.2  x2.44  (1 hit x1.80, hits 38, gap 0.3m, player y -1.2)
+[B:fighter] attack9    dps   545.3  x6.40  (1 hit x3.95, hits 40, gap 0.4m, player y -0.5)
+[B:fighter] extreme9   dps   483.0  x5.67  (1 hit x6.05, hits 28, gap 0.3m, player y -0.4)
+[B:fighter] boss9      dps   399.0  x4.68  (1 hit x3.30, hits 39, gap 0.8m, player y -1.5)
+[B:fighter] fire9      dps   336.9  x3.95  (1 hit x1.80, hits 55, gap 0.2m, player y -1.3)
+[B:fighter] lightning9 dps   422.6  x4.96  (1 hit x1.80, hits 41, gap 0.4m, player y -0.7)
+[B:fighter] wind9      dps   359.5  x4.22  (1 hit x1.80, hits 70, gap 0.3m, player y 0.0)
+[B:fighter] speed9     dps   136.0  x1.60  (1 hit x1.25, hits 47, gap 1.4m, player y -1.5)
+[B:gunslinger] none       dps    48.0  x1.00  (1 hit x1.00, hits 24, gap 0.0m, player y 0.0)
+[B:gunslinger] mix5       dps    83.8  x1.75  (1 hit x1.30, hits 28, gap 0.4m, player y 0.4)
+[B:gunslinger] mix9       dps   133.6  x2.78  (1 hit x1.80, hits 31, gap 0.4m, player y 1.1)
+[B:gunslinger] attack9    dps   346.4  x7.22  (1 hit x3.95, hits 35, gap 0.3m, player y 1.3)
+[B:gunslinger] extreme9   dps   145.2  x3.03  (1 hit x6.05, hits 12, gap 1.0m, player y 0.0)
+[B:gunslinger] boss9      dps   216.4  x4.51  (1 hit x3.30, hits 29, gap 0.4m, player y 0.7)
+[B:gunslinger] fire9      dps   264.1  x5.50  (1 hit x1.80, hits 50, gap 0.5m, player y 1.4)
+[B:gunslinger] lightning9 dps   123.9  x2.58  (1 hit x1.80, hits 14, gap 1.1m, player y 0.0)
+[B:gunslinger] wind9      dps   207.6  x4.33  (1 hit x1.80, hits 43, gap 1.2m, player y -1.4)
+[B:gunslinger] speed9     dps   114.1  x2.38  (1 hit x1.25, hits 45, gap 0.4m, player y -0.8)
+[B:archer] none       dps    46.4  x1.00  (1 hit x1.00, hits 21, gap 0.8m, player y -0.8)
+[B:archer] mix5       dps    74.9  x1.61  (1 hit x1.30, hits 25, gap 0.4m, player y -0.7)
+[B:archer] mix9       dps   128.5  x2.77  (1 hit x1.80, hits 28, gap 0.4m, player y 0.0)
+[B:archer] attack9    dps   289.0  x6.23  (1 hit x3.95, hits 27, gap 0.4m, player y 0.4)
+[B:archer] extreme9   dps   244.4  x5.27  (1 hit x6.05, hits 18, gap 0.4m, player y 1.1)
+[B:archer] boss9      dps   221.3  x4.77  (1 hit x3.30, hits 25, gap 0.3m, player y 1.5)
+[B:archer] fire9      dps   191.7  x4.13  (1 hit x1.80, hits 30, gap 1.5m, player y 0.7)
+[B:archer] lightning9 dps   237.4  x5.12  (1 hit x1.80, hits 27, gap 0.9m, player y 0.2)
+[B:archer] wind9      dps   348.7  x7.52  (1 hit x1.80, hits 78, gap 0.1m, player y 0.0)
+[B:archer] speed9     dps    65.7  x1.42  (1 hit x1.25, hits 36, gap 1.5m, player y -1.5)
+[B:mage] none       dps   104.0  x1.00  (1 hit x1.00, hits 52, gap 0.8m, player y 0.8)
+[B:mage] mix5       dps   161.8  x1.56  (1 hit x1.30, hits 58, gap 0.8m, player y 1.5)
+[B:mage] mix9       dps   245.2  x2.36  (1 hit x1.80, hits 62, gap 0.8m, player y 2.2)
+[B:mage] attack9    dps   618.2  x5.94  (1 hit x3.95, hits 66, gap 0.8m, player y 2.9)
+[B:mage] extreme9   dps   532.4  x5.12  (1 hit x6.05, hits 44, gap 0.6m, player y 2.6)
+[B:mage] boss9      dps   447.1  x4.30  (1 hit x3.30, hits 64, gap 0.8m, player y 1.9)
+[B:mage] fire9      dps   233.0  x2.24  (1 hit x1.80, hits 43, gap 1.9m, player y -0.4)
+[B:mage] lightning9 dps   356.1  x3.42  (1 hit x1.80, hits 54, gap 3.0m, player y 1.2)
+[B:mage] wind9      dps   188.2  x1.81  (1 hit x1.80, hits 36, gap 1.4m, player y 0.5)
+[B:mage] speed9     dps    98.4  x0.95  (1 hit x1.25, hits 43, gap 1.5m, player y 2.0)
+[B] hit multipliers none      : ground x1.00 air x1.00 first x1.00 finisher x1.00 boss x1.00 lowHP x1.00 best moment x1.00
+[B] hit multipliers mix5      : ground x1.31 air x1.77 first x1.89 finisher x1.31 boss x1.31 lowHP x1.31 best moment x2.07
+[B] hit multipliers mix9      : ground x1.80 air x2.69 first x2.88 finisher x1.80 boss x1.80 lowHP x1.80 best moment x3.28
+[B] hit multipliers attack9   : ground x3.96 air x2.66 first x4.83 finisher x4.83 boss x4.73 lowHP x3.96 best moment x5.12
+[B] hit multipliers extreme9  : ground x5.30 air x1.78 first x5.30 finisher x5.30 boss x5.30 lowHP x6.85 best moment x6.85
+[B] hit multipliers boss9     : ground x3.29 air x2.21 first x4.01 finisher x3.85 boss x3.92 lowHP x3.29 best moment x4.25
+[B] hit multipliers fire9     : ground x1.80 air x1.80 first x1.80 finisher x1.80 boss x1.80 lowHP x1.80 best moment x1.80
+[B] hit multipliers lightning9: ground x1.80 air x1.80 first x1.80 finisher x1.80 boss x1.80 lowHP x1.80 best moment x1.80
+[B] hit multipliers wind9     : ground x1.80 air x1.80 first x1.80 finisher x1.80 boss x1.80 lowHP x1.80 best moment x1.80
+[B] hit multipliers speed9    : ground x1.27 air x1.27 first x1.27 finisher x1.27 boss x1.27 lowHP x1.27 best moment x1.89
+[B:boss] swordsman Wolf@1km none yes 7.5 10 18
+[B:boss] swordsman Wolf@1km mix5 yes 4.7 7 26
+[B:boss] swordsman Wolf@1km attack9 yes 1.1 2 92
+[B:boss] swordsman Wolf@1km boss9 yes 0.9 3 61
+[B:boss] swordsman Serpent@10km none yes 16.7 21 19
+[B:boss] swordsman Serpent@10km mix5 yes 9.4 14 29
+[B:boss] swordsman Serpent@10km attack9 yes 6.9 5 82
+[B:boss] swordsman Serpent@10km boss9 yes 7.2 5 82
+[B:boss] archer Wolf@1km none yes 5.7 10 18
+[B:boss] archer Wolf@1km mix5 yes 2.1 7 26
+[B:boss] archer Wolf@1km attack9 yes 0.6 3 61
+[B:boss] archer Wolf@1km boss9 yes 0.7 3 61
+[B:boss] archer Serpent@10km none yes 15.8 21 19
+[B:boss] archer Serpent@10km mix5 yes 10.7 15 27
+[B:boss] archer Serpent@10km attack9 yes 5.6 5 82
+[B:boss] archer Serpent@10km boss9 yes 7.8 6 68
+[B:boss] noble_lady Wolf@1km none yes 8.3 12 15
+[B:boss] noble_lady Wolf@1km mix5 yes 5.6 8 23
+[B:boss] noble_lady Wolf@1km attack9 yes 1.9 3 61
+[B:boss] noble_lady Wolf@1km boss9 yes 3.5 3 61
+[B:boss] noble_lady Serpent@10km none yes 22.3 25 16
+[B:boss] noble_lady Serpent@10km mix5 yes 10.8 14 29
+[B:boss] noble_lady Serpent@10km attack9 yes 8.5 6 68
+[B:boss] noble_lady Serpent@10km boss9 yes 7.4 7 58
+== E: EXP / MILE(100,000mまで。式はゲームの値、撃破の数は仮定) ==
+[E] EXP cards (16): EXP UP[ExpGain+20%], PATHFINDER[DistanceExpPct+20%], TOUGH ENEMIES[KillExpPct+5%], FAST ENEMIES[KillExpPct+5%], LONG HAUL[ExpGain+15%], MONSTER RUSH[ExpGain+15%], HORDE[KillExpPct+5%], LEVEL BREAK[ExpGain+30%], EXPERIENCE BURST[KillExpPct+80%], EXP CONVERTER[ExpGain-10%], ONE MORE MILE[ExpGain+20%], THE LONG ROAD[ExpGain+40%], DANGER BOUNTY[KillExpPct+10%], SKY SIEGE[KillExpPct+15%], CROSSROADS[ExpGain+8%], LAST GAMBLE[ExpGain+15%+ExpGain+45%]
+[E] EXPなし                    今   Lv at 10/30/50/70/100km: 20/36/47/56/67  distance EXP x1.00 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXPなし                    変更前 Lv at 10/30/50/70/100km: 20/36/47/56/67  distance EXP x1.00 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP UP Lv1               今   Lv at 10/30/50/70/100km: 22/40/51/61/73  distance EXP x1.20 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP UP Lv1               変更前 Lv at 10/30/50/70/100km: 22/40/51/61/73  distance EXP x1.20 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP UP Lv5               今   Lv at 10/30/50/70/100km: 29/51/67/79/95  distance EXP x2.00 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP UP Lv5               変更前 Lv at 10/30/50/70/100km: 29/51/67/79/95  distance EXP x2.00 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP UP Lv9               今   Lv at 10/30/50/70/100km: 34/61/79/94/113  distance EXP x2.80 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP UP Lv9               変更前 Lv at 10/30/50/70/100km: 34/61/79/94/113  distance EXP x2.80 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP 2枚(UP+LEVEL BREAK)   今   Lv at 10/30/50/70/100km: 40/73/96/114/137  distance EXP x4.15 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP 2枚(UP+LEVEL BREAK)   変更前 Lv at 10/30/50/70/100km: 46/84/110/131/158  distance EXP x5.50 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP 3枚(+THE LONG ROAD)   今   Lv at 10/30/50/70/100km: 42/79/103/123/148  distance EXP x4.87 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP 3枚(+THE LONG ROAD)   変更前 Lv at 10/30/50/70/100km: 56/107/141/168/202  distance EXP x9.10 at 100km  MILE 10/50/100km: 800/4000/8000
+[E] EXP 全特化(7枚)              今   Lv at 10/30/50/70/100km: 43/86/114/137/165  distance EXP x5.86 at 100km  MILE 10/50/100km: 800/14604/34354
+[E] EXP 全特化(7枚)              変更前 Lv at 10/30/50/70/100km: 111/248/333/400/484  distance EXP x34.30 at 100km  MILE 10/50/100km: 2012/17812/37562
+[E] MILE特化                   今   Lv at 10/30/50/70/100km: 20/53/69/81/96  distance EXP x1.90 at 100km  MILE 10/50/100km: 1329/23815/56840
+[E] MILE特化                   変更前 Lv at 10/30/50/70/100km: 20/53/69/81/96  distance EXP x1.90 at 100km  MILE 10/50/100km: 1329/23815/56840
+[E] Challenge大量              今   Lv at 10/30/50/70/100km: 22/41/54/65/78  distance EXP x1.00 at 100km  MILE 10/50/100km: 1193/10067/40362
+[E] Challenge大量              変更前 Lv at 10/30/50/70/100km: 22/41/54/65/78  distance EXP x1.00 at 100km  MILE 10/50/100km: 1193/10067/40362
+[E] order A: distance x3.7750 kill x4.6000 / order B: distance x3.7750 kill x4.6000
+== C: Challenge 大量 + 追加攻撃 全部 ==
+[C] なし 60 32 16.7 50.0 16.7 36 0 0 0 0 0 0  spawnHeldByCap 0
+[C] Challenge+追加攻撃 Lv9 60 40 16.7 66.7 16.7 40 399 4 12 30 1 0  spawnHeldByCap 15
+== R: CONTINUE(カードの状態) ==
+[R] lethal hit -> Hit, phoenix used 1
+[R] before home: lives=40/50 sealed=2 phoenix=1/Lv1/used1 shieldCap=1 atk=1.320 kmh=103.0 burn=0.20
+[R] after CONTINUE: lives=40/50 sealed=2 phoenix=1/Lv1/used1 shieldCap=1 atk=1.320 kmh=103.0 burn=0.20
+[cardv3] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

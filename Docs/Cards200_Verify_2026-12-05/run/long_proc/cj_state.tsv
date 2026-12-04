@@ -1,0 +1,79 @@
+id	lv	state_diff
+thunder_strike	1	fx.LightningChance=0.08 fx.LightningPower=9 fx.LightningCounterLevel=1
+thunder_strike	5	fx.LightningChance=0.16 fx.LightningPower=15 fx.LightningCounterLevel=5
+thunder_strike	9	fx.LightningChance=0.24 fx.LightningPower=21 fx.LightningCounterLevel=9
+sonic_blade	1	fx.SonicBladeLevel=1
+sonic_blade	5	fx.SonicBladeLevel=5
+sonic_blade	9	fx.SonicBladeLevel=9
+blood_blade	1	fullhp=0.02 fx.BleedChance=0.15 fx.BleedPower=5 fx.BleedLifesteal=0.1 fx.BloodBladeLevel=1
+blood_blade	5	fullhp=0.1 fx.BleedChance=0.31 fx.BleedPower=9 fx.BleedLifesteal=0.18 fx.BloodBladeLevel=1
+blood_blade	9	fullhp=0.18 fx.BleedChance=0.47 fx.BleedPower=13 fx.BleedLifesteal=0.26 fx.BloodBladeLevel=1
+high_voltage	1	fx.LightningChance=0.03 fx.LightningPower=2.3 fx.LightningDamagePct=0.06 fx.LightningShock=0.17
+high_voltage	5	fx.LightningChance=0.07 fx.LightningPower=3.5 fx.LightningDamagePct=0.3 fx.LightningShock=0.25
+high_voltage	9	fx.LightningChance=0.11 fx.LightningPower=4.7 fx.LightningDamagePct=0.54 fx.LightningShock=0.33
+flame_blade	1	fx.BurnChance=0.2 fx.BurnPower=6
+flame_blade	5	fx.BurnChance=0.36 fx.BurnPower=12
+flame_blade	9	fx.BurnChance=0.52 fx.BurnPower=18
+frost_edge	1	fx.ChillChance=0.2 fx.ChillSlow=0.275 fx.ChillDuration=0.1
+frost_edge	5	fx.ChillChance=0.36 fx.ChillSlow=0.375 fx.ChillDuration=0.5
+frost_edge	9	fx.ChillChance=0.52 fx.ChillSlow=0.475 fx.ChillDuration=0.9
+wind_cutter	1	range=1.01 projRange=1.01 fx.WindBladeChance=0.12 fx.WindBladePower=9
+wind_cutter	5	range=1.05 projRange=1.05 fx.WindBladeChance=0.24 fx.WindBladePower=13
+wind_cutter	9	range=1.09 projRange=1.09 fx.WindBladeChance=0.36 fx.WindBladePower=17
+burning_soul	1	fx.BurnChance=0.08 fx.BurnPower=4 fx.BurnDuration=0.25 fx.BurnPowerPct=0.08
+burning_soul	5	fx.BurnChance=0.16 fx.BurnPower=6 fx.BurnDuration=1.25 fx.BurnPowerPct=0.4
+burning_soul	9	fx.BurnChance=0.24 fx.BurnPower=8 fx.BurnDuration=2.25 fx.BurnPowerPct=0.72
+inferno	1	fx.BurnChance=0.08 fx.BurnPower=4 fx.InfernoLevel=1
+inferno	5	fx.BurnChance=0.16 fx.BurnPower=8 fx.InfernoLevel=5
+inferno	9	fx.BurnChance=0.24 fx.BurnPower=12 fx.InfernoLevel=9
+ice_prison	1	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.FreezeDuration=0.08 fx.FreezeThresholdReduce=1
+ice_prison	5	fx.ChillChance=0.16 fx.ChillSlow=0.2 fx.ChillDuration=0.75 fx.FreezeDuration=0.4 fx.FreezeThresholdReduce=2
+ice_prison	9	fx.ChillChance=0.24 fx.ChillSlow=0.2 fx.ChillDuration=1.35 fx.FreezeDuration=0.72 fx.FreezeThresholdReduce=3
+absolute_zero	1	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.FreezeDuration=0.06 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=1 fx.IceBreakPct=0.06
+absolute_zero	5	fx.ChillChance=0.16 fx.ChillSlow=0.2 fx.FreezeDuration=0.3 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=5 fx.IceBreakPct=0.3
+absolute_zero	9	fx.ChillChance=0.24 fx.ChillSlow=0.2 fx.FreezeDuration=0.54 fx.FreezeThresholdReduce=1 fx.AbsoluteZeroLevel=9 fx.IceBreakPct=0.54
+chain_lightning	1	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.LightningChains=1 fx.LightningRange=0.2
+chain_lightning	5	fx.LightningChance=0.09 fx.LightningPower=4.5 fx.LightningChains=2 fx.LightningRange=1
+chain_lightning	9	fx.LightningChance=0.13 fx.LightningPower=5.7 fx.LightningChains=3 fx.LightningRange=1.8
+thunder_lord	1	fx.LightningChance=0.05 fx.LightningPower=3.5 fx.LightningChains=1 fx.LightningDamagePct=0.04 fx.LightningSplash=0.88
+thunder_lord	5	fx.LightningChance=0.09 fx.LightningPower=5.5 fx.LightningChains=2 fx.LightningDamagePct=0.2 fx.LightningSplash=1.2
+thunder_lord	9	fx.LightningChance=0.13 fx.LightningPower=7.5 fx.LightningChains=3 fx.LightningDamagePct=0.36 fx.LightningSplash=1.52
+gale	1	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.WindPierce=1 fx.WindRange=0.4 fx.WindSpeedPct=0.05
+gale	5	fx.WindBladeChance=0.14 fx.WindBladePower=10 fx.WindPierce=2 fx.WindRange=2 fx.WindSpeedPct=0.25
+gale	9	fx.WindBladeChance=0.22 fx.WindBladePower=14 fx.WindPierce=3 fx.WindRange=3.6 fx.WindSpeedPct=0.45
+tornado	1	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TornadoLevel=1
+tornado	5	fx.WindBladeChance=0.14 fx.WindBladePower=10 fx.TornadoLevel=5
+tornado	9	fx.WindBladeChance=0.22 fx.WindBladePower=14 fx.TornadoLevel=9
+scorch	1	fx.BurnChance=0.08 fx.BurnPower=4 fx.ScorchLevel=1
+scorch	5	fx.BurnChance=0.16 fx.BurnPower=6 fx.ScorchLevel=5
+scorch	9	fx.BurnChance=0.24 fx.BurnPower=8 fx.ScorchLevel=9
+fire_whirl	1	fx.BurnChance=0.08 fx.BurnPower=4 fx.FireWhirlLevel=1
+fire_whirl	5	fx.BurnChance=0.16 fx.BurnPower=6 fx.FireWhirlLevel=5
+fire_whirl	9	fx.BurnChance=0.24 fx.BurnPower=8 fx.FireWhirlLevel=9
+combustion	1	fx.BurnChance=0.08 fx.BurnPower=4 fx.CombustionLevel=1
+combustion	5	fx.BurnChance=0.16 fx.BurnPower=6 fx.CombustionLevel=5
+combustion	9	fx.BurnChance=0.24 fx.BurnPower=8 fx.CombustionLevel=9
+permafrost	1	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ChillDuration=0.15 fx.PermafrostLevel=1
+permafrost	5	fx.ChillChance=0.16 fx.ChillSlow=0.2 fx.ChillDuration=0.75 fx.PermafrostLevel=5
+permafrost	9	fx.ChillChance=0.24 fx.ChillSlow=0.2 fx.ChillDuration=1.35 fx.PermafrostLevel=9
+shatter_strike	1	fx.ChillChance=0.08 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=1
+shatter_strike	5	fx.ChillChance=0.16 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=5
+shatter_strike	9	fx.ChillChance=0.24 fx.ChillSlow=0.2 fx.ShatterStrikeLevel=9
+conductor	1	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.ConductorLevel=1
+conductor	5	fx.LightningChance=0.09 fx.LightningPower=4.5 fx.ConductorLevel=5
+conductor	9	fx.LightningChance=0.13 fx.LightningPower=5.7 fx.ConductorLevel=9
+volt_surge	1	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.VoltSurgeLevel=1
+volt_surge	5	fx.LightningChance=0.09 fx.LightningPower=4.5 fx.VoltSurgeLevel=5
+volt_surge	9	fx.LightningChance=0.13 fx.LightningPower=5.7 fx.VoltSurgeLevel=9
+judgment_bolt	1	fx.LightningChance=0.05 fx.LightningPower=3.3 fx.JudgmentLevel=1
+judgment_bolt	5	fx.LightningChance=0.09 fx.LightningPower=4.5 fx.JudgmentLevel=5
+judgment_bolt	9	fx.LightningChance=0.13 fx.LightningPower=5.7 fx.JudgmentLevel=9
+slipstream	1	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.SlipstreamLevel=1
+slipstream	5	fx.WindBladeChance=0.14 fx.WindBladePower=10 fx.SlipstreamLevel=5
+slipstream	9	fx.WindBladeChance=0.22 fx.WindBladePower=14 fx.SlipstreamLevel=9
+updraft	1	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.UpdraftLevel=1
+updraft	5	fx.WindBladeChance=0.14 fx.WindBladePower=10 fx.UpdraftLevel=5
+updraft	9	fx.WindBladeChance=0.22 fx.WindBladePower=14 fx.UpdraftLevel=9
+tempest	1	fx.WindBladeChance=0.06 fx.WindBladePower=6 fx.TempestLevel=1
+tempest	5	fx.WindBladeChance=0.14 fx.WindBladePower=10 fx.TempestLevel=5
+tempest	9	fx.WindBladeChance=0.22 fx.WindBladePower=14 fx.TempestLevel=9

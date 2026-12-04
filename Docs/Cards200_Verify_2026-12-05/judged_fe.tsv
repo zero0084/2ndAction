@@ -1,0 +1,201 @@
+id	verdict	why	notes	fe_spec
+speed_up	PASS		持続 60.09 秒(ラン時間)/ 発動中 [] / 発動中の状態の差が見えない(挙動型の FE) / マルチ: 候補なし	超高速状態 ×1: 実速度×1.15(150km/hまで)・接敵の自動小攻撃(攻撃×0.5,1体0.5秒に1回)・障害物/敵の体と接触しない; 持続60秒(全カード共通、旧8s)
+speed_down	PASS		持続 60.09 秒(ラン時間)/ 発動中 [atkA=0.25 kmhCap=55 tempo=1.15 mainTempo=1.15 hurtInv=0.3] / マルチ: 候補なし	精密走法 ×1.5 追加:攻撃+25% 攻撃速度+15% 被弾後無敵+0.3s: さらに遅く・攻撃/攻撃速度/被弾後無敵が上がる; 持続60秒(全カード共通、旧9s)
+attack_up	PASS		持続 60.09 秒(ラン時間)/ 発動中 [] / 発動中の状態の差が見えない(挙動型の FE) / マルチ: 候補なし	攻撃限界突破 ×1: 最終ダメージ×1.5(攻撃の枠は変えない); 持続60秒(全カード共通、旧10s)
+jump_power_up	PASS		持続 60.09 秒(ラン時間)/ 発動中 [air=0.15 jump=1.488] / マルチ: 候補なし	天翔 ×2.5 追加:空中攻撃+15%: ジャンプ力の効果×2.5; 持続60秒(全カード共通、旧8s)
+jump_count_up	PASS		持続 60.09 秒(ラン時間)/ 発動中 [air=0.1 jumps=16 mageAlt=5] / マルチ: 候補なし	多段跳躍 ×1.6 追加:空中攻撃+10%: 空中ジャンプの回数×1.6; 持続60秒(全カード共通、旧8s)
+heart_up	PASS		持続 60.09 秒(ラン時間)/ 発動中 [hearts=19.4 heal=2] / マルチ: 候補なし	鉄の心臓 ×1.6 追加:回復+1: 最大HPの増加×1.6(上限ハート99、増えた分だけ今のHPも増える、終われば戻る); 持続60秒(全カード共通、旧10s)
+attack_range_up	PASS		持続 60.09 秒(ラン時間)/ 発動中 [projRange=2.032] / マルチ: 候補なし	画面を切り裂く射程 ×1: 射程×1.6・命中時に先端から斬撃波(0.3秒に1回、procの枠); 持続60秒(全カード共通、旧10s)
+attack_speed_up	PASS		持続 60.09 秒(ラン時間)/ 発動中 [tempo=1.447 mainTempo=1.447] / マルチ: 候補なし	超連撃 ×2.2: 攻撃速度の効果×2.2; 持続60秒(全カード共通、旧10s)
+air_attack_up	PASS		持続 60.09 秒(ラン時間)/ 発動中 [air=1.26 jumps=3 mageAlt=1] / マルチ: 候補なし	空の覇者 ×2 追加:空中ジャンプ+1: 空中攻撃の効果×2; 持続60秒(全カード共通、旧10s)
+shield	PASS		持続 60.09 秒(ラン時間)/ 発動中 [shieldRe=8] / マルチ: 候補なし	盾の嵐 ×2: Shieldの数と戻る速さ×2; 持続60秒(全カード共通、旧10s)
+exp_up	PASS		持続 60.09 秒(ラン時間)/ 発動中 [exp=3.1 expKillMul=3.1] / マルチ: 候補なし	経験値覚醒 ×1: EXPの枠へ+0.6(曲線の前に足す); 持続60秒(全カード共通、旧次の2,000m)
+vampire	PASS		持続 60.09 秒(ラン時間)/ 発動中 [] / 発動中の状態の差が見えない(挙動型の FE) / マルチ: 候補なし	血の飢え ×1: 吸収の確率+35%・満タンで溢れた回復はBlood Shield(上限2回分、通常Shieldにしない); 持続60秒(全カード共通、旧10s)
+berserker	PASS		持続 60.09 秒(ラン時間)/ 発動中 [atkA=0.886 tempo=1.162 mainTempo=1.162] / マルチ: 候補なし	狂戦士 ×1.8: 攻撃/攻撃速度×1.8(封印したハートはそのまま); 持続60秒(全カード共通、旧10s)
+heavy_armor	PASS		持続 60.09 秒(ラン時間)/ 発動中 [jump=0.6 hearts=14 hurtInv=0.3 kbReduce=0.4 fx.HeavyArmorLevel=1.8] / マルチ: 候補なし	重装の極み ×1.8 追加:のけぞり-40% 被弾後無敵+0.3s: 最大HPの成長×1.8(ジャンプ力の低下も×1.8); 持続60秒(全カード共通、旧10s)
+greed	PASS		持続 60.09 秒(ラン時間)/ 発動中 [] / 発動中の状態の差が見えない(挙動型の FE) / マルチ: 候補なし	黄金暴走 ×1: MILE×1.5(敵/BONUS/ボス)・受けるダメージ×1.3; 持続60秒(全カード共通、旧次の2,000m)
+pathfinder	PASS		持続 60.09 秒(ラン時間)/ 発動中 [exp=3.7 expDist=3.6] / マルチ: 候補なし	道を拓く者 ×2: 距離の経験値の効果×2(曲線を通す); 持続60秒(全カード共通、旧次の2,000m)
+more_enemies	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mile=1.54 spawn=2.8] / マルチ: 候補なし	群れを呼ぶ ×2: 敵の出現と撃破のMILEが×2; 持続60秒(全カード共通、旧次の1,500m)
+brake_attack	PASS		持続 60.09 秒(ラン時間)/ 発動中 [atkA=0.967 fx.BrakeLevel=1.8] / マルチ: 候補なし	制動の一撃 ×1.8: 攻撃力と攻撃後の減速が×1.8; 持続60秒(全カード共通、旧10s)
+first_strike	PASS		持続 60.09 秒(ラン時間)/ 発動中 [first=2.25] / マルチ: 候補なし	必殺の初撃 ×2.5: 初撃の効果×2.5; 持続60秒(全カード共通、旧10s)
+executioner	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mile=3.7] / マルチ: 候補なし	処刑人 ×2: 撃破のMILEの効果×2; 持続60秒(全カード共通、旧次の2,000m)
+treasure_hunter	PASS		持続 60.09 秒(ラン時間)/ 発動中 [bossMile=2.8 treasure=5.4 distMile=0.9] / マルチ: 候補なし	宝の嗅覚 ×2: 宝・報酬/ボス/距離のMILEの効果×2; 持続60秒(全カード共通、旧次の2,000m)
+combo_plus	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fin=1.386 fx.ComboMasterLevel=3] / マルチ: 候補なし	締めの極意 ×2.2 追加:COMBO MASTER相当+3: 締めの効果×2.2、締めで衝撃; 持続60秒(全カード共通、旧10s)
+mob_killer	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mob=0.9 mile=2.8] / マルチ: 候補なし	殲滅者 ×2: 雑魚への攻撃/撃破のMILEの効果×2; 持続60秒(全カード共通、旧10s)
+ground_fighter	PASS		持続 60.09 秒(ラン時間)/ 発動中 [ground=1.386 fx.GroundBreakerLevel=3] / マルチ: 候補なし	大地の拳 ×2.2 追加:GroundBreaker+3: 地上攻撃の効果×2.2、地上の締めで地を走る衝撃; 持続60秒(全カード共通、旧10s)
+tough_enemies	PASS		持続 60.09 秒(ラン時間)/ 発動中 [expKillMul=1.9 expKill=0.9 mile=3.7 enemyHp=3.7] / マルチ: 候補なし	強敵の試練 ×2: 雑魚のHPと、MILE/撃破の経験値が×2; 持続60秒(全カード共通、旧次の1,500m)
+fast_enemies	PASS		持続 60.09 秒(ラン時間)/ 発動中 [expKillMul=1.81 expKill=0.81 mile=3.43 action=1.6] / マルチ: 候補なし	疾風の敵 ×1.8: 雑魚の速さと、MILE/撃破の経験値が×1.8; 持続60秒(全カード共通、旧次の1,500m)
+combo_edge	PASS		持続 60.09 秒(ラン時間)/ 発動中 [edge=0.079] / マルチ: 候補なし	連撃の刃 ×2.2: 連続ヒットの攻撃上昇×2.2; 持続60秒(全カード共通、旧10s)
+piercing_blade	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.PierceLevel=16.2] / マルチ: 候補なし	全貫通 ×1.8: 貫通の数と威力×1.8; 持続60秒(全カード共通、旧10s)
+shockwave	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ShockwaveLevel=16.2] / マルチ: 候補なし	大衝撃波 ×1.8: 衝撃波の威力と範囲×1.8; 持続60秒(全カード共通、旧10s)
+aerial_blade	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.AerialBladeLevel=16.2] / マルチ: 候補なし	空裂 ×1.8: 空中の追い斬り×1.8; 持続60秒(全カード共通、旧10s)
+counter	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ShieldGuard=2 fx.CounterLevel=18] / マルチ: 候補なし	倍返し ×2: Shieldで防いだ時の反撃×2; 持続60秒(全カード共通、旧10s)
+last_stand	PASS		持続 60.09 秒(ラン時間)/ 発動中 [low50=0.72 low25=0.72] / マルチ: 候補なし	背水 ×2: HPが低い時の攻撃×2; 持続60秒(全カード共通、旧10s)
+overheal	PASS		持続 60.09 秒(ラン時間)/ 発動中 [heal=7 fx.OverhealLevel=2] / マルチ: 候補なし	溢れる生命 ×2: 回復量と溢れた分のShield×2; 持続60秒(全カード共通、旧10s)
+blood_rush	PASS		持続 60.09 秒(ラン時間)/ 発動中 [low50=1.44 steal25=0.9] / マルチ: 候補なし	血の昂り ×2: HPが低い時の攻撃/吸収×2; 持続60秒(全カード共通、旧10s)
+predator	PASS		持続 60.09 秒(ラン時間)/ 発動中 [steal=0.72 fx.PredatorLevel=2] / マルチ: 候補なし	捕食者 ×2: 吸収の確率×2、ボスからも吸収しやすい; 持続60秒(全カード共通、旧10s)
+glass_cannon	PASS		持続 60.09 秒(ラン時間)/ 発動中 [atkA=1.048] / マルチ: 候補なし	砕ける砲台 ×1.8: 攻撃×1.8(封印したハートはそのまま); 持続60秒(全カード共通、旧10s)
+iron_will	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fullhp=0.9 hearts=11] / マルチ: 候補なし	鋼の意志 ×2: 満タンの間の攻撃/最大HP×2; 持続60秒(全カード共通、旧10s)
+long_haul	PASS		持続 60.09 秒(ラン時間)/ 発動中 [hearts=10.4 exp=3.115 expKillMul=3.115] / マルチ: 候補なし	長旅の糧 ×1.8: 経験値/最大HPの効果×1.8; 持続60秒(全カード共通、旧次の2,000m)
+boss_killer	PASS		持続 60.09 秒(ラン時間)/ 発動中 [boss=1.44] / マルチ: 候補なし	王殺し ×2: ボスへの攻撃の効果×2; 持続60秒(全カード共通、旧12s)
+adrenaline	PASS		持続 60.09 秒(ラン時間)/ 発動中 [lowAS=0.54] / マルチ: 候補なし	限界の鼓動 ×2: HPが低い時の攻撃速度×2; 持続60秒(全カード共通、旧10s)
+sky_runner	PASS		持続 60.09 秒(ラン時間)/ 発動中 [air=0.54 jump=1.33 jumps=4 mageAlt=1] / マルチ: 候補なし	空を駆ける者 ×2 追加:空中ジャンプ+2: ジャンプ力/空中攻撃の効果×2; 持続60秒(全カード共通、旧9s)
+monster_rush	PASS		持続 60.09 秒(ラン時間)/ 発動中 [exp=3.25 expKillMul=3.25 spawn=2.8] / マルチ: 候補なし	魔物の奔流 ×2: 敵の出現と経験値が×2; 持続60秒(全カード共通、旧次の1,500m)
+elite_enemies	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mile=6.4 elite=0.4] / マルチ: 候補なし	精鋭の行進 ×2: 精鋭の確率とMILEが×2; 持続60秒(全カード共通、旧次の1,500m)
+horde	PASS		持続 60.09 秒(ラン時間)/ 発動中 [expKillMul=1.81 expKill=0.81 mile=1.81 spawn=3.43] / マルチ: 候補なし	大群 ×1.8: 敵の出現/MILE/撃破の経験値が×1.8; 持続60秒(全カード共通、旧次の1,500m)
+boss_challenge	PASS		持続 60.09 秒(ラン時間)/ 発動中 [bossMile=8.2 bossHp=2.8] / マルチ: 候補なし	王への挑戦 ×2: (その間に始まるボス戦)ボスのHPとボスMILEが×2; 持続60秒(全カード共通、旧次の3,000m)
+momentum	PASS		持続 60.09 秒(ラン時間)/ 発動中 [momentum=0.72] / マルチ: 候補なし	加速の化身 ×2: 速さが攻撃になる効果×2; 持続60秒(全カード共通、旧8s)
+second_wind	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SecondWindLevel=18] / マルチ: 候補なし	不屈 ×2: 瀕死からの回復の量×2(クールダウンも短く); 持続60秒(全カード共通、旧10s)
+chain_explosion	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ChainExplosionLevel=15.3] / マルチ: 候補なし	誘爆連鎖 ×1.7: 撃破の爆発×1.7(連鎖の上限はそのまま); 持続60秒(全カード共通、旧10s)
+thunder_strike	PASS		持続 60.09 秒(ラン時間)/ 発動中 [] / 発動中の状態の差が見えない(挙動型の FE) / マルチ: 候補なし	雷神状態 ×1: 落雷の確率+25%・連鎖+1(1体0.4秒の制限と落雷から落雷を出さない決まりはそのまま); 持続60秒(全カード共通、旧10s)
+level_break	PASS		持続 60.09 秒(ラン時間)/ 発動中 [exp=4.222 expKillMul=4.222] / マルチ: 候補なし	限界突破の学び ×1.8: 経験値の効果×1.8(曲線を通す); 持続60秒(全カード共通、旧次の1,500m)
+double_attack	PASS		持続 60.09 秒(ラン時間)/ 発動中 [dbl=0.594] / マルチ: 候補なし	二重の刃 ×2.2: 追加の1撃の確率×2.2(追加からは出ない); 持続60秒(全カード共通、旧10s)
+sonic_blade	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SonicBladeLevel=16.2] / マルチ: 候補なし	音速の斬撃 ×1.8: 飛ぶ斬撃の大きさ/強さ×1.8; 持続60秒(全カード共通、旧10s)
+giant_slayer	PASS		持続 60.09 秒(ラン時間)/ 発動中 [atkA=1.129 tempo=0.6 mainTempo=0.6] / マルチ: 候補なし	巨人殺し ×1.8: 攻撃×1.8、攻撃速度の低下も×1.8; 持続60秒(全カード共通、旧10s)
+rapid_edge	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mainTempo=1.623] / マルチ: 候補なし	神速の手数 ×2.2: 主攻撃の攻撃速度の効果×2.2; 持続60秒(全カード共通、旧10s)
+long_blade	PASS		持続 60.09 秒(ラン時間)/ 発動中 [range=1.555 projRange=1.555] / マルチ: 候補なし	長刃 ×1.8: 攻撃範囲の効果×1.8; 持続60秒(全カード共通、旧10s)
+sky_master	PASS		持続 60.09 秒(ラン時間)/ 発動中 [air=0.648 fx.SkyMasterLevel=16.2] / マルチ: 候補なし	天空の主 ×1.8: 空中攻撃と空中ジャンプの取り戻し×1.8; 持続60秒(全カード共通、旧10s)
+fortress	PASS		持続 60.09 秒(ラン時間)/ 発動中 [kmhCap=55 hearts=21.2 shield=1 kbReduce=0.81] / マルチ: 候補なし	不落の城塞 ×1.8 追加:Shield+1: 最大HP/のけぞりの軽減×1.8(移動速度の低下も×1.8); 持続60秒(全カード共通、旧10s)
+perfect_guard	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ShieldGuard=2 fx.PerfectGuardLevel=18] / マルチ: 候補なし	完全防御 ×2: Shieldを使った時の無敵×2; 持続60秒(全カード共通、旧10s)
+experience_burst	PASS		持続 60.09 秒(ラン時間)/ 発動中 [expKillMul=5.842 expKill=12.96] / マルチ: 候補なし	経験の奔流 ×1.8: 敵/ボスの経験値の効果×1.8; 持続60秒(全カード共通、旧次の2,000m)
+blood_blade	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fullhp=0.324 fx.BleedChance=0.846 fx.BleedPower=23.4 fx.BleedLifesteal=0.468 fx.] / マルチ: 候補なし	血刃 ×1.8: 出血の確率/威力×1.8; 持続60秒(全カード共通、旧10s)
+berserk_drive	PASS		持続 60.09 秒(ラン時間)/ 発動中 [low50=0.81 low25=0.81 lowAS=0.324] / マルチ: 候補なし	狂乱 ×1.8: HPが低い時の攻撃/攻撃速度×1.8; 持続60秒(全カード共通、旧10s)
+heavy_impact	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fin=0.54 down=1.8] / マルチ: 候補なし	大地割り ×2: 下攻撃/叩きつけ/着地の衝撃×2; 持続60秒(全カード共通、旧10s)
+air_dominion	PASS		持続 60.09 秒(ラン時間)/ 発動中 [air=0.54 airDom=0.18] / マルチ: 候補なし	制空 ×2: 空中で当て続けるほど上がる効果×2; 持続60秒(全カード共通、旧10s)
+combo_master	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ComboMasterLevel=16.2] / マルチ: 候補なし	奥義連舞 ×1.8: 締めの特殊な衝撃×1.8; 持続60秒(全カード共通、旧10s)
+high_voltage	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.LightningChance=0.198 fx.LightningPower=8.46 fx.LightningDamagePct=0.972 fx.L] / マルチ: 候補なし	超高電圧 ×1.8: 雷の威力/足止め×1.8; 持続60秒(全カード共通、旧10s)
+overdrive	PASS		持続 60.09 秒(ラン時間)/ 発動中 [kmhCap=131.2 overdrive=0.486 odAS=0.324 fx.OverdriveLevel=16.2] / マルチ: 候補なし	限界駆動 ×1.8: OVERDRIVEの効果×1.8(入りやすく、強く); 持続60秒(全カード共通、旧8s)
+reverse_gear	PASS		持続 60.09 秒(ラン時間)/ 発動中 [atkA=1.048 kmhCap=55] / マルチ: 候補なし	逆走の力 ×1.8: 攻撃と速さの低下が×1.8; 持続60秒(全カード共通、旧10s)
+heart_breaker	PASS		持続 60.09 秒(ラン時間)/ 発動中 [atkA=0.648 sealedPct=0.097] / マルチ: 候補なし	砕けた心 ×1.8: 攻撃と、封印したハートごとの攻撃×1.8; 持続60秒(全カード共通、旧10s)
+exp_converter	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mile=6.4] / マルチ: 候補なし	錬金 ×2: 経験値の低下とMILEの増加が×2; 持続60秒(全カード共通、旧次の2,000m)
+ground_zero	PASS		持続 60.09 秒(ラン時間)/ 発動中 [air=-0.81 ground=1.782] / マルチ: 候補なし	地上の鬼 ×1.8: 地上の攻撃と空中の低下が×1.8; 持続60秒(全カード共通、旧10s)
+skybound	PASS		持続 60.09 秒(ラン時間)/ 発動中 [air=1.782 ground=-0.81] / マルチ: 候補なし	天上の鬼 ×1.8: 空中の攻撃と地上の低下が×1.8; 持続60秒(全カード共通、旧10s)
+flame_blade	PASS		持続 60.09 秒(ラン時間)/ 発動中 [] / 発動中の状態の差が見えない(挙動型の FE) / マルチ: 候補なし	炎獄 ×1: 炎上の確率+35%・強さ×1.5・周り2.6mへ2体まで延焼(延焼から延焼しない、同じ相手1秒1回); 持続60秒(全カード共通、旧10s)
+frost_edge	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ChillChance=0.936 fx.ChillSlow=0.855 fx.ChillDuration=1.62 fx.FreezeThreshold] / マルチ: 候補なし	氷結の刃 ×1.8 追加:凍結に必要な冷え-1: 冷えの確率/減速×1.8; 持続60秒(全カード共通、旧10s)
+wind_cutter	PASS		持続 60.09 秒(ラン時間)/ 発動中 [range=1.162 projRange=1.162 fx.WindBladeChance=0.648 fx.WindBladePower=30.6 fx.W] / マルチ: 候補なし	疾風刃 ×1.8 追加:貫通+1: 風刃の確率/威力×1.8; 持続60秒(全カード共通、旧10s)
+hell_mode	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mile=9.1 bossMile=5.86 spawn=2.296 enemyHp=2.944 action=1.6] / マルチ: 候補なし	地獄の門 ×1.8: 雑魚のHP/動き/出現とMILE/ボスMILEが×1.8; 持続60秒(全カード共通、旧次の1,500m)
+boss_rush	PASS		持続 60.09 秒(ラン時間)/ 発動中 [bossMile=10 fx.BossRushLevel=18] / マルチ: 候補なし	王の行列 ×2: ボスがもう1体加わる確率とボスMILEが×2; 持続60秒(全カード共通、旧次の3,000m)
+wanted	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mile=6.67 fx.WantedLevel=16.2] / マルチ: 候補なし	賞金稼ぎ ×1.8: 賞金首の強さ/頻度とMILEが×1.8; 持続60秒(全カード共通、旧次の2,000m)
+phoenix	PASS		持続 60.09 秒(ラン時間)/ 発動中 [] / 発動中の状態の差が見えない(挙動型の FE) / マルチ: 候補なし	不死鳥状態 ×1: 間に1回だけ致死の被弾から緊急復活(HP50%+短い無敵)。通常のChargeは使わない・増やさない; 持続60秒(全カード共通、旧10s)
+ultimate	PASS		持続 60.09 秒(ラン時間)/ 発動中 [atkA=0.432 kmhCap=128.8 hearts=13] / マルチ: 候補なし	万能の完成 ×1.6: 攻撃/最大HP/速さ×1.6; 持続60秒(全カード共通、旧10s)
+one_more_mile	PASS		持続 60.09 秒(ラン時間)/ 発動中 [exp=3.34 expKillMul=3.34 mile=8.2 bossMile=8.2] / マルチ: 候補なし	もう1マイル ×1.6: MILE/ボスMILE/経験値の効果×1.6; 持続60秒(全カード共通、旧次の2,000m)
+deaths_contract	PASS		持続 60.09 秒(ラン時間)/ 発動中 [atkA=1.264] / マルチ: 候補なし	死神の契約 ×1.8: 攻撃×1.8(封印したハートはそのまま); 持続60秒(全カード共通、旧10s)
+no_turning_back	PASS		持続 60.09 秒(ラン時間)/ 発動中 [kmhCap=146.8 mile=1.4 spawn=2.44] / マルチ: 候補なし	振り返らない ×1.6 追加:MILE+40%: 速さと敵の出現が×1.6; 持続60秒(全カード共通、旧次の1,500m)
+the_long_road	PASS		持続 60.09 秒(ラン時間)/ 発動中 [hearts=13 exp=4.402 expKillMul=4.402] / マルチ: 候補なし	果てなき道 ×1.6: 経験値/最大HPの効果×1.6; 持続60秒(全カード共通、旧次の2,500m)
+pandemonium	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mile=9.64 bossMile=9.64 spawn=2.728 enemyHp=3.16 bossHp=2.44 action=1.6 elite=0.] / マルチ: 候補なし	万魔殿 ×1.6: 敵/精鋭/ボスの強化とMILE/ボスMILEが×1.6; 持続60秒(全カード共通、旧次の1,500m)
+ground_breaker	PASS		持続 60.09 秒(ラン時間)/ 発動中 [ground=0.324 fx.GroundBreakerLevel=16.2] / マルチ: 候補なし	地脈崩し ×1.8: 地面を走る衝撃波×1.8; 持続60秒(全カード共通、旧10s)
+flame_counter	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ShieldGuard=2 fx.FlameCounterLevel=18] / マルチ: 候補なし	炎の報復 ×2: Shieldで防いだ時の炎の反撃×2; 持続60秒(全カード共通、旧10s)
+combo_rush	PASS		持続 60.09 秒(ラン時間)/ 発動中 [combo=1.08 mainTempo=1.33] / マルチ: 候補なし	連撃怒涛 ×2: 連撃の途中の攻撃/主攻撃の速さ×2; 持続60秒(全カード共通、旧10s)
+air_strike	PASS		持続 60.09 秒(ラン時間)/ 発動中 [antiair=1.44] / マルチ: 候補なし	対空の極み ×2: 空中の敵への攻撃×2; 持続60秒(全カード共通、旧10s)
+last_chance	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.LastChanceLevel=18] / マルチ: 候補なし	最後の砦 ×2: ハート1つになった瞬間の無敵×2; 持続60秒(全カード共通、旧10s)
+close_call	PASS		持続 60.09 秒(ラン時間)/ 発動中 [kmhCap=131.2 hurtInv=1.21] / マルチ: 候補なし	紙一重 ×1.8 追加:無敵+0.4秒: 速さ/被弾後の無敵×1.8; 持続60秒(全カード共通、旧8s)
+hunter	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.HunterLevel=18] / マルチ: 候補なし	狩人の本能 ×2: ボス戦での踏み込み/接近の速さ×2; 持続60秒(全カード共通、旧12s)
+burning_soul	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BurnChance=0.432 fx.BurnPower=14.4 fx.BurnDuration=4.05 fx.BurnPowerPct=1.296] / マルチ: 候補なし	燃え盛る魂 ×1.8: 炎上の強さ/長さ×1.8; 持続60秒(全カード共通、旧10s)
+inferno	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BurnChance=0.432 fx.BurnPower=21.6 fx.InfernoLevel=16.2] / マルチ: 候補なし	業火 ×1.8: 燃えている敵の撃破で広がる炎×1.8; 持続60秒(全カード共通、旧10s)
+ice_prison	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.ChillDuration=2.43 fx.FreezeDuration=1] / マルチ: 候補なし	氷獄 ×1.8: 凍結しやすさ/冷えの時間×1.8; 持続60秒(全カード共通、旧10s)
+absolute_zero	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.FreezeDuration=0.972 fx.FreezeThreshol] / マルチ: 候補なし	絶対零度 ×1.8: 凍結した雑魚の砕け/冷えた敵への攻撃×1.8; 持続60秒(全カード共通、旧10s)
+chain_lightning	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.LightningChance=0.234 fx.LightningPower=10.26 fx.LightningChains=5.4 fx.Light] / マルチ: 候補なし	雷鎖 ×1.8: 連鎖の数/距離×1.8; 持続60秒(全カード共通、旧10s)
+thunder_lord	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.LightningChance=0.234 fx.LightningPower=13.5 fx.LightningChains=5.4 fx.Lightn] / マルチ: 候補なし	雷帝 ×1.8: 雷の威力/連鎖/範囲×1.8; 持続60秒(全カード共通、旧10s)
+gale	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.WindPierce=5.4 fx.WindRange=6] / マルチ: 候補なし	暴風 ×1.8: 風刃の速さ/距離/貫通×1.8; 持続60秒(全カード共通、旧10s)
+tornado	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.TornadoLevel=16.2] / マルチ: 候補なし	大竜巻 ×1.8: 竜巻の威力と範囲×1.8; 持続60秒(全カード共通、旧10s)
+character_ultimate	PASS		持続 60.09 秒(ラン時間)/ 発動中 [] / 発動中の状態の差が見えない(挙動型の FE) / マルチ: 候補なし	FE中はゲージの溜まり×1.5・ボスへの割合×1.2(上限・消費・発動条件・マルチ制限は不変); 60秒 (FE2ではFE対象外だった)
+scorch	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BurnChance=0.432 fx.BurnPower=14.4 fx.ScorchLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+fire_whirl	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BurnChance=0.432 fx.BurnPower=14.4 fx.FireWhirlLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+combustion	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BurnChance=0.432 fx.BurnPower=14.4 fx.CombustionLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+permafrost	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.ChillDuration=2.43 fx.PermafrostLevel=] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+glacier_guard	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.ShieldGuard=1.8 fx.GlacierGuardLevel=1] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+shatter_strike	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ChillChance=0.432 fx.ChillSlow=0.36 fx.ShatterStrikeLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+conductor	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.LightningChance=0.234 fx.LightningPower=10.26 fx.ConductorLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+volt_surge	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.LightningChance=0.234 fx.LightningPower=10.26 fx.VoltSurgeLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+judgment_bolt	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.LightningChance=0.234 fx.LightningPower=10.26 fx.JudgmentLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+slipstream	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.SlipstreamLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+updraft	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.UpdraftLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+tempest	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.WindBladeChance=0.396 fx.WindBladePower=25.2 fx.TempestLevel=16.2] / マルチ: 候補なし	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)
+combo_pay	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ComboPayLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+hunt_pay	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.HuntPayLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+boss_pay	PASS		持続 60.09 秒(ラン時間)/ 発動中 [bossMile=2.56] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+road_pay	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.RoadPayLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+survival_pay	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SurvivalPayLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+combo_training	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ComboTrainingLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+hunt_training	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.HuntTrainingLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+boss_training	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BossExpPct=1.95] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+road_training	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.RoadTrainingLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+survival_training	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SurvivalTrainingLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+danger_bounty	PASS		持続 60.09 秒(ラン時間)/ 発動中 [expKillMul=2.3 expKill=1.3 mile=2.95 fx.DangerBountyLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+sky_siege	PASS		持続 60.09 秒(ラン時間)/ 発動中 [expKillMul=2.875 expKill=1.95 mile=2.04 fx.SkySiegeLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+crossroads	PASS		持続 60.09 秒(ラン時間)/ 発動中 [exp=2.04 expKillMul=2.04 mile=2.56 fx.CrossroadsLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+high_stakes	PASS		持続 60.09 秒(ラン時間)/ 発動中 [bossMile=5.55 fx.BossExpPct=1.95 fx.HighStakesLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+chain_bounty	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ChainBountyLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+iron_marathon	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.IronMarathonLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+trophy_hunt	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.TrophyHuntLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+horizon	PASS		持続 60.09 秒(ラン時間)/ 発動中 [exp=2.04 expKillMul=2.04 fx.HorizonLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+last_bastion	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.LastBastionLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+overflow_ward	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.OverflowWardLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+revenge_armor	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.RevengeArmorLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+break_feast	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BreakFeastLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+iron_heart	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.IronHeartLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+air_combo	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.AirComboLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+sky_breaker	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SkyBreakerLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+dive_boost	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.DiveBoostLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+launch_master	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.LaunchMasterLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+sonic_edge	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SonicEdgeLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+second_rise	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SecondRiseLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+shield_burst	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ShieldBurstLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+blood_armor	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BloodArmorLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+elemental_chaos	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ElementalChaosLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+elemental_focus	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ElementalFocusLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+break_dominion	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BreakDominionLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+endless_growth	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.EndlessGrowthLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+final_drive	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.FinalDriveLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+last_gamble	PASS		持続 60.09 秒(ラン時間)/ 発動中 [exp=3.2 expKillMul=3.2 mile=5.333 bossMile=5.333 spawn=1.217 fx.LastGambleLevel=] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+one_more_chance	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.OneMoreChanceLevel=13] / マルチ: 候補なし	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒
+follow_blade	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ChaseSwordLevel=13] / マルチ: 候補なし	本体の剣に小剣2本(合計約1.5倍); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+break_seal	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BreakSealLevel=13] / マルチ: 候補なし	このカードのBREAK補正を強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+cruise_shot	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.CruiseShotLevel=13] / マルチ: 候補なし	2連射(合計約1.5倍); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+crossfire	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.CrossFireLevel=13] / マルチ: 候補なし	両方強化、直進弾が1体貫通; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+finish_mark	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.PursuitMarkLevel=13] / マルチ: 候補なし	強化量と対象範囲が増える; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+intercept_seal	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.InterceptMarkLevel=13] / マルチ: 候補なし	BREAK蓄積も少し増える; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+crescent_gun	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ArcCannonLevel=13] / マルチ: 候補なし	爆発の範囲と威力; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+siege_pact	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.HeavyGunPactLevel=13] / マルチ: 候補なし	貫通後の減衰を緩める; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+vanguard_charm	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.VanguardCharmLevel=13] / マルチ: 候補なし	軽減量と時間; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+herd_splitter	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.HordePathLevel=13] / マルチ: 候補なし	範囲と対象数; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+combo_echo	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ComboLingerLevel=13] / マルチ: 候補なし	さらに延ばす; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+pierce_tuning	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.PierceKitLevel=13] / マルチ: 候補なし	貫通数+; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+guard_ring	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.GuardRingLevel=13] / マルチ: 候補なし	4枚・威力↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+shot_ward	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ArrowWardLevel=13] / マルチ: 候補なし	軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+steel_cage	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SteelCagePactLevel=13] / マルチ: 候補なし	5枚・強化(Lv13相当 威力17、VERIFY §7でFEは変更なし); 持続60秒
+ward_orbit	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.GuardOrbitLevel=13] / マルチ: 候補なし	間隔短縮・弾を消すと弱い追尾結晶; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+echo_crystal	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.EchoCrystalLevel=13] / マルチ: 候補なし	もう1回跳ねる; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+bloodfrost	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BloodFrostLanceLevel=13] / マルチ: 候補なし	強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+ground_anchor	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.BraceLevel=13] / マルチ: 候補なし	さらに抑え、立て直しも早く; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+impact_charm	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ImpactCharmLevel=13] / マルチ: 候補なし	軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+sealed_armor	PASS		持続 60.09 秒(ラン時間)/ 発動中 [hearts=9.3 fx.SealedArmorPactLevel=13] / マルチ: 候補なし	HPと軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+mirror_shield	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.MirrorShieldLevel=13] / マルチ: 候補なし	反射弾の威力と追尾↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+crystal_moon	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.CrystalSatelliteLevel=13] / マルチ: 候補なし	結晶と追撃の強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+orbit_pact	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.TightRingPactLevel=13] / マルチ: 候補なし	威力↑(狭い軌道は維持); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+guiding_light	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.GuidingArrowLevel=13] / マルチ: 候補なし	2発(合計約1.5倍); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+wind_reader	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.WindReadingLevel=13] / マルチ: 候補なし	さらに↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+familiar_pact	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.FamiliarPactLevel=13] / マルチ: 候補なし	3発; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+seeker_wings	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.GuidingWingsLevel=13] / マルチ: 候補なし	回数と魔法を強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+range_mark	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.FarStrikeLevel=13] / マルチ: 候補なし	強化↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+return_blade	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ReturnBladeLevel=13] / マルチ: 候補なし	刃を大きく、帰りを強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+star_rain	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.StardustRainLevel=13] / マルチ: 候補なし	本数と範囲↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+dive_ward	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.DiveGuardLevel=13] / マルチ: 候補なし	軽減↑・着地直後まで; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+aegis_wings	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.WardingWingsLevel=13] / マルチ: 候補なし	回数と軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+tailwind	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.TailwindRangeLevel=13] / マルチ: 候補なし	さらに+; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+landing_wings	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.HomecomingWingsLevel=13] / マルチ: 候補なし	小さな衝撃も; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+leap_pact	PASS		持続 60.09 秒(ラン時間)/ 発動中 [jumps=6 mageAlt=2 fx.LeapPactLevel=13] / マルチ: 候補なし	回数と範囲↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+cruise_cast	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.CruiseChantLevel=13] / マルチ: 候補なし	短縮↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+arcane_lantern	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ArcaneLampLevel=13] / マルチ: 候補なし	2発(合計約1.5倍); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+focus_mark	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.FocusMarkLevel=13] / マルチ: 候補なし	印の時間↑・印の敵への追加攻撃↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+split_pact	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SplitPactLevel=13] / マルチ: 候補なし	コピー2発(合計に上限); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+sword_array	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SwordArrayLevel=13] / マルチ: 候補なし	周回4枚・発射2枚; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+shadow_spike	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ShadowStakeLevel=13] / マルチ: 候補なし	大きな剣・周囲に小衝撃; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+convergence	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.FocusFireLevel=13] / マルチ: 候補なし	追撃が小範囲攻撃に; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+synergy_blade	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.SynergyEdgeLevel=13] / マルチ: 候補なし	BREAK補助も; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+deflect_pact	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.DeflectPactLevel=13] / マルチ: 候補なし	弾への守り↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+arcane_armor	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ArcaneArmorLevel=13] / マルチ: 候補なし	軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+retarget_seal	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.RecallMarkLevel=13] / マルチ: 候補なし	回数+; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+casting_pact	PASS		持続 60.09 秒(ラン時間)/ 発動中 [mainTempo=0.827 fx.PriceChantLevel=13] / マルチ: 候補なし	魔法側↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+element_weave	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.ElementWeaveLevel=13] / マルチ: 候補なし	属性効果↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)
+recast	PASS		持続 60.09 秒(ラン時間)/ 発動中 [fx.RecastLevel=13] / マルチ: 候補なし	短縮↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)

@@ -1,0 +1,201 @@
+id	name	fe_spec	solo_fe_run_secs	solo_fe_real_secs	activated	offerAllowed_solo	mp_fe_H	mp_fe_J
+speed_up	SPEED UP	超高速状態 ×1: 実速度×1.15(150km/hまで)・接敵の自動小攻撃(攻撃×0.5,1体0.5秒に1回)・障害物/敵の体と接触しない; 持続60秒(全カード共通、旧8s)						
+speed_down	SPEED DOWN	精密走法 ×1.5 追加:攻撃+25% 攻撃速度+15% 被弾後無敵+0.3s: さらに遅く・攻撃/攻撃速度/被弾後無敵が上がる; 持続60秒(全カード共通、旧9s)						
+attack_up	ATTACK UP	攻撃限界突破 ×1: 最終ダメージ×1.5(攻撃の枠は変えない); 持続60秒(全カード共通、旧10s)						
+jump_power_up	JUMP POWER UP	天翔 ×2.5 追加:空中攻撃+15%: ジャンプ力の効果×2.5; 持続60秒(全カード共通、旧8s)						
+jump_count_up	JUMP COUNT UP	多段跳躍 ×1.6 追加:空中攻撃+10%: 空中ジャンプの回数×1.6; 持続60秒(全カード共通、旧8s)						
+heart_up	HEART UP	鉄の心臓 ×1.6 追加:回復+1: 最大HPの増加×1.6(上限ハート99、増えた分だけ今のHPも増える、終われば戻る); 持続60秒(全カード共通、旧10s)						
+attack_range_up	ATTACK RANGE UP	画面を切り裂く射程 ×1: 射程×1.6・命中時に先端から斬撃波(0.3秒に1回、procの枠); 持続60秒(全カード共通、旧10s)						
+attack_speed_up	ATTACK SPEED UP	超連撃 ×2.2: 攻撃速度の効果×2.2; 持続60秒(全カード共通、旧10s)						
+air_attack_up	AIR ATTACK UP	空の覇者 ×2 追加:空中ジャンプ+1: 空中攻撃の効果×2; 持続60秒(全カード共通、旧10s)						
+shield	SHIELD	盾の嵐 ×2: Shieldの数と戻る速さ×2; 持続60秒(全カード共通、旧10s)						
+exp_up	EXP UP	経験値覚醒 ×1: EXPの枠へ+0.6(曲線の前に足す); 持続60秒(全カード共通、旧次の2,000m)						
+vampire	VAMPIRE	血の飢え ×1: 吸収の確率+35%・満タンで溢れた回復はBlood Shield(上限2回分、通常Shieldにしない); 持続60秒(全カード共通、旧10s)						
+berserker	BERSERKER	狂戦士 ×1.8: 攻撃/攻撃速度×1.8(封印したハートはそのまま); 持続60秒(全カード共通、旧10s)						
+heavy_armor	HEAVY ARMOR	重装の極み ×1.8 追加:のけぞり-40% 被弾後無敵+0.3s: 最大HPの成長×1.8(ジャンプ力の低下も×1.8); 持続60秒(全カード共通、旧10s)						
+greed	GREED	黄金暴走 ×1: MILE×1.5(敵/BONUS/ボス)・受けるダメージ×1.3; 持続60秒(全カード共通、旧次の2,000m)						
+pathfinder	PATHFINDER	道を拓く者 ×2: 距離の経験値の効果×2(曲線を通す); 持続60秒(全カード共通、旧次の2,000m)						
+more_enemies	MORE ENEMIES	群れを呼ぶ ×2: 敵の出現と撃破のMILEが×2; 持続60秒(全カード共通、旧次の1,500m)						
+brake_attack	BRAKE ATTACK	制動の一撃 ×1.8: 攻撃力と攻撃後の減速が×1.8; 持続60秒(全カード共通、旧10s)						
+first_strike	FIRST STRIKE	必殺の初撃 ×2.5: 初撃の効果×2.5; 持続60秒(全カード共通、旧10s)						
+executioner	EXECUTIONER	処刑人 ×2: 撃破のMILEの効果×2; 持続60秒(全カード共通、旧次の2,000m)						
+treasure_hunter	TREASURE HUNTER	宝の嗅覚 ×2: 宝・報酬/ボス/距離のMILEの効果×2; 持続60秒(全カード共通、旧次の2,000m)						
+combo_plus	COMBO PLUS	締めの極意 ×2.2 追加:COMBO MASTER相当+3: 締めの効果×2.2、締めで衝撃; 持続60秒(全カード共通、旧10s)						
+mob_killer	MOB KILLER	殲滅者 ×2: 雑魚への攻撃/撃破のMILEの効果×2; 持続60秒(全カード共通、旧10s)						
+ground_fighter	GROUND FIGHTER	大地の拳 ×2.2 追加:GroundBreaker+3: 地上攻撃の効果×2.2、地上の締めで地を走る衝撃; 持続60秒(全カード共通、旧10s)						
+tough_enemies	TOUGH ENEMIES	強敵の試練 ×2: 雑魚のHPと、MILE/撃破の経験値が×2; 持続60秒(全カード共通、旧次の1,500m)						
+fast_enemies	FAST ENEMIES	疾風の敵 ×1.8: 雑魚の速さと、MILE/撃破の経験値が×1.8; 持続60秒(全カード共通、旧次の1,500m)						
+combo_edge	COMBO EDGE	連撃の刃 ×2.2: 連続ヒットの攻撃上昇×2.2; 持続60秒(全カード共通、旧10s)						
+piercing_blade	PIERCING BLADE	全貫通 ×1.8: 貫通の数と威力×1.8; 持続60秒(全カード共通、旧10s)						
+shockwave	SHOCKWAVE	大衝撃波 ×1.8: 衝撃波の威力と範囲×1.8; 持続60秒(全カード共通、旧10s)						
+aerial_blade	AERIAL BLADE	空裂 ×1.8: 空中の追い斬り×1.8; 持続60秒(全カード共通、旧10s)						
+counter	COUNTER	倍返し ×2: Shieldで防いだ時の反撃×2; 持続60秒(全カード共通、旧10s)						
+last_stand	LAST STAND	背水 ×2: HPが低い時の攻撃×2; 持続60秒(全カード共通、旧10s)						
+overheal	OVERHEAL	溢れる生命 ×2: 回復量と溢れた分のShield×2; 持続60秒(全カード共通、旧10s)						
+blood_rush	BLOOD RUSH	血の昂り ×2: HPが低い時の攻撃/吸収×2; 持続60秒(全カード共通、旧10s)						
+predator	PREDATOR	捕食者 ×2: 吸収の確率×2、ボスからも吸収しやすい; 持続60秒(全カード共通、旧10s)						
+glass_cannon	GLASS CANNON	砕ける砲台 ×1.8: 攻撃×1.8(封印したハートはそのまま); 持続60秒(全カード共通、旧10s)						
+iron_will	IRON WILL	鋼の意志 ×2: 満タンの間の攻撃/最大HP×2; 持続60秒(全カード共通、旧10s)						
+long_haul	LONG HAUL	長旅の糧 ×1.8: 経験値/最大HPの効果×1.8; 持続60秒(全カード共通、旧次の2,000m)						
+boss_killer	BOSS KILLER	王殺し ×2: ボスへの攻撃の効果×2; 持続60秒(全カード共通、旧12s)						
+adrenaline	ADRENALINE	限界の鼓動 ×2: HPが低い時の攻撃速度×2; 持続60秒(全カード共通、旧10s)						
+sky_runner	SKY RUNNER	空を駆ける者 ×2 追加:空中ジャンプ+2: ジャンプ力/空中攻撃の効果×2; 持続60秒(全カード共通、旧9s)						
+monster_rush	MONSTER RUSH	魔物の奔流 ×2: 敵の出現と経験値が×2; 持続60秒(全カード共通、旧次の1,500m)						
+elite_enemies	ELITE ENEMIES	精鋭の行進 ×2: 精鋭の確率とMILEが×2; 持続60秒(全カード共通、旧次の1,500m)						
+horde	HORDE	大群 ×1.8: 敵の出現/MILE/撃破の経験値が×1.8; 持続60秒(全カード共通、旧次の1,500m)						
+boss_challenge	BOSS CHALLENGE	王への挑戦 ×2: (その間に始まるボス戦)ボスのHPとボスMILEが×2; 持続60秒(全カード共通、旧次の3,000m)						
+momentum	MOMENTUM	加速の化身 ×2: 速さが攻撃になる効果×2; 持続60秒(全カード共通、旧8s)						
+second_wind	SECOND WIND	不屈 ×2: 瀕死からの回復の量×2(クールダウンも短く); 持続60秒(全カード共通、旧10s)						
+chain_explosion	CHAIN EXPLOSION	誘爆連鎖 ×1.7: 撃破の爆発×1.7(連鎖の上限はそのまま); 持続60秒(全カード共通、旧10s)						
+thunder_strike	THUNDER STRIKE	雷神状態 ×1: 落雷の確率+25%・連鎖+1(1体0.4秒の制限と落雷から落雷を出さない決まりはそのまま); 持続60秒(全カード共通、旧10s)						
+level_break	LEVEL BREAK	限界突破の学び ×1.8: 経験値の効果×1.8(曲線を通す); 持続60秒(全カード共通、旧次の1,500m)						
+double_attack	DOUBLE ATTACK	二重の刃 ×2.2: 追加の1撃の確率×2.2(追加からは出ない); 持続60秒(全カード共通、旧10s)						
+sonic_blade	SONIC BLADE	音速の斬撃 ×1.8: 飛ぶ斬撃の大きさ/強さ×1.8; 持続60秒(全カード共通、旧10s)						
+giant_slayer	GIANT SLAYER	巨人殺し ×1.8: 攻撃×1.8、攻撃速度の低下も×1.8; 持続60秒(全カード共通、旧10s)						
+rapid_edge	RAPID EDGE	神速の手数 ×2.2: 主攻撃の攻撃速度の効果×2.2; 持続60秒(全カード共通、旧10s)						
+long_blade	LONG BLADE	長刃 ×1.8: 攻撃範囲の効果×1.8; 持続60秒(全カード共通、旧10s)						
+sky_master	SKY MASTER	天空の主 ×1.8: 空中攻撃と空中ジャンプの取り戻し×1.8; 持続60秒(全カード共通、旧10s)						
+fortress	FORTRESS	不落の城塞 ×1.8 追加:Shield+1: 最大HP/のけぞりの軽減×1.8(移動速度の低下も×1.8); 持続60秒(全カード共通、旧10s)						
+perfect_guard	PERFECT GUARD	完全防御 ×2: Shieldを使った時の無敵×2; 持続60秒(全カード共通、旧10s)						
+experience_burst	EXPERIENCE BURST	経験の奔流 ×1.8: 敵/ボスの経験値の効果×1.8; 持続60秒(全カード共通、旧次の2,000m)						
+blood_blade	BLOOD BLADE	血刃 ×1.8: 出血の確率/威力×1.8; 持続60秒(全カード共通、旧10s)						
+berserk_drive	BERSERK DRIVE	狂乱 ×1.8: HPが低い時の攻撃/攻撃速度×1.8; 持続60秒(全カード共通、旧10s)						
+heavy_impact	HEAVY IMPACT	大地割り ×2: 下攻撃/叩きつけ/着地の衝撃×2; 持続60秒(全カード共通、旧10s)						
+air_dominion	AIR DOMINION	制空 ×2: 空中で当て続けるほど上がる効果×2; 持続60秒(全カード共通、旧10s)						
+combo_master	COMBO MASTER	奥義連舞 ×1.8: 締めの特殊な衝撃×1.8; 持続60秒(全カード共通、旧10s)						
+high_voltage	HIGH VOLTAGE	超高電圧 ×1.8: 雷の威力/足止め×1.8; 持続60秒(全カード共通、旧10s)						
+overdrive	OVERDRIVE	限界駆動 ×1.8: OVERDRIVEの効果×1.8(入りやすく、強く); 持続60秒(全カード共通、旧8s)						
+reverse_gear	REVERSE GEAR	逆走の力 ×1.8: 攻撃と速さの低下が×1.8; 持続60秒(全カード共通、旧10s)						
+heart_breaker	HEART BREAKER	砕けた心 ×1.8: 攻撃と、封印したハートごとの攻撃×1.8; 持続60秒(全カード共通、旧10s)						
+exp_converter	EXP CONVERTER	錬金 ×2: 経験値の低下とMILEの増加が×2; 持続60秒(全カード共通、旧次の2,000m)						
+ground_zero	GROUND ZERO	地上の鬼 ×1.8: 地上の攻撃と空中の低下が×1.8; 持続60秒(全カード共通、旧10s)						
+skybound	SKYBOUND	天上の鬼 ×1.8: 空中の攻撃と地上の低下が×1.8; 持続60秒(全カード共通、旧10s)						
+flame_blade	FLAME BLADE	炎獄 ×1: 炎上の確率+35%・強さ×1.5・周り2.6mへ2体まで延焼(延焼から延焼しない、同じ相手1秒1回); 持続60秒(全カード共通、旧10s)						
+frost_edge	FROST EDGE	氷結の刃 ×1.8 追加:凍結に必要な冷え-1: 冷えの確率/減速×1.8; 持続60秒(全カード共通、旧10s)						
+wind_cutter	WIND CUTTER	疾風刃 ×1.8 追加:貫通+1: 風刃の確率/威力×1.8; 持続60秒(全カード共通、旧10s)						
+hell_mode	HELL MODE	地獄の門 ×1.8: 雑魚のHP/動き/出現とMILE/ボスMILEが×1.8; 持続60秒(全カード共通、旧次の1,500m)						
+boss_rush	BOSS RUSH	王の行列 ×2: ボスがもう1体加わる確率とボスMILEが×2; 持続60秒(全カード共通、旧次の3,000m)						
+wanted	WANTED	賞金稼ぎ ×1.8: 賞金首の強さ/頻度とMILEが×1.8; 持続60秒(全カード共通、旧次の2,000m)						
+phoenix	PHOENIX	不死鳥状態 ×1: 間に1回だけ致死の被弾から緊急復活(HP50%+短い無敵)。通常のChargeは使わない・増やさない; 持続60秒(全カード共通、旧10s)						
+ultimate	ALMIGHTY	万能の完成 ×1.6: 攻撃/最大HP/速さ×1.6; 持続60秒(全カード共通、旧10s)						
+one_more_mile	ONE MORE MILE	もう1マイル ×1.6: MILE/ボスMILE/経験値の効果×1.6; 持続60秒(全カード共通、旧次の2,000m)						
+deaths_contract	DEATH'S CONTRACT	死神の契約 ×1.8: 攻撃×1.8(封印したハートはそのまま); 持続60秒(全カード共通、旧10s)						
+no_turning_back	NO TURNING BACK	振り返らない ×1.6 追加:MILE+40%: 速さと敵の出現が×1.6; 持続60秒(全カード共通、旧次の1,500m)						
+the_long_road	THE LONG ROAD	果てなき道 ×1.6: 経験値/最大HPの効果×1.6; 持続60秒(全カード共通、旧次の2,500m)						
+pandemonium	PANDEMONIUM	万魔殿 ×1.6: 敵/精鋭/ボスの強化とMILE/ボスMILEが×1.6; 持続60秒(全カード共通、旧次の1,500m)						
+ground_breaker	GROUND BREAKER	地脈崩し ×1.8: 地面を走る衝撃波×1.8; 持続60秒(全カード共通、旧10s)						
+flame_counter	FLAME COUNTER	炎の報復 ×2: Shieldで防いだ時の炎の反撃×2; 持続60秒(全カード共通、旧10s)						
+combo_rush	COMBO RUSH	連撃怒涛 ×2: 連撃の途中の攻撃/主攻撃の速さ×2; 持続60秒(全カード共通、旧10s)						
+air_strike	AIR STRIKE	対空の極み ×2: 空中の敵への攻撃×2; 持続60秒(全カード共通、旧10s)						
+last_chance	LAST CHANCE	最後の砦 ×2: ハート1つになった瞬間の無敵×2; 持続60秒(全カード共通、旧10s)						
+close_call	CLOSE CALL	紙一重 ×1.8 追加:無敵+0.4秒: 速さ/被弾後の無敵×1.8; 持続60秒(全カード共通、旧8s)						
+hunter	HUNTER	狩人の本能 ×2: ボス戦での踏み込み/接近の速さ×2; 持続60秒(全カード共通、旧12s)						
+burning_soul	BURNING SOUL	燃え盛る魂 ×1.8: 炎上の強さ/長さ×1.8; 持続60秒(全カード共通、旧10s)						
+inferno	INFERNO	業火 ×1.8: 燃えている敵の撃破で広がる炎×1.8; 持続60秒(全カード共通、旧10s)						
+ice_prison	ICE PRISON	氷獄 ×1.8: 凍結しやすさ/冷えの時間×1.8; 持続60秒(全カード共通、旧10s)						
+absolute_zero	ABSOLUTE ZERO	絶対零度 ×1.8: 凍結した雑魚の砕け/冷えた敵への攻撃×1.8; 持続60秒(全カード共通、旧10s)						
+chain_lightning	CHAIN LIGHTNING	雷鎖 ×1.8: 連鎖の数/距離×1.8; 持続60秒(全カード共通、旧10s)						
+thunder_lord	THUNDER LORD	雷帝 ×1.8: 雷の威力/連鎖/範囲×1.8; 持続60秒(全カード共通、旧10s)						
+gale	GALE	暴風 ×1.8: 風刃の速さ/距離/貫通×1.8; 持続60秒(全カード共通、旧10s)						
+tornado	TORNADO	大竜巻 ×1.8: 竜巻の威力と範囲×1.8; 持続60秒(全カード共通、旧10s)						
+character_ultimate	ULTIMATE	FE中はゲージの溜まり×1.5・ボスへの割合×1.2(上限・消費・発動条件・マルチ制限は不変); 60秒 (FE2ではFE対象外だった)						
+scorch	SCORCH	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+fire_whirl	FIRE WHIRL	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+combustion	COMBUSTION	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+permafrost	PERMAFROST	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+glacier_guard	GLACIER GUARD	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+shatter_strike	SHATTER STRIKE	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+conductor	CONDUCTOR	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+volt_surge	VOLT SURGE	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+judgment_bolt	JUDGMENT BOLT	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+slipstream	SLIPSTREAM	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+updraft	UPDRAFT	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+tempest	TEMPEST	自分の効果×1.8(CardExpansion report §1)・カード別追加は文書なし; 持続60秒(旧10s)						
+combo_pay	COMBO PAY	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+hunt_pay	HUNT PAY	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+boss_pay	BOSS PAY	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+road_pay	ROAD PAY	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+survival_pay	SURVIVAL PAY	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+combo_training	COMBO TRAINING	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+hunt_training	HUNT TRAINING	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+boss_training	BOSS TRAINING	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+road_training	ROAD TRAINING	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+survival_training	SURVIVAL TRAINING	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+danger_bounty	DANGER BOUNTY	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+sky_siege	SKY SIEGE	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+crossroads	CROSSROADS	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+high_stakes	HIGH STAKES	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+chain_bounty	CHAIN BOUNTY	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+iron_marathon	IRON MARATHON	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+trophy_hunt	TROPHY HUNT	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+horizon	HORIZON	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+last_bastion	LAST BASTION	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+overflow_ward	OVERFLOW WARD	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+revenge_armor	REVENGE ARMOR	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+break_feast	BREAK FEAST	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+iron_heart	IRON HEART	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+air_combo	AIR COMBO	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+sky_breaker	SKY BREAKER	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+dive_boost	DIVE BOOST	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+launch_master	LAUNCH MASTER	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+sonic_edge	SONIC EDGE	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+second_rise	SECOND RISE	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+shield_burst	SHIELD BURST	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+blood_armor	BLOOD ARMOR	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+elemental_chaos	ELEMENTAL CHAOS	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+elemental_focus	ELEMENTAL FOCUS	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+break_dominion	BREAK DOMINION	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+endless_growth	ENDLESS GROWTH	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+final_drive	FINAL DRIVE	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+last_gamble	LAST GAMBLE	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+one_more_chance	ONE MORE CHANCE	カード別の仕様なし。Cards200 REPORT §3「FEが無かった既存38枚に同じ形(自分の効果の増幅+追加)で追加」; 持続60秒						
+follow_blade	FOLLOW BLADE	本体の剣に小剣2本(合計約1.5倍); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+break_seal	BREAK SEAL	このカードのBREAK補正を強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+cruise_shot	CRUISE SHOT	2連射(合計約1.5倍); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+crossfire	CROSSFIRE	両方強化、直進弾が1体貫通; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+finish_mark	FINISH MARK	強化量と対象範囲が増える; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+intercept_seal	INTERCEPT SEAL	BREAK蓄積も少し増える; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+crescent_gun	CRESCENT GUN	爆発の範囲と威力; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+siege_pact	SIEGE PACT	貫通後の減衰を緩める; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+vanguard_charm	VANGUARD CHARM	軽減量と時間; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+herd_splitter	HERD SPLITTER	範囲と対象数; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+combo_echo	COMBO ECHO	さらに延ばす; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+pierce_tuning	PIERCE TUNING	貫通数+; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+guard_ring	GUARD RING	4枚・威力↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+shot_ward	SHOT WARD	軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+steel_cage	STEEL CAGE	5枚・強化(Lv13相当 威力17、VERIFY §7でFEは変更なし); 持続60秒						
+ward_orbit	WARD ORBIT	間隔短縮・弾を消すと弱い追尾結晶; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+echo_crystal	ECHO CRYSTAL	もう1回跳ねる; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+bloodfrost	BLOODFROST	強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+ground_anchor	GROUND ANCHOR	さらに抑え、立て直しも早く; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+impact_charm	IMPACT CHARM	軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+sealed_armor	SEALED ARMOR	HPと軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+mirror_shield	MIRROR SHIELD	反射弾の威力と追尾↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+crystal_moon	CRYSTAL MOON	結晶と追撃の強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+orbit_pact	ORBIT PACT	威力↑(狭い軌道は維持); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+guiding_light	GUIDING LIGHT	2発(合計約1.5倍); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+wind_reader	WIND READER	さらに↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+familiar_pact	FAMILIAR PACT	3発; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+seeker_wings	SEEKER WINGS	回数と魔法を強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+range_mark	RANGE MARK	強化↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+return_blade	RETURN BLADE	刃を大きく、帰りを強化; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+star_rain	STAR RAIN	本数と範囲↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+dive_ward	DIVE WARD	軽減↑・着地直後まで; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+aegis_wings	AEGIS WINGS	回数と軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+tailwind	TAILWIND	さらに+; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+landing_wings	LANDING WINGS	小さな衝撃も; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+leap_pact	LEAP PACT	回数と範囲↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+cruise_cast	CRUISE CAST	短縮↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+arcane_lantern	ARCANE LANTERN	2発(合計約1.5倍); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+focus_mark	FOCUS MARK	印の時間↑・印の敵への追加攻撃↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+split_pact	SPLIT PACT	コピー2発(合計に上限); 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+sword_array	SWORD ARRAY	周回4枚・発射2枚; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+shadow_spike	SHADOW SPIKE	大きな剣・周囲に小衝撃; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+convergence	CONVERGENCE	追撃が小範囲攻撃に; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+synergy_blade	SYNERGY BLADE	BREAK補助も; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+deflect_pact	DEFLECT PACT	弾への守り↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+arcane_armor	ARCANE ARMOR	軽減↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+retarget_seal	RETARGET SEAL	回数+; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+casting_pact	CASTING PACT	魔法側↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+element_weave	ELEMENT WEAVE	属性効果↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						
+recast	RECAST	短縮↑; 増幅はLv9→Lv13相当+専用の追加、持続60秒(Cards200 REPORT §3)						

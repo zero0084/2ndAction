@@ -1,0 +1,58 @@
+id	lv	state_diff
+exp_up	1	exp=1.2 expKillMul=1.2
+exp_up	5	exp=2 expKillMul=2
+exp_up	9	exp=2.8 expKillMul=2.8
+pathfinder	1	exp=1.2 expDist=0.2
+pathfinder	5	exp=2 expDist=1
+pathfinder	9	exp=2.8 expDist=1.8
+more_enemies	1	mile=1.03 spawn=1.1
+more_enemies	5	mile=1.15 spawn=1.5
+more_enemies	9	mile=1.27 spawn=1.9
+executioner	1	mile=1.15
+executioner	5	mile=1.75
+executioner	9	mile=2.35
+mob_killer	1	mob=0.05 mile=1.1
+mob_killer	5	mob=0.25 mile=1.5
+mob_killer	9	mob=0.45 mile=1.9
+tough_enemies	1	expKillMul=1.05 expKill=0.05 mile=1.15 enemyHp=1.15
+tough_enemies	5	expKillMul=1.25 expKill=0.25 mile=1.75 enemyHp=1.75
+tough_enemies	9	expKillMul=1.45 expKill=0.45 mile=2.35 enemyHp=2.35
+fast_enemies	1	expKillMul=1.05 expKill=0.05 mile=1.15 action=1.04
+fast_enemies	5	expKillMul=1.25 expKill=0.25 mile=1.75 action=1.2
+fast_enemies	9	expKillMul=1.45 expKill=0.45 mile=2.35 action=1.36
+long_haul	1	hearts=6 exp=1.15 expKillMul=1.15
+long_haul	5	hearts=7 exp=1.75 expKillMul=1.75
+long_haul	9	hearts=8 exp=2.35 expKillMul=2.35
+monster_rush	1	exp=1.15 expKillMul=1.15 spawn=1.1
+monster_rush	5	exp=1.75 expKillMul=1.75 spawn=1.5
+monster_rush	9	exp=2.35 expKillMul=2.35 spawn=1.9
+elite_enemies	1	mile=1.3 elite=0.04
+elite_enemies	5	mile=2.5 elite=0.2
+elite_enemies	9	mile=3.7 elite=0.36
+horde	1	expKillMul=1.05 expKill=0.05 mile=1.05 spawn=1.15
+horde	5	expKillMul=1.25 expKill=0.25 mile=1.25 spawn=1.75
+horde	9	expKillMul=1.45 expKill=0.45 mile=1.45 spawn=2.35
+level_break	1	exp=1.3 expKillMul=1.3
+level_break	5	exp=2.5 expKillMul=2.5
+level_break	9	exp=3.25 expKillMul=3.25
+experience_burst	1	expKillMul=1.8 expKill=0.8
+experience_burst	5	expKillMul=3.9 expKill=4
+experience_burst	9	expKillMul=4.69 expKill=7.2
+exp_converter	1	exp=0.9 expKillMul=0.9 mile=1.3
+exp_converter	5	exp=0.5 expKillMul=0.5 mile=2.5
+exp_converter	9	exp=0.25 expKillMul=0.25 mile=3.7
+hell_mode	1	mile=1.5 bossMile=1.3 spawn=1.08 enemyHp=1.12 action=1.04
+hell_mode	5	mile=3.5 bossMile=2.5 spawn=1.4 enemyHp=1.6 action=1.2
+hell_mode	9	mile=5.5 bossMile=3.7 spawn=1.72 enemyHp=2.08 action=1.36
+wanted	1	mile=1.35 fx.WantedLevel=1
+wanted	5	mile=2.75 fx.WantedLevel=5
+wanted	9	mile=4.15 fx.WantedLevel=9
+one_more_mile	1	exp=1.2 expKillMul=1.2 mile=1.5 bossMile=1.5
+one_more_mile	5	exp=2 expKillMul=2 mile=3.5 bossMile=3.5
+one_more_mile	9	exp=2.8 expKillMul=2.8 mile=5.5 bossMile=5.5
+the_long_road	1	hearts=6 exp=1.4 expKillMul=1.4
+the_long_road	5	hearts=8 exp=2.9 expKillMul=2.9
+the_long_road	9	hearts=10 exp=3.7 expKillMul=3.7
+pandemonium	1	mile=1.6 bossMile=1.6 spawn=1.12 enemyHp=1.15 bossHp=1.1 action=1.05 elite=0.02
+pandemonium	5	mile=4 bossMile=4 spawn=1.6 enemyHp=1.75 bossHp=1.5 action=1.25 elite=0.1
+pandemonium	9	mile=6.4 bossMile=6.4 spawn=2.08 enemyHp=2.35 bossHp=1.9 action=1.45 elite=0.18

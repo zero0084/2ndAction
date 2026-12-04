@@ -1,0 +1,32 @@
+id	lv	ground_run	jump_run
+(none)	0	Combo=60/3 Finisher=60/3 First=80/4 ground=200/10	air=320/14 Combo=100/5 Finisher=140/5 First=100/5 ground=40/2 None=20/1
+air_attack_up	1	air=63/3 Combo=61/3 Finisher=61/3 First=61/3 ground=120/6	air=336/16 Combo=104/5 Finisher=105/5 First=104/5 ground=40/2 None=63/3
+air_attack_up	5		air=405/15 Combo=128/5 Finisher=135/5 First=128/5 ground=40/2 None=54/2
+air_attack_up	9		air=480/15 Combo=140/5 Finisher=180/5 First=140/5 ground=40/2 None=60/2
+first_strike	1		air=288/14 Combo=100/5 Finisher=120/6 First=110/5 ground=82/4 None=40/2
+first_strike	5	Combo=60/3 Finisher=80/4 First=87/3 ground=227/10	air=356/15 Combo=120/5 Finisher=100/5 First=145/5 ground=49/2 None=40/2
+first_strike	9		air=308/13 Combo=100/5 Finisher=100/5 First=160/5 ground=92/4 None=40/2
+combo_plus	1		air=304/15 Combo=100/5 Finisher=105/5 First=100/5 ground=41/2 None=40/2
+combo_plus	5	Combo=40/2 Finisher=81/3 First=40/2 ground=161/7	air=281/13 Combo=100/5 Finisher=135/5 First=100/5 ground=94/4 None=40/2
+combo_plus	9	air=50/2 Combo=80/4 Finisher=120/4 First=60/3 ground=210/9	air=360/16 Combo=100/5 Finisher=150/5 First=100/5 ground=50/2 None=60/3
+ground_fighter	1	air=160/8 Combo=61/3 Finisher=61/3 First=61/3 ground=63/3 None=40/2	air=280/14 Combo=122/6 Finisher=121/6 First=101/5 ground=84/4 None=20/1
+ground_fighter	5	air=40/2 Combo=101/4 Finisher=74/3 First=81/3 ground=216/8	air=260/13 Combo=114/5 Finisher=107/5 First=107/5 ground=108/4 None=40/2
+ground_fighter	9	air=40/2 Combo=110/4 Finisher=90/3 First=110/4 ground=270/9	air=300/15 Combo=110/5 Finisher=110/5 First=100/5 ground=60/2 None=40/2
+sky_runner	1	air=21/1 Combo=80/4 Finisher=60/3 First=81/4 ground=200/10	air=315/15 Combo=104/5 Finisher=104/5 First=105/5 ground=40/2 None=42/2
+sky_runner	5	air=23/1 Combo=60/3 Finisher=60/3 First=83/4 ground=180/9	air=345/15 Combo=112/5 Finisher=112/5 First=135/6 ground=60/3 None=46/2
+sky_runner	9	air=50/2 Combo=65/3 Finisher=60/3 First=85/4 ground=160/8	air=375/14 Combo=120/5 Finisher=100/4 First=120/5 ground=40/2 None=75/2
+sky_master	1	air=42/2 Combo=61/3 Finisher=60/3 First=81/4 ground=160/8	air=336/16 Combo=104/5 Finisher=105/5 First=104/5 ground=40/2 None=63/3
+sky_master	5	air=96/4 Combo=44/2 Finisher=64/3 First=64/3 ground=100/5 None=24/1	air=312/13 Combo=116/5 Finisher=116/5 First=112/5 ground=80/4 None=48/2
+sky_master	9	air=54/2 Combo=60/3 Finisher=87/4 First=87/4 ground=180/9	air=432/14 Combo=128/5 Finisher=135/4 First=128/5 ground=40/2 None=81/2
+heavy_impact	1	air=62/3 Combo=40/2 Finisher=63/3 First=60/3 ground=122/6 None=21/1	air=325/16 Combo=100/5 Finisher=125/6 First=100/5 ground=40/2 None=40/2
+heavy_impact	5	air=86/4 Combo=40/2 Finisher=112/5 First=40/2 ground=106/5	air=315/15 Combo=100/5 Finisher=115/5 First=100/5 ground=40/2 None=40/2
+heavy_impact	9	air=25/1 Combo=60/3 Finisher=100/4 First=60/3 ground=195/9	air=275/13 Combo=100/5 Finisher=125/5 First=100/5 ground=90/4 None=40/2
+ground_zero	1	air=38/2 Combo=85/4 Finisher=85/4 First=66/3 ground=198/9	air=266/13 Combo=117/5 Finisher=98/5 First=98/5 ground=66/3 None=19/1
+ground_zero	5	Combo=116/4 Finisher=116/4 First=87/3 ground=319/11	air=240/15 Combo=90/5 Finisher=89/5 First=89/5 ground=58/2 None=30/2
+ground_zero	9	air=88/7 Combo=55/3 Finisher=55/3 First=55/3 ground=99/3 None=22/1	air=176/16 Combo=99/7 Finisher=77/5 First=77/5 ground=99/3 None=22/2
+skybound	1	air=176/8 Combo=107/5 Finisher=63/3 First=63/3 ground=57/3	air=352/16 Combo=107/5 Finisher=107/5 First=110/5 ground=38/2 None=66/3
+skybound	5	air=232/7 Combo=73/3 Finisher=73/3 First=73/3 ground=45/3 None=58/1	air=435/15 Combo=131/5 Finisher=131/5 First=145/5 ground=30/2 None=58/2
+skybound	9	Combo=33/3 Finisher=33/3 First=44/4 ground=110/10	air=429/13 Combo=176/6 Finisher=143/5 First=121/5 ground=44/4 None=33/1
+combo_rush	1		air=304/15 Combo=125/6 Finisher=100/5 First=100/5 ground=61/3 None=40/2
+combo_rush	5		air=284/13 Combo=130/5 Finisher=120/6 First=120/6 ground=126/6 None=40/2
+combo_rush	9		air=365/16 Combo=174/6 Finisher=120/6 First=120/6 ground=89/4 None=40/2

@@ -1,0 +1,9 @@
+[cardj] 1 cards, Lv 1/5/9, only U
+[cardj] U Lv1: buff 5.0s kmh 100.0->106.0 perHit 20.0->22.0 hps 2.40->2.80 
+[cardj] U Lv5: buff 8.0s kmh 102.5->109.0 perHit 20.0->23.0 hps 2.40->2.80 
+[cardj] U Lv9: buff 12.0s kmh 101.2->112.0 perHit 20.0->24.0 hps 2.40->2.80 
+[cardj] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED

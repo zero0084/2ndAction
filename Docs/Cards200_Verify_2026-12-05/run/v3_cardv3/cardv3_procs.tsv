@@ -1,0 +1,126 @@
+char	case	cards	counter	count	dealt
+swordsman	SHOCKWAVE	shockwave	shockwave	1	33
+swordsman	PIERCING BLADE	piercing_blade	pierce	2	28
+swordsman	AERIAL BLADE	aerial_blade	aerial	1	52
+swordsman	COMBO MASTER	combo_master	combomaster	1	24
+swordsman	GROUND BREAKER	ground_breaker	groundbreaker	1	45
+swordsman	SONIC BLADE	sonic_blade	sonic	1	0
+swordsman	DOUBLE ATTACK	double_attack	double	3	60
+swordsman	CHAIN EXPLOSION	chain_explosion	chainexplosion	2	57
+swordsman	FLAME BLADE	flame_blade	burn	1	0
+swordsman	INFERNO(+FLAME)	flame_blade+inferno	inferno	2	222
+swordsman	INFERNO(単体)	inferno	burn	2	0
+swordsman	BURNING SOUL(単体)	burning_soul	burn	2	0
+swordsman	FROST EDGE	frost_edge	chill	1	0
+swordsman	ICE PRISON(+FROST)	frost_edge+ice_prison	freeze	2	0
+swordsman	ABSOLUTE ZERO(+FROST)	frost_edge+ice_prison+absolute_zero	shatter	2	96
+swordsman	ICE PRISON(単体)	ice_prison	chill	2	0
+swordsman	ABSOLUTE ZERO(単体)	absolute_zero	chill	2	0
+swordsman	THUNDER STRIKE	thunder_strike	lightning	1	10
+swordsman	HIGH VOLTAGE(単体)	high_voltage	lightning	2	8
+swordsman	CHAIN LIGHTNING(+THUNDER)	thunder_strike+chain_lightning	chain	3	29
+swordsman	CHAIN LIGHTNING(単体)	chain_lightning	lightning	2	14
+swordsman	THUNDER LORD(単体)	thunder_lord	lightning	2	42
+swordsman	WIND CUTTER	wind_cutter	wind	1	0
+swordsman	GALE(単体)	gale	wind	1	0
+swordsman	TORNADO(+WIND)	wind_cutter+tornado	tornado	1	64
+swordsman	TORNADO(単体)	tornado	wind	1	0
+swordsman	BLOOD BLADE	blood_blade	bleed	3	0
+swordsman	VAMPIRE	vampire+predator	lifesteal	1	0
+swordsman	counter	counter	block	1	1
+swordsman	flame_counter	flame_counter	block	1	1
+swordsman	perfect_guard	perfect_guard	block	1	0
+gunslinger	SHOCKWAVE	shockwave	shockwave	1	22
+gunslinger	PIERCING BLADE	piercing_blade	pierce	1	0
+gunslinger	AERIAL BLADE	aerial_blade	aerial	1	52
+gunslinger	COMBO MASTER	combo_master	combomaster	1	24
+gunslinger	GROUND BREAKER	ground_breaker	groundbreaker	1	45
+gunslinger	SONIC BLADE	sonic_blade	sonic	1	0
+gunslinger	DOUBLE ATTACK	double_attack	double	1	20
+gunslinger	CHAIN EXPLOSION	chain_explosion	chainexplosion	1	57
+gunslinger	FLAME BLADE	flame_blade	burn	1	0
+gunslinger	INFERNO(+FLAME)	flame_blade+inferno	inferno	1	90
+gunslinger	INFERNO(単体)	inferno	burn	1	92
+gunslinger	BURNING SOUL(単体)	burning_soul	burn	1	0
+gunslinger	FROST EDGE	frost_edge	chill	1	0
+gunslinger	ICE PRISON(+FROST)	frost_edge+ice_prison	freeze	1	0
+gunslinger	ABSOLUTE ZERO(+FROST)	frost_edge+ice_prison+absolute_zero	shatter	1	48
+gunslinger	ICE PRISON(単体)	ice_prison	chill	1	0
+gunslinger	ABSOLUTE ZERO(単体)	absolute_zero	chill	1	0
+gunslinger	THUNDER STRIKE	thunder_strike	lightning	1	10
+gunslinger	HIGH VOLTAGE(単体)	high_voltage	lightning	1	4
+gunslinger	CHAIN LIGHTNING(+THUNDER)	thunder_strike+chain_lightning	chain	3	29
+gunslinger	CHAIN LIGHTNING(単体)	chain_lightning	lightning	1	7
+gunslinger	THUNDER LORD(単体)	thunder_lord	lightning	1	21
+gunslinger	WIND CUTTER	wind_cutter	wind	1	0
+gunslinger	GALE(単体)	gale	wind	1	0
+gunslinger	TORNADO(+WIND)	wind_cutter+tornado	tornado	1	64
+gunslinger	TORNADO(単体)	tornado	wind	1	0
+gunslinger	BLOOD BLADE	blood_blade	bleed	1	0
+gunslinger	VAMPIRE	vampire+predator	lifesteal	1	0
+gunslinger	counter	counter	block	1	1
+gunslinger	flame_counter	flame_counter	block	1	1
+gunslinger	perfect_guard	perfect_guard	block	1	0
+mage	SHOCKWAVE	shockwave	shockwave	1	22
+mage	PIERCING BLADE	piercing_blade	pierce	3	42
+mage	AERIAL BLADE	aerial_blade	aerial	0	0
+mage	COMBO MASTER	combo_master	combomaster	1	72
+mage	GROUND BREAKER	ground_breaker	groundbreaker	1	30
+mage	SONIC BLADE	sonic_blade	sonic	1	0
+mage	DOUBLE ATTACK	double_attack	double	1	20
+mage	CHAIN EXPLOSION	chain_explosion	chainexplosion	1	57
+mage	FLAME BLADE	flame_blade	burn	1	280
+mage	INFERNO(+FLAME)	flame_blade+inferno	inferno	1	90
+mage	INFERNO(単体)	inferno	burn	1	0
+mage	BURNING SOUL(単体)	burning_soul	burn	2	0
+mage	FROST EDGE	frost_edge	chill	1	0
+mage	ICE PRISON(+FROST)	frost_edge+ice_prison	freeze	1	0
+mage	ABSOLUTE ZERO(+FROST)	frost_edge+ice_prison+absolute_zero	shatter	1	48
+mage	ICE PRISON(単体)	ice_prison	chill	1	0
+mage	ABSOLUTE ZERO(単体)	absolute_zero	chill	1	0
+mage	THUNDER STRIKE	thunder_strike	lightning	1	10
+mage	HIGH VOLTAGE(単体)	high_voltage	lightning	1	4
+mage	CHAIN LIGHTNING(+THUNDER)	thunder_strike+chain_lightning	chain	3	29
+mage	CHAIN LIGHTNING(単体)	chain_lightning	lightning	1	7
+mage	THUNDER LORD(単体)	thunder_lord	lightning	1	21
+mage	WIND CUTTER	wind_cutter	wind	1	0
+mage	GALE(単体)	gale	wind	1	0
+mage	TORNADO(+WIND)	wind_cutter+tornado	tornado	1	64
+mage	TORNADO(単体)	tornado	wind	1	0
+mage	BLOOD BLADE	blood_blade	bleed	2	0
+mage	VAMPIRE	vampire+predator	lifesteal	1	32
+mage	counter	counter	block	1	1
+mage	flame_counter	flame_counter	block	1	1
+mage	perfect_guard	perfect_guard	block	1	0
+mage	AERIAL BLADE	aerial_blade	aerial	1	39
+fighter	SHOCKWAVE	shockwave	shockwave	1	33
+fighter	PIERCING BLADE	piercing_blade	pierce	3	42
+fighter	AERIAL BLADE	aerial_blade	aerial	1	39
+fighter	COMBO MASTER	combo_master	combomaster	1	96
+fighter	GROUND BREAKER	ground_breaker	groundbreaker	1	45
+fighter	SONIC BLADE	sonic_blade	sonic	1	0
+fighter	DOUBLE ATTACK	double_attack	double	1	60
+fighter	CHAIN EXPLOSION	chain_explosion	chainexplosion	1	38
+fighter	FLAME BLADE	flame_blade	burn	1	128
+fighter	INFERNO(+FLAME)	flame_blade+inferno	inferno	2	60
+fighter	INFERNO(単体)	inferno	burn	1	92
+fighter	BURNING SOUL(単体)	burning_soul	burn	1	0
+fighter	FROST EDGE	frost_edge	chill	1	0
+fighter	ICE PRISON(+FROST)	frost_edge+ice_prison	freeze	1	0
+fighter	ABSOLUTE ZERO(+FROST)	frost_edge+ice_prison+absolute_zero	shatter	2	96
+fighter	ICE PRISON(単体)	ice_prison	chill	1	0
+fighter	ABSOLUTE ZERO(単体)	absolute_zero	chill	1	0
+fighter	THUNDER STRIKE	thunder_strike	lightning	1	10
+fighter	HIGH VOLTAGE(単体)	high_voltage	lightning	1	4
+fighter	CHAIN LIGHTNING(+THUNDER)	thunder_strike+chain_lightning	chain	3	29
+fighter	CHAIN LIGHTNING(単体)	chain_lightning	lightning	1	7
+fighter	THUNDER LORD(単体)	thunder_lord	lightning	1	21
+fighter	WIND CUTTER	wind_cutter	wind	1	0
+fighter	GALE(単体)	gale	wind	1	0
+fighter	TORNADO(+WIND)	wind_cutter+tornado	tornado	1	64
+fighter	TORNADO(単体)	tornado	wind	1	0
+fighter	BLOOD BLADE	blood_blade	bleed	1	0
+fighter	VAMPIRE	vampire+predator	lifesteal	1	64
+fighter	counter	counter	block	1	1
+fighter	flame_counter	flame_counter	block	1	1
+fighter	perfect_guard	perfect_guard	block	1	0

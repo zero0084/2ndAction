@@ -1,0 +1,26 @@
+[cardj] 1 cards, Lv 1/2/3/4/5/6/7/8/9, only PI
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 6 6 0.37 6 6
+[cardj] (none) Lv0: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 15 6 6 0.38 6 6
+[cardj] exp_converter Lv1: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 13.5 7 7 0.37 7.8 6
+[cardj] exp_converter Lv2: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 12 10 10 0.37 9.6 6
+[cardj] exp_converter Lv3: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 10.5 11 11 0.37 11.4 6
+[cardj] exp_converter Lv4: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 9 14 14 0.37 13.2 6
+[cardj] exp_converter Lv5: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 7.5 15 15 0.37 15 6
+[cardj] exp_converter Lv6: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 6 16 16 0.37 16.8 6
+[cardj] exp_converter Lv7: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 4.5 19 19 0.37 18.6 6
+[cardj] exp_converter Lv8: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 3.75 20 20 0.37 20.4 6
+[cardj] exp_converter Lv9: 100.0km/h dealt 200 (10 hits) low 160 heal 0 | hit:10->10:Hit:sh0->0:inv0.00 heavy:16->16:Hit:sh0->0:inv0.00 | kill killed 3.75 23 23 0.37 22.2 6
+[cardj] I inferno Lv1: bursts 2 killed 3/7 dmg in 10 out 10 r 2.32
+[cardj] I inferno Lv2: bursts 2 killed 3/7 dmg in 13 out 13 r 2.44
+[cardj] I inferno Lv3: bursts 2 killed 3/7 dmg in 16 out 16 r 2.56
+[cardj] I inferno Lv4: bursts 3 killed 4/7 dmg in 18 out 18 r 2.68
+[cardj] I inferno Lv5: bursts 3 killed 4/7 dmg in 20 out 20 r 2.80
+[cardj] I inferno Lv6: bursts 3 killed 4/7 dmg in 23 out 23 r 2.92
+[cardj] I inferno Lv7: bursts 4 killed 5/7 dmg in 26 out 26 r 3.04
+[cardj] I inferno Lv8: bursts 4 killed 5/7 dmg in 28 out 28 r 3.16
+[cardj] I inferno Lv9: bursts 4 killed 5/7 dmg in 30 out 30 r 3.28
+[cardj] test machine save restored
+
+failures=0 warnings=0
+ALL CHECKS PASSED
+NO EXCEPTIONS LOGGED
