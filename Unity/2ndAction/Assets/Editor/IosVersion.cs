@@ -30,6 +30,8 @@ public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithRepor
 
     public int callbackOrder => -1000; // ほかのビルド前の処理より先に
 
+    static bool HasDefine(string defines, string d) => System.Array.IndexOf((defines ?? "").Split(';', ',', ' '), d) >= 0;
+
     const string SavedKey = "IosVersion.SavedBundleVersion"; // 戻す値(エディターの一時的な控え。プロジェクトには残らない)
     const string SavedBuildKey = "IosVersion.SavedBuildNumber";
     const string SavedDeviceKey = "IosVersion.SavedTargetDevice";
@@ -37,6 +39,16 @@ public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithRepor
     public void OnPreprocessBuild(BuildReport report)
     {
         if (report.summary.platform != BuildTarget.iOS) return;
+        // 2026-12-05 公開前の確認(設定を書き換える前に行う。止める時に何も変えていない状態にするため)
+        string iosDefines = PlayerSettings.GetScriptingDefineSymbols(NamedBuildTarget.iOS);
+        bool dev = (report.summary.options & BuildOptions.Development) != 0;
+        bool prodDefine = HasDefine(iosDefines, "OMM_ADS_PROD");
+        if (prodDefine && dev) throw new BuildFailedException("[IosRelease] OMM_ADS_PROD is set but this is a Development Build - a development build always uses Google's test ads and the development UGS environment. Turn off Development Build for the App Store build.");
+        if (!dev)
+            foreach (var d in new[] { "OMM_CAPTURE", "OMM_RELEASE_PROBE", "OMM_PROD_VERIFY" })
+                if (HasDefine(iosDefines, d)) throw new BuildFailedException($"[IosRelease] remove the test-only define {d} from the iOS Scripting Define Symbols (it enables debug features in a release build)");
+        bool planProd = prodDefine && !dev;
+        SessionState.SetBool(IosAdsVerify.PlanKey, planProd);
         if (!IsValid(MarketingVersion)) throw new BuildFailedException($"IosVersion.MarketingVersion '{MarketingVersion}' is not a valid iOS version (digits and up to 2 dots)");
         if (!IsValid(BuildNumber)) throw new BuildFailedException($"IosVersion.BuildNumber '{BuildNumber}' is not a valid iOS build number (digits and up to 2 dots)");
         string was = PlayerSettings.bundleVersion;
@@ -51,7 +63,9 @@ public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithRepor
         else { SessionState.SetInt(SavedDeviceKey, (int)wasDevice); PlayerSettings.iOS.targetDevice = device; }
         Debug.Log($"[IosVersion] iOS version '{was}' -> '{MarketingVersion}', build '{wasBuild}' -> '{BuildNumber}', targetDevice {wasDevice} -> {device} for this build (restored after the build)");
         // 2026-11-22: この iOS ビルドの広告(テスト/本番)を記録に残す(Unity Cloud のログでも分かるように)。本番は OMM_ADS_PROD を iOS の定義に足した時だけ
-        Debug.Log($"[IosAds] adsProfile={MonetizationConfig.AdsProfile} units={MonetizationConfig.UnitsLabel} rewarded={MonetizationConfig.RewardedUnit} interstitial={MonetizationConfig.InterstitialUnit}");
+        // 2026-12-05: エディター側の定数ではなく、このビルドの定義と Development Build から決める(実際に入った ID はビルドの後に IosAdsVerify が確かめる)
+        Debug.Log($"[IosAds] plan: adsProfile={(planProd ? "production" : "test")} units={(planProd ? "ios-production" : "ios-test")} rewarded={(planProd ? MonetizationConfig.IosProdRewardedUnit : MonetizationConfig.IosTestRewardedUnit)} interstitial={(planProd ? MonetizationConfig.IosProdInterstitialUnit : MonetizationConfig.IosTestInterstitialUnit)} (from the iOS Scripting Define Symbols '{iosDefines}', development={dev}. The ad units actually built are checked after the build: [IosAdsVerify])");
+        Debug.Log($"[IosRelease] {(dev ? "DEVELOPMENT build: UGS environment development, debug tools included - not for the App Store" : "release build: UGS environment production (fixed), debug tools excluded")} | Version {MarketingVersion} Build {BuildNumber} iPhoneOnly={IPhoneOnly}");
     }
 
     public void OnPostprocessBuild(BuildReport report)

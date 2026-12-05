@@ -33,7 +33,8 @@ public class LicensesUi : MonoBehaviour
             string t = ta != null ? ta.text.Replace("\r", "") : "";
             // 2026-10-26: Android にだけ入るライブラリ(Google Play services の中の OSS、AndroidX など)の表示は Android の時だけ足す
             //  (調べた記録: Docs/Licenses_2026-10-26/license_audit.md)。開発版は -caps android で Windows でも確かめられる
-            if (PlatformCaps.Profile == "mobile")
+            // 2026-12-05: iOS も "mobile" だが、Android の AAR の中の物(Play services 等)は iOS には入らない → iOS では足さない
+            if (PlatformCaps.Profile == "mobile" && Application.platform != RuntimePlatform.IPhonePlayer)
             {
                 var tb = Resources.Load<TextAsset>("Licenses/ThirdPartyNotices_Android");
                 if (tb != null) t = t.TrimEnd() + "\n\n" + tb.text.Replace("\r", "");

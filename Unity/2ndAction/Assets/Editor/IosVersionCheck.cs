@@ -16,13 +16,23 @@ public static class IosVersionCheck
 
     public static void Run()
     {
-        const string outPath = "Builds/iOSVersionCheck";
+        // 2026-12-05: -iosProdAds で「App Store 用の本番広告の版」(iOS の定義に OMM_ADS_PROD)を書き出して確かめる。
+        //  定義はこの書き出しにだけ渡す(下の extraScriptingDefines。ProjectSettings.asset は変えない)。出力は別のフォルダ。
+        bool prodAds = System.Array.IndexOf(System.Environment.GetCommandLineArgs(), "-iosProdAds") >= 0;
+        string outPath = prodAds ? "Builds/iOSVersionCheckProdAds" : "Builds/iOSVersionCheck";
+        string definesBefore = PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS);
         string before = PlayerSettings.bundleVersion, buildNo = PlayerSettings.iOS.buildNumber;
         int androidCode = PlayerSettings.Android.bundleVersionCode;
         var deviceBefore = PlayerSettings.iOS.targetDevice; // 2026-12-05: ビルドの間だけ iPhoneOnly にして戻す(IosVersion)
         string iosId = PlayerSettings.GetApplicationIdentifier(UnityEditor.Build.NamedBuildTarget.iOS), androidId = PlayerSettings.GetApplicationIdentifier(UnityEditor.Build.NamedBuildTarget.Android);
         Debug.Log($"[IosVersionCheck] before: bundleVersion='{before}' (valid for iOS: {IosVersion.IsValid(before)}) iOS buildNumber={buildNo} iOS id={iosId} Android versionCode={androidCode}");
-        var r = BuildPipeline.BuildPlayer(EditorBuildSettings.scenes, outPath, BuildTarget.iOS, BuildOptions.None);
+        // 定義は PlayerSettings を書き換えず、このビルドだけに渡す(extraScriptingDefines)。ProjectSettings.asset は 1 バイトも変えない
+        //  (PlayerSettings に足して空へ戻すと「iPhone:」の空の欄が残った)。Unity Cloud の定義がどちらの形で渡っても、出来た物は IosAdsVerify が確かめる
+        var bpo = new BuildPlayerOptions { scenes = System.Linq.Enumerable.ToArray(System.Linq.Enumerable.Select(System.Linq.Enumerable.Where(EditorBuildSettings.scenes, s => s.enabled), s => s.path)), locationPathName = outPath, target = BuildTarget.iOS, options = BuildOptions.None };
+        if (prodAds) bpo.extraScriptingDefines = new[] { "OMM_ADS_PROD" };
+        Debug.Log($"[IosVersionCheck] mode={(prodAds ? "production ads (OMM_ADS_PROD passed to this export only)" : "test ads")} iOS defines='{definesBefore}'");
+        BuildReport r = BuildPipeline.BuildPlayer(bpo);
+        bool definesRestored = PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS) == definesBefore;
         string plist = Path.Combine(outPath, "Info.plist");
         string shortVer = "(none)", bundleVer = "(none)", gadId = "(none)", pbxId = "(none)";
         if (File.Exists(plist))
@@ -48,11 +58,12 @@ public static class IosVersionCheck
         string pod = Path.Combine(outPath, "Podfile");
         string podText = File.Exists(pod) ? File.ReadAllText(pod) : "";
         bool pods = podText.Contains("Google-Mobile-Ads-SDK") && podText.Contains("GoogleUserMessagingPlatform");
-        bool iosTestAds = !MonetizationConfig.UseProductionAds && MonetizationConfig.UnitsLabel == "ios-test"
-                          && MonetizationConfig.RewardedUnit == MonetizationConfig.IosTestRewardedUnit && MonetizationConfig.InterstitialUnit == MonetizationConfig.IosTestInterstitialUnit
-                          && !PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS).Contains("OMM_ADS_PROD");
-        bool adsOk = gadId == MonetizationSetup.ProdIosAppId && skad && !att && pods && iosTestAds;
-        Debug.Log($"[IosVersionCheck] ads: GADApplicationIdentifier='{gadId}' (prod iOS app id: {gadId == MonetizationSetup.ProdIosAppId}) SKAdNetworkItems={skad} NSUserTrackingUsageDescription={att} Podfile(GMA+UMP)={pods} units={MonetizationConfig.UnitsLabel} rewarded={MonetizationConfig.RewardedUnit} interstitial={MonetizationConfig.InterstitialUnit} iOS defines='{PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS)}' -> {(adsOk ? "OK" : "NG")}");
+        // 2026-12-05: 広告ユニットはエディターの定数ではなく、書き出した物(IL2CPP の出力)から読む(IosAdsVerify)
+        var built = IosAdsVerify.Inspect(outPath);
+        bool unitsOk = built.Found && built.Profile == (prodAds ? "production" : "test") && (!prodAds || built.TestRefs == 0) && IosAdsVerify.Problems(built, prodAds).Count == 0;
+        Debug.Log($"[IosVersionCheck] built ad units: profile={built.Profile} rewarded={built.Rewarded} interstitial={built.Interstitial} unitsLabel={built.UnitsLabel} googleTestUnitRefs={built.TestRefs} [{string.Join(",", built.TestRefFiles)}] expected={(prodAds ? "production, 0 test refs" : "test")} -> {(unitsOk ? "OK" : "NG")} | iOS defines restored={definesRestored} ('{PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS)}')");
+        bool adsOk = gadId == MonetizationSetup.ProdIosAppId && skad && !att && pods && unitsOk && definesRestored;
+        Debug.Log($"[IosVersionCheck] ads: GADApplicationIdentifier='{gadId}' (prod iOS app id: {gadId == MonetizationSetup.ProdIosAppId}) SKAdNetworkItems={skad} NSUserTrackingUsageDescription={att} Podfile(GMA+UMP)={pods} built units={built.UnitsLabel} iOS defines='{PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS)}' -> {(adsOk ? "OK" : "NG")}");
         // 2026-12-05 iPhone 専用: Info.plist の UIDeviceFamily が 1 だけ / pbxproj の TARGETED_DEVICE_FAMILY がすべて 1(iPad の 2 が無い)/ 設定の targetDevice が元へ戻る
         string family = "(none)";
         var fm = Regex.Match(pt, @"<key>UIDeviceFamily</key>\s*<array>(.*?)</array>", RegexOptions.Singleline);
