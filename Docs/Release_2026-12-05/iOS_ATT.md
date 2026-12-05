@@ -1,5 +1,7 @@
 # iOS の ATT 対応(A案)と Build 9(2026-12-05 夜)
 
+> **2026-12-06 追記:** Unity Cloud #7 の Build 9 の IPA の監査は [iOS_Build9_Audit.md](iOS_Build9_Audit.md)(判定 ②)。
+
 マスターの決定(IPA 監査 [iOS_IPA_Audit.md](iOS_IPA_Audit.md) の A案)に基づく修正の記録。Unity Cloud のビルド・アップロード・提出はしていない。
 
 ## 何を変えたか
