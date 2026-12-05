@@ -20,14 +20,20 @@
 #   出力: Unity\2ndAction\Builds\Production\OneMoreMile_v<番号>.aab(Play へ上げる)/ .apk / _build.txt
 #   ・お知らせの版(PatchNotesUi)と今回の versionCode が違う時、ビルドが失敗した時は、番号を進めずに止まる
 #   ・.apk も本番広告なので、端末で広告を何度も出す確認には使わない
+# 2026-12-05: Unity の版をスクリプトに書かない。ProjectSettings\ProjectVersion.txt の版の Unity と、その Unity に付属の
+#   Android のツールを unity_toolchain.ps1 で探す(無い・版が違う時は、パスワードを聞く前に止まる。別の版へは切り替えない)
+#   以前は 6000.5.6f1 に固定されていた(プロジェクトは 11-26 に 6000.6.10f1 へ更新済み)
+#  ・パスワードを聞く前に、事前確認(Unity・ツール・鍵のファイル・設定・番号・空き容量)を必ず行う。NG があればビルドしない
+#  ・-Check を付けると事前確認だけをして終わる(パスワードは聞かない。何も書き換えない)
+#   powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "…\onemoremile-upload.jks" -Alias upload -Production -Check
 param(
     [Parameter(Mandatory = $true)][string]$Keystore,
     [Parameter(Mandatory = $true)][string]$Alias,
-    [switch]$Production
+    [switch]$Production,
+    [switch]$Check
 )
 $ErrorActionPreference = 'Stop'
-if (-not (Test-Path $Keystore)) { Write-Host "鍵のファイルが見つかりません: $Keystore"; exit 1 }
-if (Get-Process Unity -ErrorAction SilentlyContinue) { Write-Host "Unity が起動しています。閉じてから実行してください"; exit 1 }
+. (Join-Path $PSScriptRoot 'unity_toolchain.ps1')
 
 function Read-Secret([string]$prompt) {
     $s = Read-Host -Prompt $prompt -AsSecureString
@@ -37,15 +43,69 @@ function Read-Secret([string]$prompt) {
 
 $root = Resolve-Path (Join-Path $PSScriptRoot '..\..')
 $project = Join-Path $root 'Unity\2ndAction'
-$editorDir = 'C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor'
-$unity = Join-Path $editorDir 'Unity.exe'
-$keytool = Join-Path $editorDir 'Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\keytool.exe'
 $log = Join-Path $env:TEMP $(if ($Production) { 'omm_production_build.log' } else { 'omm_closedtest_build.log' })
 $buildMethod = if ($Production) { 'BuildAndroid.BuildProduction' } else { 'BuildAndroid.BuildClosedTest' }
 $outDir = Join-Path $project $(if ($Production) { 'Builds\Production' } else { 'Builds\ClosedTest' })
 $outPrefix = if ($Production) { 'OneMoreMile_v' } else { 'OneMoreMile_ct' }
 if ($Production) { Write-Host 'Play 配信用(製品版・本番広告)を作ります。' -ForegroundColor Cyan }
 $secretNames = 'OMM_UPLOAD_KEYSTORE_PASS', 'OMM_UPLOAD_KEY_PASS'
+
+# ---- 事前確認(パスワード不要。何も書き換えない) ----
+$preNg = 0
+function PreOk([string]$m) { Write-Host "  OK   $m" -ForegroundColor Green }
+function PreNg([string]$m) { Write-Host "  NG   $m" -ForegroundColor Red; $script:preNg++ }
+function PreWarn([string]$m) { Write-Host "  注意 $m" -ForegroundColor Yellow }
+Write-Host "`n== 事前確認(パスワードは使いません)"
+$psFile = Join-Path $project 'ProjectSettings\ProjectSettings.asset'
+$psText = if (Test-Path -LiteralPath $psFile) { [IO.File]::ReadAllText($psFile) } else { '' }
+function Get-SettingInt([string]$name) { $m = [regex]::Match($psText, "(?m)^  ${name}: (\d+)"); if ($m.Success) { return [int]$m.Groups[1].Value } else { return 0 } }
+$targetApi = Get-SettingInt 'AndroidTargetSdkVersion'
+$tc = Get-OmmToolchain -ProjectDir $project -TargetApi $targetApi
+Write-OmmToolchain $tc
+if ($tc.Problems.Count -eq 0) { PreOk "Unity $($tc.Version) と Android のツール(OpenJDK / SDK / NDK / build-tools / bundletool / Platform API $targetApi)がそろっています" }
+else { $preNg += $tc.Problems.Count }
+$unity = $tc.Unity
+$keytool = $tc.Keytool
+# Unity が動いていない(同じプロジェクトを2つの Unity で開くと壊れる)
+$running = Get-Process Unity -ErrorAction SilentlyContinue
+if ($running) { PreNg "Unity が起動しています(PID $(($running.Id) -join ',')。閉じてから実行してください)" } else { PreOk 'Unity は起動していません' }
+# 鍵のファイル(パスワードなしで証明書の指紋だけ読む。鍵そのものは読めない・変わらない)
+if (-not (Test-Path -LiteralPath $Keystore -PathType Leaf)) { PreNg "鍵のファイルが見つかりません: $Keystore" }
+elseif ($keytool) {
+    $fp = Get-OmmKeystoreCertSha256 $keytool $Keystore $Alias
+    if ($fp) { PreOk "鍵のファイルと別名 '$Alias' を確認(証明書 SHA-256 $($fp.Substring(0, 23))…)" }
+    else { PreNg "鍵のファイルに別名 '$Alias' の証明書が見つかりません: $Keystore" }
+}
+else { PreNg '鍵のファイルを確かめられません(keytool.exe がありません。上の NG を参照)' }
+# 設定(BuildAndroid も同じ所で止めるが、30分待つ前にここで知らせる)
+if (-not $psText) { PreNg "ProjectSettings.asset を読めません: $psFile" }
+else {
+    $defs = [regex]::Match($psText, '(?m)^  scriptingDefineSymbols:\s*\r?\n(?:    \S+: .*\r?\n)*?    Android: (.*?)\r?$').Groups[1].Value.Trim()
+    if ($defs -match '(^|;)OMM_ADS_PROD(;|$)') { PreNg 'ProjectSettings の Android の定義に OMM_ADS_PROD が書かれています(本番広告の定義はビルドの間だけ付けるもの)' } else { PreOk "Android の定義: $defs" }
+    if ($psText -match "(?m)^  AndroidKeystoreName: ?\r?$") { PreOk 'ProjectSettings の鍵の場所は空(鍵はこのビルドの間だけ設定される)' } else { PreNg 'ProjectSettings の AndroidKeystoreName が空ではありません' }
+    $tangle = Join-Path $project 'Assets\Scripts\UnityPurchasing\generated\GooglePlayTangle.cs'
+    $hasTangle = (Test-Path -LiteralPath $tangle) -and ([IO.File]::ReadAllText($tangle) -match 'class GooglePlayTangle')
+    if ($hasTangle) { PreOk '広告なしパスのレシート検証の鍵(GooglePlayTangle)があります → 購入・復元が有効な版になる' }
+    else { PreWarn '広告なしパスのレシート検証の鍵(GooglePlayTangle)がありません → 製品版では購入欄が出ません' }
+    $curCode = Get-SettingInt 'AndroidBundleVersionCode'
+    if ($Production) {
+        $notes = Join-Path $project 'Assets\Scripts\UI\PatchNotesUi.cs'
+        $latest = if (Test-Path -LiteralPath $notes) { [regex]::Match([IO.File]::ReadAllText($notes), 'new Note \{ code = (\d+)').Groups[1].Value } else { '' }
+        if ($latest -and [int]$latest -eq $curCode + 1) { PreOk "今回の versionCode は $($curCode + 1)(AAB と APK で同じ)。お知らせの一番新しい版も $latest" }
+        else { PreNg "お知らせの一番新しい版($latest)と今回の versionCode($($curCode + 1))が違います(PatchNotesUi.Notes を先に直す)" }
+        if (Test-Path -LiteralPath (Join-Path $outDir "$outPrefix$($curCode + 1).aab")) { PreWarn "$outPrefix$($curCode + 1).aab がすでにあります(上書きされます)" }
+    }
+    else { PreOk "今回の versionCode は $($curCode + 1)(AAB と APK で同じ)" }
+}
+# 空き容量(Gradle の作業と AAB/APK で数 GB 使う)
+try {
+    $free = (Get-PSDrive -Name ((Resolve-Path $project).Path.Substring(0, 1))).Free
+    if ($free -lt 15GB) { PreNg ('空き容量が少なすぎます: {0:N1} GB(15 GB 以上必要)' -f ($free / 1GB)) } else { PreOk ('空き容量 {0:N0} GB' -f ($free / 1GB)) }
+}
+catch { PreWarn '空き容量を確かめられませんでした' }
+if ($preNg -gt 0) { Write-Host "`n事前確認で NG が $preNg 件あります。ビルドしません(パスワードは聞いていません)" -ForegroundColor Red; exit 1 }
+Write-Host "`n事前確認: すべて OK" -ForegroundColor Green
+if ($Check) { Write-Host '(-Check のため、ここで終わります。ビルドするには -Check を外して実行してください)'; exit 0 }
 
 # keytool で鍵を開けるか(パスワードは環境変数から読ませる。出力は捨てる)
 function Test-KeyAccess([string]$ks, [string]$alias) {

@@ -16,13 +16,18 @@ param(
 $ErrorActionPreference = 'Continue'
 $root = Resolve-Path (Join-Path $PSScriptRoot '..\..')
 if (-not $Dir) { $Dir = Join-Path $root 'Unity\2ndAction\Builds\ClosedTest' }
-$and = 'C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Data\PlaybackEngines\AndroidPlayer'
-$java = Join-Path $and 'OpenJDK\bin\java.exe'
-$keytool = Join-Path $and 'OpenJDK\bin\keytool.exe'
-$jarsigner = Join-Path $and 'OpenJDK\bin\jarsigner.exe'
-$bt = Join-Path $and 'SDK\build-tools\36.0.0'
-$bundletool = Join-Path $and 'Tools\bundletool-all-1.17.2.jar'
-$env:JAVA_HOME = Join-Path $and 'OpenJDK'
+# 2026-12-05: Unity の版を書かない(以前は 6000.5.6f1 固定)。ProjectVersion.txt の版の Unity に付属のツールを使う。
+#  無い・版が違う時は、確かめずに止める(別の版のツールへは切り替えない)
+. (Join-Path $PSScriptRoot 'unity_toolchain.ps1')
+$tc = Get-OmmToolchain -ProjectDir (Join-Path $root 'Unity\2ndAction')
+Write-OmmToolchain $tc
+if ($tc.Problems.Count -gt 0) { Write-Host "`n確認に使うツールがそろっていないので、確かめられません(NG $($tc.Problems.Count) 件)" -ForegroundColor Red; exit 1 }
+$java = $tc.Java
+$keytool = $tc.Keytool
+$jarsigner = $tc.Jarsigner
+$bt = $tc.BuildTools
+$bundletool = $tc.Bundletool
+$env:JAVA_HOME = $tc.Jdk
 
 $aab = Join-Path $Dir "$Prefix$VersionCode.aab"
 $apk = Join-Path $Dir "$Prefix$VersionCode.apk"
@@ -36,10 +41,10 @@ function Sha256Of([string[]]$lines) {
 
 $expected = $null
 if ($Keystore) {
-    # パスワードなしで証明書の指紋だけ読む(JKS は中身の検証をせずに一覧を出せる。鍵そのものは読めない)
-    # 入力は NUL から(PowerShell から '' を渡すと空でないパスワードとして扱われて失敗する)
-    $expected = Sha256Of (cmd /c "`"$keytool`" -J-Duser.language=en -list -v -keystore `"$((Resolve-Path $Keystore).Path)`" -alias $Alias < NUL 2>&1")
-    if ($expected) { Write-Host "鍵の証明書 SHA-256: $expected" } else { Write-Host '鍵の証明書の指紋を読めませんでした(比較なし)' }
+    # パスワードなしで証明書の指紋だけ読む(unity_toolchain.ps1 の Get-OmmKeystoreCertSha256)
+    # 2026-12-05: 鍵を渡したのに読めない時は NG にする(以前は「比較なし」で進み、新しい OpenJDK では比較が黙って抜けていた)
+    $expected = Get-OmmKeystoreCertSha256 $keytool $Keystore $Alias
+    if ($expected) { Write-Host "鍵の証明書 SHA-256: $expected" } else { Fail "鍵のファイルから証明書の指紋を読めませんでした(比較できません): $Keystore / $Alias" }
 }
 
 foreach ($f in @($aab, $apk)) {
@@ -112,6 +117,11 @@ if ($Prefix -eq 'OneMoreMile_v') {
         if ($t -match 'noAdsPass=purchase enabled' -and $t -match 'defines=.*OMM_IAP_TANGLE') { Pass '広告なしパスの購入・復元が有効(レシートの検証 OMM_IAP_TANGLE あり)' } else { Fail '広告なしパスの購入欄の設定が想定と違います(購入できる版・OMM_IAP_TANGLE を期待)' }
         if ($t -match 'signing=upload key') { Pass 'アップロード鍵で署名' } else { Fail 'アップロード鍵の署名ではありません' }
         if ($t -match 'developmentBuild=false debuggable=false') { Pass '開発版ではない' } else { Fail '開発版の設定です' }
+        # 2026-12-05: ビルドに使った Unity の版(この行は 468 から記録。それより前の記録には無い)
+        $um = [regex]::Match($t, '(?m)^unity=(\S+)')
+        if (-not $um.Success) { Write-Host '  --   ビルドに使った Unity の版の記録なし(468 より前の版)' }
+        elseif ($um.Groups[1].Value -eq $tc.Version) { Pass "ビルドに使った Unity はプロジェクトの指定と同じ($($tc.Version))" }
+        else { Fail "ビルドに使った Unity($($um.Groups[1].Value))がプロジェクトの指定($($tc.Version))と違います" }
     }
 }
 Write-Host ''

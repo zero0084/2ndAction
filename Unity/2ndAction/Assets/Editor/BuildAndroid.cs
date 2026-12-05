@@ -201,6 +201,7 @@ public static class BuildAndroid
         var info = new System.Text.StringBuilder();
         info.AppendLine($"versionCode={code} versionName={stamp}");
         info.AppendLine($"developmentBuild=false debuggable=false");
+        info.AppendLine($"unity={Application.unityVersion}"); // 2026-12-05: verify_closedtest.ps1 が ProjectVersion.txt の版と比べる
         info.AppendLine(prodAds ? "adsProfile=PRODUCTION (real ad units)" : "adsProfile=test (Google test ad units; production units are NOT used)");
         info.AppendLine($"admobAppId={MonetizationSetup.ProdAndroidAppId}");
         info.AppendLine(prodAds ? $"interstitialUnit={MonetizationConfig.ProdInterstitialUnit} rewardedUnit={MonetizationConfig.ProdRewardedUnit}"

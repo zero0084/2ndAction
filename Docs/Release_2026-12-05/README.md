@@ -24,9 +24,25 @@
 - タイトル画面の確認(-qaTitleNotes、開発ビルド、-fileSave): ja / en / ar / my とも ALL CHECKS PASSED、例外 0 → `notes/<言語>/`
 - 製品版のコンパイル確認(ReleaseCompileCheck.Run): エラー 0
 
+## Unity の版の修正(2026-12-05、エステルの指摘)
+
+- build_closedtest.ps1 / verify_closedtest.ps1 が Unity 6000.5.6f1 に固定されていた(プロジェクトは 11-26 に 6000.6.10f1 へ更新済み。ct458 は更新前の 11-21 に作った物)
+- 新しい `Tools/ads/unity_toolchain.ps1` が `ProjectSettings/ProjectVersion.txt` の版を読み、その版の Unity.exe(ProductVersion の版+リビジョンまで一致)と、付属の OpenJDK / SDK / NDK / build-tools / bundletool / Platform API を探す。無い・版が違う時は止まる(別の版へは切り替えない)。build-tools と bundletool は版の番号を固定せず、入っている物から選ぶ
+- 使われる版: **Unity 6000.6.10f1 (40e81493c67d)**、OpenJDK 17.0.21、NDK 27.2.12479018、build-tools 36.0.0、bundletool 1.17.2、Platform API 36
+- 同時に見つけた不具合: 6000.6.10f1 の OpenJDK では、パスワードなしで鍵の証明書の指紋を読む方法(入力を NUL)が落ちる → verify が「比較なし」で黙って進むところだった。読み方を直し、鍵を渡したのに読めない時は NG にした
+- `_build.txt` に `unity=<版>` を記録し(BuildAndroid.cs、エディターのコードだけ)、verify が ProjectVersion.txt の版と比べる
+
 ## ビルドの手順(マスターが行う)
 
-パスワードはアイリーンが入力できないため、マスターの PowerShell で行う。Unity Editor は閉じておく。
+パスワードはアイリーンが入力できないため、マスターの PowerShell で行う。Unity Editor は閉じておく。リポジトリの一番上(C:\GameProject\2ndAction)で実行する。
+
+1. 事前確認(パスワード不要・何も書き換えない。すべて OK になること)
+
+```powershell
+powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Production -Check
+```
+
+2. ビルド(パスワードを聞かれる。事前確認はここでも自動で行い、NG があればパスワードを聞く前に止まる)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Production
