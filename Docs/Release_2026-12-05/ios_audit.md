@@ -1,13 +1,13 @@
-# iOS 公開用の点検(自動: IosReleaseAudit、2026-12-05 18:48)
+# iOS 公開用の点検(自動: IosReleaseAudit、2026-12-05 23:04)
 
 | 区分 | 項目 | 結果 | 内容 |
 |---|---|---|---|
 | 設定 | Bundle ID | OK | com.zero0084.action2nd |
-| 設定 | Version / Build(IosVersion。ビルドの間だけ差し替え) | OK | 1.0.0 / 8 |
+| 設定 | Version / Build(IosVersion。ビルドの間だけ差し替え) | OK | 1.0.0 / 9 |
 | 設定 | iPhone 専用(IosVersion.IPhoneOnly + IosDeviceFamily) | OK | IPhoneOnly=True(ProjectSettings の値 iPhoneAndiPad はビルドの間だけ iPhoneOnly に差し替え) |
 | 設定 | この PC の iOS の定義 | OK | ''(本番広告 OMM_ADS_PROD は Unity Cloud の App Store 用の設定だけで足す) |
 | 広告 | AdMob の iOS アプリ ID(Info.plist の GADApplicationIdentifier) | OK | ca-app-pub-2863190967263764~1910097904 |
-| 広告 | ATT の文言(NSUserTrackingUsageDescription) | INFO | 空 = ATT のダイアログは出さない(IDFA は使えない)。App Store の申告の判断は別(Docs/Release_2026-12-05/iOS_Production.md) |
+| 広告 | ATT の文言(NSUserTrackingUsageDescription、IosTracking) | OK | en(既定): Your data will be used to show you more relevant ads. If you don't allow this, you'll still see ads, and the game and its rewards stay the same. / ja: より関連性の高い広告を表示するために使用します。許可しなくても広告は表示され、ゲームの内容や報酬は変わりません。。ATT のダイアログは UMP が IDFA の説明メッセージの後に出す |
 | 広告 | iOS の本番ユニット(マスター指定の値) | OK | リワード ca-app-pub-2863190967263764/2045829270 / インタースティシャル ca-app-pub-2863190967263764/6532915373 |
 | コンパイル | iOS 製品版(本番広告)/ 製品版(テスト広告)/ 開発版 | OK | release_prodads=ok release_testads=ok dev_prodads=ok |
 | 広告 | 本番広告の版(OMM_ADS_PROD)で選ばれるユニット | OK | リワード ca-app-pub-2863190967263764/2045829270 / インタースティシャル ca-app-pub-2863190967263764/6532915373 / ios-production |

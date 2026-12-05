@@ -44,8 +44,10 @@ public static class IosReleaseAudit
         Row("設定", "この PC の iOS の定義", bad.Count == 0 ? "OK" : "NG", $"'{defines}'{(bad.Count > 0 ? " 試験用の定義: " + string.Join(",", bad) : "")}(本番広告 OMM_ADS_PROD は Unity Cloud の App Store 用の設定だけで足す)");
         string gmaIos = ReadGmaSetting("adMobIOSAppId:");
         Row("広告", "AdMob の iOS アプリ ID(Info.plist の GADApplicationIdentifier)", gmaIos == MonetizationSetup.ProdIosAppId ? "OK" : "NG", gmaIos ?? "(読めない)");
+        // 2026-12-05 夜(A案): ATT の文言はビルド後処理 IosTracking が書く。GoogleMobileAdsSettings の欄は空のまま(二重に書かない)
         string att = ReadGmaSetting("userTrackingUsageDescription:");
-        Row("広告", "ATT の文言(NSUserTrackingUsageDescription)", string.IsNullOrEmpty(att) ? "INFO" : "WARN", string.IsNullOrEmpty(att) ? "空 = ATT のダイアログは出さない(IDFA は使えない)。App Store の申告の判断は別(Docs/Release_2026-12-05/iOS_Production.md)" : att);
+        Row("広告", "ATT の文言(NSUserTrackingUsageDescription、IosTracking)", string.IsNullOrEmpty(att) && !string.IsNullOrEmpty(IosTracking.DescEn) && !string.IsNullOrEmpty(IosTracking.DescJa) ? "OK" : "WARN",
+            string.IsNullOrEmpty(att) ? $"en(既定): {IosTracking.DescEn} / ja: {IosTracking.DescJa}。ATT のダイアログは UMP が IDFA の説明メッセージの後に出す" : "GoogleMobileAdsSettings にも文言がある(IosTracking と二重): " + att);
         Row("広告", "iOS の本番ユニット(マスター指定の値)", MonetizationConfig.IosProdRewardedUnit == "ca-app-pub-2863190967263764/2045829270" && MonetizationConfig.IosProdInterstitialUnit == "ca-app-pub-2863190967263764/6532915373" ? "OK" : "NG",
             $"リワード {MonetizationConfig.IosProdRewardedUnit} / インタースティシャル {MonetizationConfig.IosProdInterstitialUnit}");
 

@@ -22,7 +22,7 @@ using UnityEngine;
 public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithReport
 {
     public const string MarketingVersion = "1.0.0";
-    public const string BuildNumber = "8"; // 2026-12-05 マスター依頼: iPhone 専用にした公開用の版は Build 8(Version 1.0.0 のまま。7 は 11-22 の広告入りの版)
+    public const string BuildNumber = "9"; // 2026-12-05 夜 マスター依頼: ATT を足した公開用の版は Build 9(8 = iPhone 専用・本番広告の Cloud #6、ATT 無しのため提出しない。7 は 11-22 の広告入りの版)
     public const bool IPhoneOnly = true;   // 2026-12-05: 公開は iPhone 専用
     // Apple の決まり: 1〜3 個の 0 以上の整数を点でつないだ物
     static readonly Regex Valid = new Regex(@"^\d+(\.\d+){0,2}$");

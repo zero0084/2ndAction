@@ -51,10 +51,13 @@ public static class IosVersionCheck
             foreach (Match x in Regex.Matches(File.ReadAllText(pbx), @"PRODUCT_BUNDLE_IDENTIFIER = ""?([^;""]+)""?;")) ids.Add(x.Groups[1].Value);
             pbxId = string.Join(",", ids);
         }
-        // 2026-11-22 iOS の広告: アプリ ID は本番(MonetizationSetup.ProdIosAppId)/ SKAdNetwork の一覧が入る / ATT の文言(NSUserTrackingUsageDescription)は入れない /
+        // 2026-11-22 iOS の広告: アプリ ID は本番(MonetizationSetup.ProdIosAppId)/ SKAdNetwork の一覧が入る / ATT の文言(NSUserTrackingUsageDescription)は 12-05 夜から入れる(IosTracking)/
         //  Podfile に Google Mobile Ads と UMP / この iOS ビルドの広告ユニットはテスト用(OMM_ADS_PROD を iOS の定義に足していない)
         string pt = File.Exists(plist) ? File.ReadAllText(plist) : "";
         bool skad = pt.Contains("<key>SKAdNetworkItems</key>"), att = pt.Contains("NSUserTrackingUsageDescription");
+        // 2026-12-05 夜(A案): ATT の文言(en 既定 + en/ja の lproj)・フレームワーク(弱リンク)・プライバシーマニフェストの種類名(IosTracking)
+        var trk = IosTracking.Inspect(outPath);
+        Debug.Log($"[IosVersionCheck] ATT: Info.plist={trk.PlistOk} lproj(en,ja)={trk.StringsOk} folderRefs in app target={trk.ProjectOk} {IosTracking.Framework} in UnityFramework={trk.FrameworkOk} privacy manifests={trk.ManifestOk} (GameplayContent decls={trk.GameplayContentDecls}, unknown types=[{string.Join(",", trk.UnknownDataTypes)}]) notes=[{string.Join("; ", trk.Notes)}] -> {(trk.AllOk && trk.Notes.Count == 0 ? "OK" : "NG")}");
         string pod = Path.Combine(outPath, "Podfile");
         string podText = File.Exists(pod) ? File.ReadAllText(pod) : "";
         bool pods = podText.Contains("Google-Mobile-Ads-SDK") && podText.Contains("GoogleUserMessagingPlatform");
@@ -62,7 +65,7 @@ public static class IosVersionCheck
         var built = IosAdsVerify.Inspect(outPath);
         bool unitsOk = built.Found && built.Profile == (prodAds ? "production" : "test") && (!prodAds || built.TestRefs == 0) && IosAdsVerify.Problems(built, prodAds).Count == 0;
         Debug.Log($"[IosVersionCheck] built ad units: profile={built.Profile} rewarded={built.Rewarded} interstitial={built.Interstitial} unitsLabel={built.UnitsLabel} googleTestUnitRefs={built.TestRefs} [{string.Join(",", built.TestRefFiles)}] expected={(prodAds ? "production, 0 test refs" : "test")} -> {(unitsOk ? "OK" : "NG")} | iOS defines restored={definesRestored} ('{PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS)}')");
-        bool adsOk = gadId == MonetizationSetup.ProdIosAppId && skad && !att && pods && unitsOk && definesRestored;
+        bool adsOk = gadId == MonetizationSetup.ProdIosAppId && skad && att && trk.AllOk && trk.Notes.Count == 0 && pods && unitsOk && definesRestored;
         Debug.Log($"[IosVersionCheck] ads: GADApplicationIdentifier='{gadId}' (prod iOS app id: {gadId == MonetizationSetup.ProdIosAppId}) SKAdNetworkItems={skad} NSUserTrackingUsageDescription={att} Podfile(GMA+UMP)={pods} built units={built.UnitsLabel} iOS defines='{PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS)}' -> {(adsOk ? "OK" : "NG")}");
         // 2026-12-05 iPhone 専用: Info.plist の UIDeviceFamily が 1 だけ / pbxproj の TARGETED_DEVICE_FAMILY がすべて 1(iPad の 2 が無い)/ 設定の targetDevice が元へ戻る
         string family = "(none)";

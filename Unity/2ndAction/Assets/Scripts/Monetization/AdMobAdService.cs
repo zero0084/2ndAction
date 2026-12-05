@@ -7,7 +7,8 @@ using UnityEngine;
 // 本物の広告(Google Mobile Ads Unity plugin = AdMob、2026-10-10、依頼I)。
 // パッケージ(com.google.ads.mobile)を入れて、Android の Scripting Define Symbols に OMM_ADMOB を足した時だけ入る(Steam/PC には入らない)。
 // 2026-11-22: iOS も同じ物を使う(定義は不要 = UNITY_IOS。ProjectSettings をコミットしない決まりのため、Unity Cloud でも確実に入る)。
-//  iOS のアプリ ID は GoogleMobileAdsSettings の iOS 欄 → Info.plist の GADApplicationIdentifier(プラグインが書く)。ATT は使わない(Docs/Release_2026-11-22/iOS_Ads.md)
+//  iOS のアプリ ID は GoogleMobileAdsSettings の iOS 欄 → Info.plist の GADApplicationIdentifier(プラグインが書く)。
+//  2026-12-05 夜: iOS は ATT あり。ATT のダイアログは UMP(LoadAndShowConsentFormIfRequired)が AdMob の IDFA の説明メッセージの後に出す。文言とフレームワークは Editor/IosTracking
 // ・起動ごとに同意(UMP)を確認 → 広告を要求してよい時だけ MobileAds を初期化
 // ・報酬は Show の報酬コールバックだけで渡す(閉じた/失敗では渡さない)。通知は主スレッド以外から来るので AdManager.Post で戻す
 // ・ユニット ID は MonetizationConfig(開発版/未設定はテスト用 ID)
@@ -57,7 +58,11 @@ public class AdMobAdService : IAdService
                 else Debug.Log("[AdMob] consent does not allow ads yet");
             }));
         }));
+#if !UNITY_IOS
         if (ConsentInformation.CanRequestAds()) InitAds(); // 前回の同意で要求できる時は先に始める
+#endif
+        // 2026-12-05 夜(iOS の ATT): iOS は先に始めない。UMP の手順(IDFA の説明メッセージ → ATT のダイアログ)が終わってから、上の完了の通知で始める
+        //  = ATT がまだ決まっていない間に広告 SDK を始めない(前回アプリを閉じた時に ATT のダイアログが出たままだった場合など)。Android は今までどおり
     }
 
     void InitAds()
