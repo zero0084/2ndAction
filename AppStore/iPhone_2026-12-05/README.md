@@ -83,10 +83,9 @@ python -X utf8 Tools/appstore/compose_iphone.py <リポジトリの一番上> Ap
 
 - iPhone の必須の欄「Dynamic Island 付き iPhone(中)」は 1179×2556 を受け付けます。この6枚はそのまま入れられます。
   - 出典: https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications
-- **ただし、iPad の画像が別に必要です。** 今の設定は iPhone と iPad の両方で動く設定です(ProjectSettings の iOS targetDevice = iPhone+iPad)。この場合は、13 インチ iPad(2064×2752 または 2048×2732)の画像も必須です。
-  - 方法は次の2つで、どちらにするかはマスターの判断待ちです。
-    - (a) iPad 用の画像を作る
-    - (b) iPhone だけで出す設定に変える(プロジェクト設定の変更)
+- iPad: 第1稿の時点では iPhone+iPad の設定だったので、13 インチ iPad の画像も必須でした。
+  - 2026-12-05、マスターの方針で **iPhone 専用** で公開することにしました。iOS のビルドの間だけ iPhone Only にします(`Docs/Release_2026-12-05/iOS_iPhoneOnly.md`、Build 8)。
+  - これで iPad の画像は不要になり、この6枚は修正版のまま採用です。
 - App Store Connect への登録はしていません。
 
 ## 確認の区別

@@ -19,6 +19,7 @@ public static class IosVersionCheck
         const string outPath = "Builds/iOSVersionCheck";
         string before = PlayerSettings.bundleVersion, buildNo = PlayerSettings.iOS.buildNumber;
         int androidCode = PlayerSettings.Android.bundleVersionCode;
+        var deviceBefore = PlayerSettings.iOS.targetDevice; // 2026-12-05: ビルドの間だけ iPhoneOnly にして戻す(IosVersion)
         string iosId = PlayerSettings.GetApplicationIdentifier(UnityEditor.Build.NamedBuildTarget.iOS), androidId = PlayerSettings.GetApplicationIdentifier(UnityEditor.Build.NamedBuildTarget.Android);
         Debug.Log($"[IosVersionCheck] before: bundleVersion='{before}' (valid for iOS: {IosVersion.IsValid(before)}) iOS buildNumber={buildNo} iOS id={iosId} Android versionCode={androidCode}");
         var r = BuildPipeline.BuildPlayer(EditorBuildSettings.scenes, outPath, BuildTarget.iOS, BuildOptions.None);
@@ -52,6 +53,16 @@ public static class IosVersionCheck
                           && !PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS).Contains("OMM_ADS_PROD");
         bool adsOk = gadId == MonetizationSetup.ProdIosAppId && skad && !att && pods && iosTestAds;
         Debug.Log($"[IosVersionCheck] ads: GADApplicationIdentifier='{gadId}' (prod iOS app id: {gadId == MonetizationSetup.ProdIosAppId}) SKAdNetworkItems={skad} NSUserTrackingUsageDescription={att} Podfile(GMA+UMP)={pods} units={MonetizationConfig.UnitsLabel} rewarded={MonetizationConfig.RewardedUnit} interstitial={MonetizationConfig.InterstitialUnit} iOS defines='{PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.iOS)}' -> {(adsOk ? "OK" : "NG")}");
+        // 2026-12-05 iPhone 専用: Info.plist の UIDeviceFamily が 1 だけ / pbxproj の TARGETED_DEVICE_FAMILY がすべて 1(iPad の 2 が無い)/ 設定の targetDevice が元へ戻る
+        string family = "(none)";
+        var fm = Regex.Match(pt, @"<key>UIDeviceFamily</key>\s*<array>(.*?)</array>", RegexOptions.Singleline);
+        if (fm.Success) { var vals = new System.Collections.Generic.List<string>(); foreach (Match x in Regex.Matches(fm.Groups[1].Value, @"<integer>(\d+)</integer>")) vals.Add(x.Groups[1].Value); family = string.Join(",", vals); }
+        var tdf = new System.Collections.Generic.HashSet<string>();
+        if (File.Exists(pbx)) foreach (Match x in Regex.Matches(File.ReadAllText(pbx), @"TARGETED_DEVICE_FAMILY = ""?([0-9,]+)""?;")) tdf.Add(x.Groups[1].Value);
+        string tdfText = string.Join("|", tdf);
+        bool familyOk = !IosVersion.IPhoneOnly || (family == "1" && tdf.Count == 1 && tdf.Contains("1"));
+        bool deviceRestored = PlayerSettings.iOS.targetDevice == deviceBefore;
+        Debug.Log($"[IosVersionCheck] device: IPhoneOnly={IosVersion.IPhoneOnly} Info.plist UIDeviceFamily=[{family}] TARGETED_DEVICE_FAMILY={tdfText} -> {(familyOk ? "OK" : "NG")} | targetDevice before={deviceBefore} after={PlayerSettings.iOS.targetDevice} (restored={deviceRestored})");
         string after = PlayerSettings.bundleVersion;
         bool idOk = pbxId.Split(',').Length >= 1 && System.Array.IndexOf(pbxId.Split(','), ExpectedBundleId) >= 0;
         bool ok = r.summary.result == BuildResult.Succeeded && r.summary.totalErrors == 0
@@ -59,7 +70,8 @@ public static class IosVersionCheck
                   && after == before && PlayerSettings.iOS.buildNumber == buildNo
                   && iosId == ExpectedBundleId && idOk
                   && PlayerSettings.Android.bundleVersionCode == androidCode && PlayerSettings.GetApplicationIdentifier(UnityEditor.Build.NamedBuildTarget.Android) == androidId
-                  && !string.IsNullOrEmpty(GmaIosAppId()) && gadId == GmaIosAppId() && adsOk;
+                  && !string.IsNullOrEmpty(GmaIosAppId()) && gadId == GmaIosAppId() && adsOk
+                  && familyOk && deviceRestored;
         Debug.Log($"[IosVersionCheck] result={r.summary.result} errors={r.summary.totalErrors} warnings={r.summary.totalWarnings} Info.plist CFBundleShortVersionString='{shortVer}' CFBundleVersion='{bundleVer}' GADApplicationIdentifier='{gadId}' PRODUCT_BUNDLE_IDENTIFIER='{pbxId}' | after: bundleVersion='{after}' (restored={after == before}) iOS buildNumber={PlayerSettings.iOS.buildNumber} (restored={PlayerSettings.iOS.buildNumber == buildNo}) Android versionCode={PlayerSettings.Android.bundleVersionCode} -> {(ok ? "OK" : "NG")}");
         if (Application.isBatchMode) EditorApplication.Exit(ok ? 0 : 3);
     }

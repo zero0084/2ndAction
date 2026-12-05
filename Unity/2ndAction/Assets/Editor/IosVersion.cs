@@ -15,10 +15,15 @@ using UnityEngine;
 //  ・ProjectSettings.asset はリポジトリへ入れない決まり(Android の versionCode 等の作業中の値が入るため)なので、
 //    Unity Cloud がリポジトリから取った時に確実にこの番号になるよう、Version と同じくビルドの直前に BuildNumber へ差し替えて、後で戻す。
 //  ・TestFlight / App Store Connect へ次に上げる時は、BuildNumber を 1 つ上げてコミットする(同じ Version で同じ番号は上げられない)
+// 2026-12-05(マスター依頼: 12/12 の公開は iPhone 専用で出す): iOS の対象機種(Target Device)も、ビルドの間だけ iPhone Only へ差し替えて後で戻す。
+//  ・ProjectSettings の値(今は iPhone+iPad)はコミットしない決まりなので、Unity Cloud でも確実に iPhone 専用になるよう、ここで差し替える。
+//  ・さらに書き出した Xcode プロジェクトでも IosDeviceFamily(下)が TARGETED_DEVICE_FAMILY = 1・Info.plist の UIDeviceFamily = [1] にそろえる。
+//  ・iPad にも出す時は IPhoneOnly を false にする(その時は 13 インチ iPad のスクリーンショットが必須)。
 public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithReport
 {
     public const string MarketingVersion = "1.0.0";
-    public const string BuildNumber = "7"; // 2026-11-22 マスター依頼: iOS の広告(テスト広告)を入れた TestFlight の版は Build 7(Version 1.0.0 のまま)
+    public const string BuildNumber = "8"; // 2026-12-05 マスター依頼: iPhone 専用にした公開用の版は Build 8(Version 1.0.0 のまま。7 は 11-22 の広告入りの版)
+    public const bool IPhoneOnly = true;   // 2026-12-05: 公開は iPhone 専用
     // Apple の決まり: 1〜3 個の 0 以上の整数を点でつないだ物
     static readonly Regex Valid = new Regex(@"^\d+(\.\d+){0,2}$");
     public static bool IsValid(string v) => !string.IsNullOrEmpty(v) && Valid.IsMatch(v);
@@ -27,6 +32,7 @@ public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithRepor
 
     const string SavedKey = "IosVersion.SavedBundleVersion"; // 戻す値(エディターの一時的な控え。プロジェクトには残らない)
     const string SavedBuildKey = "IosVersion.SavedBuildNumber";
+    const string SavedDeviceKey = "IosVersion.SavedTargetDevice";
 
     public void OnPreprocessBuild(BuildReport report)
     {
@@ -39,7 +45,11 @@ public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithRepor
         string wasBuild = PlayerSettings.iOS.buildNumber;
         if (wasBuild == BuildNumber) SessionState.EraseString(SavedBuildKey);
         else { SessionState.SetString(SavedBuildKey, wasBuild ?? ""); PlayerSettings.iOS.buildNumber = BuildNumber; }
-        Debug.Log($"[IosVersion] iOS version '{was}' -> '{MarketingVersion}', build '{wasBuild}' -> '{BuildNumber}' for this build (restored after the build)");
+        var wasDevice = PlayerSettings.iOS.targetDevice;
+        var device = IPhoneOnly ? iOSTargetDevice.iPhoneOnly : iOSTargetDevice.iPhoneAndiPad;
+        if (wasDevice == device) SessionState.EraseInt(SavedDeviceKey);
+        else { SessionState.SetInt(SavedDeviceKey, (int)wasDevice); PlayerSettings.iOS.targetDevice = device; }
+        Debug.Log($"[IosVersion] iOS version '{was}' -> '{MarketingVersion}', build '{wasBuild}' -> '{BuildNumber}', targetDevice {wasDevice} -> {device} for this build (restored after the build)");
         // 2026-11-22: この iOS ビルドの広告(テスト/本番)を記録に残す(Unity Cloud のログでも分かるように)。本番は OMM_ADS_PROD を iOS の定義に足した時だけ
         Debug.Log($"[IosAds] adsProfile={MonetizationConfig.AdsProfile} units={MonetizationConfig.UnitsLabel} rewarded={MonetizationConfig.RewardedUnit} interstitial={MonetizationConfig.InterstitialUnit}");
     }
@@ -69,6 +79,14 @@ public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithRepor
             SessionState.EraseString(SavedBuildKey);
             if (PlayerSettings.iOS.buildNumber == BuildNumber) PlayerSettings.iOS.buildNumber = savedBuild;
             Debug.Log($"[IosVersion] restored iOS buildNumber '{savedBuild}' ({why})");
+        }
+        int savedDevice = SessionState.GetInt(SavedDeviceKey, -1);
+        if (savedDevice >= 0)
+        {
+            SessionState.EraseInt(SavedDeviceKey);
+            var device = IPhoneOnly ? iOSTargetDevice.iPhoneOnly : iOSTargetDevice.iPhoneAndiPad;
+            if (PlayerSettings.iOS.targetDevice == device) PlayerSettings.iOS.targetDevice = (iOSTargetDevice)savedDevice;
+            Debug.Log($"[IosVersion] restored iOS targetDevice '{(iOSTargetDevice)savedDevice}' ({why})");
         }
     }
 }
