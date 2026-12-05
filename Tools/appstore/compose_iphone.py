@@ -1,7 +1,8 @@
 # App Store(iPhone)用の宣伝スクリーンショットを組み立てる(2026-12-05)
 #  ・素材は実際のゲーム画面(Google Play / Steam 用に撮った物、デッキ画面、縦画面の撮影)とゲーム内のロゴだけ
 #  ・文言と場面は下の SLIDES にまとめてある。差し替えは SRC / crop / 文言を直して実行し直すだけ
-#  ・出力: 1290x2796(6.9"/6.7" の枠で受け付ける大きさ)と 1242x2688(6.5")、透明なしの 24bit PNG
+#  ・組み立ては 1290x2796 で行い、App Store の必須の欄(iPhone with Dynamic Island (medium display))の 1179x2556 へ縦横同じ倍率で縮める
+#    出力: <出力>_1179x2556/(提出用)と <出力>_1290x2796/(大きい欄用・任意)、透明なしの 24bit PNG、文字の位置の検査結果 text_check.tsv
 # 使い方: python -X utf8 compose_iphone.py <リポジトリの一番上> <出力フォルダ>
 import sys, os, math, random
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
@@ -23,7 +24,18 @@ GP = lambda n: P('GooglePlay', 'StoreScreenshots_2026-11-01', 'landscape', 'ja',
 ST = lambda n: P('Docs', 'Steam_2026-10-23', 'screenshots', 'ja', n)
 LOGO = P('Unity', '2ndAction', 'Assets', 'Art', 'UI', 'TitleLogoV2.png')
 DECK = P('Docs', 'Cards200_2026-12-01', 'apk461', 'shots461', '0005_c2_ja_deck_all_2400x1080.png')
-PORTRAIT = P('AppStore', 'iPhone_2026-12-05', 'src', 'portrait_boss.png')   # 縦画面の実際の撮影(1216x2160)
+SRC = lambda n: P('AppStore', 'iPhone_2026-12-05', 'src', n)   # 2026-12-05 現行ビルドの撮影用ビルドで撮った画面
+PORTRAIT = SRC('portrait_boss.png')   # 縦画面の実際の撮影(970x1726)
+
+# 文字切れの検査: 本番の画面(W x H)に書いた文字の範囲を全部記録する
+TEXTS = []
+_orig_text = ImageDraw.ImageDraw.text
+def _rec_text(self, xy, text, *a, **k):
+    if self.im.size == (W, H):
+        TEXTS.append((text, self.textbbox(xy, text, font=k.get('font'), stroke_width=k.get('stroke_width', 0))))
+    return _orig_text(self, xy, text, *a, **k)
+ImageDraw.ImageDraw.text = _rec_text
+SAFE_X, SAFE_Y = 30, 80   # 文字は左右 30px・上下 80px より内側に
 
 SERIF = 'C:/Windows/Fonts/NotoSerifJP-VF.ttf'
 SANS = 'C:/Windows/Fonts/NotoSansJP-VF.ttf'
@@ -194,8 +206,8 @@ def flick_diagram(canvas, x, y, w, h):
             d.text((xx, py + dy - f.getbbox(t)[1]), t, font=f, fill=c)
     tip_up, tip_dn = cy - R - L, cy + R + L
     # 文字は矢印の先の外側に置く(重ならないように)
-    tx('上フリック', 'ジャンプ・打ち上げ', cx, tip_up - 150, 'm')
-    tx('下フリック', '空中で急降下', cx, tip_dn + 30, 'm')
+    tx('上フリック', 'ジャンプ攻撃・打ち上げ', cx, tip_up - 150, 'm')
+    tx('下フリック', '空中から急降下攻撃', cx, tip_dn + 30, 'm')
     tx('後ろフリック', '後方へ攻撃', cx - R - L - 34, cy - 58, 'r')
     tx('前フリック', '前方へ攻撃', cx + R + L + 34, cy - 58, 'l')
 
@@ -218,7 +230,7 @@ BOTTOM = 2640   # ここより下は空ける(トリミング・表示の切れ�
 TOP = 170
 
 def s1():
-    c = background(1, GP('01_Running.png'))
+    c = background(1, SRC('run_cover.png'))
     logo = Image.open(LOGO).convert('RGBA')
     lw = 1060; lh = round(logo.height * lw / logo.width)
     logo = logo.resize((lw, lh), Image.LANCZOS)
@@ -227,7 +239,7 @@ def s1():
     y = subline(c, '進むほど強くなる。倒れれば、何も持ち帰れない。', y + 30, 50)
     chip_h = 100
     ph = BOTTOM - chip_h - 60 - (y + 50)
-    y = panel(c, load_crop(GP('01_Running.png'), (60, 0, 1260, 1080)), M, y + 50, PW, ph)
+    y = panel(c, load_crop(SRC('run_cover.png'), (300, 0, 1340, 1080)), M, y + 50, PW, ph)
     chips = ['自動で走る', 'フリックで戦う', 'カードで強くなる']
     f = font(SANS, 44, 'Bold')
     widths = [f.getlength(t) + 48 for t in chips]
@@ -239,46 +251,46 @@ def s1():
     return c
 
 def s2():
-    c = background(2, GP('03_AerialCombo.png'))
+    c = background(2, SRC('run_aerial.png'))
     y = headline(c, [('フリックで戦う、', WHITE), ('爽快アクション', GOLD)], TOP, maxsize=140)
     y = subline(c, '上・下・前・後ろ、4方向のフリックで攻撃', y + 30, 52)
     dh = 820
     ph = BOTTOM - 60 - dh - 40 - (y + 50)
-    y = panel(c, load_crop(GP('03_AerialCombo.png'), (160, 0, 1440, 1080)), M, y + 50, PW, ph)
+    y = panel(c, load_crop(SRC('run_aerial.png'), (385, 0, 1550, 1080)), M, y + 50, PW, ph)
     flick_diagram(c, M, y + 50, PW, dh)
     footnote(c, '※技はキャラクターによって異なります', y + 50 + dh + 24)
     return c
 
 def s3():
-    c = background(3, GP('04_CardSelection.png'))
-    y = headline(c, [('カードを集めて、', WHITE), ('自分だけのデッキを', GOLD)], TOP, maxsize=140)
+    c = background(3, SRC('cards_pick.png'))
+    y = headline(c, [('カードを集めて、', WHITE), ('自分だけのデッキを組もう', GOLD)], TOP, maxsize=140)
     y = subline(c, 'デッキを組んで出発。走りながら3枚から1枚を選んで強くなる', y + 30, 46)
-    box1 = (150, 110, 1770, 1080)   # 説明の欄が左右とも切れない幅
+    box1 = (240, 180, 1680, 1010)   # 説明の欄が左右とも切れない幅
     h1 = round(PW * (box1[3] - box1[1]) / (box1[2] - box1[0]))
-    y = panel(c, load_crop(GP('04_CardSelection.png'), box1), M, y + 50, PW, h1, tag='走りながら選ぶ3択')
+    y = panel(c, load_crop(SRC('cards_pick.png'), box1), M, y + 50, PW, h1, tag='走りながら選ぶ3択')
     panel(c, load_crop(DECK, (560, 15, 1990, 1035)), M, y + 70, PW, BOTTOM - (y + 70), tag='デッキ編成')
     return c
 
 def s4():
-    c = background(4, GP('02_BossBattle.png'))
+    c = background(4, SRC('boss_cyclops.png'))
     y = headline(c, [('1,000mごとに', WHITE), ('待ち受けるボス', GOLD)], TOP, maxsize=150)
     y = subline(c, '大技を見切り、崩して、たたみかけろ', y + 30, 52)
     rest = BOTTOM - (y + 50) - 70
     h1 = int(rest * 0.58); h2 = rest - h1
-    y = panel(c, load_crop(GP('02_BossBattle.png'), (150, 0, 1350, 1080)), M, y + 50, PW, h1)
-    panel(c, load_crop(GP('07_Break.png'), (300, 150, 1720, 1050)), M, y + 70, PW, h2, tag='BREAK で反撃')
+    y = panel(c, load_crop(SRC('boss_cyclops.png'), (390, 0, 1590, 1080)), M, y + 50, PW, h1)
+    panel(c, load_crop(SRC('boss_break.png'), (340, 150, 1760, 1050)), M, y + 70, PW, h2, tag='BREAK で反撃')
     return c
 
 def s5():
-    c = background(5, ST('omm_ss_10_cave_boss.png'))
+    c = background(5, SRC('map_cave.png'))
     y = headline(c, [('荒野、洞窟、天空、', WHITE), ('そして終焉へ', GOLD)], TOP, maxsize=140)
     y += 50
     bh = 250
     hh = (BOTTOM - 60 - bh - y - 3 * 40) // 3
     for src, box, name in [
-        (ST('omm_ss_07_twin_blades_crowd.png'), (0, 200, 1920, 1060), '荒野街道'),
-        (ST('omm_ss_10_cave_boss.png'), (0, 160, 1920, 1020), '自然洞窟'),
-        (GP('05_AnotherStage.png'), (0, 180, 1920, 1040), '天空回廊'),
+        (SRC('map_wasteland.png'), (0, 180, 1920, 1040), '荒野街道'),
+        (SRC('map_cave.png'), (0, 200, 1920, 1060), '自然洞窟'),
+        (SRC('map_sky.png'), (0, 180, 1920, 1040), '天空回廊'),
     ]:
         y = panel(c, load_crop(src, box), M, y, PW, hh, tag=name) + 40
     # 終焉ノ路は画面を見せない(解放前のプレイヤーへの楽しみとして名前だけ)
@@ -298,16 +310,17 @@ def s5():
     return c
 
 def s6():
-    c = background(6, GP('05_AnotherStage.png'))
+    c = background(6, SRC('land_sky.png'))
     y = headline(c, [('縦でも横でも', WHITE), ('遊べる', GOLD)], TOP, maxsize=150)
     y = subline(c, 'スマホの持ち方に合わせて、画面の向きを選べる', y + 30, 50)
     lw = PW; lh = round((lw - 44) * 9 / 16) + 44
-    phone(c, load_crop(GP('05_AnotherStage.png'), None), M, y + 60, lw, lh, radius=60, bezel=22)
+    phone(c, load_crop(SRC('land_sky.png'), None), M, y + 60, lw, lh, radius=60, bezel=22)
     label(c, '横画面', M + 40, y + 60 + 40)
     py = y + 60 + lh + 70
     ph = BOTTOM - py
-    pw = round((ph - 44) * 1216 / 2160) + 44
-    phone(c, load_crop(PORTRAIT, None), (W - pw) // 2, py, pw, ph, radius=64, bezel=22)
+    pim = load_crop(PORTRAIT, None)
+    pw = round((ph - 44) * pim.width / pim.height) + 44
+    phone(c, pim, (W - pw) // 2, py, pw, ph, radius=64, bezel=22)
     label(c, '縦画面', (W - pw) // 2 + pw + 30, py + 40)
     return c
 
@@ -315,17 +328,26 @@ SLIDES = [('01_RunOrReturn', s1), ('02_Flick', s2), ('03_Cards', s3), ('04_Boss'
 
 if __name__ == '__main__':
     only = sys.argv[3].split(',') if len(sys.argv) > 3 else None
-    os.makedirs(OUT, exist_ok=True)
-    o65 = os.path.join(os.path.dirname(OUT), os.path.basename(OUT) + '_6.5in')
-    os.makedirs(o65, exist_ok=True)
+    base = OUT.rstrip('/').rstrip(chr(92))
+    out_s = base + '_1179x2556'
+    out_l = base + '_1290x2796'
+    os.makedirs(out_s, exist_ok=True); os.makedirs(out_l, exist_ok=True)
+    TAB, NL = chr(9), chr(10)
+    rows = [TAB.join(['slide', 'text', 'left', 'top', 'right', 'bottom', 'ok'])]
+    bad = 0
     for name, fn in SLIDES:
         if only and name[:2] not in only: continue
+        TEXTS.clear()
         im = fn().convert('RGB')
         assert im.size == (W, H)
-        im.save(os.path.join(OUT, name + '.png'), optimize=True)
-        # 6.5": 1242x2688(縦横比がほぼ同じなので縮めて上下を少しだけ切る)
-        s = 1242 / W
-        r = im.resize((1242, round(H * s)), Image.LANCZOS)
-        t = (r.height - 2688) // 2
-        r.crop((0, t, 1242, t + 2688)).save(os.path.join(o65, name + '.png'), optimize=True)
-        print('wrote', name)
+        for t, bb in TEXTS:
+            ok = bb[0] >= SAFE_X and bb[2] <= W - SAFE_X and bb[1] >= SAFE_Y and bb[3] <= H - SAFE_Y
+            bad += 0 if ok else 1
+            rows.append(TAB.join([name, t.replace(NL, ' '), str(bb[0]), str(bb[1]), str(bb[2]), str(bb[3]), 'OK' if ok else 'NG']))
+        im.save(os.path.join(out_l, name + '.png'), optimize=True)
+        # 1179x2556: 縦横同じ倍率(1179/1290 = 0.91395)。縦は 2555.4 → 2556 で 0.02% だけ(目には見えない)
+        im.resize((1179, 2556), Image.LANCZOS).save(os.path.join(out_s, name + '.png'), optimize=True)
+        print('wrote', name, len(TEXTS), 'texts')
+    with open(os.path.join(os.path.dirname(base), 'text_check.tsv'), 'w', encoding='utf-8') as f:
+        f.write(NL.join(rows) + NL)
+    print('text outside the safe area:', bad)
