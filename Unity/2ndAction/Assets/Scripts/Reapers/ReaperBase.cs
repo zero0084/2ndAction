@@ -259,6 +259,19 @@ public abstract class ReaperBase : MonoBehaviour
                 reaperX = px - (LeftEdgeGap + ch.appearOffscreenMargin);
                 FollowSpeed = PlayerController.Instance != null ? PlayerController.Instance.CurrentAutoRunSpeed : 0f;
             }
+            // 2026-12-06(マルチの即脱落の不具合の修正): 標的を替えた時(1人を捕まえた後など)、新しい標的が死神より後ろ/同じ位置、
+            //  または画面の外より遠く後ろなら、その人の画面の左端の外から現れ直す(出現の流れをもう一度)。
+            //  修正前は今の位置のまま追い直したため、約 600m 後ろの人を「距離の差が負 = 届いた」とみなして 1.8 秒後に捕まえていた(real5)
+            else if (CurrentPhase == Phase.Captured || reaperX > px - ch.captureGap || px - reaperX > LeftEdgeGap + ch.appearOffscreenMargin + 5f)
+            {
+                double before = px - reaperX;
+                reaperX = px - (LeftEdgeGap + ch.appearOffscreenMargin);
+                CurrentPhase = Phase.Appear;
+                escapedTimer = 0f;
+                Reappears++;
+                anim.Reappear();
+                FreezeDiagnostics.LogEvent($"[Reaper] {data.sister} new target (gap {before:F1}m) -> reappear from the left");
+            }
             lastPlayerX = px;
             haveLast = true;
         }
@@ -505,7 +518,8 @@ public abstract class ReaperBase : MonoBehaviour
         anim.SetStrikeWindup(false);
         Strikes++;
         if (RunEnded || GameManager.Instance == null || GameManager.Instance.IsGameOver) { striking = false; yield break; }
-        bool reached = Gap <= ch.captureGap + 0.6f && !RemoteStale; // 位置が届いていない間(予測)は確定しない
+        // 2026-12-06: 距離の差が負(死神が標的より前)は届いていない。修正前は負なら必ず「届いた」になっていた(マルチで標的を替えた直後)
+        bool reached = Gap <= ch.captureGap + 0.6f && Gap >= -(ch.captureGap + 0.6f) && !RemoteStale; // 位置が届いていない間(予測)は確定しない
         FreezeDiagnostics.LogEvent($"[Reaper] {data.sister} strike gap={Gap:F2} reached={reached}");
         if (reached && !DebugNoReap && !NetRunLauncher.IsMultiplayerRun && ch.captureLethalSolo && player == (PlayerController.Instance != null ? PlayerController.Instance.transform : null))
             GameManager.Instance.ReapPlayer("Reaper:" + data.sister);

@@ -55,3 +55,18 @@
 - 05:04:50 UTC 開始、12:00 TIME UP、脱落なし、4 人の RESULT 一致。結果: 1位 1P 13,076.0m / 2位 4P 13,074.5m / 3位 2P 12,380.8m / 4位 3P 12,129.0m
 - 録画を Intel QSV で圧縮したところ、負荷のかかった状態で平均 約28 コマ/秒しか撮れていなかった(ゲームは 43〜58fps)→ 等速の部分がカクつくため、録画の方式だけ x264 に変えて real2 を撮影
 - real1 の録画とログも `run/real1/` に残してある(撮り直しの前の中止 1 回は `run/aborted_real1/`: 窓の配置の失敗で開始前に止めたもの)
+
+## 第2版(real7・死神㊙)の撮影と編集
+- 撮影: `DECKS=Docs/PromoVersus_2026-12-06/decks_v2.json CHARS="ninja dragon_lancer dragonkin mage" REAPER_MIN=3 XARGS="-capReaperPos" bash Tools/promo_versus/vs4.sh Docs/PromoVersus_2026-12-06/run/real7`
+  - 撮影用ビルド(Builds/StoreCapture、DEVELOPMENT_BUILD+OMM_CAPTURE)は ReaperBase の修正と Dev/CaptureReaperTracker を入れて作り直したもの
+  - 08:47:44 UTC 録画開始、試合 3:18(LAST PLAYER STANDING)、録画 54.8 コマ/秒、レジストリの差 0
+- 区切り: `make_edl.py run/real7 edl_real7.json --calib 0.61 --target 132 --focus-reaper`
+| 区切り | 録画の秒 | 内容 | 倍率 | 動画での長さ |
+|---|---|---|---|---|
+| タイトル | ― | ― | ― | 4.5 秒 |
+| start | 9.44〜42.97 | カウントダウン 〜 開始後 30 秒 | ×1.0 | 33.5 秒 |
+| middle | 42.97〜181.88 | 0:30 〜 2:49 | ×3.0 | 46.3 秒 |
+| finale | 181.88〜223.03 | 2:49 〜 乱入(3:00)〜 捕獲(3:18)〜 RESULT | ×1.0 | 41.1 秒 |
+| 合計 | | | | **125.5 秒(2:05)** |
+- `--focus-reaper`: 乱入の −6〜+12 秒と各捕獲の −4〜+3 秒は等速(今回は finale に含まれた)。倍率は目標 132 秒から自動で 0.5 刻み
+- 映像: `edit.py edl_real7.json out/v_real7_secret.mp4 --secret-reaper` → 音: `audio.py`(finale から荒野街道 → ボス戦の曲)→ `finalize_audio.py ... -1.2`

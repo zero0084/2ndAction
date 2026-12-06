@@ -86,7 +86,7 @@ def panel(ov, box, fill=(8, 10, 20, 178), radius=14, outline=None, width=3):
     d.rounded_rectangle(box, radius=radius, fill=fill, outline=outline, width=width)
 
 
-def draw_quad_label(ov, n, dist, rank, out, final_rank=None, shade=True):
+def draw_quad_label(ov, n, dist, rank, out, final_rank=None, shade=True, caught=False):
     """各自の画面の左下: 番号・戦術・合言葉 + 大きく順位と距離(実測)。脱落は画面を暗くして「脱落」"""
     name, col, em, tag = P[n]
     qx, qy = QO[n]
@@ -94,9 +94,14 @@ def draw_quad_label(ov, n, dist, rank, out, final_rank=None, shade=True):
     # 番号の色の枠(誰の画面か一目で)
     d.rectangle((qx + 2, qy + 2, qx + 957, qy + 537), outline=col + (255,), width=5)
     if out and shade:  # RESULT の画面が出たら幕は外す(ゲームの RESULT を見せる)
-        d.rectangle((qx + 7, qy + 7, qx + 952, qy + 532), fill=(10, 10, 14, 150))
+        # 2026-12-06: 幕は別の層で重ねる(ImageDraw の塗りは下に描いた「？？？」の差し替えを置き換えて消してしまう)
+        sh = Image.new("RGBA", (946, 526), (10, 10, 14, 70 if NEWRULE else 150))  # 新しい決まり: ゲームの順位の板を隠さないよう薄く
+        ov.alpha_composite(sh, (qx + 7, qy + 7))
+    if out and shade and not NEWRULE:
         text(d, (qx + 480, qy + 230), "脱落", 104, fill=(255, 255, 255, 240), weight="Black", anchor="mm", stroke=6, sfill=(150, 20, 30, 255))
         text(d, (qx + 480, qy + 312), "ELIMINATED", 34, fill=(255, 220, 220, 235), weight="Bold", anchor="mm", stroke=3, sfill=(40, 0, 0, 255))
+        if caught:  # 2026-12-06: 死神に捕まった(㊙ なので名前は出さない)
+            text(d, (qx + 480, qy + 362), f"{SECRET_NAME if SECRET else '死神'}に捕まった！", 34, fill=(255, 150, 150, 245), weight="Black", anchor="mm", stroke=3, sfill=(40, 0, 0, 255))
     # ラベル(左下)
     bx = qx + (16 if n in (1, 3) else 190)
     by = qy + 412
@@ -133,6 +138,185 @@ def draw_center(ov, elapsed, rate, limit_note=""):
         text(d, (1122, 540), f"▶▶ ×{rate:.1f}", 34, fill=(255, 214, 64, 255), weight="Black", anchor="rm")
     else:
         text(d, (1122, 540), "▶ 等速", 30, fill=(235, 238, 245, 255), weight="Black", anchor="rm")
+
+
+SECRET = False  # 2026-12-06 マスターの希望: 宣伝動画では死神は㊙(遊ぶ人へのサプライズ)。--secret-reaper で有効
+SECRET_NAME = "？？？"
+NEWRULE = False  # EDL に死神の記録がある(新しい決まりで撮った)時 True
+
+
+class Reaper:
+    """EDL の死神の位置(各画面の REAPERPOS)と乱入・捕まった時刻"""
+    def __init__(self, e):
+        self.t_arrive = e.get("t_reaper_utc")
+        self.caps = {int(n): u for n, u in (e.get("captures") or [])}
+        self.tr = {int(n): v for n, v in (e.get("reaper_pos") or {}).items()}
+        self.tu = {n: [r[0] for r in v] for n, v in self.tr.items()}
+
+    def rects(self, n, u, hold=0.25):
+        """utc u の時に P n の画面に映っている死神の範囲(画面の左上が原点、960×540)。近い記録が無ければ []"""
+        tr, us = self.tr.get(n) or [], self.tu.get(n) or []
+        i = bisect.bisect_right(us, u)
+        best = None
+        for j in (i - 1, i):
+            if 0 <= j < len(tr) and abs(tr[j][0] - u) <= hold and (best is None or abs(tr[j][0] - u) < abs(best[0] - u)):
+                best = tr[j]
+        return best[1] if best else []
+
+
+def draw_stamp(ov, cx, cy, r, k=1.0):
+    """赤い「㊙」の判子(下の死神は塗りで隠す)"""
+    lay = Image.new("RGBA", (int(r * 2.4), int(r * 2.4)), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    c = lay.width / 2
+    d.ellipse((c - r, c - r, c + r, c + r), fill=(28, 8, 14, 238), outline=(225, 32, 44, 255), width=max(4, int(r * 0.12)))
+    d.ellipse((c - r * 0.78, c - r * 0.78, c + r * 0.78, c + r * 0.78), outline=(225, 32, 44, 150), width=max(2, int(r * 0.04)))
+    text(d, (c, c + r * 0.04), "秘", int(r * 1.15), fill=(235, 40, 52, 255), weight="Black", anchor="mm")
+    lay = lay.rotate(-12, resample=Image.BICUBIC)
+    if k < 1:
+        lay.putalpha(lay.getchannel("A").point(lambda v: v * k))
+    ov.alpha_composite(lay, (int(cx - lay.width / 2), int(cy - lay.height / 2)))
+
+
+def draw_secret_panel(ov, n, u, RP, result_shown=False, elim_panel=False, hud_shown=True):
+    """各画面: 死神の絵に㊙、左上の VERSUS の欄の「REAPER m:ss / REAPER!」を「？？？」に"""
+    qx, qy = QO[n]
+    d = ImageDraw.Draw(ov)
+    for x0, y0, x1, y1 in RP.rects(n, u):
+        x0, x1 = max(0, x0), min(960, x1); y0, y1 = max(0, y0), min(540, y1)
+        if x1 - x0 < 4 or y1 - y0 < 4:
+            continue
+        if result_shown and 160 < (x0 + x1) / 2 < 800:  # RESULT の窓の後ろ(窓に隠れている)は押さない
+            continue
+        if elim_panel and 270 < (x0 + x1) / 2 < 690 and 155 < (y0 + y1) / 2 < 385:  # 脱落の板の後ろ(板に隠れている)
+            continue
+        r = max(36, min(130, max(x1 - x0, y1 - y0) * 0.74))
+        draw_stamp(ov, qx + (x0 + x1) / 2, qy + (y0 + y1) / 2, r)
+    if RP.t_arrive and not result_shown and hud_shown:
+        left = RP.t_arrive - u
+        lab = f"{SECRET_NAME} {mmss(left + 0.999)}" if left > 0 else f"{SECRET_NAME}!"
+        d.rectangle((qx + 93, qy + 144, qx + 153, qy + 162), fill=(32, 38, 56, 255))
+        text(d, (qx + 95, qy + 153), lab, 12, fill=(255, 120, 120, 255) if left <= 0 else (205, 210, 225, 255), weight="Bold", anchor="lm")
+
+
+HUD_OFF_AFTER_END = 1.8               # 試合の終わり(RUN OVER)から左上の欄が消えるまで(real7 の映像で測った)
+BANNER = (250, 116, 750, 204)          # 各画面の上の知らせ(REAPER APPROACHING / REAPER! / 実績の通知)の範囲(960×540 の中、qa2 の映像で測った)
+TAG_ROWS = {1: 195, 2: 214, 3: 237, 4: 261}  # 左上の参加者の欄の各行の縦の中心(状態の札「OUT/REAPER」は x 198〜252)
+
+
+def plate(ov, box, head, sub=None, head_col=(255, 110, 110, 255)):
+    d = ImageDraw.Draw(ov)
+    d.rounded_rectangle(box, radius=6, fill=(28, 32, 48, 250), outline=(120, 120, 140, 200), width=2)
+    x0, y0, x1, y1 = box
+    if sub:
+        text(d, ((x0 + x1) / 2, y0 + (y1 - y0) * 0.33), head, 24, fill=head_col, weight="Black", anchor="mm")
+        text(d, ((x0 + x1) / 2, y0 + (y1 - y0) * 0.74), sub, 16, fill=(255, 255, 255, 255), weight="Bold", anchor="mm")
+    else:
+        text(d, ((x0 + x1) / 2, (y0 + y1) / 2), head, 14, fill=head_col, weight="Black", anchor="mm")
+
+
+def draw_secret_ui(ov, n, u, e, RP, res_u, hud_u=None):
+    """ゲームの文字で「死神 / REAPER」が出る所を「？？？」に(各端末のログの時刻で)。res_u = その端末で RESULT の窓が出た時刻、
+    hud_u = 試合の終わりの後で左上の欄(HUD)が消える時刻(real7 の映像で測った: 試合の終わり + 約 1.65 秒)"""
+    hud_u = res_u if hud_u is None else min(hud_u, res_u)
+    qx, qy = QO[n]
+    ev = (e.get("reaper_ui") or {}).get(str(n)) or {}
+    if u >= res_u:
+        # RESULT の窓の上: 実績の通知は窓の一番上に出る(文字「REAPER SIGHTED」だけ描き直す。real7 で測った位置)
+        sig = ev.get("sighted")
+        if sig is not None and sig - 0.5 <= u <= sig + 6.0:
+            d = ImageDraw.Draw(ov)
+            d.rectangle((qx + 318, qy + 30, qx + 560, qy + 58), fill=(14, 19, 42, 255))
+            text(d, (qx + 322, qy + 43), f"{SECRET_NAME} SIGHTED", 19, fill=(255, 255, 255, 255), weight="Bold", anchor="lm")
+        return
+    bx = (qx + BANNER[0], qy + BANNER[1], qx + BANNER[2], qy + BANNER[3])
+    # 参加者の欄: 捕まった人の行の札「REAPER」→「OUT」と同じ見た目の「？？？」
+    if u < hud_u:
+        for pn, cu in RP.caps.items():
+            if u >= cu:
+                y = TAG_ROWS.get(pn)
+                if y:
+                    ImageDraw.Draw(ov).rectangle((qx + 198, qy + y - 9, qx + 252, qy + y + 9), fill=(28, 32, 48, 255))
+                    text(ImageDraw.Draw(ov), (qx + 225, qy + y), SECRET_NAME, 11, fill=(255, 150, 150, 255), weight="Bold", anchor="mm")
+    # 脱落の板(ゲーム): 捕まった本人の理由の行「死神に捕まり脱落   N m」(板は画面の中央、qa2 で測った位置)
+    cu = RP.caps.get(n)
+    if cu is not None and cu <= u < min(hud_u, (e.get("end_by_device_utc") or {}).get(str(n), 1e18)):  # 脱落の板は試合が続いている間だけ(試合が終わると消える)
+        el = (e.get("elim") or {}).get(str(n))
+        dist = f"   {int(el[1]):,} m" if el else ""
+        d = ImageDraw.Draw(ov)
+        d.rectangle((qx + 282, qy + 234, qx + 678, qy + 261), fill=(16, 20, 34, 255))
+        text(d, (qx + 480, qy + 247), f"{SECRET_NAME}に捕まり脱落{dist}", 18, fill=(255, 140, 140, 255), weight="Black", anchor="mm")
+    # 通知「(P#が)死神に倒されました(復活できません)」(画面の上の中央、2.5 秒)
+    for pn, tu in ev.get("out_toast") or []:
+        if tu - 0.4 <= u <= tu + 3.4:
+            d = ImageDraw.Draw(ov)
+            d.rounded_rectangle((qx + 280, qy + 94, qx + 690, qy + 142), radius=6, fill=(28, 32, 48, 252))
+            who = "" if pn == n else f"P{pn}が"
+            text(d, (qx + 485, qy + 118), f"{who}{SECRET_NAME}に倒されました(復活できません)", 17, fill=(255, 140, 140, 255), weight="Bold", anchor="mm")
+    arr, sig = ev.get("arrive"), ev.get("sighted")
+    if arr is not None and arr - 0.5 <= u <= arr + 5.5:
+        plate(ov, bx, f"{SECRET_NAME}!", "何かが乱入！ 捕まったら即脱落"); return
+    if sig is not None and sig - 0.5 <= u <= sig + 6.0:
+        plate(ov, bx, "CHALLENGE COMPLETE", f"{SECRET_NAME} SIGHTED", head_col=(255, 214, 64, 255)); return
+    for i, w in enumerate(ev.get("warn") or []):
+        if w - 0.5 <= u <= w + 4.5:
+            left = (60, 30, 10)[i] if i < 3 else 10
+            plate(ov, bx, f"{SECRET_NAME} APPROACHING", f"{SECRET_NAME}の乱入まで {left}秒"); return
+
+
+def pct(v):
+    return f"{v:.1f}".rstrip("0").rstrip(".")
+
+
+def draw_secret_result(ov, n, e):
+    """各自の RESULT の画面(ゲーム): MILE の内訳の「REAPER BONUS」と VERSUS RESULT の一覧の「REAPER」を ？？？ に(行ごと描き直す)。
+    位置は real5 の RESULT の画面で測った(960×540 の中、窓は中央で固定)"""
+    qx, qy = QO[n]
+    pay = {int(k): v for k, v in (e.get("pay") or {}).items()}
+    nat = (e.get("nat") or {}).get(str(n)) or {}
+    me = pay.get(n)
+    if not pay or not me:
+        return
+    d = ImageDraw.Draw(ov)
+    if me["pb"] > 0:  # 内訳の行(REAPER BONUS が無い人は元のまま)
+        d.rectangle((qx + 206, qy + 243, qx + 754, qy + 262), fill=(14, 20, 44, 255))
+        line = (f"順位ボーナス +{pct(me['rb'])}% (+{nat.get('rank_mile', 0):,})   {SECRET_NAME} BONUS +{pct(me['pb'])}% (+{nat.get('reaper_mile', 0):,})"
+                f"   所持MILE {nat.get('saved', 0):,}")
+        text(d, (qx + 480, qy + 252), line, 11, fill=(236, 196, 92, 255), weight="Medium", anchor="mm")
+    rows = sorted(e["result_rows"], key=lambda r: r["rank"] or 99)
+    if not any(pay.get(r["player"], {}).get("pb", 0) > 0 for r in rows):
+        return
+    d.rectangle((qx + 208, qy + 297, qx + 748, qy + 375), fill=(14, 20, 44, 255))
+    for i, r in enumerate(rows):
+        pn = r["player"]; pv = pay.get(pn, {})
+        st = "WIN" if r["rank"] == 1 and r.get("state") != "Eliminated" else "OUT"
+        s_ = f"#{r['rank']}  P{pn}   {int(r['dist']):,} m   {st}   MILE +{pct(pv.get('rb', 0) + pv.get('pb', 0))}%"
+        if pv.get("pb", 0) > 0:
+            s_ += f"  {SECRET_NAME}"
+        mine = pn == n
+        text(d, (qx + 218, qy + 307 + i * 19), s_, 12, fill=(255, 226, 120, 255) if mine else (226, 230, 240, 255), weight="Black" if mine else "Medium", anchor="lm")
+
+
+def draw_arrival(ov, k, at="5:00"):
+    """乱入の瞬間: 画面全体に幕「何かが来る…」(k = 0〜1 の濃さ)"""
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rectangle((0, 0, W, H), fill=(4, 0, 6, 232))
+    d.rectangle((0, 430, W, 650), fill=(30, 0, 8, 240))
+    d.line((0, 430, W, 430), fill=(225, 32, 44, 255), width=4); d.line((0, 650, W, 650), fill=(225, 32, 44, 255), width=4)
+    text(d, (W / 2, 500), f"{at} ── 何かが来る…", 84, weight="Black", anchor="mm", stroke=6, sfill=(60, 0, 10, 255))
+    text(d, (W / 2, 596), "捕まったら、即脱落", 44, fill=(255, 190, 190, 255), weight="Black", anchor="mm", stroke=4, sfill=(0, 0, 0, 255))
+    draw_stamp(lay, W / 2 + 470, 420, 70)
+    if k < 1:
+        lay.putalpha(lay.getchannel("A").point(lambda v: v * k))
+    ov.alpha_composite(lay)
+
+
+def draw_outro_line(ov, k):
+    """最後の表の下: 正体はゲームで"""
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    text(d, (W / 2, 1000), f"試合の途中に来た「{SECRET_NAME}」の正体は、ゲームで確かめて！", 40, fill=(255, 214, 64, 255), weight="Black", anchor="mm", stroke=4, sfill=(0, 0, 0, 255))
+    if k < 1:
+        lay.putalpha(lay.getchannel("A").point(lambda v: v * k))
+    ov.alpha_composite(lay)
 
 
 def draw_note(ov):
@@ -207,10 +391,15 @@ def draw_result_table(ov, e, k):
         else:
             text(d, (780, y + (h - 14) / 2), name, 56 if big else 44, weight="Black", anchor="lm")
         if r.get("state") == "Eliminated":
-            text(d, (1150, y + (h - 14) / 2), "脱落", 34, fill=(205, 205, 215, 255), weight="Bold", anchor="lm")
+            caught = any(int(c[0]) == n for c in (e.get("captures") or []))
+            lab = (f"{SECRET_NAME if SECRET else '死神'}に捕まり脱落" if caught else "脱落")
+            text(d, (1100, y + (h - 14) / 2), lab, 24 if caught else 30, fill=(255, 160, 160, 255) if caught else (205, 205, 215, 255), weight="Bold", anchor="lm")
+        elif r["rank"] == 1 and "LAST PLAYER" in e.get("end_reason", ""):
+            text(d, (1110, y + (h - 14) / 2), "WIN!", 44, fill=(255, 214, 64, 255), weight="Black", anchor="lm")
         text(d, (1550, y + (h - 14) / 2), f"{r['dist']:,.1f} m", 56 if big else 44, weight="Black", anchor="rm")
         y += h
-    reason = "時間切れ(TIME UP)" if "TIME UP" in e.get("end_reason", "") else "全員の脱落で決着"
+    er = e.get("end_reason", "")
+    reason = "時間切れ(TIME UP)" if "TIME UP" in er else ("最後の1人が勝利" if "LAST PLAYER" in er else "全員の脱落で決着")
     text(d, (W / 2, y + 40), f"試合時間 {mmss(e['match_sec'])} ・ {reason} ・ 距離はゲームの RESULT の値", 30, fill=(220, 224, 234, 255), anchor="mm")
     if k < 1:
         lay.putalpha(lay.getchannel("A").point(lambda v: v * k))
@@ -232,6 +421,11 @@ def main():
     t_from = float(sys.argv[sys.argv.index("--from") + 1]) if "--from" in sys.argv else 0.0
     e = json.load(open(edl_path, encoding="utf-8"))
     D = Data(e)
+    global SECRET, NEWRULE
+    SECRET = "--secret-reaper" in sys.argv
+    NEWRULE = "reaper_ui" in e
+    RP = Reaper(e)
+    caught_u = {n: u for n, u in RP.caps.items()}
     chars = {int(k): v for k, v in (e.get("chars") or {}).items()}
     if len(set(chars.values())) > 1:  # 4 人のキャラが違う時だけ名前を出す
         CH.update({k: CHAR_NAME.get(v, v.upper()) for k, v in chars.items()})
@@ -239,6 +433,7 @@ def main():
     rec0, t_run, t_end, t_res = e["rec0_utc"], e["t_running_utc"], e["t_end_utc"], e["t_result_all_utc"]
     elim_u = {n: v[0] for n, v in D.elim.items()}
     res_dev = {int(n): v for n, v in e["result_by_device_utc"].items()}  # 各端末で RESULT の画面が出た時刻
+    end_dev = {int(n): v for n, v in (e.get("end_by_device_utc") or {}).items() if v}  # 各端末の試合の終わり(RESULT の窓が出る)
     logo = None
     video = os.path.join(e["run"], e["video"])
     fin = segs[-1]
@@ -252,6 +447,50 @@ def main():
         fc.append(f"[v{i}]trim=start={a:.3f}:end={b:.3f},setpts=(PTS-STARTPTS)/{r},fps=60[s{i}]")
     fc.append("".join(f"[s{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0,tpad=start_duration={e['title_sec']}:start_mode=clone[base]")
     fc.append(f"[base][1:v]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[vout]")
+    def make_overlay(t):
+        """出力の t 秒の重ねる絵(RGBA)と、その時の映像の秒"""
+        v = None
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        if t < e["title_sec"]:
+            draw_title(ov, t, e["title_sec"], logo)
+        else:
+            seg = next(sg for sg in segs if sg[0] <= t < sg[1]) if t < total else fin
+            v = seg[2]["src"][0] + (t - seg[0]) * seg[2]["rate"]
+            u = rec0 + v
+            elapsed = min(max(0.0, u - t_run), e["match_sec"])
+            ended = u >= t_end
+            for n in (1, 2, 3, 4):
+                if SECRET:
+                    win_u = res_dev[n]  # RESULT の窓が出た時刻(real7 の映像で確かめた: 各自の NATRESULT と同じ)
+                    hud_u = (end_dev.get(n) or win_u) + HUD_OFF_AFTER_END
+                    out_now = n in elim_u and u >= elim_u[n]
+                    draw_secret_panel(ov, n, u, RP, result_shown=u >= win_u, elim_panel=out_now and u < min(win_u, end_dev.get(n) or win_u), hud_shown=u < hud_u)
+                    draw_secret_ui(ov, n, u, e, RP, win_u, hud_u)
+                    if u >= win_u:
+                        draw_secret_result(ov, n, e)
+                dist, rank, st = D.at(n, u)
+                if u < t_run: dist, rank = 0.0, None  # 開始前は順位なし
+                out_ = n in elim_u and u >= elim_u[n]
+                if out_: dist = D.elim[n][1]
+                fr = D.vs[n]["rank"] if u >= t_res else None
+                if ended: dist = D.vs[n]["dist"] if u >= t_res else dist
+                draw_quad_label(ov, n, dist, rank, out_, fr, shade=u < res_dev[n], caught=n in caught_u and u >= caught_u[n])
+            draw_center(ov, elapsed, seg[2]["rate"])
+            if SECRET and RP.t_arrive and RP.t_arrive - 0.3 <= u <= RP.t_arrive + 3.4:  # 乱入の瞬間は幕(ゲームの「REAPER!」の知らせも隠れる)
+                draw_arrival(ov, min(1.0, (u - RP.t_arrive + 0.3) / 0.25, (RP.t_arrive + 3.4 - u) / 0.4), mmss(RP.t_arrive - t_run + 0.5))
+            if t >= table_from:
+                draw_result_table(ov, e, min(1.0, (t - table_from) / 0.4))
+                if SECRET:
+                    draw_outro_line(ov, min(1.0, (t - table_from - 0.6) / 0.4)) if t >= table_from + 0.6 else None
+        draw_note(ov)
+        return ov, v
+
+    if "--still" in sys.argv:  # 確認用: 出力の t 秒の 1 コマを、元の映像のコマに重ねて PNG に
+        k = sys.argv.index("--still"); ts, png = float(sys.argv[k + 1]), sys.argv[k + 2]
+        ov, v = make_overlay(ts)
+        fr = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{(v if v is not None else 0):.3f}", "-i", video, "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgba", "-"], capture_output=True).stdout
+        im = Image.frombytes("RGBA", (W, H), fr); im.alpha_composite(ov); im.convert("RGB").save(png); print("still", ts, "src", v, "->", png); return
+
     t_last = total if preview is None else min(total, t_from + preview)
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", video,
            "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-framerate", str(OFPS), "-i", "-",
@@ -265,27 +504,7 @@ def main():
         t = i / OFPS
         if t + 1.0 / OFPS < t_from:
             ff.stdin.write(b"\0" * (W * H * 4)) if last_bytes is None else ff.stdin.write(last_bytes); continue
-        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        if t < e["title_sec"]:
-            draw_title(ov, t, e["title_sec"], logo)
-        else:
-            seg = next(sg for sg in segs if sg[0] <= t < sg[1]) if t < total else fin
-            v = seg[2]["src"][0] + (t - seg[0]) * seg[2]["rate"]
-            u = rec0 + v
-            elapsed = min(max(0.0, u - t_run), e["match_sec"])
-            ended = u >= t_end
-            for n in (1, 2, 3, 4):
-                dist, rank, st = D.at(n, u)
-                if u < t_run: dist, rank = 0.0, None  # 開始前は順位なし
-                out_ = n in elim_u and u >= elim_u[n]
-                if out_: dist = D.elim[n][1]
-                fr = D.vs[n]["rank"] if u >= t_res else None
-                if ended: dist = D.vs[n]["dist"] if u >= t_res else dist
-                draw_quad_label(ov, n, dist, rank, out_, fr, shade=u < res_dev[n])
-            draw_center(ov, elapsed, seg[2]["rate"])
-            if t >= table_from:
-                draw_result_table(ov, e, min(1.0, (t - table_from) / 0.4))
-        draw_note(ov)
+        ov, _ = make_overlay(t)
         b = ov.tobytes(); last_bytes = b
         ff.stdin.write(b)
         if i % 300 == 0:
