@@ -1,3 +1,14 @@
+# Shorts 版(縦 1080×1920)第1版(2026-12-06 夜)
+第3版と同じ試合 real9 を元録画から縦の 4 段に組み直した。報告・編集データ: `shorts/REPORT_shorts.md`・`shorts/EDIT_DATA.md`。
+完成 MP4: `out/OneMoreMile_VERSUS4_shorts_v1.mp4`(2:09・60fps・339MB、大きいのでリポジトリに入れない)。
+
+# 第3版: キャラが主・死神は最後尾から・テスト中の動画(2026-12-06 夜)
+- キャラ: 1P SWORDSMAN 攻撃特化 / 2P DUAL BLADE スピード特化 / 3P DRAGON LANCER 防御特化 / 4P RANGER 邪魔特化(世界干渉特化から改名。足がいちばん遅い ×0.93)
+- 仕様の変更: VERSUS の死神はいちばん後ろの人から狙う(`Docs/VersusRules_2026-12-06/SPEC.md`)。変更前の real8 は不採用、real9 で撮影(`run/SELECTION_RULE_v4.md`)
+- 編集: 派手な演出なし(`--plain`)、死神だけ㊙。完成 MP4 `out/OneMoreMile_VERSUS4_test_v3.mp4`(2:11・364MB)、-15.3 LUFS・-1.6 dBTP
+- 結果: 3:00 乱入 → 最後尾の 1P 捕獲 → 次の最後尾 3P 捕獲 → 4P 障害物で脱落 → 2P WIN(3:46)
+- 製品版のコンパイル(ReleaseCompileCheck): 成功(`Docs/VersusRules_2026-12-06/logs/release_check3.log`)
+
 # 第2版: 新しい決まり+死神は㊙(2026-12-06 夜)
 
 マスターの希望: キャラは 4 人とも別に / マルチも死神に捕まったら即脱落・VERSUS は残り 1 人で勝ち・RESULT に順位(新しい決まり、`Docs/VersusRules_2026-12-06/SPEC.md`)/

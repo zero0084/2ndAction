@@ -1,0 +1,88 @@
+{
+ "builds": [
+  {
+   "name": "vs_attack",
+   "character": "swordsman",
+   "type": "1P",
+   "note": "攻撃特化: 攻撃力・攻撃速度・追加攻撃(黒剣士)",
+   "deck": [
+    "attack_up",
+    "attack_speed_up",
+    "double_attack",
+    "rapid_edge",
+    "sonic_blade",
+    "combo_master",
+    "chain_explosion",
+    "piercing_blade",
+    "shockwave",
+    "boss_killer",
+    "mob_killer",
+    "long_blade"
+   ],
+   "charCards": []
+  },
+  {
+   "name": "vs_speed",
+   "character": "dual_blade",
+   "type": "2P",
+   "note": "スピード特化: 移動速度・ジャンプ・高速時の強化(双剣士)",
+   "deck": [
+    "speed_up",
+    "close_call",
+    "dive_boost",
+    "overdrive",
+    "momentum",
+    "sonic_edge",
+    "jump_power_up",
+    "jump_count_up",
+    "sky_runner",
+    "aegis_wings",
+    "seeker_wings",
+    "landing_wings"
+   ],
+   "charCards": []
+  },
+  {
+   "name": "vs_defense",
+   "character": "dragon_lancer",
+   "type": "3P",
+   "note": "防御特化: 最大HP・シールド・回復・復活(槍使い = 竜騎士)",
+   "deck": [
+    "heart_up",
+    "shield",
+    "vampire",
+    "predator",
+    "iron_will",
+    "second_wind",
+    "overheal",
+    "phoenix",
+    "last_chance",
+    "perfect_guard",
+    "heavy_armor",
+    "last_bastion"
+   ],
+   "charCards": []
+  },
+  {
+   "name": "vs_jama",
+   "character": "archer",
+   "type": "4P",
+   "note": "邪魔特化: WORLD EFFECT 12枚で全員の世界の敵を増やし・強くする(足が最も遅い RANGER、地上の移動×0.93)",
+   "deck": [
+    "greed",
+    "no_turning_back",
+    "more_enemies",
+    "tough_enemies",
+    "fast_enemies",
+    "monster_rush",
+    "elite_enemies",
+    "horde",
+    "hell_mode",
+    "pandemonium",
+    "boss_rush",
+    "danger_bounty"
+   ],
+   "charCards": []
+  }
+ ]
+}

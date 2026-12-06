@@ -71,6 +71,13 @@ def main():
                       st.group(1) if st else "", int(hp.group(1)) if hp else None, int(hp.group(2)) if hp else None, int(hp.group(3)) if hp else None])
         series[n] = s
     # キャラ: 各自の NAT 行の char=(実際に走っているキャラ)
+    # 2026-12-06 v3: 番号ごとのデッキ(撮影の道具が rects.txt に「P1 vs_attack rect=...」と書く)→ 編集で戦術の名前・色を引く
+    builds = {}
+    rp = os.path.join(run, "rects.txt")
+    if os.path.exists(rp):
+        for l in open(rp, encoding="utf-8", errors="replace"):
+            m = re.match(r"P(\d) (\w+) rect=", l)
+            if m: builds[int(m.group(1))] = m.group(2)
     chars = {}
     for n in L:
         c = next((m.group(1) for l in L[n] if " NAT utc=" in l for m in [re.search(r" char=([a-z_]+)", l)] if m), "")
@@ -203,7 +210,7 @@ def main():
         "segments": segments,
         "t_reaper_utc": t_reaper, "captures": captures, "reaper_pos": reaper_pos, "reaper_ui": reaper_ui, "pay": pay, "nat": nat,
         "match_sec": round(end - t_run, 2), "mid_real_sec": round(mid, 2), "out_total_sec": round(total, 2),
-        "series": series, "chars": chars, "elim": elim, "result_rows": result, "result_rows_same_on_4": same, "vs_rank": vs_rank,
+        "builds": builds, "series": series, "chars": chars, "elim": elim, "result_rows": result, "result_rows_same_on_4": same, "vs_rank": vs_rank,
     }
     with open(out, "w", encoding="utf-8") as f:
         json.dump(edl, f, ensure_ascii=False, indent=1)

@@ -13,7 +13,7 @@ using UnityEngine;
 // NetCombatのスナップショット(State.Target)で参加側へも共有される。
 public static class NetTargets
 {
-    public enum Strategy : byte { Nearest = 0, Foremost = 1, LastAttacker = 2, Random = 3, Fixed = 4 }
+    public enum Strategy : byte { Nearest = 0, Foremost = 1, LastAttacker = 2, Random = 3, Fixed = 4, Rearmost = 5 } // 5: 2026-12-06 VERSUS の死神(いちばん後ろの人から狙う)
 
     public struct Candidate
     {
@@ -168,8 +168,12 @@ public class EnemyTargetSelector : MonoBehaviour
     public void Evaluate(bool force)
     {
         var list = NetTargets.Candidates();
+        // 2026-12-06 VERSUS の死神(Rearmost): 狙っている最後尾の人がカード選択中なら、他の人へ移らずその人を待つ
+        //  (前を走る人へ一瞬乗り換えると、死神がその人の後ろへ現れ直してすぐ戻る = 遠くの人の画面に一瞬映る。qa3 で見つけた)
+        bool rearWait = strategy == NetTargets.Strategy.Rearmost && TargetPlayer > 0 && NetMatch.IsPlayerChoosing(TargetPlayer) && waitTimer < maxWait;
         if (list.Count == 0)
         {
+            if (rearWait) { if (!WaitingForChooser) { WaitingForChooser = true; WaitCount++; } waitTimer += reevaluateInterval; return; }
             // 狙える相手がいない(全員DOWN/脱落など): 狙いを外す(AIの追跡先Transformはそのまま)。
             if (TargetPlayer != 0) { TargetPlayer = 0; OnTargetChanged?.Invoke(default); }
             return;
@@ -178,7 +182,7 @@ public class EnemyTargetSelector : MonoBehaviour
         if (!currentValid && waitRange > 0f && TargetPlayer > 0 && NetMatch.IsPlayerChoosing(TargetPlayer) && waitTimer < maxWait)
         {
             bool someoneNear = false;
-            foreach (var c in list) if (c.T != null && Mathf.Abs(c.T.position.x - transform.position.x) <= waitRange) { someoneNear = true; break; }
+            if (!rearWait) foreach (var c in list) if (c.T != null && Mathf.Abs(c.T.position.x - transform.position.x) <= waitRange) { someoneNear = true; break; }
             if (!someoneNear)
             {
                 if (!WaitingForChooser) { WaitingForChooser = true; WaitCount++; }
@@ -194,6 +198,10 @@ public class EnemyTargetSelector : MonoBehaviour
             case NetTargets.Strategy.Foremost:
                 pick = list[0];
                 foreach (var c in list) if (c.T.position.x > pick.T.position.x + 0.01f || (Mathf.Abs(c.T.position.x - pick.T.position.x) <= 0.01f && c.Player < pick.Player)) pick = c;
+                break;
+            case NetTargets.Strategy.Rearmost: // 2026-12-06 マスターの依頼「VS モードの死神は遅い人から狙う」= いちばん後ろ(x が小さい)の人
+                pick = list[0];
+                foreach (var c in list) if (c.T.position.x < pick.T.position.x - 0.01f || (Mathf.Abs(c.T.position.x - pick.T.position.x) <= 0.01f && c.Player < pick.Player)) pick = c;
                 break;
             case NetTargets.Strategy.LastAttacker:
                 if (!NetTargets.TryGet(lastAttacker, out pick)) NetTargets.Nearest(transform.position, out pick);
@@ -219,6 +227,11 @@ public class EnemyTargetSelector : MonoBehaviour
                 float dCur = Vector2.Distance(transform.position, cur.T.position);
                 float dNew = Vector2.Distance(transform.position, pick.T.position);
                 if (dNew > dCur - switchMargin) return; // 十分近くない = 今の相手のまま
+            }
+            else if (strategy == NetTargets.Strategy.Rearmost)
+            {
+                // 抜きつ抜かれつで行ったり来たりしないよう、今の相手より switchMargin 以上後ろになった時だけ乗り換える
+                if (pick.T.position.x > cur.T.position.x - switchMargin) return;
             }
         }
         if (pick.Player == TargetPlayer && currentValid && !force) return;

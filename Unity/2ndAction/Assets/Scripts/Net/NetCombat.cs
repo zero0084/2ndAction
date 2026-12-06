@@ -442,6 +442,13 @@ public class NetCombat : MonoBehaviour
             sel.switchMargin = 4f;
             sel.minHoldTime = 2f;
             sel.waitRange = 40f; // Phase 3.1: カード選択中の人を、近くに他の人がいなければ待つ
+            // 2026-12-06 マスターの依頼: VERSUS の死神は遅い人(いちばん後ろの人)から狙う。CO-OP・前の決まり(-vsLegacyRules)は今まで通り近い人
+            if (e.Reaper != null && NetMatch.Mode == MultiplayerGameMode.Versus && !NetMatch.LegacyVersusRules)
+            {
+                sel.strategy = NetTargets.Strategy.Rearmost;
+                sel.switchMargin = 5f;
+                sel.minHoldTime = 3f;
+            }
         }
         e.Selector = sel;
         int id = e.Id;

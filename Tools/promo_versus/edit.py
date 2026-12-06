@@ -20,6 +20,53 @@ P = {  # 番号 → 戦術・色・絵文字・合言葉(依頼の指定どお�
     3: ("防御特化", (72, 220, 110), "\U0001f6e1\ufe0f", "「耐えて生き残る！」"),
     4: ("世界干渉特化", (176, 108, 255), "\U0001f310", "「世界ごと変える！」"),
 }
+# 2026-12-06 v3: 戦術はデッキ(build)の名前から引く(番号とデッキの組み合わせを撮影ごとに変えられる)。EDL に builds が無い時(v1/v2)は上の P のまま
+TACTIC = {
+    "vs_speed": ("スピード特化", (64, 200, 255), "⚡", "「速さで勝つ！」"),
+    "vs_attack": ("攻撃特化", (255, 72, 72), "⚔️", "「倒して進む！」"),
+    "vs_defense": ("防御特化", (72, 220, 110), "🛡️", "「耐えて生き残る！」"),
+    "vs_world": ("世界干渉特化", (176, 108, 255), "🌐", "「世界ごと変える！」"),
+    "vs_jama": ("邪魔特化", (176, 108, 255), "😈", "「みんなの道を敵だらけに！」"),  # マスターの依頼: 世界干渉特化 → 邪魔特化
+}
+CARDDIR = os.path.join(ROOT, "Unity", "2ndAction", "Assets", "Art", "UI", "Characters")
+FACE = {"swordsman": (0.56, 0.21), "dual_blade": (0.49, 0.27), "dragon_lancer": (0.62, 0.2), "archer": (0.56, 0.22)}  # キャラのカードの絵の顔の位置(幅・高さの割合)
+CHID = {}       # 番号 → キャラの id(v3: 表示はキャラが主)
+CHAR_FIRST = False
+_art = {}
+
+
+def card_art(cid, h):
+    """キャラのカード(ゲームの絵)の上の部分(名前の札より上)を高さ h に"""
+    k = ("art", cid, h)
+    if k not in _art:
+        im = Image.open(os.path.join(CARDDIR, f"{cid}_card.png")).convert("RGBA")
+        im = im.crop((0, 0, im.width, int(im.height * 0.76)))
+        r = h / im.height
+        _art[k] = im.resize((int(im.width * r), h), Image.LANCZOS)
+    return _art[k]
+
+
+def face(cid, size, col):
+    """キャラのカードの絵から顔の正方形(色の縁つき)"""
+    k = ("face", cid, size, col)
+    if k not in _art:
+        im = Image.open(os.path.join(CARDDIR, f"{cid}_card.png")).convert("RGBA")
+        fx, fy = FACE.get(cid, (0.5, 0.2)); sz = int(im.width * 0.38)
+        cx, cy = int(im.width * fx), int(im.height * fy)
+        fc = im.crop((cx - sz // 2, cy - sz // 2, cx + sz // 2, cy + sz // 2)).resize((size, size), Image.LANCZOS)
+        mask = Image.new("L", (size, size), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, size - 1, size - 1), radius=size // 8, fill=255)
+        out = Image.new("RGBA", (size, size), (0, 0, 0, 0)); out.paste(fc, (0, 0), mask)
+        ImageDraw.Draw(out).rounded_rectangle((0, 0, size - 1, size - 1), radius=size // 8, outline=col + (255,), width=max(3, size // 28))
+        _art[k] = out
+    return _art[k]
+
+
+def fit_size(d, s, size, maxw, weight="Black"):
+    while size > 14 and d.textlength(s, font=font(size, weight)) > maxw:
+        size -= 1
+    return size
+
+
 # キャラの表示名(ゲームの表示と同じ英語名)。EDL の chars(各自のログの char=)から引く。v1(全員 swordsman)は出さない
 CHAR_NAME = {"swordsman": "SWORDSMAN", "ninja": "SHINOBI", "dragon_lancer": "DRAGON LANCER", "dragonkin": "DRAGONKIN", "mage": "SORCERESS",
              "dual_blade": "DUAL BLADE", "gunslinger": "GUNSLINGER", "archer": "RANGER", "fighter": "BRAWLER", "miko": "SHRINE MAIDEN",
@@ -107,6 +154,24 @@ def draw_quad_label(ov, n, dist, rank, out, final_rank=None, shade=True, caught=
     by = qy + 412
     panel(ov, (bx, by, bx + 668, by + 114))
     d.rounded_rectangle((bx, by, bx + 12, by + 114), radius=6, fill=col + (255,))
+    if CHAR_FIRST and CHID.get(n):  # v3: キャラが主(顔・番号・名前)、2 行目に戦術と合言葉
+        ov.alpha_composite(face(CHID[n], 98, col), (bx + 20, by + 8))
+        text(d, (bx + 130, by + 6), f"{n}P", 40, fill=col + (255,), weight="Black")
+        nx = bx + 130 + d.textlength(f"{n}P", font=font(40, "Black")) + 12
+        text(d, (nx, by + 10), CH[n], fit_size(d, CH[n], 36, bx + 468 - nx), weight="Black")
+        ei = emoji(em, 26); ov.alpha_composite(ei, (bx + 132, by + 66 + (26 - ei.height) // 2))
+        text(d, (bx + 166, by + 62), name, 26, fill=col + (255,), weight="Black")
+        tx = bx + 166 + d.textlength(name, font=font(26, "Black")) + 10
+        text(d, (tx, by + 66), tag, fit_size(d, tag, 21, bx + 470 - tx, "Bold"), fill=(235, 238, 245, 255), weight="Bold")
+        rx = bx + 420
+        if final_rank is not None:
+            text(d, (rx + 116, by + 40), f"{final_rank}位", 58, fill=col + (255,), weight="Black", anchor="mm", stroke=3, sfill=(0, 0, 0, 255))
+        elif out:
+            text(d, (rx + 116, by + 40), "脱落", 52, fill=(200, 200, 210, 255), weight="Black", anchor="mm", stroke=3, sfill=(0, 0, 0, 255))
+        elif rank:
+            text(d, (rx + 116, by + 40), f"{rank}位", 58, fill=col + (255,), weight="Black", anchor="mm", stroke=3, sfill=(0, 0, 0, 255))
+        text(d, (rx + 116, by + 92), f"{dist:,.0f} m", 36, weight="Black", anchor="mm", stroke=2, sfill=(0, 0, 0, 255))
+        return
     text(d, (bx + 26, by + 8), f"{n}P", 44, fill=col + (255,), weight="Black")
     ei = emoji(em, 40); ov.alpha_composite(ei, (bx + 98, by + 12 + (40 - ei.height) // 2))
     text(d, (bx + 146, by + 10), name, 38, weight="Black")
@@ -142,6 +207,7 @@ def draw_center(ov, elapsed, rate, limit_note=""):
 
 SECRET = False  # 2026-12-06 マスターの希望: 宣伝動画では死神は㊙(遊ぶ人へのサプライズ)。--secret-reaper で有効
 SECRET_NAME = "？？？"
+PLAIN = False  # 2026-12-06 マスター「あくまでテスト中の動画。派手な表示や演出はしない。死神だけ㊙」→ --plain: 乱入の幕・締めの一言を出さない(㊙ の判子と「？？？」の描き直しは残す)
 NEWRULE = False  # EDL に死神の記録がある(新しい決まりで撮った)時 True
 
 
@@ -194,7 +260,7 @@ def draw_secret_panel(ov, n, u, RP, result_shown=False, elim_panel=False, hud_sh
     if RP.t_arrive and not result_shown and hud_shown:
         left = RP.t_arrive - u
         lab = f"{SECRET_NAME} {mmss(left + 0.999)}" if left > 0 else f"{SECRET_NAME}!"
-        d.rectangle((qx + 93, qy + 144, qx + 153, qy + 162), fill=(32, 38, 56, 255))
+        d.rectangle((qx + 93, qy + 144, qx + 166, qy + 162), fill=(32, 38, 56, 255))  # 「REAPER m:ss」の末尾まで(real8 で 1 文字はみ出した)
         text(d, (qx + 95, qy + 153), lab, 12, fill=(255, 120, 120, 255) if left <= 0 else (205, 210, 225, 255), weight="Bold", anchor="lm")
 
 
@@ -342,6 +408,24 @@ def draw_title(ov, t, dur, logo):
         al = int(255 * k)
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
         ld.rectangle((qx + 2, qy + 2, qx + 957, qy + 537), outline=col + (255,), width=6)
+        if CHAR_FIRST and CHID.get(n):  # v3: キャラのカードの絵+番号・名前、下に戦術と合言葉
+            top = qy + (30 if n <= 2 else 124)  # 下の段は中央の題名の帯と説明の行(y 470〜656)を避ける
+            art = card_art(CHID[n], 390); ax = qx + 60 + (293 - art.width) // 2  # カードの幅の差は中央寄せ、文字の位置は 4 人そろえる
+            ld.rounded_rectangle((ax - 6, top - 6, ax + art.width + 6, top + 396), radius=12, fill=col + (255,))
+            lay.alpha_composite(art, (ax, top))
+            top -= 15
+            tx = qx + 400
+            ld.rounded_rectangle((tx - 20, top + 60, qx + 930, top + 360), radius=20, fill=(10, 12, 24, 220), outline=col + (255,), width=4)
+            text(ld, (tx, top + 76), f"{n}P", 64, fill=col + (255,), weight="Black")
+            nm = CH[n]
+            text(ld, (tx, top + 160), nm, fit_size(ld, nm, 58, qx + 910 - tx), weight="Black")
+            ei = emoji(em, 48); lay.alpha_composite(ei, (tx, top + 248))
+            text(ld, (tx + 62, top + 244), name, 46, fill=col + (255,), weight="Black")
+            text(ld, (tx, top + 306), tag, fit_size(ld, tag, 34, qx + 910 - tx, "Bold"), fill=(240, 242, 248, 255), weight="Bold")
+            if k < 1:
+                lay.putalpha(lay.getchannel("A").point(lambda v: v * k))
+            ov.alpha_composite(lay)
+            continue
         ld.rounded_rectangle((cx - 330, cy - 92, cx + 330, cy + 92), radius=20, fill=(10, 12, 24, 215), outline=col + (255,), width=4)
         ei = emoji(em, 74); lay.alpha_composite(ei, (cx - 300, cy - 70))
         text(ld, (cx - 200, cy - 78), f"{n}P", 52, fill=col + (255,), weight="Black")
@@ -385,7 +469,11 @@ def draw_result_table(ov, e, k):
         text(d, (380, y + (h - 14) / 2), f"{r['rank']}位", 76 if big else 56, fill=(255, 214, 64, 255) if big else (235, 238, 245, 255), weight="Black", anchor="lm")
         text(d, (590, y + (h - 14) / 2), f"{n}P", 56 if big else 44, fill=col + (255,), weight="Black", anchor="lm")
         ei = emoji(P[n][2], 60 if big else 46); lay.alpha_composite(ei, (700, int(y + (h - 14) / 2 - ei.height / 2)))
-        if CH.get(n):
+        if CHAR_FIRST and CHID.get(n):  # v3: キャラ名が主、下に戦術
+            fs = 50 if big else 40
+            text(d, (780, y + (h - 14) / 2 - (14 if big else 10)), CH[n], fit_size(d, CH[n], fs, 300), weight="Black", anchor="lm")
+            text(d, (782, y + (h - 14) / 2 + (34 if big else 26)), name, 26 if big else 22, fill=col + (255,), weight="Black", anchor="lm")
+        elif CH.get(n):
             text(d, (780, y + (h - 14) / 2 - (14 if big else 10)), name, 50 if big else 40, weight="Black", anchor="lm")
             text(d, (782, y + (h - 14) / 2 + (34 if big else 26)), CH[n], 26 if big else 22, fill=col + (255,), weight="Black", anchor="lm")
         else:
@@ -423,12 +511,19 @@ def main():
     D = Data(e)
     global SECRET, NEWRULE
     SECRET = "--secret-reaper" in sys.argv
+    global PLAIN
+    PLAIN = "--plain" in sys.argv
     NEWRULE = "reaper_ui" in e
     RP = Reaper(e)
     caught_u = {n: u for n, u in RP.caps.items()}
     chars = {int(k): v for k, v in (e.get("chars") or {}).items()}
     if len(set(chars.values())) > 1:  # 4 人のキャラが違う時だけ名前を出す
         CH.update({k: CHAR_NAME.get(v, v.upper()) for k, v in chars.items()})
+    global CHAR_FIRST
+    builds = {int(k): v for k, v in (e.get("builds") or {}).items()}
+    if builds and all(b in TACTIC for b in builds.values()) and "--v2-labels" not in sys.argv:  # v3: 戦術はデッキから、表示はキャラが主
+        P.update({k: TACTIC[b] for k, b in builds.items()})
+        CHID.update(chars); CHAR_FIRST = bool(CH) and all(os.path.exists(os.path.join(CARDDIR, f"{c}_card.png")) for c in chars.values())
     segs, total = timeline(e)
     rec0, t_run, t_end, t_res = e["rec0_utc"], e["t_running_utc"], e["t_end_utc"], e["t_result_all_utc"]
     elim_u = {n: v[0] for n, v in D.elim.items()}
@@ -476,11 +571,11 @@ def main():
                 if ended: dist = D.vs[n]["dist"] if u >= t_res else dist
                 draw_quad_label(ov, n, dist, rank, out_, fr, shade=u < res_dev[n], caught=n in caught_u and u >= caught_u[n])
             draw_center(ov, elapsed, seg[2]["rate"])
-            if SECRET and RP.t_arrive and RP.t_arrive - 0.3 <= u <= RP.t_arrive + 3.4:  # 乱入の瞬間は幕(ゲームの「REAPER!」の知らせも隠れる)
+            if SECRET and not PLAIN and RP.t_arrive and RP.t_arrive - 0.3 <= u <= RP.t_arrive + 3.4:  # 乱入の瞬間は幕(ゲームの「REAPER!」の知らせも隠れる)
                 draw_arrival(ov, min(1.0, (u - RP.t_arrive + 0.3) / 0.25, (RP.t_arrive + 3.4 - u) / 0.4), mmss(RP.t_arrive - t_run + 0.5))
             if t >= table_from:
                 draw_result_table(ov, e, min(1.0, (t - table_from) / 0.4))
-                if SECRET:
+                if SECRET and not PLAIN:
                     draw_outro_line(ov, min(1.0, (t - table_from - 0.6) / 0.4)) if t >= table_from + 0.6 else None
         draw_note(ov)
         return ov, v

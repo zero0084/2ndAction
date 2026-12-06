@@ -24,7 +24,7 @@ MSYS_NO_PATHCONV=1 reg export "$REGKEY" "$(W $OUT/reg_before.reg)" /y > /dev/nul
 
 EXTRA=""
 if [ "$MODE" = rehearsal ]; then EXTRA="-netVersusLimitSeconds 120 -netReaperSeconds 60"; fi
-DECK=(x vs_speed vs_attack vs_defense vs_world)
+read -r -a DECK <<< "x ${ORDER:-vs_speed vs_attack vs_defense vs_world}"  # 2026-12-06 v3: 番号ごとのデッキの並びを ORDER= で変更
 POSX=(0 1920 2880 1920 2880); POSY=(0 0 0 540 540)
 COMMON="-screen-fullscreen 0 -popupwindow -screen-width 960 -screen-height 540 -monitor 2 -titleScreen 0 -scClean \
  -netAutoMode versus -netAutoStage wasteland_road -netAutoWaitPlayers 150 -netAutoNatMaxMin 25 -netAutoNatSeed 1 -netAutoRunSeconds 99999 \

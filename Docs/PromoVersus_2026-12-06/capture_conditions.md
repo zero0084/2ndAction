@@ -70,3 +70,15 @@
 | 合計 | | | | **125.5 秒(2:05)** |
 - `--focus-reaper`: 乱入の −6〜+12 秒と各捕獲の −4〜+3 秒は等速(今回は finale に含まれた)。倍率は目標 132 秒から自動で 0.5 刻み
 - 映像: `edit.py edl_real7.json out/v_real7_secret.mp4 --secret-reaper` → 音: `audio.py`(finale から荒野街道 → ボス戦の曲)→ `finalize_audio.py ... -1.2`
+
+## 第3版(real9、2026-12-06 夜)
+| 区切り | 録画の秒 | 倍率 | 動画の長さ |
+|---|---|---|---|
+| start | 9.55〜43.09 | ×1.0 | 33.5 秒 |
+| middle | 43.09〜186.90 | ×5.0 | 28.8 秒 |
+| finale | 186.90〜251.16 | ×1.0 | 64.3 秒 |
+| 合計 | | | **131.05 秒(2:11、タイトル 4.5 秒込み)** |
+- calib 0.63(HUD の距離とログの hud= の照合で撮影ごとに測る)
+- 映像: `edit.py edl_real9.json out/v_real9.mp4 --secret-reaper --plain`(乱入の幕・締めの一言なし)
+- 音: `audio.py` → BGM に lowpass=f=15000:poles=2(AAC 後の真のピーク対策)→ `finalize_audio.py ... -1.2`
+- Shorts 版(縦)は同じ区切り(タイトルの止めは無し・最後を 2.5 秒止め): `shorts/EDIT_DATA.md`
