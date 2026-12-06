@@ -106,8 +106,8 @@ def header(ov, elapsed, rate, started, left_reaper, ended):
     E.text(d, (228, 234), E.mmss(elapsed) if started else "0:00", 38, weight="Black", anchor="lm")
     if ended:
         E.text(d, (380, 234), "決着", 30, fill=(255, 214, 64, 255), weight="Black", anchor="lm")
-    elif not started:
-        E.text(d, (380, 234), "まもなくスタート", 28, fill=(235, 238, 245, 255), weight="Black", anchor="lm")
+    elif not started:  # 2026-12-06 エステルの案: 冒頭に勝利条件(カウントダウンの間)
+        E.text(d, (365, 234), "4人で走り、最後に生き残るのは1人。", E.fit_size(d, "4人で走り、最後に生き残るのは1人。", 30, TEXT_R - 30 - 365), fill=(255, 226, 120, 255), weight="Black", anchor="lm")
     elif fast:
         E.text(d, (380, 234), f"▶▶ 早送り ×{rate:.0f}", 30, fill=(255, 214, 64, 255), weight="Black", anchor="lm")
     else:
@@ -125,8 +125,10 @@ def arrival_banner(ov, k, who):
     d.rectangle((0, 100, W, 266), fill=(24, 0, 8, 245))
     d.line((0, 100, W, 100), fill=(225, 32, 44, 255), width=4); d.line((0, 266, W, 266), fill=(225, 32, 44, 255), width=4)
     s = f"最後尾に{who}が迫る！"
-    E.text(d, (W / 2 - 40, 162), s, E.fit_size(d, s, 70, 760), weight="Black", anchor="mm", stroke=5, sfill=(60, 0, 10, 255))
-    E.text(d, (W / 2 - 40, 232), "いちばん後ろの人から狙う ── 捕まったら即脱落", 28, fill=(255, 200, 200, 255), weight="Black", anchor="mm", stroke=3, sfill=(0, 0, 0, 255))
+    E.text(d, (W / 2 - 40, 150), s, E.fit_size(d, s, 66, 760), weight="Black", anchor="mm", stroke=5, sfill=(60, 0, 10, 255))
+    # 2026-12-06 エステルの案: 補足を短く + カード選択中の保護(追跡が一時的に最後尾以外へ移る理由)
+    E.text(d, (W / 2 - 40, 211), "最後尾から狙われる ── 捕まると即脱落！", 30, fill=(255, 200, 200, 255), weight="Black", anchor="mm", stroke=3, sfill=(0, 0, 0, 255))
+    E.text(d, (W / 2 - 40, 247), "※カード選択中は保護されます", 22, fill=(225, 225, 235, 255), weight="Bold", anchor="mm", stroke=2, sfill=(0, 0, 0, 255))
     E.draw_stamp(lay, 930, 182, 52)
     if k < 1:
         lay.putalpha(lay.getchannel("A").point(lambda v: v * k))
@@ -176,12 +178,13 @@ def result_screen(ov, e, k_win, k_tab, k_note, cause):
             lay.putalpha(lay.getchannel("A").point(lambda v: v * k_tab))
         ov.alpha_composite(lay, (0, 988))
     if k_note > 0:
-        lay = Image.new("RGBA", (W, 80), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+        lay = Image.new("RGBA", (W, 92), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+        E.text(ld, ((36 + TEXT_R) / 2, 20), "距離だけでは勝てない。", 32, fill=(230, 232, 240, 255), weight="Black", anchor="mm", stroke=3, sfill=(0, 0, 0, 255))  # エステルの案
         s = "最後まで生き残ったプレイヤーが勝利！"
-        E.text(ld, ((36 + TEXT_R) / 2, 40), s, E.fit_size(ld, s, 46, TEXT_R - 60), fill=(255, 255, 255, 255), weight="Black", anchor="mm", stroke=4, sfill=(120, 80, 0, 255))
+        E.text(ld, ((36 + TEXT_R) / 2, 64), s, E.fit_size(ld, s, 44, TEXT_R - 60), fill=(255, 255, 255, 255), weight="Black", anchor="mm", stroke=4, sfill=(120, 80, 0, 255))
         if k_note < 1:
             lay.putalpha(lay.getchannel("A").point(lambda v: v * k_note))
-        ov.alpha_composite(lay, (0, 1414))
+        ov.alpha_composite(lay, (0, 1410))
 
 
 def main():
