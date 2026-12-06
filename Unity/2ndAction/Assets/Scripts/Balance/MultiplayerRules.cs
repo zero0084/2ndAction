@@ -21,7 +21,8 @@ public class MultiplayerRules : ScriptableObject
     [Tooltip("部屋を作る時に選べる時間(分)。0 = なし(100,000m の死神だけ)")]
     // 2026-12-03(マスター依頼): 試合時間の上限 12分に合わせて 5分 / 10分 / なし の3択(20分・30分は上限より後で死神が出ないので削除)。
     //  「なし」は死神が出ないだけで、12分の上限はそのまま。保存済みの 20/30 は 10分へ移す(NormalizeReaperMinutes)
-    public int[] reaperMinuteOptions = { 5, 10, 0 };
+    // 2026-12-06(マスター依頼): 3分を追加 → 3分 / 5分 / 10分 / なし の4択(短い試合向け。死神に捕まったら即脱落と合わせて)
+    public int[] reaperMinuteOptions = { 3, 5, 10, 0 };
     [Tooltip("初めて部屋を作る時の時間(分)")]
     public int reaperDefaultMinutes = 10;
     [Tooltip("予告を出す残り秒数(大きい順)")]

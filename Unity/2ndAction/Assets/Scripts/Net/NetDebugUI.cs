@@ -318,8 +318,10 @@ public class NetDebugUI : MonoBehaviour
         if (Loc.Ready(SupportDeparturePanel.MileShareNote)) GUILayout.Label(L(SupportDeparturePanel.MileShareNote), smallStyle); // 2026-10-15: 協力は獲得 MILE を参加人数で分配(レビュー後に各言語)
         GUILayout.Space(8f);
         if (PadNav.LayoutButton(GUILayout.Button("VERSUS", buttonStyle, GUILayout.Height(64f)))) { NetRunLauncher.SelectedMode = MultiplayerGameMode.Versus; Go(MultiScreen.Choose); }
-        GUILayout.Label(L(Loc.Reviewed(LocPendingReview.VersusRuleDesc, LocPendingReview.VersusRuleDescOld)), smallStyle); // 2026-11-05: 死神の乱入時間と MILE ボーナス
-        if (LocPendingReview.Pend(LocPendingReview.VersusTakeHomeNote) != null) GUILayout.Label(L(LocPendingReview.VersusTakeHomeNote), smallStyle);
+        // 2026-12-06: 新しい決まり(死神に捕まったら即脱落・残り1人で WIN・生き残り優先の順位)。訳が入るまでは前の文
+        GUILayout.Label(L(Loc.Reviewed(LocPendingReview.VersusRuleDesc2, Loc.Reviewed(LocPendingReview.VersusRuleDesc, LocPendingReview.VersusRuleDescOld))), smallStyle); // 2026-11-05: 死神の乱入時間と MILE ボーナス
+        string takeHome = LocPendingReview.Pend(LocPendingReview.VersusTakeHomeNote2) ?? LocPendingReview.Pend(LocPendingReview.VersusTakeHomeNote);
+        if (takeHome != null) GUILayout.Label(L(takeHome), smallStyle);
         GUILayout.FlexibleSpace();
         if (PadNav.LayoutButton(GUILayout.Button(L("戻る"), buttonStyle, GUILayout.Height(48f)))) Go(MultiScreen.Top);
     }
@@ -695,7 +697,7 @@ public class NetDebugUI : MonoBehaviour
             if (mode != NetRunLauncher.SelectedMode) NetRunLauncher.SelectedMode = mode;
             GUILayout.Label(mode == MultiplayerGameMode.Coop
                 ? "CO-OP: 倒れたらDOWN。倒れた地点まで来た仲間(ハート2つ以上)がREVIVEでハート1つを渡すと復活。全員DOWNで終了。"
-                : "VERSUS: 倒れたら脱落(復活なし)。最後の1人まで続き、到達距離で順位が決まる。", smallStyle);
+                : (NetMatch.LegacyVersusRules ? "VERSUS: 倒れたら脱落(復活なし)。最後の1人まで続き、到達距離で順位が決まる。" : "VERSUS: 倒れたら脱落(復活なし)。死神に捕まると即脱落。最後の1人が勝利(WIN)。"), smallStyle); // 2026-12-06 開発用の画面(日本語のみ)
         }
         else GUILayout.Label("MODE: HOSTが選択します(ラン開始時に全員へ反映)", smallStyle);
         GUILayout.Space(8f);

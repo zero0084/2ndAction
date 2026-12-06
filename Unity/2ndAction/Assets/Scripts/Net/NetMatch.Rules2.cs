@@ -277,7 +277,7 @@ public partial class NetMatch
     {
         if (Mode != MultiplayerGameMode.Versus) return;
         int players = 0;
-        foreach (var row in results) if (row.State != PState.Out) players++;
+        foreach (var row in results) if (row.State != PState.Out || !LegacyVersusRules) players++; // 2026-12-06: 切断した人にも順位が付く(B 案)ので人数に入れる
         foreach (var row in results)
         {
             Rec rec = Get(row.Pn);
@@ -298,7 +298,7 @@ public partial class NetMatch
         if (Mode != MultiplayerGameMode.Versus) return;
         int local = NetCombat.LocalPlayerNumber;
         int players = 0;
-        foreach (var row in results) if (row.State != PState.Out) players++;
+        foreach (var row in results) if (row.State != PState.Out || !LegacyVersusRules) players++; // 2026-12-06 B 案
         foreach (var row in results)
         {
             if (row.Pn != local) continue;

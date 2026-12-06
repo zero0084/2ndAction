@@ -1,0 +1,9 @@
+11459	[pl]	Eliminacja przez Żniwiarza
+11465	[pl]	Upadek oznacza eliminację (bez wskrzeszenia). Schwytanie przez Żniwiarza oznacza natychmiastową eliminację. Ostatni gracz przy życiu wygrywa (WIN). O kolejności decyduje czas przetrwania. Po upływie czasu pozostali przy życiu gracze są klasyfikowani według przebytego dystansu. Bonus MILE zależy od zajętego miejsca.
+11467	[pl]	Żniwiarz nadciągnął! Schwytanie oznacza natychmiastową eliminację!
+11459	[ro]	Eliminare de către Secerătoare
+11465	[ro]	Dacă cazi, ești eliminat (fără reînviere). Dacă Secerătoarea te prinde, ești eliminat imediat. Ultimul jucător rămas în viață câștigă (WIN). Clasamentul este stabilit în funcție de timpul de supraviețuire. La expirarea timpului, supraviețuitorii sunt clasați în funcție de distanța parcursă. Primești un bonus MILE în funcție de poziția în clasament.
+11467	[ro]	Secerătoarea a sosit! Dacă te prinde, ești eliminat imediat!
+11459	[sw]	Kuondolewa baada ya kukamatwa na Mvunaji
+11465	[sw]	Ukianguka, unaondolewa (hakuna kufufuliwa). Ukikamatwa na Mvunaji, unaondolewa papo hapo. Mchezaji wa mwisho aliyebaki ndiye mshindi (WIN). Nafasi huamuliwa kwa muda wa kuendelea kuishi. Muda ukiisha, nafasi za walionusurika huamuliwa kwa umbali waliokimbia. Bonasi ya MILE hutegemea nafasi.
+11467	[sw]	Mvunaji amefika! Ukikamatwa, unaondolewa papo hapo!

@@ -1,0 +1,72 @@
+11459	[es]	Eliminado por la Parca
+11460	[es]	Eliminado
+11461	[es]	Siguen corriendo: {0}
+11462	[es]	Observar
+11463	[es]	Terminar y ver RESULT
+11464	[es]	El HOST observa hasta el final de la partida para mantener abierta la sala.
+11465	[es]	Si caes, quedas eliminado (sin resurrección). Si la Parca te atrapa, quedas eliminado al instante. El último jugador en pie gana (WIN). La clasificación se determina por el tiempo de supervivencia. Si se acaba el tiempo, los supervivientes se clasifican por distancia. Los mejores puestos otorgan un bonus de MILE.
+11466	[es]	Tu puesto se fija al quedar eliminado. Puedes llevarte los MILE obtenidos hasta ese momento y los bonus (si sales antes de quedar eliminado, pierdes las recompensas).
+11467	[es]	¡Llegó la Parca! ¡Si te atrapa, quedas eliminado al instante!
+11459	[fa]	حذف توسط دروگر مرگ
+11460	[fa]	حذف شدید
+11461	[fa]	دوندگان باقی‌مانده: {0}
+11462	[fa]	تماشا
+11463	[fa]	پایان و نمایش RESULT
+11464	[fa]	HOST تا پایان مسابقه تماشا می‌کند تا اتاق باز بماند.
+11465	[fa]	با زمین خوردن حذف می‌شوید (بدون احیا). اگر دروگر مرگ شما را بگیرد، فوراً حذف می‌شوید. آخرین بازیکن باقی‌مانده برنده است (WIN). رتبه بر اساس مدت بقا تعیین می‌شود. با پایان زمان، رتبه بازماندگان بر اساس مسافت تعیین می‌شود. رتبه‌های بالاتر پاداش MILE بیشتری دارند.
+11466	[fa]	رتبه شما هنگام حذف قطعی می‌شود. می‌توانید MILE به‌دست‌آمده تا آن لحظه و پاداش‌ها را با خود ببرید (اگر پیش از حذف خارج شوید، پاداش‌هایتان را از دست می‌دهید).
+11467	[fa]	دروگر مرگ رسید! گرفتار شوید، فوراً حذف می‌شوید!
+11459	[fil]	Naalis dahil nahuli ng Reaper
+11460	[fil]	Naalis sa laban
+11461	[fil]	Tumatakbo pa: {0}
+11462	[fil]	Manood
+11463	[fil]	Tapusin at tingnan ang RESULT
+11464	[fil]	Manonood ang HOST hanggang matapos ang laban upang manatiling bukas ang kuwarto.
+11465	[fil]	Kapag bumagsak ka, aalisin ka sa laban (walang muling pagbuhay). Kapag nahuli ka ng Reaper, agad kang aalisin. Ang huling natitirang manlalaro ang panalo (WIN). Batay sa tagal ng pananatiling buhay ang ranggo. Kapag naubos ang oras, batay sa distansya ang ranggo ng mga natitirang manlalaro. Mas mataas na ranggo, mas malaking bonus sa MILE.
+11466	[fil]	Pinal na ang ranggo mo kapag naalis ka sa laban. Maiuuwi mo ang MILE na naipon hanggang sa sandaling iyon at ang mga bonus (mawawala ang mga gantimpala kung aalis ka bago ka matanggal sa laban).
+11467	[fil]	Narito na ang Reaper! Kapag nahuli ka, tanggal ka agad!
+11459	[fr]	Élimination par la Faucheuse
+11460	[fr]	Élimination
+11461	[fr]	Encore en course : {0}
+11462	[fr]	Observer
+11463	[fr]	Terminer et voir RESULT
+11464	[fr]	Le HOST reste spectateur jusqu'à la fin de la partie pour maintenir le salon ouvert.
+11465	[fr]	Toute chute entraîne une élimination (pas de réanimation). Si la Faucheuse vous attrape, vous êtes immédiatement éliminé. Le dernier joueur en vie remporte la partie (WIN). Le classement dépend du temps de survie. À la fin du temps imparti, les survivants sont classés selon la distance parcourue. Un meilleur rang rapporte un bonus de MILE plus élevé.
+11466	[fr]	Votre rang est définitif dès votre élimination. Vous pouvez conserver les MILE gagnés jusque-là ainsi que les bonus (si vous quittez la partie avant votre élimination, vous perdez vos récompenses).
+11467	[fr]	La Faucheuse est là ! Elle vous attrape, vous êtes éliminé !
+11459	[hi]	यमदूत ने पकड़ा, मुकाबले से बाहर
+11460	[hi]	मुकाबले से बाहर
+11461	[hi]	अब भी दौड़ रहे हैं: {0}
+11462	[hi]	मुकाबला देखें
+11463	[hi]	समाप्त करें और RESULT देखें
+11464	[hi]	रूम को खुला रखने के लिए HOST मुकाबले के अंत तक दर्शक बना रहेगा।
+11465	[hi]	गिरते ही मुकाबले से बाहर (पुनर्जीवन नहीं)। यमदूत के पकड़ते ही तुरंत बाहर। आखिरी बचा खिलाड़ी विजेता है (WIN)। जीवित रहने की अवधि से रैंक तय होती है। समय समाप्त होने पर बचे हुए खिलाड़ियों की रैंक तय की गई दूरी के आधार पर निर्धारित होती है। ऊँची रैंक पर अधिक MILE बोनस मिलता है।
+11466	[hi]	मुकाबले से बाहर होते ही आपकी रैंक तय हो जाती है। तब तक कमाए गए MILE और बोनस अपने साथ ले जा सकते हैं (बाहर होने से पहले मुकाबला छोड़ने पर पुरस्कार खो देंगे)।
+11467	[hi]	यमदूत आ गया! पकड़े गए तो तुरंत बाहर!
+11459	[id]	Gugur ditangkap Malaikat Maut
+11460	[id]	Gugur
+11461	[id]	Masih berlari: {0}
+11462	[id]	Tonton
+11463	[id]	Akhiri dan lihat RESULT
+11464	[id]	HOST menonton hingga pertandingan berakhir agar ruangan tetap terbuka.
+11465	[id]	Jika tumbang, kamu gugur (tidak bisa dihidupkan kembali). Jika ditangkap Malaikat Maut, kamu langsung gugur. Pemain terakhir yang bertahan menang (WIN). Peringkat ditentukan berdasarkan lama bertahan hidup. Jika waktu habis, peringkat pemain yang masih bertahan ditentukan berdasarkan jarak tempuh. Peringkat lebih tinggi memberikan bonus MILE lebih besar.
+11466	[id]	Peringkatmu ditetapkan saat kamu gugur. Kamu dapat membawa pulang MILE yang diperoleh hingga saat itu beserta bonus (jika keluar sebelum gugur, kamu kehilangan hadiah).
+11467	[id]	Malaikat Maut datang! Tertangkap berarti langsung gugur!
+11459	[it]	Eliminazione da parte del Mietitore
+11460	[it]	Eliminazione
+11461	[it]	Ancora in corsa: {0}
+11462	[it]	Assisti
+11463	[it]	Termina e mostra RESULT
+11464	[it]	L'HOST resta spettatore fino alla fine della partita per mantenere aperta la stanza.
+11465	[it]	Se cadi, vieni eliminato (nessuna resurrezione). Se il Mietitore ti cattura, vieni eliminato all'istante. L'ultimo giocatore rimasto vince (WIN). La classifica si basa sul tempo di sopravvivenza. Allo scadere del tempo, i giocatori ancora in vita vengono classificati in base alla distanza percorsa. Le posizioni migliori garantiscono un bonus MILE maggiore.
+11466	[it]	La tua posizione diventa definitiva al momento dell'eliminazione. Puoi portare con te i MILE guadagnati fino a quel momento e i bonus (se abbandoni prima dell'eliminazione, perdi le ricompense).
+11467	[it]	È arrivato il Mietitore! Se ti cattura, sei subito fuori!
+11459	[km]	ត្រូវមច្ចុរាជចាប់ និងជម្រុះចេញ
+11460	[km]	ត្រូវបានជម្រុះចេញ
+11461	[km]	នៅរត់បន្ត៖ {0} នាក់
+11462	[km]	ទស្សនា
+11463	[km]	បញ្ចប់ និងមើល RESULT
+11464	[km]	HOST បន្តទស្សនារហូតដល់ការប្រកួតចប់ ដើម្បីរក្សាបន្ទប់ឱ្យនៅបើក។
+11465	[km]	ដួលមានន័យថាត្រូវជម្រុះចេញ (មិនអាចរស់ឡើងវិញ)។ បើមច្ចុរាជចាប់បាន អ្នកនឹងត្រូវជម្រុះចេញភ្លាមៗ។ អ្នកលេងចុងក្រោយដែលនៅរស់ជាអ្នកឈ្នះ (WIN)។ ចំណាត់ថ្នាក់កំណត់តាមរយៈពេលរស់រាន។ ពេលអស់ម៉ោង ចំណាត់ថ្នាក់របស់អ្នកលេងដែលនៅរស់កំណត់តាមចម្ងាយដែលបានរត់។ ចំណាត់ថ្នាក់កាន់តែខ្ពស់ ទទួលបានប្រាក់រង្វាន់ MILE កាន់តែច្រើន។
+11466	[km]	ចំណាត់ថ្នាក់របស់អ្នកត្រូវបានកំណត់ជាស្ថាពរនៅពេលត្រូវជម្រុះចេញ។ អ្នកអាចយក MILE ដែលរកបានរហូតដល់ពេលនោះ និងប្រាក់រង្វាន់ទាំងអស់ទៅជាមួយ (បើចាកចេញមុនពេលត្រូវជម្រុះ អ្នកនឹងបាត់បង់រង្វាន់)។
+11467	[km]	មច្ចុរាជមកដល់ហើយ! ចាប់បាន នឹងត្រូវជម្រុះភ្លាមៗ!

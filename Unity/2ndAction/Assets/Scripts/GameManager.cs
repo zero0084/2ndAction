@@ -5129,7 +5129,7 @@ public partial class GameManager : MonoBehaviour
         // 2026-10-23: 成功の見出しは「脱出成功！」(ESCAPED!)。訳が入るまでは前の GAME CLEAR(LocPendingReview 10059)
         // 2026-11-05: VERSUS の試合の完了は順位(#1 / 4)。脱落は負けではない(MILE を持ち帰る)
         bool vsDone = !win && versusPaid;
-        LocGUI.Label(new Rect(panel.x, y, pw, 40f * s), win ? Loc.Reviewed(LocPendingReview.ResultEscaped, LocPendingReview.ResultEscapedOld) : vsDone ? $"VERSUS  #{VersusRank} / {VersusPlayers}" : "FAILED", UiKit.Label(30f * s, TextAnchor.MiddleCenter, true, win || vsDone ? UiTheme.GoldText : UiTheme.Danger));
+        LocGUI.Label(new Rect(panel.x, y, pw, 40f * s), win ? Loc.Reviewed(LocPendingReview.ResultEscaped, LocPendingReview.ResultEscapedOld) : vsDone ? (NetMatch.LocalVersusWin ? "WIN!  " : "VERSUS  ") + NetMatch.RankText(VersusRank, VersusPlayers) /* 2026-12-06: 残り1人の WIN・順位を「n位 / m人」で */ : "FAILED", UiKit.Label(30f * s, TextAnchor.MiddleCenter, true, win || vsDone ? UiTheme.GoldText : UiTheme.Danger));
         y += 44f * s;
 
         // ① 距離(いちばん大きく)

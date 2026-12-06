@@ -20,6 +20,11 @@ P = {  # 番号 → 戦術・色・絵文字・合言葉(依頼の指定どお�
     3: ("防御特化", (72, 220, 110), "\U0001f6e1\ufe0f", "「耐えて生き残る！」"),
     4: ("世界干渉特化", (176, 108, 255), "\U0001f310", "「世界ごと変える！」"),
 }
+# キャラの表示名(ゲームの表示と同じ英語名)。EDL の chars(各自のログの char=)から引く。v1(全員 swordsman)は出さない
+CHAR_NAME = {"swordsman": "SWORDSMAN", "ninja": "SHINOBI", "dragon_lancer": "DRAGON LANCER", "dragonkin": "DRAGONKIN", "mage": "SORCERESS",
+             "dual_blade": "DUAL BLADE", "gunslinger": "GUNSLINGER", "archer": "RANGER", "fighter": "BRAWLER", "miko": "SHRINE MAIDEN",
+             "noble_lady": "NOBLE LADY", "vampire": "VAMPIRE", "luka": "LUKA"}
+CH = {}  # 番号 → 表示名(main で EDL から入れる)
 QO = {1: (0, 0), 2: (960, 0), 3: (0, 540), 4: (960, 540)}
 _fc = {}
 
@@ -100,7 +105,11 @@ def draw_quad_label(ov, n, dist, rank, out, final_rank=None, shade=True):
     text(d, (bx + 26, by + 8), f"{n}P", 44, fill=col + (255,), weight="Black")
     ei = emoji(em, 40); ov.alpha_composite(ei, (bx + 98, by + 12 + (40 - ei.height) // 2))
     text(d, (bx + 146, by + 10), name, 38, weight="Black")
-    text(d, (bx + 28, by + 66), tag, 28, fill=(235, 238, 245, 255), weight="Bold")
+    if CH.get(n):
+        text(d, (bx + 28, by + 66), CH[n], 26, fill=col + (255,), weight="Black")
+        text(d, (bx + 28 + d.textlength(CH[n], font=font(26, "Black")) + 14, by + 68), tag, 24, fill=(235, 238, 245, 255), weight="Bold")
+    else:
+        text(d, (bx + 28, by + 66), tag, 28, fill=(235, 238, 245, 255), weight="Bold")
     # 順位と距離(大きく)
     rx = bx + 420
     if final_rank is not None:
@@ -153,7 +162,11 @@ def draw_title(ov, t, dur, logo):
         ei = emoji(em, 74); lay.alpha_composite(ei, (cx - 300, cy - 70))
         text(ld, (cx - 200, cy - 78), f"{n}P", 52, fill=col + (255,), weight="Black")
         text(ld, (cx - 112, cy - 74), name, 52, weight="Black")
-        text(ld, (cx - 200, cy + 14), tag, 40, fill=(240, 242, 248, 255), weight="Bold")
+        if CH.get(n):
+            text(ld, (cx - 200, cy - 6), CH[n], 34, fill=col + (255,), weight="Black")
+            text(ld, (cx - 200, cy + 38), tag, 36, fill=(240, 242, 248, 255), weight="Bold")
+        else:
+            text(ld, (cx - 200, cy + 14), tag, 40, fill=(240, 242, 248, 255), weight="Bold")
         if k < 1:
             lay.putalpha(lay.getchannel("A").point(lambda v: v * k))
         ov.alpha_composite(lay)
@@ -169,7 +182,9 @@ def draw_title(ov, t, dur, logo):
         ov.alpha_composite(lay)
     # 4 人対戦の説明(小さく)
     if t > 1.6:
-        text(d, (W / 2, 640), "One More Mile  VERSUS 4人対戦  ── 同じキャラ・同じ条件、デッキ12枚の戦術だけが違う", 28, fill=(230, 232, 240, 255), anchor="mm", stroke=3, sfill=(0, 0, 0, 255))
+        sub = ("One More Mile  VERSUS 4人対戦  ── キャラも戦術も4人それぞれ(カードは全員 Lv9・12枚)" if CH else
+               "One More Mile  VERSUS 4人対戦  ── 同じキャラ・同じ条件、デッキ12枚の戦術だけが違う")
+        text(d, (W / 2, 640), sub, 28, fill=(230, 232, 240, 255), anchor="mm", stroke=3, sfill=(0, 0, 0, 255))
 
 
 def draw_result_table(ov, e, k):
@@ -186,7 +201,11 @@ def draw_result_table(ov, e, k):
         text(d, (380, y + (h - 14) / 2), f"{r['rank']}位", 76 if big else 56, fill=(255, 214, 64, 255) if big else (235, 238, 245, 255), weight="Black", anchor="lm")
         text(d, (590, y + (h - 14) / 2), f"{n}P", 56 if big else 44, fill=col + (255,), weight="Black", anchor="lm")
         ei = emoji(P[n][2], 60 if big else 46); lay.alpha_composite(ei, (700, int(y + (h - 14) / 2 - ei.height / 2)))
-        text(d, (780, y + (h - 14) / 2), name, 56 if big else 44, weight="Black", anchor="lm")
+        if CH.get(n):
+            text(d, (780, y + (h - 14) / 2 - (14 if big else 10)), name, 50 if big else 40, weight="Black", anchor="lm")
+            text(d, (782, y + (h - 14) / 2 + (34 if big else 26)), CH[n], 26 if big else 22, fill=col + (255,), weight="Black", anchor="lm")
+        else:
+            text(d, (780, y + (h - 14) / 2), name, 56 if big else 44, weight="Black", anchor="lm")
         if r.get("state") == "Eliminated":
             text(d, (1150, y + (h - 14) / 2), "脱落", 34, fill=(205, 205, 215, 255), weight="Bold", anchor="lm")
         text(d, (1550, y + (h - 14) / 2), f"{r['dist']:,.1f} m", 56 if big else 44, weight="Black", anchor="rm")
@@ -213,6 +232,9 @@ def main():
     t_from = float(sys.argv[sys.argv.index("--from") + 1]) if "--from" in sys.argv else 0.0
     e = json.load(open(edl_path, encoding="utf-8"))
     D = Data(e)
+    chars = {int(k): v for k, v in (e.get("chars") or {}).items()}
+    if len(set(chars.values())) > 1:  # 4 人のキャラが違う時だけ名前を出す
+        CH.update({k: CHAR_NAME.get(v, v.upper()) for k, v in chars.items()})
     segs, total = timeline(e)
     rec0, t_run, t_end, t_res = e["rec0_utc"], e["t_running_utc"], e["t_end_utc"], e["t_result_all_utc"]
     elim_u = {n: v[0] for n, v in D.elim.items()}

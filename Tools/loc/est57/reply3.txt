@@ -1,0 +1,72 @@
+11459	[ko]	사신에게 붙잡혀 탈락
+11460	[ko]	탈락
+11461	[ko]	남은 주자: {0}명
+11462	[ko]	관전하기
+11463	[ko]	종료하고 RESULT 보기
+11464	[ko]	HOST는 경기가 끝날 때까지 관전하며 방을 유지합니다.
+11465	[ko]	쓰러지면 탈락합니다(부활 없음). 사신에게 붙잡히면 즉시 탈락합니다. 마지막까지 살아남은 플레이어가 승리합니다(WIN). 순위는 생존 시간이 긴 순으로 결정되며, 시간 종료 시 생존자 간의 주행 거리로 결정됩니다. 순위에 따라 MILE 보너스가 지급됩니다.
+11466	[ko]	탈락하는 순간 순위가 확정되며, 그때까지 획득한 MILE과 보너스를 가져갈 수 있습니다(탈락 전에 나가면 보상을 잃습니다).
+11467	[ko]	사신이 난입했다! 붙잡히면 즉시 탈락!
+11459	[lo]	ຖືກຍົມທູດຈັບ ແລະ ຕົກຮອບ
+11460	[lo]	ຕົກຮອບ
+11461	[lo]	ຍັງແລ່ນຢູ່: {0} ຄົນ
+11462	[lo]	ເບິ່ງການແຂ່ງຂັນ
+11463	[lo]	ສິ້ນສຸດ ແລະ ເບິ່ງ RESULT
+11464	[lo]	HOST ຈະເບິ່ງການແຂ່ງຂັນຈົນຈົບ ເພື່ອຮັກສາຫ້ອງໃຫ້ເປີດຢູ່.
+11465	[lo]	ຖ້າລົ້ມຈະຕົກຮອບ (ບໍ່ມີການຟື້ນຄືນຊີບ). ຖ້າຖືກຍົມທູດຈັບຈະຕົກຮອບທັນທີ. ຜູ້ຫຼິ້ນຄົນສຸດທ້າຍທີ່ລອດຊີວິດເປັນຜູ້ຊະນະ (WIN). ອັນດັບຖືກກຳນົດຕາມໄລຍະເວລາທີ່ລອດຊີວິດ. ເມື່ອໝົດເວລາ ອັນດັບຂອງຜູ້ທີ່ຍັງລອດຊີວິດຈະຖືກກຳນົດຕາມໄລຍະທາງ. ໄດ້ຮັບໂບນັດ MILE ຕາມອັນດັບ.
+11466	[lo]	ອັນດັບຂອງເຈົ້າຈະຖືກກຳນົດແນ່ນອນເມື່ອຕົກຮອບ. ສາມາດນຳ MILE ທີ່ສະສົມໄດ້ຈົນເຖິງເວລານັ້ນ ແລະ ໂບນັດກັບໄປໄດ້ (ຖ້າອອກກ່ອນຕົກຮອບຈະເສຍລາງວັນ).
+11467	[lo]	ຍົມທູດ ມາແລ້ວ! ຖືກຈັບຈະຕົກຮອບທັນທີ!
+11459	[ms]	Tersingkir kerana ditangkap Malaikat Maut
+11460	[ms]	Tersingkir
+11461	[ms]	Masih berlari: {0}
+11462	[ms]	Tonton
+11463	[ms]	Tamatkan dan lihat RESULT
+11464	[ms]	HOST akan menonton sehingga perlawanan tamat supaya bilik kekal terbuka.
+11465	[ms]	Jika tumbang, anda tersingkir (tiada kebangkitan semula). Jika ditangkap Malaikat Maut, anda tersingkir serta-merta. Pemain terakhir yang bertahan menang (WIN). Kedudukan ditentukan berdasarkan tempoh bertahan hidup. Apabila masa tamat, kedudukan pemain yang masih bertahan ditentukan berdasarkan jarak. Bonus MILE diberikan mengikut kedudukan.
+11466	[ms]	Kedudukan anda dimuktamadkan apabila tersingkir. Anda boleh membawa pulang MILE yang diperoleh sehingga saat itu serta bonus (jika keluar sebelum tersingkir, anda kehilangan ganjaran).
+11467	[ms]	Malaikat Maut tiba! Ditangkap bermakna tersingkir serta-merta!
+11459	[my]	သေမင်းဖမ်းမိ၍ ပြိုင်ပွဲမှထွက်ရ
+11460	[my]	ပြိုင်ပွဲမှထွက်ရ
+11461	[my]	ဆက်လက်ပြေးနေသူ: {0} ဦး
+11462	[my]	ကြည့်ရှုမည်
+11463	[my]	အဆုံးသတ်၍ RESULT ကြည့်မည်
+11464	[my]	အခန်းကို ဆက်လက်ဖွင့်ထားရန် HOST သည် ပြိုင်ပွဲပြီးဆုံးသည်အထိ ကြည့်ရှုနေမည်။
+11465	[my]	လဲကျလျှင် ပြိုင်ပွဲမှထွက်ရမည် (ပြန်လည်ရှင်သန်ခြင်းမရှိ)။ သေမင်းဖမ်းမိလျှင် ချက်ချင်းထွက်ရမည်။ နောက်ဆုံးကျန်ရှိသော ကစားသမားက အနိုင်ရမည် (WIN)။ အသက်ရှင်ကျန်ရစ်သည့် ကြာချိန်အလိုက် အဆင့်သတ်မှတ်မည်။ အချိန်ကုန်ဆုံးပါက အသက်ရှင်ကျန်သူများ၏ အဆင့်ကို ပြေးခဲ့သည့်အကွာအဝေးအလိုက် သတ်မှတ်မည်။ အဆင့်အလိုက် MILE ဆုကြေးရရှိမည်။
+11466	[my]	ပြိုင်ပွဲမှထွက်ရသည့်အချိန်တွင် သင့်အဆင့်ကို အတည်ပြုမည်။ ထိုအချိန်အထိ ရရှိထားသော MILE နှင့် ဆုကြေးများကို ယူဆောင်သွားနိုင်သည် (ပြိုင်ပွဲမှထွက်ရခြင်းမတိုင်မီ မိမိဆန္ဒဖြင့် ထွက်ခွာပါက ဆုများဆုံးရှုံးမည်)။
+11467	[my]	သေမင်းရောက်လာပြီ! ဖမ်းမိလျှင် ချက်ချင်းပြိုင်ပွဲမှထွက်ရမည်!
+11459	[pl]	Eliminacja przez Kostuchę
+11460	[pl]	Eliminacja
+11461	[pl]	Wciąż biegnie: {0}
+11462	[pl]	Obserwuj
+11463	[pl]	Zakończ i zobacz RESULT
+11464	[pl]	HOST obserwuje mecz aż do końca, aby pokój pozostał otwarty.
+11465	[pl]	Upadek oznacza eliminację (bez wskrzeszenia). Schwytanie przez Kostuchę oznacza natychmiastową eliminację. Ostatni gracz przy życiu wygrywa (WIN). O kolejności decyduje czas przetrwania. Po upływie czasu pozostali przy życiu gracze są klasyfikowani według przebytego dystansu. Bonus MILE zależy od zajętego miejsca.
+11466	[pl]	Twoje miejsce zostaje ustalone w chwili eliminacji. Możesz zabrać zdobyte do tego momentu MILE oraz bonusy (jeśli opuścisz mecz przed eliminacją, stracisz nagrody).
+11467	[pl]	Kostucha nadciągnęła! Schwytanie oznacza natychmiastową eliminację!
+11459	[pt-BR]	Eliminação pelo Ceifador
+11460	[pt-BR]	Eliminado
+11461	[pt-BR]	Ainda correndo: {0}
+11462	[pt-BR]	Assistir
+11463	[pt-BR]	Encerrar e ver RESULT
+11464	[pt-BR]	O HOST assiste à partida até o fim para manter a sala aberta.
+11465	[pt-BR]	Cair significa ser eliminado (sem ressurreição). Ser capturado pelo Ceifador resulta em eliminação imediata. O último jogador sobrevivente vence (WIN). A classificação é definida pelo tempo de sobrevivência. Se o tempo acabar, os sobreviventes são classificados pela distância percorrida. O bônus de MILE depende da colocação.
+11466	[pt-BR]	Sua colocação é definida no momento da eliminação. Você pode levar os MILE obtidos até esse momento e os bônus (se sair antes de ser eliminado, perderá as recompensas).
+11467	[pt-BR]	O Ceifador chegou! Se for capturado, você será eliminado na hora!
+11459	[ro]	Eliminare de către Secerător
+11460	[ro]	Eliminat
+11461	[ro]	Încă în cursă: {0}
+11462	[ro]	Urmărește
+11463	[ro]	Încheie și vezi RESULT
+11464	[ro]	HOST urmărește meciul până la final pentru a menține camera deschisă.
+11465	[ro]	Dacă cazi, ești eliminat (fără reînviere). Dacă Secerătorul te prinde, ești eliminat imediat. Ultimul jucător rămas în viață câștigă (WIN). Clasamentul este stabilit în funcție de timpul de supraviețuire. La expirarea timpului, supraviețuitorii sunt clasați în funcție de distanța parcursă. Primești un bonus MILE în funcție de poziția în clasament.
+11466	[ro]	Poziția ta în clasament devine definitivă în momentul eliminării. Poți păstra MILE obținute până atunci și bonusurile (dacă părăsești meciul înainte de eliminare, pierzi recompensele).
+11467	[ro]	Secerătorul a sosit! Dacă te prinde, ești eliminat imediat!
+11459	[ru]	Пойман Жнецом
+11460	[ru]	Выбывание
+11461	[ru]	Продолжают бежать: {0}
+11462	[ru]	Наблюдать
+11463	[ru]	Завершить и открыть RESULT
+11464	[ru]	HOST наблюдает за матчем до его окончания, чтобы сохранить комнату открытой.
+11465	[ru]	Падение означает выбывание (без возрождения). Если Жнец поймает вас, вы сразу выбываете. Последний выживший игрок побеждает (WIN). Места определяются по времени выживания. По истечении времени места оставшихся в живых игроков определяются по пройденной дистанции. Бонус MILE зависит от занятого места.
+11466	[ru]	Ваше место окончательно определяется в момент выбывания. Вы можете забрать заработанные к этому моменту MILE и бонусы (если покинете матч до выбывания, потеряете награды).
+11467	[ru]	Жнец прибыл! Попадётесь — сразу выбываете!

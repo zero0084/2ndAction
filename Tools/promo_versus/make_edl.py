@@ -59,6 +59,11 @@ def main():
             s.append([round(u, 3), float(hud.group(1)) if hud else None, int(rk.group(1)) if rk else None,
                       st.group(1) if st else "", int(hp.group(1)) if hp else None, int(hp.group(2)) if hp else None, int(hp.group(3)) if hp else None])
         series[n] = s
+    # キャラ: 各自の NAT 行の char=(実際に走っているキャラ)
+    chars = {}
+    for n in L:
+        c = next((m.group(1) for l in L[n] if " NAT utc=" in l for m in [re.search(r" char=([a-z_]+)", l)] if m), "")
+        chars[n] = c
     # 脱落: HOST の VDIST の表(P#:距離/距離/状態)で Eliminated になった最初の時刻
     elim = {}
     for l in host:
@@ -111,13 +116,13 @@ def main():
             {"name": "finale", "src": [c0, c1], "rate": 1.0},
         ],
         "match_sec": round(end - t_run, 2), "mid_real_sec": round(mid, 2), "out_total_sec": round(total, 2),
-        "series": series, "elim": elim, "result_rows": result, "result_rows_same_on_4": same, "vs_rank": vs_rank,
+        "series": series, "chars": chars, "elim": elim, "result_rows": result, "result_rows_same_on_4": same, "vs_rank": vs_rank,
     }
     with open(out, "w", encoding="utf-8") as f:
         json.dump(edl, f, ensure_ascii=False, indent=1)
     print(f"match {end - t_run:.1f}s reason={reason} | start {a0:.2f}-{a1:.2f} mid {a1:.2f}-{c0:.2f} ({mid:.1f}s) x{rate} finale {c0:.2f}-{c1:.2f} | total {total:.1f}s")
     print("result same on 4:", same, "| ", " / ".join(f"#{r['rank']} P{r['player']} {r['dist']}m {r['state']}" for r in result))
-    print("vs_rank:", vs_rank, "| elim:", elim)
+    print("vs_rank:", vs_rank, "| elim:", elim, "| chars:", chars)
 
 
 if __name__ == "__main__":

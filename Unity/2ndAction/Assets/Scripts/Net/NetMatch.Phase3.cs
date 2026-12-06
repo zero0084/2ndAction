@@ -18,6 +18,7 @@ using UnityEngine;
 // VERSUS:
 //  - HP0 → ELIMINATED(復活なし)。その瞬間の距離をFinalDistanceとして固定。
 //  - 最後の1人が脱落するまでRunは続く。結果は脱落順ではなくFinalDistanceの大きい順。
+//    → 2026-12-06 変更(NetMatch.VersusLast): 残りが1人になったら決着(その人が WIN)。順位は生き残り優先(脱落した時点で決まる)
 //
 // 判定はすべてHOSTが行い、状態表(Table)とRunOver(結果)を全員へ配る。
 public partial class NetMatch
@@ -52,6 +53,7 @@ public partial class NetMatch
         results.Clear();
         ReviveCount = ReviveRejected = 0;
         reviveAvailLogged.Clear();
+        OnSceneResetVersusLast(); // 2026-12-06
     }
 
     // ===================================================================== //
@@ -116,6 +118,9 @@ public partial class NetMatch
 
         ApplyLocalStatePhase3(gm, pc);
         LogReviveChecks();
+
+        // 2026-12-06 VERSUS(B 案): 脱落/切断した人の順位をその場で決め、残りが 1 人になったら決着
+        if (!runOver) { HostAssignVersusRanks(); if (HostCheckLastStanding()) return; }
 
         if (!runOver && recs.Count > 0)
         {
@@ -187,7 +192,7 @@ public partial class NetMatch
         if (runOver && !gm.IsGameOver && runOverAt > 0f && Time.realtimeSinceStartup >= runOverAt)
         {
             if (LocalPay != null && LocalPay.Eligible) gm.NetSetVersusPay(LocalPay.Rank, LocalPay.Players, LocalPay.RankBonus, LocalPay.ReaperBonus); // 試合の完了: 脱落までの MILE を持ち帰る + ボーナス
-            gm.NetForceGameOver(Mode == MultiplayerGameMode.Versus ? (EndedByTimeLimit || timeUpLocal ? "VERSUS TIME UP" : "VERSUS RUN OVER (last player out)") : "CO-OP RUN OVER (all players down)");
+            gm.NetForceGameOver(Mode == MultiplayerGameMode.Versus ? (EndedByTimeLimit || timeUpLocal ? "VERSUS TIME UP" : ResultsHaveSurvivor() ? "VERSUS LAST PLAYER STANDING" : "VERSUS RUN OVER (last player out)") : "CO-OP RUN OVER (all players down)");
         }
         return true;
     }
@@ -248,6 +253,7 @@ public partial class NetMatch
 
     void BuildResults()
     {
+        HostAssignVersusRanks(); // 2026-12-06: 終わりと同じフレームに脱落した人の順位も先に決める
         results.Clear();
         foreach (var rec in recs.Values)
         {
@@ -255,6 +261,8 @@ public partial class NetMatch
                 : rec.State == PState.Down ? rec.DownDistance : rec.Distance;
             results.Add(new ResultRow { Pn = rec.Pn, Distance = d, Kills = rec.Kills, BossLastHits = rec.BossLastHits, State = rec.State });
         }
+        // 2026-12-06 VERSUS(B 案): 生き残り優先(脱落した時点で決まった順位 → 残った人は距離の順)。CO-OP / 前の決まり(-vsLegacyRules)は距離の順
+        if (Mode == MultiplayerGameMode.Versus && !LegacyVersusRules) { SortResultsVersusB(); return; }
         // 勝敗は生存順ではなく最終距離(同距離はプレイヤー番号の小さい方を上)。
         results.Sort((a, b) => a.Distance != b.Distance ? b.Distance.CompareTo(a.Distance) : a.Pn.CompareTo(b.Pn));
         for (int i = 0; i < results.Count; i++) results[i].Rank = i + 1;

@@ -59,6 +59,8 @@ public partial class NetMatch : MonoBehaviour
         public int Catchups;                  // 確認用: 合流補助で移した回数
         public double CatchupFightId = double.NaN; // 2026-11-28 第2: ボス戦の合流で移した戦闘(関門の位置)。同じ戦闘で2回移さない
         public bool ReaperFatal;              // 2026-11-28 依頼③: 死神の攻撃で HP 0(通常の3マップ)= 復活できない脱落
+        public float ChoosingSince = -99f;    // 2026-12-06: カードを選び始めた時刻(HOST の実時間)。死神の捕捉の保護は選び始めから数秒だけ
+        public int FinalRank;                 // 2026-12-06 VERSUS(B 案): 脱落/切断した時に決まった順位(0 = まだ決まっていない)。版 26 で表に載る
     }
 
     readonly Dictionary<int, Rec> recs = new Dictionary<int, Rec>();
@@ -170,7 +172,7 @@ public partial class NetMatch : MonoBehaviour
             if (!me.Known) { me.Known = true; me.Hp = gm.Lives; me.MaxHp = gm.MaxLives; dirty = true; }
             if (me.State == PState.Alive && (me.Hp != gm.Lives || me.MaxHp != gm.MaxLives)) { me.Hp = gm.Lives; me.MaxHp = gm.MaxLives; dirty = true; }
             bool choosing = gm.IsLocalNetHoldOpen; // 2026-11-24: 一時停止のメニューの間も「選択中」と同じ(自分だけ止まり、狙われない)
-            if (me.Choosing != choosing) { if (!choosing) me.ChoiceEndedAt = Time.realtimeSinceStartup; me.Choosing = choosing; dirty = true; Log($"P{local} IsChoosingCard={choosing}"); HostOnChoosingChanged(me, choosing); }
+            if (me.Choosing != choosing) { if (!choosing) me.ChoiceEndedAt = Time.realtimeSinceStartup; else me.ChoosingSince = Time.realtimeSinceStartup; me.Choosing = choosing; dirty = true; Log($"P{local} IsChoosingCard={choosing}"); HostOnChoosingChanged(me, choosing); }
             if (me.State == PState.Alive && !DistanceFrozenByTime) me.Distance = OwnDistance(pc); // 2026-12-03: 時間切れの後は動かさない / 依頼G: VERSUS はゲームの距離(OwnDistance)
             foreach (NetPlayer p in NetPlayer.All)
             {
@@ -314,6 +316,7 @@ public partial class NetMatch : MonoBehaviour
         w.WriteValueSafe((byte)r.Pn); w.WriteValueSafe(r.Hp); w.WriteValueSafe(r.MaxHp); w.WriteValueSafe((byte)r.State);
         w.WriteValueSafe(r.Choosing); w.WriteValueSafe(r.Distance); w.WriteValueSafe(r.DownDistance); w.WriteValueSafe(r.DownX); w.WriteValueSafe(r.DownY);
         w.WriteValueSafe(r.FinalDistance); w.WriteValueSafe(r.Kills); w.WriteValueSafe(r.BossLastHits);
+        w.WriteValueSafe((byte)Mathf.Clamp(r.FinalRank, 0, 255)); // 2026-12-06 版 26
     }
 
     Rec ReadRec(FastBufferReader rd)
@@ -325,6 +328,7 @@ public partial class NetMatch : MonoBehaviour
         if (pn != NetCombat.LocalPlayerNumber) r.Choosing = ch; // 自分の選択状態は自分の端末が正
         rd.ReadValueSafe(out r.Distance); rd.ReadValueSafe(out r.DownDistance); rd.ReadValueSafe(out r.DownX); rd.ReadValueSafe(out r.DownY);
         rd.ReadValueSafe(out r.FinalDistance); rd.ReadValueSafe(out r.Kills); rd.ReadValueSafe(out r.BossLastHits);
+        rd.ReadValueSafe(out byte fr); r.FinalRank = fr; // 2026-12-06 版 26
         r.Known = true;
         return r;
     }
@@ -389,6 +393,7 @@ public partial class NetMatch : MonoBehaviour
             {
                 r.ReadValueSafe(out bool ch);
                 if (rec.Choosing && !ch) rec.ChoiceEndedAt = Time.realtimeSinceStartup;
+                if (!rec.Choosing && ch) rec.ChoosingSince = Time.realtimeSinceStartup; // 2026-12-06
                 bool changed = rec.Choosing != ch;
                 rec.Choosing = ch; dirty = true;
                 Log($"P{pn} IsChoosingCard={ch}");
@@ -725,6 +730,9 @@ public partial class NetMatch : MonoBehaviour
             }
             case SyncReviveRejected:
                 OnReviveRejectedClient(r);
+                break;
+            case SyncVersusFinal: // 2026-12-06 版 26: VERSUS で自分の順位が決まった(脱落の時点)
+                OnVersusFinalClient(r);
                 break;
             case SyncPlayerFx:
             {

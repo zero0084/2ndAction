@@ -1,0 +1,45 @@
+11459	[en]	Caught by the Reaper
+11460	[en]	Eliminated
+11461	[en]	Still running: {0}
+11462	[en]	Spectate
+11463	[en]	End and view RESULT
+11464	[en]	The HOST spectates until the match ends to keep the room open.
+11465	[en]	Fall and you're eliminated (no revives). Getting caught by the Reaper means instant elimination. The last player standing wins (WIN). Ranked by survival time; if time runs out, surviving players are ranked by distance. Higher ranks earn a MILE bonus.
+11466	[en]	Your rank is finalized upon elimination. You can collect the MILE earned up to that point plus your Rank Bonus (leave before elimination and you lose your rewards).
+11467	[en]	The Reaper is here! Get caught and you're out!
+11459	[ar]	إقصاء على يد حاصد الأرواح
+11460	[ar]	تم الإقصاء
+11461	[ar]	عدد المتسابقين المتبقين: {0}
+11462	[ar]	مشاهدة
+11463	[ar]	إنهاء وعرض RESULT
+11464	[ar]	يواصل HOST المشاهدة حتى نهاية المباراة لإبقاء الغرفة مفتوحة.
+11465	[ar]	السقوط يعني الإقصاء (لا يمكن الإحياء). إذا أمسك بك حاصد الأرواح، فسيتم إقصاؤك فورًا. آخر لاعب باقٍ يفوز (WIN). يتحدد الترتيب حسب مدة البقاء، وعند انتهاء الوقت يُرتب اللاعبون الباقون حسب المسافة. تمنح المراكز الأعلى مكافأة MILE.
+11466	[ar]	يتحدد مركزك نهائيًا عند إقصائك. يمكنك الاحتفاظ بما جمعته من MILE حتى تلك اللحظة بالإضافة إلى مكافأة المركز (إذا غادرت قبل إقصائك، فستفقد مكافآتك).
+11467	[ar]	وصل حاصد الأرواح! الإمساك بك يعني الإقصاء الفوري!
+11459	[bn]	মৃত্যুদূতের হাতে ধরা পড়ে বাদ
+11460	[bn]	বাদ পড়েছেন
+11461	[bn]	এখনও দৌড়াচ্ছেন: {0} জন
+11462	[bn]	খেলা দেখুন
+11463	[bn]	শেষ করে RESULT দেখুন
+11464	[bn]	রুম চালু রাখতে HOST ম্যাচ শেষ হওয়া পর্যন্ত খেলা দেখবেন।
+11465	[bn]	পড়ে গেলেই বাদ (পুনরুজ্জীবন নেই)। মৃত্যুদূতের হাতে ধরা পড়লে সঙ্গে সঙ্গে বাদ। শেষ পর্যন্ত টিকে থাকা খেলোয়াড় জয়ী (WIN)। টিকে থাকার সময় অনুযায়ী র‍্যাঙ্ক নির্ধারিত হয়। সময় শেষ হলে টিকে থাকা খেলোয়াড়দের র‍্যাঙ্ক দূরত্ব অনুযায়ী নির্ধারিত হয়। উচ্চ র‍্যাঙ্কে বেশি MILE বোনাস পাওয়া যায়।
+11466	[bn]	বাদ পড়ার সঙ্গে সঙ্গে আপনার র‍্যাঙ্ক চূড়ান্ত হয়। ততক্ষণে অর্জিত MILE ও র‍্যাঙ্ক বোনাস নিয়ে ফিরতে পারবেন (বাদ পড়ার আগে বেরিয়ে গেলে পুরস্কার হারাবেন)।
+11467	[bn]	মৃত্যুদূত এসে গেছে! ধরা পড়লেই বাদ!
+11459	[cs]	Vyřazení Smrtkou
+11460	[cs]	Vyřazení
+11461	[cs]	Stále běží: {0}
+11462	[cs]	Sledovat
+11463	[cs]	Ukončit a zobrazit RESULT
+11464	[cs]	HOST sleduje zápas až do konce, aby místnost zůstala otevřená.
+11465	[cs]	Pád znamená vyřazení (bez oživení). Pokud tě chytí Smrtka, jsi okamžitě vyřazen. Poslední zbývající hráč vítězí (WIN). Pořadí určuje doba přežití. Po vypršení času rozhoduje mezi zbývajícími hráči dosažená vzdálenost. Lepší umístění přináší bonus k MILE.
+11466	[cs]	Tvé pořadí se definitivně určí při vyřazení. Získáš dosud nasbírané MILE a bonus za umístění (pokud odejdeš před vyřazením, o odměny přijdeš).
+11467	[cs]	Smrtka je tu! Chytí tě a okamžitě končíš!
+11459	[de]	Vom Schnitter erwischt
+11460	[de]	Ausgeschieden
+11461	[de]	Noch im Rennen: {0}
+11462	[de]	Zuschauen
+11463	[de]	Beenden und RESULT anzeigen
+11464	[de]	Der HOST schaut bis zum Matchende zu, damit der Raum geöffnet bleibt.
+11465	[de]	Wer fällt, scheidet aus (keine Wiederbelebung). Wer vom Schnitter erwischt wird, scheidet sofort aus. Der letzte verbleibende Spieler gewinnt (WIN). Die Überlebensdauer bestimmt den Rang. Bei Zeitablauf entscheidet unter den verbleibenden Spielern die zurückgelegte Distanz. Höhere Ränge bringen einen MILE-Bonus.
+11466	[de]	Dein Rang steht beim Ausscheiden fest. Du erhältst die bis dahin verdienten MILE und den Rangbonus (verlässt du das Match vor dem Ausscheiden, verlierst du deine Belohnungen).
+11467	[de]	Der Schnitter ist da! Wer erwischt wird, scheidet sofort aus!

@@ -137,6 +137,18 @@ public static class LocPendingReview
     public const string ReaperSuddenDeath = "死神が乱入! ここからは最後まで距離を競います";          // ID 10381(前: SUDDEN DEATH)
     public const string ResultRankBonus = "順位ボーナス";                                             // ID 10382(前: RANK BONUS)
     public const string ResultBaseMile = "脱落までのMILE";                                            // ID 10383(前: MILE)
+    // ID 11459〜11467(2026-12-06 マスター依頼: マルチも死神に捕まったら終わり / VERSUS は残り1人で WIN / 順位は生き残り優先 / 脱落したらその場で RESULT)。
+    //  仕様: Docs/VersusRules_2026-12-06/SPEC.md。日本語はエステルの確認済み(日本語の確認 57)。訳はレビュー待ち → 訳が入るまでは英語の短い表示(または前の文)
+    public const string VsRankOf = "{0}位 / {1}人";                 // 既存(ID 11119、NetMatch.RankVersusKey と同じ文 = 訳あり)
+    public const string VsOutByReaper = "死神に捕まり脱落";          // ID 11459(前: CAUGHT BY THE REAPER)
+    public const string VsOut = "脱落";                              // ID 11460(前: ELIMINATED)
+    public const string VsRunnersLeft = "残り{0}人が走行中";         // ID 11461 {0}=人数(前: {0} RUNNING)
+    public const string VsSpectate = "観戦する";                     // ID 11462(前: SPECTATE)
+    public const string VsFinishToResult = "終了してRESULTへ";       // ID 11463(前: RESULT)
+    public const string VsHostStays = "HOSTは試合終了まで観戦し、部屋を維持します。"; // ID 11464(訳が無い言語では出さない)
+    public const string VersusRuleDesc2 = "倒れたら脱落（復活なし）。死神に捕まると即脱落。最後の1人が勝利（WIN）。順位は長く生き残った順で、時間切れの場合は生存者同士の距離で決まります。順位に応じてMILEにボーナスが付きます。"; // ID 11465(前: VersusRuleDesc)
+    public const string VersusTakeHomeNote2 = "脱落した時点で順位が確定し、それまでに稼いだMILEとボーナスを持ち帰れます（脱落前に退出すると報酬を失います）。"; // ID 11466(前: VersusTakeHomeNote)
+    public const string ReaperSuddenDeath2 = "死神が乱入！ 捕まると即脱落！";  // ID 11467(前: ReaperSuddenDeath)
     public const string VersusTakeHomeNote = "VERSUSは試合が終わった時に、脱落までに稼いだMILEとボーナスを持ち帰ります(途中で抜けると失います)。"; // ID 10384(訳が無い言語では出さない)
 
     // 2026-11-07 プロフィール/走る理由/常設チャレンジ/バッヂ/定型メッセージ(ID 10800〜10898、LocProfile)。訳はアイリーンの下書きを 30 言語の表へ入れた(画面の確認用)。
@@ -155,5 +167,8 @@ public static class LocPendingReview
     // 2026-11-06: マップ専用カード 20 枚(LocCardMap、map_cards_v2.md)。説明 10577〜10596・効果の行 10597〜10616 → エステルの訳を28言語へ反映済み(merge_add.py 40)
     //  (Tools/loc/est40/src40_for_estelle.txt・keys_extra40.tsv)。日本語と英語だけ入っている。名前(10557〜10576)は英字のまま
     // 2026-12-04 依頼J 第2弾: 11420〜11423 はエステルの日本語の確認と 29 言語の訳を反映済み(Tools/loc/keys_extra54・est54・collect54.py・merge_add.py 54)→ 外した
-    public static readonly (string id, string key)[] Pending = new (string id, string key)[0];
+    // 2026-12-06: VERSUS の新しい決まり(ID 11459〜11467)はエステルの日本語の確認と 29 言語の訳を反映済み(Tools/loc/keys_extra57・est57・collect57.py・merge_add.py 57)→ 外した
+    public static readonly (string id, string key)[] Pending = new (string id, string key)[]
+    {
+    };
 }

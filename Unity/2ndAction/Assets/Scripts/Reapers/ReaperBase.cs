@@ -192,7 +192,9 @@ public abstract class ReaperBase : MonoBehaviour
         scythe = BossHitbox.Create(transform, BossFx.Slash(), new Color(0.8f, 0.45f, 0.95f, 0.95f), "ReaperScythe", RenderOrder.Boss + 1);
         scythe.Configure(sc, ss);
         // シングルは一撃で終わり(下のReap)。大鎌の判定そのものは見た目だけ(二重に被弾させない)。
-        if (!NetRunLauncher.IsMultiplayerRun && ch.captureLethalSolo) scythe.damagesPlayer = false;
+        // 2026-12-06 マスター依頼: マルチもシングルと同じく捕まったら終わり(HOST が NetMatch.HostReaperCapture で脱落を確定)→ 大鎌は見た目だけ
+        //  (開発版の -vsLegacyRules の時だけ前の決まり = 大鎌が普通の被弾)
+        if (ch.captureLethalSolo && (!NetRunLauncher.IsMultiplayerRun || !NetMatch.LegacyVersusRules)) scythe.damagesPlayer = false;
         scytheMark = BossTelegraphMarker.Create(transform, RenderOrder.Boss - 1);
         scytheMark.Configure(sc, ss);
     }
@@ -510,7 +512,17 @@ public abstract class ReaperBase : MonoBehaviour
         // 2026-12-02: マルチで HOST の死神が他の端末の人(分身)を捕まえた時は、HOST がその人への被弾を確定する(NetMatch.HostReaperStrikeRemote)。
         //  自分の端末の人は今までどおり大鎌の判定(BossHitbox)で当たる
         //  (DebugNoReap = 開発版の追跡の測定だけ: マルチでも被弾を確定しない。通常は常に false)
-        if (reached && !DebugNoReap && NetRunLauncher.IsMultiplayerRun && NetCombat.Authority && player != null && (PlayerController.Instance == null || player != PlayerController.Instance.transform))
+        // 2026-12-06 マスター依頼: マルチも捕まったら終わり。HOST の死神が届かせた標的(HOST 自身 / 他の端末の人)を、HP・シールド・復活に関係なく脱落させる
+        bool lethalMulti = ch.captureLethalSolo && !NetMatch.LegacyVersusRules;
+        if (reached && !DebugNoReap && NetRunLauncher.IsMultiplayerRun && NetCombat.Authority && lethalMulti && player != null)
+        {
+            bool cap = NetMatch.HostReaperCapture(player, "Reaper:" + data.sister);
+            FreezeDiagnostics.LogEvent($"[Reaper] {data.sister} capture (multi) out={cap}");
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            Debug.Log($"[ReaperChase] capture (multi) gap={Gap:F2} out={cap}");
+#endif
+        }
+        else if (reached && !DebugNoReap && NetRunLauncher.IsMultiplayerRun && NetCombat.Authority && player != null && (PlayerController.Instance == null || player != PlayerController.Instance.transform))
         {
             bool hit = NetMatch.HostReaperStrikeRemote(player, BossManager.ScaleDamage(scythe.damageAmount), "BossCombatPart:" + scythe.gameObject.name);
             FreezeDiagnostics.LogEvent($"[Reaper] {data.sister} remote strike host-judged hit={hit}");

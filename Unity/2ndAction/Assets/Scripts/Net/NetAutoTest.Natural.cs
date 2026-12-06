@@ -24,7 +24,7 @@ using UnityEngine;
 //  -netAutoNatLeave boss|choice|down|result|time:N|home  その状態になったら部屋を出る(途中退出。プロセスの強制終了=切断はスクリプト側)
 //  -netAutoNatBg s:dur         s 秒で窓のフォーカスを失った/裏へ回った時の処理(OnApplicationPause/Focus と同じ経路)を dur 秒
 //  -netAutoNatChar id          キャラ(既定は性格ごと)
-//  -netAutoNatReaperMin n      (HOST, VERSUS) 部屋の死神の乱入時間(部屋の設定と同じ値 5/10/20/30/0)
+//  -netAutoNatReaperMin n      (HOST, VERSUS) 部屋の死神の乱入時間(部屋の設定と同じ値 3/5/10/0)
 // 記録: NAT(0.5秒ごとの自分と見えている他人)/ NATENT(敵の位置)/ NATEV(出来事)/ NATSNAP(保存の値)/ NATRESULT。判定は Tools/net/nat4.py
 public partial class NetAutoTest
 {

@@ -1,0 +1,77 @@
+11459	[sw]	Umeondolewa baada ya kukamatwa na Mvunaji wa Roho
+11460	[sw]	Umeondolewa
+11461	[sw]	Bado wanakimbia: {0}
+11462	[sw]	Tazama
+11463	[sw]	Maliza na uone RESULT
+11464	[sw]	HOST atatazama hadi mwisho wa mechi ili chumba kiendelee kuwa wazi.
+11465	[sw]	Ukianguka, unaondolewa (hakuna kufufuliwa). Ukikamatwa na Mvunaji wa Roho, unaondolewa papo hapo. Mchezaji wa mwisho aliyebaki ndiye mshindi (WIN). Nafasi huamuliwa kwa muda wa kuendelea kuishi. Muda ukiisha, nafasi za walionusurika huamuliwa kwa umbali waliokimbia. Bonasi ya MILE hutegemea nafasi.
+11466	[sw]	Nafasi yako inathibitishwa unapoondolewa. Unaweza kuchukua MILE ulizopata hadi wakati huo pamoja na bonasi (ukiondoka kabla ya kuondolewa, utapoteza zawadi zako).
+11467	[sw]	Mvunaji wa Roho amefika! Ukikamatwa, unaondolewa papo hapo!
+11459	[ta]	மரணதூதனிடம் சிக்கி வெளியேற்றம்
+11460	[ta]	வெளியேற்றம்
+11461	[ta]	தொடர்ந்து ஓடுவோர்: {0}
+11462	[ta]	பார்வையிடு
+11463	[ta]	முடித்து RESULT பார்க்கவும்
+11464	[ta]	அறையைத் திறந்து வைத்திருக்க HOST போட்டி முடியும் வரை பார்வையாளராக இருப்பார்.
+11465	[ta]	வீழ்ந்தால் போட்டியிலிருந்து வெளியேற்றப்படுவீர்கள் (மீண்டும் உயிர்பெற முடியாது). மரணதூதனிடம் சிக்கினால் உடனடியாக வெளியேற்றப்படுவீர்கள். கடைசியாக உயிருடன் இருக்கும் வீரர் வெற்றி பெறுவார் (WIN). உயிருடன் நீடித்த நேரத்தின் அடிப்படையில் தரவரிசை தீர்மானிக்கப்படும். நேரம் முடிந்தால், உயிருடன் இருப்பவர்களின் தரவரிசை அவர்கள் கடந்த தூரத்தின் அடிப்படையில் தீர்மானிக்கப்படும். தரவரிசைக்கு ஏற்ப MILE போனஸ் கிடைக்கும்.
+11466	[ta]	வெளியேற்றப்படும் தருணத்தில் உங்கள் தரவரிசை உறுதியாகும். அதுவரை சம்பாதித்த MILE மற்றும் போனஸ்களை எடுத்துச் செல்லலாம் (வெளியேற்றப்படுவதற்கு முன் போட்டியை விட்டு வெளியேறினால் வெகுமதிகளை இழப்பீர்கள்).
+11467	[ta]	மரணதூதன் வந்துவிட்டான்! சிக்கினால் உடனடி வெளியேற்றம்!
+11459	[th]	ตกรอบเพราะถูกยมทูตจับ
+11460	[th]	ตกรอบ
+11461	[th]	ยังวิ่งอยู่: {0} คน
+11462	[th]	ชมการแข่งขัน
+11463	[th]	จบและดู RESULT
+11464	[th]	HOST จะชมการแข่งขันจนจบเพื่อให้ห้องยังคงเปิดอยู่
+11465	[th]	เมื่อล้มจะตกรอบ (ไม่สามารถฟื้นคืนชีพได้) หากถูกยมทูตจับจะตกรอบทันที ผู้เล่นคนสุดท้ายที่รอดชีวิตเป็นผู้ชนะ (WIN) จัดอันดับตามระยะเวลาที่รอดชีวิต เมื่อหมดเวลา จะจัดอันดับผู้ที่ยังรอดชีวิตตามระยะทางที่วิ่งได้ รับโบนัส MILE ตามอันดับ
+11466	[th]	อันดับของคุณจะได้รับการยืนยันเมื่อตกรอบ สามารถนำ MILE ที่สะสมไว้จนถึงตอนนั้นและโบนัสกลับไปได้ (หากออกก่อนตกรอบ จะสูญเสียรางวัล)
+11467	[th]	ยมทูตมาแล้ว! ถูกจับจะตกรอบทันที!
+11459	[tr]	Azrail'e yakalanarak elendin
+11460	[tr]	Elendin
+11461	[tr]	Koşmaya devam eden: {0}
+11462	[tr]	İzle
+11463	[tr]	Bitir ve RESULT ekranına geç
+11464	[tr]	HOST, odayı açık tutmak için maç sonuna kadar izleyici olarak kalır.
+11465	[tr]	Düşersen elenirsin (dirilme yok). Azrail'e yakalanırsan anında elenirsin. Hayatta kalan son oyuncu kazanır (WIN). Sıralama hayatta kalma süresine göre belirlenir. Süre dolduğunda hayatta kalan oyuncular katettikleri mesafeye göre sıralanır. Sıralamaya göre MILE bonusu kazanılır.
+11466	[tr]	Elendiğin anda sıran kesinleşir. O ana kadar kazandığın MILE ve bonusları alabilirsin (elenmeden önce ayrılırsan ödüllerini kaybedersin).
+11467	[tr]	Azrail geldi! Yakalanırsan anında elenirsin!
+11459	[uk]	Вибування через захоплення Женцем
+11460	[uk]	Вибування
+11461	[uk]	Ще біжать: {0}
+11462	[uk]	Спостерігати
+11463	[uk]	Завершити й відкрити RESULT
+11464	[uk]	HOST спостерігає до кінця матчу, щоб кімната залишалася відкритою.
+11465	[uk]	Падіння означає вибування (без відродження). Якщо Жнець спіймає вас, ви одразу вибуваєте. Останній гравець, що залишився в живих, перемагає (WIN). Місця визначаються за тривалістю виживання. Коли час спливає, місця гравців, які вижили, визначаються за подоланою відстанню. Бонус MILE залежить від зайнятого місця.
+11466	[uk]	Ваше місце остаточно визначається в момент вибування. Ви можете забрати зароблені до цього моменту MILE та бонуси (якщо залишите матч до вибування, втратите винагороди).
+11467	[uk]	Жнець прибув! Спіймає вас — одразу вибуваєте!
+11459	[vi]	Bị Tử Thần bắt và loại
+11460	[vi]	Bị loại
+11461	[vi]	Còn {0} người đang chạy
+11462	[vi]	Quan sát
+11463	[vi]	Kết thúc và xem RESULT
+11464	[vi]	HOST sẽ theo dõi đến khi trận đấu kết thúc để duy trì phòng.
+11465	[vi]	Gục ngã sẽ bị loại (không hồi sinh). Bị Tử Thần bắt sẽ bị loại ngay lập tức. Người chơi sống sót cuối cùng chiến thắng (WIN). Thứ hạng được xác định theo thời gian sống sót. Khi hết giờ, những người còn sống được xếp hạng theo quãng đường đã chạy. Nhận thưởng MILE tùy theo thứ hạng.
+11466	[vi]	Thứ hạng của bạn được xác định ngay khi bị loại. Bạn có thể mang về MILE kiếm được cho đến thời điểm đó cùng các khoản thưởng (rời trận trước khi bị loại sẽ mất phần thưởng).
+11467	[vi]	Tử Thần đã xuất hiện! Bị bắt là bị loại ngay!
+11459	[zh-Hans]	被死神抓住，淘汰
+11460	[zh-Hans]	已淘汰
+11461	[zh-Hans]	剩余{0}人仍在奔跑
+11462	[zh-Hans]	观战
+11463	[zh-Hans]	结束并查看RESULT
+11464	[zh-Hans]	HOST将观战至比赛结束，以维持房间开放。
+11465	[zh-Hans]	倒下即淘汰（无法复活）。被死神抓住将立即淘汰。最后一名幸存玩家获胜（WIN）。排名按存活时间从长到短排列，时间耗尽时，幸存玩家之间按奔跑距离排名。根据排名获得MILE奖励加成。
+11466	[zh-Hans]	淘汰时即确定排名，可带回此前获得的MILE和额外奖励（淘汰前退出将失去奖励）。
+11467	[zh-Hans]	死神乱入！被抓住即淘汰！
+11459	[zh-Hant]	被死神抓住，淘汰
+11460	[zh-Hant]	已淘汰
+11461	[zh-Hant]	剩餘{0}人仍在奔跑
+11462	[zh-Hant]	觀戰
+11463	[zh-Hant]	結束並查看RESULT
+11464	[zh-Hant]	HOST將觀戰至比賽結束，以維持房間開放。
+11465	[zh-Hant]	倒下即淘汰（無法復活）。被死神抓住將立即淘汰。最後一名倖存玩家獲勝（WIN）。排名按存活時間從長到短排列，時間耗盡時，倖存玩家之間按奔跑距離排名。根據排名獲得MILE獎勵加成。
+11466	[zh-Hant]	淘汰時即確定排名，可帶回此前獲得的MILE和額外獎勵（淘汰前退出將失去獎勵）。
+11467	[zh-Hant]	死神亂入！被抓住即淘汰！
+11466	[en]	Your rank is finalized upon elimination. You can collect the MILE earned up to that point plus bonuses (leave before elimination and you lose your rewards).
+11466	[ar]	يتحدد مركزك نهائيًا عند إقصائك. يمكنك الاحتفاظ بما جمعته من MILE حتى تلك اللحظة بالإضافة إلى المكافآت الإضافية (إذا غادرت قبل إقصائك، فستفقد مكافآتك).
+11466	[bn]	বাদ পড়ার সঙ্গে সঙ্গে আপনার র‍্যাঙ্ক চূড়ান্ত হয়। ততক্ষণে অর্জিত MILE ও বোনাস নিয়ে ফিরতে পারবেন (বাদ পড়ার আগে বেরিয়ে গেলে পুরস্কার হারাবেন)।
+11466	[cs]	Tvé pořadí se definitivně určí při vyřazení. Získáš dosud nasbírané MILE a bonusy (pokud odejdeš před vyřazením, o odměny přijdeš).
+11466	[de]	Dein Rang steht beim Ausscheiden fest. Du erhältst die bis dahin verdienten MILE und die Boni (verlässt du das Match vor dem Ausscheiden, verlierst du deine Belohnungen).

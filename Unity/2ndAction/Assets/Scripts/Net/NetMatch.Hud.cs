@@ -17,6 +17,8 @@ public partial class NetMatch
     {
         resultLinesTmp.Clear();
         var m = Instance;
+        // 2026-12-06: VERSUS で早く終えた人(脱落して RESULT へ)の画面は、試合が続いている間も決まった順位と走っている人を出す
+        if (m != null && Active && !m.runOver && Mode == MultiplayerGameMode.Versus && !LegacyVersusRules) { m.VersusLiveLines(resultLinesTmp); return resultLinesTmp; }
         if (m == null || !Active || !m.runOver || m.results.Count == 0) return resultLinesTmp;
         int local = NetCombat.LocalPlayerNumber;
         foreach (var r in m.results)
@@ -24,6 +26,8 @@ public partial class NetMatch
             string s = $"#{r.Rank}  {NetPlayer.TagOf(r.Pn)}   {System.Math.Floor(r.Distance):N0} m"; // 2026-11-25: 大きな数字(切り捨て)と同じ丸め
             if (Mode == MultiplayerGameMode.Versus)
             {
+                if (ResultIsVersusWin(r)) s += "   WIN"; // 2026-12-06: 最後まで残った 1位
+                else if (!LegacyVersusRules && r.State == PState.Eliminated) s += "   OUT";
                 if (r.State == PState.Out) s += "   (DISCONNECTED)";
                 else if (r.State == PState.Escaped) s += "   ESCAPED";
                 else
@@ -50,6 +54,7 @@ public partial class NetMatch
     void OnGUI()
     {
         LastPartyRowsDrawn = 0; LastPartyHudRect = Rect.zero; LastRevivePanelRect = Rect.zero; LastRankRect = Rect.zero; LastWorldLineRect = Rect.zero; LastWorldDetailRect = Rect.zero;
+        LastElimPanelRect = Rect.zero;
         if (!Active || !NetRunLauncher.IsMultiplayerRun) return;
         GameManager gm = GameManager.Instance;
         if (gm == null || !gm.HasStarted || gm.IsGameOver) return;
@@ -86,7 +91,11 @@ public partial class NetMatch
         // ③ VERSUS: 脱落した自分 / 死神の予告 / 乱入
         if (Mode == MultiplayerGameMode.Versus && !runOver)
         {
-            if (me != null && me.State == PState.Eliminated) DrawCenterNote("ELIMINATED", ReaperOutSub(me), k, 0.62f, new Color(1f, 0.55f, 0.5f));
+            if (me != null && me.State == PState.Eliminated)
+            {
+                if (LegacyVersusRules) DrawCenterNote("ELIMINATED", ReaperOutSub(me), k, 0.62f, new Color(1f, 0.55f, 0.5f));
+                else DrawVersusElimPanel(gm, me, k); // 2026-12-06: その場で自分の順位の RESULT(観戦 / 終了して RESULT へ)
+            }
             DrawReaperBanner(k);
         }
         // 2026-12-03: VERSUS の時間切れ(結果が出るまで)。生存者は時間切れの瞬間の距離を出す
@@ -271,7 +280,7 @@ public partial class NetMatch
         if (arrived && now - reaperArrivedShownAt < show + 1f)
         {
             head = "REAPER!";
-            sub = Loc.Reviewed(LocPendingReview.ReaperSuddenDeath, "SUDDEN DEATH");
+            sub = LegacyVersusRules ? Loc.Reviewed(LocPendingReview.ReaperSuddenDeath, "SUDDEN DEATH") : Loc.Ready(LocPendingReview.ReaperSuddenDeath2) ? Loc.T(LocPendingReview.ReaperSuddenDeath2) : "CAUGHT = OUT"; // 2026-12-06: 捕まったら即脱落
         }
         else if (!arrived && now - warnShownAt < show && reaperLeft >= 0f)
         {
