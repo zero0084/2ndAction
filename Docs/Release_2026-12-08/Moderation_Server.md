@@ -1,7 +1,7 @@
 # コードネームのサーバー側の安全対策(Build 9 を変えない対策)2026-12-08
 
 目的: Apple Guideline 1.2(ユーザー生成コンテンツ)への対応を、**iOS Build 9 のアプリを変えずに**サーバーだけで行う。
-**development に実装して、本物の環境で試験した。production はまだ変えていない**(反映はマスターの承認の後)。
+**development に実装して本物の環境で試験し、2026-12-08 にマスターの承認を受けて production へ反映した**(7 章。異常なし、戻しは不要だった)。
 
 根拠の書き方: **[自動試験]** 手元の試験 / **[dev 実測]** development の本物の UGS で確かめた / **[prod 読取]** production を読むだけで確かめた / **[推測]**
 
@@ -58,18 +58,38 @@
   - 限界: 部屋は一時的で、名前と PlayerId の対応はサーバーに残らない。特定できるのは、同じ名前がランキングに載っている時などに限られる。匿名のアカウントなので、アプリを入れ直せば新しい ID になる。
 - 部屋の名前の絞り込み・ブロック・アプリ内の通報ボタンは、新しいビルドが必要(公開後の更新で)。
 
-## 5. 通報の受け付けと運営の手順(案)
+## 5. 通報の受け付けと運営の手順(マスター決定: 既存のお問い合わせを使う)
 1. 利用者: **設定 → このゲームについて → お問い合わせ「メールを送る」**(Build 9 にある。件名・版・端末は自動で入る)で、相手のコードネーム・マップ・日時を書いて送る。
 2. 運営: `BatchModScan -ugsModEnv production`(読むだけ)で名前から PlayerId を探す。`scan_names.js` で同じ名前・似た名前も確かめる。
 3. 名前だけの問題 → **hide**。繰り返す・悪質 → **ban**(必要なら `-ugsModAccount disable`)。足りない語 → **BatchModWords** で追加し、`BatchModApply -ugsModCheckFile` で既存の名前を調べ直す。
 4. 通報した人へ返信する。期限は約束しない(運営の体制が整ってから決める。Apple にも 24 時間は約束しない)。
 - production への書き込みなので、初回はマスターの承認を受けてから。運用として任せるかもマスターが決める。
 
-**ポリシー・サポートページに足す文(案、マスターが Google Sites で更新)**
-- JA: 「コードネームは、不適切な語・連絡先・運営を名乗る名前をサーバーで自動的に非表示にします。不適切なコードネームを見つけた場合は、アプリの『設定 → このゲームについて → お問い合わせ』から、そのコードネームと場所(ランキングのマップ/オンラインの部屋)を添えてお知らせください。確認のうえ、名前の非表示・記録の削除・利用の制限を行います。」
-- EN: "Codenames that contain offensive words, contact details, or claim to be official are hidden automatically by our server. If you see an inappropriate codename, please report it from Settings → About This Game → Contact in the app, with the codename and where you saw it (leaderboard map or online room). After review, we may hide the name, remove records, or restrict the player."
+**ポリシー・サポートページに足す文(最終版。ページの編集・公開はマスター)**
+- 自動の非表示は**ランキングだけ**に効く(オンラインの部屋の名前には効かない)ので、そう読める書き方にした。期限は約束しない。
+- 経路の表記はアプリの実際の文字と同じ(日本語: 設定 → このゲームについて → お問い合わせ「メールを送る」/ 英語: Settings → About This Game → Contact "Send Email")。
 
-## 6. production への反映の手順(承認待ち。まだ実行していない)
+日本語:
+> **不適切なコードネームの通報について**
+> ランキングに表示されるコードネームのうち、不適切な語や連絡先(URL・メールアドレス・電話番号など)を含むもの、運営や公式を名乗るものは、サーバーで自動的に非表示(「-」と表示)にしています。
+> ランキングやオンラインの部屋で不適切なコードネームを見つけた場合は、アプリの「設定 → このゲームについて → お問い合わせ」の「メールを送る」から、次の内容をお知らせください。
+> ・そのコードネーム
+> ・見た場所(ランキングのマップ名、またはオンラインの部屋)
+> ・見た日時(分かる範囲で)
+> メールアプリが開かない場合は、同じ画面に表示されるアドレスへお送りください。
+> 内容を確認のうえ、コードネームの非表示、ランキングの記録の削除、アカウントの利用の制限を行うことがあります。
+
+English:
+> **Reporting inappropriate codenames**
+> Codenames on the leaderboard that contain offensive words or contact details (such as URLs, email addresses, or phone numbers), or that claim to be official, are hidden automatically by our server (shown as "-").
+> If you see an inappropriate codename on the leaderboard or in an online room, please report it from Settings → About This Game → Contact ("Send Email") in the app, with:
+> - the codename
+> - where you saw it (the leaderboard map, or an online room)
+> - when you saw it (if you know)
+> If your email app does not open, please send your report to the address shown on the same screen.
+> After review, we may hide the codename, remove leaderboard records, or restrict the player's account.
+
+## 6. production への反映の手順(2026-12-08 に実行。結果は 7 章)
 今の production [prod 読取]: `omm_set_name`・`omm_submit_run` は旧版(リポジトリと違う)、`omm_moderation_apply` は無し、Access Control は 2 つ(新しい 1 つが無い)。ランキングの表の設定は変えない。
 
 1. Access Control: `UgsDevDeploy.BatchDeployProduction -ugsProdConfirm production -ugsProdConfirm2 OMM-PRODUCTION-DEPLOY -ugsProdStep access`(カスタムデータの読み取りの拒否を 1 つ足すだけ)
@@ -79,3 +99,31 @@
 5. マスターの端末で: コードネームをきれいな名前に変えて、ランキングにそのまま出ることを確かめる(Android と iPhone)。
 - **戻し方:** 前の版のスクリプトはコミット 27835136 にある。そのファイルに戻して同じ手順 2 で配置し直す。Access Control の 1 文は残しても害は無い。
 - 影響: 今の 6 件の名前は変わらない見込み(0 件が引っかかる)。反映した後の新しい名前から効く。
+
+## 7. production への反映の結果(2026-12-08、マスター承認の後)
+**反映の前**
+- 差分を確かめた: 今の production の omm_set_name / omm_submit_run はコミット 27835136 の版(UgsProdAudit で「リポジトリと違う」を確認)。変わるのは、スクリプト 2 本の更新(フィルターと制限の読み込み)、1 本の追加(omm_moderation_apply)、Access Control 1 文の追加だけ。omm_start_run・omm_delete_player・ランキングの表は変えない。
+- 戻すための旧版のファイル(27835136 の 2 本)を手元に用意した。戻し方は 6 章のとおり。
+- 反映する物と同じファイルで development を配置し直し、試験(段 a・clean)に合格してから進めた(コミット 393e52e2)。
+  - その時、名前のフィルターの正規表現の文字の範囲を、文字コードの書き方(バックスラッシュ+u)に直した(文字そのものが入っていて、編集で崩れうるため。動きは同じ)。
+
+**反映**(画面ありのエディター、UgsDevDeploy.BatchDeployProduction)
+1. access: deny-player-cloudsave-custom-reads を追加(既存の 2 文は同じ)。
+2. cloudcode: omm_set_name(版 2)・omm_submit_run(版 5)を更新、omm_moderation_apply(版 1)を作成。ほか 2 本は変わらず。
+3. UgsProdAudit(読むだけ): 5 本すべて「リポジトリと同じ」、Access Control 3 文。
+
+**反映の後の確認(production の本物)** 試験のプレイヤーは製品版と同じ値(buildKind release / env production)で送り、トークンの環境が production であることも確かめた。
+
+| 確かめたこと | 結果 |
+|---|---|
+| 既存の 6 件の記録(距離・名前・キャラ・オート/疾走の印) | **反映の前と全く同じ** |
+| 通常の記録の登録(受付 → 送信 → accepted)と取得(表から読む) | 合格 |
+| 不適切な名前の記録 → 載るが名前は空 / 名前の変更(きれい → そのまま、不適切 → 空)/ 半角カナ / URL | 合格 |
+| 運営の hide → 名前がすぐ空、記録は残る、変えても空 | 合格 |
+| 運営の ban + アカウント停止 → 記録が消える、新しい記録は "restricted"、サインインは 401 | 合格 |
+| 運営の clear + 有効 → サインインでき、きれいな名前で記録が載る | 合格 |
+| プレイヤーが運営の一覧を読む → 403 / 書く → 401 / omm_moderation_apply を呼ぶ → 何も変わらない | 合格 |
+| 後片付け: 試験のプレイヤーのデータとアカウント、使い捨てのアカウントを削除。運営の一覧は 0 人・0 語 | 済み |
+
+- 試験の記録は数分だけ production の荒野街道の表に出た(1,010〜1,040m、名前は空か "QA Mod"/"QA Back")。今は消えている。
+- **Android・iOS への影響:** アプリは変えていない。アプリへの返事の形は同じで、通常の登録・取得・名前の変更は上の確認のとおり動く。実機(Android・iPhone)でのランキングの確認はマスターの実機確認(iOS_Review_Final_Reply.md の 6 章 D5)で行う。

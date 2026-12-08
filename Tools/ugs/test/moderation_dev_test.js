@@ -75,7 +75,7 @@ const nextM = () => { st.n = (st.n || 0) + 1; save(); return 1000 + st.n * 10; }
 (async () => {
   if (phase === "a") {
     await signUp();
-    console.log(`test player ${st.playerId} (development)`);
+    console.log(`test player ${st.playerId} (${ENV})`);
     let r = await submit(nextM(), "fuck");
     let e = await entry();
     check(r.status === "accepted" && e && e.n === "", `bad name in a record: accepted, name empty on the board (${r.status} ${r.message || ""}, n='${e && e.n}')`);

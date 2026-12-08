@@ -1,11 +1,11 @@
 # iOS 初回審査(Guideline 2.1)への最終回答と審査用メモ(Build 9 のまま)2026-12-08
 
 方針(マスター 12/8): **Build 9 のまま審査を通す**。Build 10・iOS の広告なしパス・本番広告の配信確認・LOCAL の大改修・新しい UI はしない。
-サーバー側の対策は [Moderation_Server.md](Moderation_Server.md)(development で実装・試験済み、**production は承認待ち**)。
+サーバー側の対策は [Moderation_Server.md](Moderation_Server.md)(**2026-12-08 に production へ反映済み・本物で確認済み**)。
 これまでの調査: [iOS_IAP_Investigation.md](iOS_IAP_Investigation.md)(⑦)/ [iOS_Review_2.1_Answers.md](iOS_Review_2.1_Answers.md)(②〜⑥)/ [iOS_Review_Followup.md](iOS_Review_Followup.md)(1.2・LOCAL・整合)
 
-**送る順番:** ① production へサーバーの対策を反映(承認後)→ ② マスターの実機確認(5 章)→ ③ LOCAL の結果で 3 章の [A]/[B] を選ぶ → ④ 録画(4 章)と一緒に返信。
-サーバーの対策を反映しない場合は、3 章の文から【サーバー反映後だけ】の文を消す。
+**送る順番:** ① production へサーバーの対策を反映(**済み**)→ ② マスターの実機確認(6 章)→ ③ LOCAL の結果で 3 章の [A]/[B] を選ぶ → ④ 録画(5 章)と一緒に返信。
+**マスター決定(12/8):** 通報は既存の「お問い合わせ」を使う。次の更新の通報ボタン・ブロックの予定は回答に書かない(ただし、無い物をあるとは書かない)。iOS Build 9 は維持、Build 10 はまだ作らない、本番広告の確認は公開後。
 
 ---
 
@@ -13,20 +13,20 @@
 
 | 対策 | 状態 | Apple への書き方 |
 |---|---|---|
-| ランキングの名前の自動フィルター(不適切な語・連絡先・公式を名乗る名前 → 「-」と表示) | **development で実装・試験済み / production は承認待ち** | 反映した後なら「サーバーで自動的に隠す」と書ける |
-| 運営による名前の非表示・記録の削除・アカウントの停止 | **同上**(道具は development で試験済み) | 「確認のうえ、隠す・消す・停止できる」 |
+| ランキングの名前の自動フィルター(不適切な語・連絡先・公式を名乗る名前 → 「-」と表示) | **production に反映済み(12/8、本物で確認)** | 「ランキングの名前はサーバーで自動的に隠す」 |
+| 運営による名前の非表示・記録の削除・アカウントの停止 | **production に反映済み**(production で hide・ban・停止・解除を試験済み) | 「確認のうえ、隠す・消す・停止できる」 |
 | 通報の窓口 | **Build 9 にある**: 設定 → このゲームについて → お問い合わせ「メールを送る」(件名・版・端末が自動で入る) | 「アプリ内のお問い合わせからメールで通報」。**通報ボタンとは書かない** |
 | 自由入力のチャット | **無い**(部屋の会話は定型文だけ) | そのとおり書く |
 | 部屋の名前 | 自動の「ROOM xxxx」(入力欄なし) | そのとおり書く |
 | ONLINE の部屋の中のコードネームのフィルター | **無い**(端末どうしの通信。サーバーで絞れない) | 書かない(フィルターはランキングだけと分かる書き方にする) |
-| アプリ内の通報ボタン・ユーザーのブロック | **無い**(新しいビルドが必要) | **実装済みと書かない**。「次の更新で予定」は書いてよい(任意) |
+| アプリ内の通報ボタン・ユーザーのブロック | **無い**(新しいビルドが必要) | **実装済みと書かない**。予定も書かない(マスター決定) |
 | 24 時間以内の対応 | 約束しない | 書かない |
 
 ## 2. Build 9 のまま残る問題
 
 | # | 問題 | 審査への影響 | Build 9 のままの扱い |
 |---|---|---|---|
-| K1 | アプリ内の通報ボタン・ブロックが無い(基準 1.2) | **高**(差し戻しの一番の候補) | サーバーの対策とメールの通報で説明する。差し戻されたら 6 章の F1 |
+| K1 | アプリ内の通報ボタン・ブロックが無い(基準 1.2) | **高**(差し戻しの一番の候補) | サーバーの対策とメールの通報で説明する。差し戻されたら 7 章の F1 |
 | K2 | ONLINE の部屋のコードネームは絞れない | 中 | 部屋は一時的、自由なチャットなし、と説明 |
 | K3 | LOCAL が iOS で動かないおそれ(multicast の権限・ローカルネットワークの説明文が無い)[推測] | 中〜高 | マスターの実機テストの結果で 3 章の [A]/[B] を選ぶ。動かなければ F3 |
 | K4 | リワード広告が読み込めないことがある(12/6 [実測]) | 低〜中 | 「準備中」と出て止まらない [ソース: 3 分の打ち切り・例外の受け止め]。審査メモに書く |
@@ -36,7 +36,7 @@
 | K8 | App のプライバシー(トラッキングあり)・年齢区分・配信する国 | 中 | マスターが App Store Connect で確かめる(アイリーンには見えない) |
 
 ## 3. Apple への最終回答(英文 → 日本語訳)
-[A]/[B] は LOCAL の実機テストの結果で片方を残す。【サーバー反映後だけ】は production へ反映した後だけ残す。
+[A]/[B] は LOCAL の実機テストの結果で片方を残す。サーバーの対策は反映済みなので、自動で隠す文はそのまま使える。
 
 ### 英文
 > Thank you for your review. Below is the information requested for One More Mile 1.0.0 (build 9). A screen recording on a physical device is attached.
@@ -55,7 +55,7 @@
 > - [A] Local play: two devices on the same Wi-Fi network. One device creates a room and the other finds it automatically.
 > - [B] Local play (same Wi-Fi network) is not available on iOS in this version. Please use online play. We will hide the local play option on iOS in the next update.
 > - Unity Authentication creates an anonymous player ID on the device only when online features (online play, leaderboard, data deletion) are used. No email address, password, or other personal information is collected. The account and its server data can be deleted in the app: Settings → Data & Privacy → Delete Data.
-> - User-generated content is limited to an optional codename (up to 16 characters; not set by default). It is shown on the leaderboard only if the player chooses to join it, and to other players in the same temporary online room. There is no free-text chat. 【サーバー反映後だけ: Our server automatically hides leaderboard codenames that contain offensive words, contact details, or claim to be official (they are shown as "-").】 Players can report an inappropriate codename from Settings → About This Game → Contact, which opens an email draft. We review each report and can hide the codename, remove the player's leaderboard records, or suspend the player's account so that it can no longer use online features or the leaderboard.
+> - User-generated content is limited to an optional codename (up to 16 characters; not set by default). It is shown on the leaderboard only if the player chooses to join it, and to other players in the same temporary online room. There is no free-text chat. Our server automatically hides leaderboard codenames that contain offensive words or contact details, or that claim to be official (they are shown as "-"). Players can report an inappropriate codename from Settings → About This Game → Contact, which opens an email draft. We review each report and can hide the codename on the leaderboard, remove the player's leaderboard records, or suspend the player's account so that it can no longer use online features or the leaderboard.
 > - Rewarded ads use production AdMob ad units. If no ad is available, the app shows "Ad is loading. Please try again in a moment" and the game continues normally; only the optional bonus is not given.
 >
 > **4. Third-party services**
@@ -96,7 +96,7 @@
 > - [A] ローカル: 同じ Wi-Fi の 2 台で遊びます。1 台が部屋を作ると、もう 1 台が自動で見つけます。
 > - [B] ローカル(同じ Wi-Fi)は、このバージョンの iOS では使えません。オンラインをお使いください。次の更新で、iOS ではローカルの項目を隠します。
 > - Unity Authentication は、オンラインの機能(オンラインプレイ、ランキング、データの削除)を使った時だけ、端末に匿名のプレイヤー ID を作ります。メールアドレス・パスワード・その他の個人情報は集めません。アカウントとサーバーのデータは、アプリの中(設定 → データとプライバシー → データの削除)で削除できます。
-> - ユーザー生成コンテンツは、任意のコードネーム(16 文字まで、初期状態は未設定)だけです。ランキングは参加を選んだ場合だけ、オンラインは同じ一時的な部屋の人にだけ見えます。自由なチャットはありません。【サーバー反映後だけ: ランキングのコードネームのうち、不適切な語・連絡先を含む物や公式を名乗る物は、サーバーが自動的に隠します(「-」と表示)。】不適切なコードネームは、設定 → このゲームについて → お問い合わせ(メールの下書きが開きます)から通報できます。通報は一件ずつ確認し、コードネームを隠す、ランキングの記録を消す、アカウントを停止して(オンラインとランキングを使えなくする)対応できます。
+> - ユーザー生成コンテンツは、任意のコードネーム(16 文字まで、初期状態は未設定)だけです。ランキングは参加を選んだ場合だけ、オンラインは同じ一時的な部屋の人にだけ見えます。自由なチャットはありません。ランキングのコードネームのうち、不適切な語・連絡先を含む物や公式を名乗る物は、サーバーが自動的に隠します(「-」と表示)。不適切なコードネームは、設定 → このゲームについて → お問い合わせ(メールの下書きが開きます)から通報できます。通報は一件ずつ確認し、ランキングのコードネームを隠す、ランキングの記録を消す、アカウントを停止して(オンラインとランキングを使えなくする)対応できます。
 > - リワード広告は本番の AdMob の広告ユニットです。広告が無い時は「広告を準備中です。少し待ってからお試しください」と出て、ゲームはそのまま続きます。もらえないのは任意のおまけだけです。
 >
 > **4. 外部のサービス**
@@ -120,8 +120,7 @@
 > **7. アプリ内課金**
 > このバージョンにアプリ内課金はありません。すべての内容は遊んで手に入り、アプリは広告で運営しています。
 
-**任意で足せる 1 文(足すかはマスターが決める):** "We plan to add an in-app report button and a block option for codenames in an upcoming update." / 「アプリ内の通報ボタンとコードネームのブロックは、今後の更新で追加する予定です。」
-- 足すと正直だが、今は無いと Apple に伝えることになる。足さなくても、無い物をあると言ってはいない。
+**通報ボタン・ブロックの予定の文:** マスターの決定で入れない。上の文には、無い機能(アプリ内の通報ボタン・ブロック・オンラインの部屋の名前のフィルター)をあるとは書いていない。
 
 **前回の案から変えた所:** ⑦ と ① を足した / 通報は「アプリ内のお問い合わせからメール」と書き、24 時間の約束を消した / 運営ができること(隠す・消す・停止)を足した / サーバーのフィルターはランキングだけと分かる書き方にした / LOCAL を [A]/[B] にした / ガイドの「ボタンは無い」は書かない(左下に必殺技のボタンがあるため)/ ジャンプは実際の動作どおり残した。
 
@@ -151,7 +150,7 @@
    - 1 km まで遠い場合は、ここは省いて「脱出」は説明の文だけにしてもよい。
 4. RESULT の「広告で MILE 2 倍」を押す → 広告が出れば最後まで / 出なければ「広告を準備中です」が出て先へ進む所。**どちらでもそのまま映す**。
 5. ホーム → ランキング → 参加 → コードネームを入れる(例: 「Tester」)→ 表に出る所。
-   - 【サーバー反映後】不適切な語を入れても表では「-」になる所を映すかは任意(映すなら軽い語で。例: 英語の "shit")。
+   - 不適切な語を入れると表では「-」になる所を映すかは任意(映すなら軽い語で。例: 英語の "shit")。映した後は、きれいな名前に戻す。
 6. 設定 → このゲームについて → お問い合わせ「メールを送る」→ メールの下書き(件名と版が入る)が開いた所で止める(**送らない**)。
 7. 設定 → データとプライバシー → データの削除 → 確認の画面まで(**実行するかはマスターの判断**。実行すると、その端末のランキングの記録は消える)。
 8. ホーム → マルチ → ONLINE PLAY → CO-OP → 部屋を作る → 1 人で開始 → 少し走る → 部屋を出る。
@@ -165,7 +164,7 @@
 | D2 | **ONLINE**(iPhone 1 台) | 部屋を作る → 1 人で開始 → 走る → 部屋を出る。落ちない | 回答の ONLINE の文 |
 | D3 | **広告が出ない時の安全** | リワード(MILE 2 倍・広告ガチャ)を押す → 「準備中」で先へ進むか / FAILED の画面(起動から 5 分後)で止まらないか | K4 |
 | D4 | **ATT** | 入れ直した後、UMP → ATT が出るか | 審査メモ |
-| D5 | **ランキング(サーバー反映後)** | きれいな名前がそのまま出る(iPhone と Android)/ 名前の変更が反映される / 記録が載る | production の反映の確認 |
+| D5 | **ランキング(本番に反映済み)** | きれいな名前がそのまま出る(iPhone と Android)/ 名前の変更が反映される / 記録が載る | production の反映の確認 |
 | D6 | **お問い合わせ** | メールアプリが開き、件名・版が入っているか | 通報の説明 |
 | D7 | **データの削除**(iOS で 1 回、捨ててよい端末で) | 最後まで進み、ランキングから消えるか | 回答の削除の文 |
 | D8 | **お知らせ** | タイトルの「お知らせ」に Android・Windows の文が出ることを確かめる(直しはしない) | K5 の把握 |
@@ -174,7 +173,7 @@
 ## 7. Apple から追加の指摘があった場合の最小の修正案
 | # | 指摘 | 最小の修正 | ビルド | 規模 |
 |---|---|---|---|---|
-| F0 | 1.2: フィルターが無い | サーバーの対策を production へ(まだなら) | **不要** | 承認と反映だけ |
+| F0 | 1.2: フィルターが無い | **反映済み**。回答でランキングのフィルター・運営の対応を説明し直す | **不要** | 文だけ |
 | F1 | 1.2: アプリ内の通報・ブロックが必要 | ランキングと部屋の名前の横に「通報」(メールの下書きに相手の名前・短い ID・マップを入れる)/ 端末の中のブロック(相手の名前と定型文を隠す、設定で解除)/ 部屋の名前にも端末側のフィルター。文言は 30 言語(エステルのレビュー) | Build 10 | 中(2〜3 日+訳) |
 | F2 | 2.3.10 / 3.1.1: 他の機種の名前・無い購入の案内 | iOS ではお知らせを出さない(または 1.0.0 の 1 項目)/ 購入の仕組みが無い時は「広告なしパス」の注記を出さない / ライセンスの見出しから機種名を外す | Build 10 | 小(数行、訳不要) |
 | F3 | 2.1 / 2.3: LOCAL が動かない | iOS では LOCAL のボタンを隠す(Android・Windows は変えない) | Build 10 | 小(数行) |
