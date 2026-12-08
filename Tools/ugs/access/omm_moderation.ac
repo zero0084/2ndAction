@@ -1,0 +1,13 @@
+{
+  "$schema": "https://ugs-config-schemas.unity3d.com/v1/project-access-policy.schema.json",
+  "Statements": [
+    {
+      "Sid": "deny-player-cloudsave-custom-reads",
+      "Action": ["Read"],
+      "Effect": "Deny",
+      "Principal": "Player",
+      "Resource": "urn:ugs:cloud-save:/v1/data/projects/*/custom/*",
+      "Version": "1.0.0"
+    }
+  ]
+}

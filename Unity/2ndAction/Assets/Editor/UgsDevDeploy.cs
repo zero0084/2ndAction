@@ -27,7 +27,7 @@ using UnityEngine;
 //    -batchmode -executeMethod UgsDevDeploy.BatchCheck|BatchDeploy|BatchVerifyPlayers
 //       -ugsDeployEnv <名前>(既定 development。production は拒否)  -ugsDeployConfirm <同じ名前>(配置の時だけ必須)
 //       -ugsDeployReport <path>(結果の書き出し先)  -ugsVerifyPlayers <path>(1行1つの PlayerId。サーバーに何が残っているかを読む)
-public static class UgsDevDeploy
+public static partial class UgsDevDeploy
 {
     const string Gateway = "https://services.unity.com/api";
     const string Production = "production";
@@ -94,7 +94,7 @@ public static class UgsDevDeploy
                 case "BatchVerifyPlayers": VerifyPlayers(); break;
                 case "BatchPurgeTestPlayers": PurgeTestPlayers(); break;
                 case "BatchDeployProduction": DeployProduction(); break;
-                default: L("unknown entry " + what); Finish(false); break;
+                default: if (!ModerationEntry(what)) { L("unknown entry " + what); Finish(false); } break;
             }
         }
         EditorApplication.update += Poll;
