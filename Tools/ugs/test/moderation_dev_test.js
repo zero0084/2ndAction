@@ -10,15 +10,20 @@
 const fs = require("fs");
 const path = require("path");
 const PROJECT = "8568059a-fddf-40c3-8e3f-53c041143997";
-const ENV = "development";
+// 2026-12-08: production の確認(マスター承認の後)だけ --env production --confirm OMM-PRODUCTION-SMOKE で動く。
+//  production では製品版と同じ値(buildKind release / env production)で送る。試験の記録は段 clean で必ず消す
+const argAt = k => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : undefined; };
+const ENV = argAt("--env") || "development";
+const PROD = ENV === "production";
+if (PROD && argAt("--confirm") !== "OMM-PRODUCTION-SMOKE") { console.log("refused: production needs --confirm OMM-PRODUCTION-SMOKE"); process.exit(2); }
+const BUILD_KIND = PROD ? "release" : "dev";
 const AUTH = "https://player-auth.services.api.unity.com/v1";
 const CC = `https://cloud-code.services.api.unity.com/v1/projects/${PROJECT}/scripts`;
 const LB = `https://leaderboards.services.api.unity.com/v1/projects/${PROJECT}/leaderboards`;
 const BOARD = "omm_best_wasteland_road";
-if (ENV === "production") throw new Error("never on production");
 
 const [phase, dir] = process.argv.slice(2);
-if (!phase || !dir) { console.log("usage: node moderation_dev_test.js a|hide|ban|words|clean <state dir>"); process.exit(2); }
+if (!phase || !dir || phase.startsWith("--") || dir.startsWith("--")) { console.log("usage: node moderation_dev_test.js a|hide|ban|words|back|clean <state dir> [--env production --confirm OMM-PRODUCTION-SMOKE]"); process.exit(2); }
 fs.mkdirSync(dir, { recursive: true });
 const statePath = path.join(dir, "state.json");
 let st = fs.existsSync(statePath) ? JSON.parse(fs.readFileSync(statePath, "utf8")) : {};
@@ -57,13 +62,13 @@ async function entry() {
   return { score: r.json.score, n: m ? m.n : undefined, c: m ? m.c : undefined };
 }
 async function submit(meters, name) {
-  const s = await call("omm_start_run", { run: { stageId: "wasteland_road", characterId: "swordsman", speedPercent: 100, appVersion: "qa-mod", buildKind: "dev", env: ENV } });
+  const s = await call("omm_start_run", { run: { stageId: "wasteland_road", characterId: "swordsman", speedPercent: 100, appVersion: "qa-mod", buildKind: BUILD_KIND, env: ENV } });
   if (s.status !== "ok") return { status: "start " + s.status, message: s.message };
   await sleep(1500);
   const now = Math.floor(Date.now() / 1000);
   const runId = require("crypto").randomBytes(16).toString("hex");
   return call("omm_submit_run", { run: { runId, stageId: "wasteland_road", characterId: "swordsman", meters, playSeconds: 60, sprintFrom: 0, usedAuto: false, usedSprint: false,
-    startedUtc: now - 70, committedUtc: now, appVersion: "qa-mod", name, partySize: 1, allies: "", buildKind: "dev", env: ENV, ticket: s.ticket, continuation: false } });
+    startedUtc: now - 70, committedUtc: now, appVersion: "qa-mod", name, partySize: 1, allies: "", buildKind: BUILD_KIND, env: ENV, ticket: s.ticket, continuation: false } });
 }
 const nextM = () => { st.n = (st.n || 0) + 1; save(); return 1000 + st.n * 10; };
 
@@ -111,6 +116,12 @@ const nextM = () => { st.n = (st.n || 0) + 1; save(); return 1000 + st.n * 10; }
     check(r.status === "accepted" && e && e.n === "", `a word added by the operator hides the name (${r.status}, n='${e && e.n}')`);
     r = await call("omm_set_name", { name: "QA Back" }); e = await entry();
     check(e && e.n === "QA Back", `after clear: a clean name shows again (n='${e && e.n}')`);
+  } else if (phase === "back") {
+    // production 用(追加の語は試さない): clear + 有効にした後、サインインでき、きれいな名前で記録が載る
+    const s = await signIn();
+    check(s.ok, `after enable: the account can sign in again (${s.status})`);
+    const r = await submit(nextM(), "QA Back"); const e = await entry();
+    check(r.status === "accepted" && e && e.n === "QA Back", `after clear: a new record with a clean name is shown (${r.status} ${r.message || ""}, n='${e && e.n}')`);
   } else if (phase === "clean") {
     if (!(await signIn()).ok) { console.log("cannot sign in (disabled?) — enable first"); process.exit(1); }
     const d = await call("omm_delete_player", {});

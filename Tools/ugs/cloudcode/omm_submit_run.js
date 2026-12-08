@@ -87,9 +87,9 @@ function nfBase(s) {
   try { t = t.normalize("NFKC"); } catch (e) { /* 正規化できない環境ではそのまま */ }
   t = t.toLowerCase();
   // ラテン文字の発音記号だけ外す(ひらがなの濁点 U+3099/309A は外さない)
-  try { t = t.normalize("NFKD").replace(/[̀-ͯ]/g, "").normalize("NFKC"); } catch (e) { }
+  try { t = t.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").normalize("NFKC"); } catch (e) { }
   // カタカナ → ひらがな
-  t = t.replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  t = t.replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
   return t;
 }
 function nfLeet(t) { return t.replace(/[0134578@$!]/g, c => LEET[c]); }
