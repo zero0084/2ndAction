@@ -28,8 +28,22 @@ public partial class NetAutoTest
         return false;
     }
 
+    float elimSeenRt = -1f; bool elimShotDone;
     void RulesTick(float runTime)
     {
+        // 2026-12-11: 脱落の板が出たら 1.5 秒後に1枚撮る(-netAutoShotDir がある時。通知・帯が重なっていないかの確認)
+        if (!elimShotDone && !string.IsNullOrEmpty(shotDir) && NetMatch.ElimOverlayShown)
+        {
+            if (elimSeenRt < 0f) elimSeenRt = Time.realtimeSinceStartup;
+            else if (Time.realtimeSinceStartup - elimSeenRt >= 1.5f)
+            {
+                elimShotDone = true;
+                Rect ep = NetMatch.LastElimPanelRect;
+                L($"[ELIMSHOT] panel=({ep.x:F0},{ep.y:F0},{ep.width:F0},{ep.height:F0}) toastNow='{ChallengeToast.NowId}' toastPending={ChallengeToast.Pending} bannersHeld={NetMatch.BannersHeldForElim}");
+                System.IO.Directory.CreateDirectory(shotDir);
+                ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(shotDir, $"elim_{role}_P{NetCombat.LocalPlayerNumber}_{Screen.width}x{Screen.height}.png"));
+            }
+        }
         if (!hudModeApplied && hudModeArg != "")
         {
             hudModeApplied = true;
@@ -42,7 +56,7 @@ public partial class NetAutoTest
         {
             resultShotDone = true;
             var gm = GameManager.Instance;
-            L($"[RESULTSHOT] gameOver={(gm != null && gm.IsGameOver)} versusPaid={(gm != null && gm.VersusPaySet)} total={(gm != null ? gm.VersusTotalMile : -1)} wallet={(gm != null ? gm.TotalOwnedMile : -1)}");
+            L($"[RESULTSHOT] toastNow='{ChallengeToast.NowId}' toastPending={ChallengeToast.Pending} heldForResult={ChallengeToast.HeldForResult} resultNoRoom={ChallengeToast.ResultNoRoom} gameOver={(gm != null && gm.IsGameOver)} versusPaid={(gm != null && gm.VersusPaySet)} total={(gm != null ? gm.VersusTotalMile : -1)} wallet={(gm != null ? gm.TotalOwnedMile : -1)}");
             System.IO.Directory.CreateDirectory(shotDir);
             ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(shotDir, $"result_{role}_P{NetCombat.LocalPlayerNumber}_{Screen.width}x{Screen.height}.png"));
         }

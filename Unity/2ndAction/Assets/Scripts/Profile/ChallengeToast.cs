@@ -9,11 +9,16 @@ public class ChallengeToast : MonoBehaviour
 {
     public static ChallengeToast Instance { get; private set; }
     public const float Seconds = 3f;
-    static readonly Queue<ChallengeDef> queue = new Queue<ChallengeDef>();
+    static readonly List<ChallengeDef> queue = new List<ChallengeDef>(); // 2026-12-11: 待たせた1件を先頭へ戻せるよう List(先頭から出す)
     ChallengeDef now; float t; bool shownInRun;
     public static int ShownCount { get; private set; }
     public static string NowId => Instance != null && Instance.now != null ? Instance.now.id : "";
     public static int Pending => queue.Count;
+    // 2026-12-11 初回アップデート: 結果画面/脱落の板が高くて上にも下にも入らない時は出さない(見出しの「VERSUS 2位 / 2人」等に重なっていた)。
+    //  出ている途中の1件も先頭へ戻し、結果画面を閉じてから最初から出す(報酬は達成した時に入っている。通知は見せるだけ)
+    static int resultNoRoomFrame = -10;
+    public static bool ResultNoRoom => Time.frameCount - resultNoRoomFrame <= 2;
+    public static int HeldForResult { get; private set; } // 確認用
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     static void Boot()
@@ -27,7 +32,7 @@ public class ChallengeToast : MonoBehaviour
         UnityEngine.SceneManagement.SceneManager.sceneLoaded += (s, m) => { if (Instance != null && Instance.now != null) Instance.t = Mathf.Min(Instance.t, 0.3f); };
     }
 
-    public static void Show(ChallengeDef d) { if (d != null) queue.Enqueue(d); }
+    public static void Show(ChallengeDef d) { if (d != null) queue.Add(d); }
     public static void ClearAll() { queue.Clear(); if (Instance != null) Instance.now = null; }
 
     void Update()
@@ -36,9 +41,9 @@ public class ChallengeToast : MonoBehaviour
         bool inRun = g != null && g.HasStarted;
         if (now != null && inRun != shownInRun) t = Mathf.Min(t, 0.3f); // ラン⇔ホームが切り替わったら今の1件はすぐ薄れて消える(シーンを読み直さない遷移の分)
         if (now != null) { t -= Time.unscaledDeltaTime; if (t <= 0f) now = null; }
-        if (now == null && queue.Count > 0 && !NetMatch.ElimOverlayShown) // 2026-12-11: マルチの脱落の板を出している間は待たせる(観戦にした・RESULT へ進んだら出す)
+        if (now == null && queue.Count > 0 && !NetMatch.ElimOverlayShown && !ResultNoRoom) // 2026-12-11: マルチの脱落の板を出している間・結果画面に場所が無い間は待たせる
         {
-            now = queue.Dequeue(); t = Seconds; ShownCount++; shownInRun = inRun;
+            now = queue[0]; queue.RemoveAt(0); t = Seconds; ShownCount++; shownInRun = inRun;
             var am = AudioManager.Instance;
             if (am != null) am.PlaySe(SeId.MasteryUp); // 短いチャイム
         }
@@ -46,24 +51,37 @@ public class ChallengeToast : MonoBehaviour
 
     void OnGUI()
     {
+        float ts = UiScalePref.Menu(Mathf.Clamp(Mathf.Min(Screen.width, Screen.height) / 720f, 0.8f, 2.6f));
+        float h = 76f * ts;
+        var gm = GameManager.Instance;
+        // 脱落の板(出ている途中で脱落した時)/ 結果画面の板。上にも下にも入らなければ出さずに待たせる(小さい画面で板の下の端に重なっていた)
+        Rect rr = NetMatch.ElimOverlayShown && NetMatch.LastElimPanelRect.height > 0f ? NetMatch.LastElimPanelRect
+                : gm != null && gm.IsGameOver && gm.LastResultPanelRect.height > 0f && !NetMatch.ElimOverlayShown ? gm.LastResultPanelRect : Rect.zero;
+        if (rr.height > 0f)
+        {
+            bool below = rr.yMax + 8f + h <= Screen.height - 4f, above = rr.y - h - 8f >= 4f;
+            if (!below && !above)
+            {
+                resultNoRoomFrame = Time.frameCount;
+                if (now != null) { queue.Insert(0, now); now = null; ShownCount--; HeldForResult++; } // 出ている途中の1件は先頭へ戻す(閉じてから最初から)
+            }
+        }
         if (now == null) return;
         GUI.depth = -2050; // 設定(-2000)より手前。ボタンは無いので入力は取らない
-        float ts = UiScalePref.Menu(Mathf.Clamp(Mathf.Min(Screen.width, Screen.height) / 720f, 0.8f, 2.6f));
         float a = Mathf.Clamp01(t / 0.3f) * Mathf.Clamp01((Seconds - t) / 0.2f);
         float slide = (1f - Mathf.Clamp01((Seconds - t) / 0.2f)) * -12f * ts;
-        float w = Mathf.Min(560f * ts, Screen.width - 16f), h = 76f * ts;
+        float w = Mathf.Min(560f * ts, Screen.width - 16f);
         float y = 150f * ts;
-        var gm = GameManager.Instance;
         if (gm != null && gm.HasStarted && !gm.IsGameOver && !TextFit.Legacy) y = Mathf.Max(y, GameManager.NoticeTopPx + 54f * ts); // HUD とお知らせの帯の下
         if (NetMatch.ElimOverlayShown && NetMatch.LastElimPanelRect.height > 0f)
         {
             Rect ep = NetMatch.LastElimPanelRect; // 2026-12-11: 出ている途中で脱落した時は、脱落の板の上(入らなければ下)
-            y = ep.y - h - 8f >= 4f ? ep.y - h - 8f : Mathf.Min(Screen.height - h - 4f, ep.yMax + 8f);
+            y = ep.y - h - 8f >= 4f ? ep.y - h - 8f : ep.yMax + 8f; // どちらにも入らない時は上で待たせている
         }
         else if (gm != null && gm.IsGameOver && gm.LastResultPanelRect.height > 0f)
         {
             Rect rp = gm.LastResultPanelRect; // 結果画面: 板の下(入らなければ上)
-            y = rp.yMax + 8f + h <= Screen.height - 4f ? rp.yMax + 8f : Mathf.Max(4f, rp.y - h - 8f);
+            y = rp.yMax + 8f + h <= Screen.height - 4f ? rp.yMax + 8f : rp.y - h - 8f;
         }
         var r = new Rect(Screen.width * 0.5f - w * 0.5f, y + slide, w, h);
         Color keep = GUI.color;

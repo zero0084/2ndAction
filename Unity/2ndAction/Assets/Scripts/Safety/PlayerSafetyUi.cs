@@ -133,7 +133,8 @@ public class PlayerSafetyUi : MonoBehaviour
                     else if (UiKit.Button(new Rect(x + bw + gap, y, bw, bh), LocSafety.T(LocSafety.Block), 20f, false, true, !string.IsNullOrEmpty(target.key))) state = State.BlockConfirm;
                     y += bh + 16f;
                     float th = body.CalcHeight(new GUIContent(LocSafety.T(LocSafety.BlockedNote)), full);
-                    GUI.Label(new Rect(x, y, full, th), LocSafety.T(LocSafety.BlockedNote), Body(14f, UiTheme.TextSub));
+                    var bn = Body(14f, UiTheme.TextSub);
+                    GUI.Label(new Rect(x, y, full, th), LocGUI.RtlFix(LocSafety.T(LocSafety.BlockedNote), full, bn), bn); // 右から左の言語は描く幅で行を分けてから並べ替える
                     if (UiKit.Button(new Rect(p.center.x - 110f, p.yMax - bh - 16f, 220f, bh), Loc.Auto("閉じる"), 19f)) Close();
                     break;
                 }
@@ -142,7 +143,8 @@ public class PlayerSafetyUi : MonoBehaviour
                 {
                     string msg = state == State.ReportConfirm ? LocSafety.T(LocSafety.ReportConfirm) : mailFailed ? LocSafety.T(LocSafety.MailFailed) : LocSafety.T(LocSafety.ReportDone);
                     float th = body.CalcHeight(new GUIContent(msg), full);
-                    GUI.Label(new Rect(x, y, full, th), msg, mailFailed ? Body(16f, UiTheme.Danger) : body);
+                    var ms = mailFailed ? Body(16f, UiTheme.Danger) : body;
+                    GUI.Label(new Rect(x, y, full, th), LocGUI.RtlFix(msg, full, ms), ms);
                     y += th + 10f;
                     if (state == State.ReportSent) // メールアプリが無い端末では開いたかどうか分からないので、アドレスはいつも出す
                     {
@@ -167,7 +169,7 @@ public class PlayerSafetyUi : MonoBehaviour
                 {
                     string msg = LocSafety.T(LocSafety.BlockConfirm);
                     float th = body.CalcHeight(new GUIContent(msg), full);
-                    GUI.Label(new Rect(x, y, full, th), msg, body);
+                    GUI.Label(new Rect(x, y, full, th), LocGUI.RtlFix(msg, full, body), body);
                     float by = p.yMax - bh - 16f, bw = (full - gap) * 0.5f;
                     if (UiKit.Button(new Rect(x, by, bw, bh), LocSafety.T(LocSafety.Block), 20f, true)) { PlayerBlockList.Block(target.key, target.where, target.name); state = State.Menu; }
                     if (UiKit.Button(new Rect(x + bw + gap, by, bw, bh), Loc.Auto("キャンセル"), 19f)) state = State.Menu;
@@ -216,7 +218,7 @@ public class PlayerSafetyUi : MonoBehaviour
         string note = LocSafety.T(LocSafety.BlockedNote);
         var ns = Body(14f, UiTheme.TextSub);
         float nh = ns.CalcHeight(new GUIContent(note), full);
-        GUI.Label(new Rect(x, y, full, nh), note, ns);
+        GUI.Label(new Rect(x, y, full, nh), LocGUI.RtlFix(note, full, ns), ns);
         y += nh + 10f;
         var all = PlayerBlockList.All;
         var view = new Rect(x, y, full, p.yMax - 16f - y);

@@ -138,6 +138,9 @@ public partial class NetMatch
         bool self = pn == NetCombat.LocalPlayerNumber;
         string text = self ? (Loc.Ready(ReaperOutSelfKey) ? Loc.T(ReaperOutSelfKey) : "Defeated by the Reaper - no revive")
                            : (Loc.Ready(ReaperOutOtherKey) ? Loc.F(ReaperOutOtherKey, NetPlayer.TagOf(pn)) : $"{NetPlayer.TagOf(pn)}: defeated by the Reaper - no revive");
+        // 2026-12-11 初回アップデート: VERSUS の本人は脱落の板が理由(死神に捕まり脱落)を出すので帯は出さない(小さい画面で板の順位に重なっていた。
+        //  「復活できません」も VERSUS には当てはまらない)。CO-OP・ほかの人の分は今までどおり
+        if (self && Mode == MultiplayerGameMode.Versus && !LegacyVersusRules) { Log($"REAPER OUT P{pn} (self, VERSUS: the elimination panel shows it)"); return; }
         Log($"REAPER OUT P{pn} (no revive) shown on this device{(self ? " (self)" : "")}");
         NetDebugUI.Toast(text);
     }

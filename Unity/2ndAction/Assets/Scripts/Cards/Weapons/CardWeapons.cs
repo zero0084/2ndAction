@@ -319,8 +319,12 @@ public class CardWeapons : MonoBehaviour
             case "arcane_lantern":
                 {
                     Vector3 lamp = pc.transform.position + new Vector3(facing * 0.3f, 2.0f, 0f);
-                    if (Fe(id)) { float k = NewCards.LanternPower(lv) * 0.75f; Homing(id, lamp, new Vector2(facing, 0.7f), k, target, Art.Orb, new Color(0.7f, 0.6f, 1f), true); Homing(id, lamp, new Vector2(facing, -0.3f), k, target, Art.Orb, new Color(0.7f, 0.6f, 1f), true); }
-                    else Homing(id, lamp, new Vector2(facing, 0.5f), NewCards.LanternPower(lv), target, Art.Orb, new Color(0.7f, 0.6f, 1f), true);
+                    // 2026-12-11 初回アップデート(依頼J の未解決): 狙う敵へ向けて撃つ。前は斜め上へ撃っていたので、
+                    //  曲がれる半径(15m/s・300度/秒 ≒ 2.9m)より近い敵の周りを回って当たらなかった(1.6m で命中 0 / 6m では当たる)
+                    Vector2 aim = new Vector2(facing, 0.5f);
+                    if (target != null) { Vector2 to = (Vector2)(CardProcs.CenterOf(target) - lamp); if (to.sqrMagnitude > 0.01f) aim = to.normalized; }
+                    if (Fe(id)) { float k = NewCards.LanternPower(lv) * 0.75f; Homing(id, lamp, Quaternion.Euler(0f, 0f, 20f) * aim, k, target, Art.Orb, new Color(0.7f, 0.6f, 1f), true); Homing(id, lamp, Quaternion.Euler(0f, 0f, -20f) * aim, k, target, Art.Orb, new Color(0.7f, 0.6f, 1f), true); }
+                    else Homing(id, lamp, aim, NewCards.LanternPower(lv), target, Art.Orb, new Color(0.7f, 0.6f, 1f), true);
                     break;
                 }
             case "sword_array":

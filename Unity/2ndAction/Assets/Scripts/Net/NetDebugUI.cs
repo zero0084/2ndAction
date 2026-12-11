@@ -34,6 +34,7 @@ public class NetDebugUI : MonoBehaviour
 
     bool BannerVisible => NetSession.Instance != null && NetSession.Instance.ConnectionLostPending;
 
+    public static int ToastsHiddenForElim { get; private set; } // 確認用(描かなかったフレームの数)
     public static void Toast(string text)
     {
         if (instance == null) return;
@@ -137,8 +138,21 @@ public class NetDebugUI : MonoBehaviour
                 else if (bottom + 62f <= h) r = new Rect((w - tw) * 0.5f, bottom + 6f, tw, 56f);
                 else r = new Rect((w - tw) * 0.5f, bottom - 210f, tw, 56f); // 横画面など上下に余白が無い: 下のボタンの上の空いた所
             }
-            GUI.Box(r, "");
-            LocGUI.Label(r, toastText, bannerStyle);
+            // 2026-12-11 初回アップデート: マルチの脱落の板が出ている間は板の上(入らなければ下)。どちらにも入らなければ出さない(板の順位に重なっていた)
+            bool draw = true;
+            if (NetMatch.ElimOverlayShown && NetMatch.LastElimPanelRect.height > 0f && s > 0f)
+            {
+                Rect ep = NetMatch.LastElimPanelRect; float py0 = ep.y / s, py1 = ep.yMax / s;
+                float tw = Mathf.Min(520f, w - 24f);
+                if (py0 - 62f >= safeTop + 4f) r = new Rect((w - tw) * 0.5f, py0 - 62f, tw, 56f);
+                else if (py1 + 62f <= h) r = new Rect((w - tw) * 0.5f, py1 + 6f, tw, 56f);
+                else { draw = false; ToastsHiddenForElim++; }
+            }
+            if (draw)
+            {
+                GUI.Box(r, "");
+                LocGUI.Label(r, toastText, bannerStyle);
+            }
         }
 
         GUI.matrix = prevMatrix;

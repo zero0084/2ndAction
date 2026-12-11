@@ -34,6 +34,8 @@ public partial class NetMatch
         return r.Distance;
     }
 
+    static int EscapedRank(NetMatch m, int pn) { var r = Get(pn); return r != null && r.State == PState.Escaped ? 0 : 1; }
+
     public static RankInfo ComputeRank()
     {
         var ri = new RankInfo();
@@ -46,21 +48,37 @@ public partial class NetMatch
         if (m.ldClearApplied && (LastDungeonFlow.Instance == null || LastDungeonFlow.Instance.Current != LastDungeonFlow.State.Beyond)) return ri;
         bool vs = Mode == MultiplayerGameMode.Versus;
         if (!vs && me.State != PState.Alive && me.State != PState.Down) return ri; // CO-OP: 自分の走行が終わった
+        // 2026-12-11 初回アップデート: VERSUS(新しい決まり = B 案)は脱落の板/RESULT と同じ数え方にする(前は距離の順・切断した人を数えず、
+        //  脱落の板の「3位 / 4人」の後ろで HUD が「3位 / 3人」だった)。脱落した後は決まった順位、走っている間は
+        //  「残っている人(脱出 → 生存/DOWN、距離の順)」の中の位置。人数は始めた全員(切断した人も)。勝敗・報酬は変えない(表示だけ)
+        bool vsB = vs && !LegacyVersusRules;
+        if (vsB && me.State == PState.Eliminated && m.EarlyPay != null)
+        {
+            ri.Valid = true; ri.Versus = true; ri.Pos = m.EarlyPay.Rank; ri.N = m.EarlyPay.Players;
+            ri.Text = Loc.Ready(RankVersusKey) ? Loc.F(RankVersusKey, ri.Pos, ri.N) : $"#{ri.Pos} / {ri.N}";
+            LastRankText = ri.Text;
+            return ri;
+        }
         rankTmp.Clear();
         double frontV = double.MinValue; int frontPn = 0; double myV = 0;
         foreach (var r in m.recs.Values)
         {
             if (r.State == PState.Out) continue;
             if (!vs && r.State != PState.Alive && r.State != PState.Down) continue;
+            if (vsB && r.State == PState.Eliminated && r.Pn != local) continue; // 脱落した人は残っている人より下(数には入る)
             // 走り終えた人(脱落/脱出)は確定した距離。DOWN の人はその場に止まっているので今の位置(= 倒れた位置。表の DownDistance より新しい)
             double v = r.State == PState.Eliminated || r.State == PState.Escaped ? r.FinalDistance : LivePos(r, local);
             rankTmp.Add(new KeyValuePair<int, double>(r.Pn, v));
             if (r.Pn == local) myV = v;
             if (r.State == PState.Alive && (v > frontV || (v == frontV && r.Pn < frontPn))) { frontV = v; frontPn = r.Pn; }
         }
-        rankTmp.Sort((a, b) => a.Value != b.Value ? b.Value.CompareTo(a.Value) : a.Key.CompareTo(b.Key));
+        rankTmp.Sort((a, b) =>
+        {
+            if (vsB) { int ea = EscapedRank(m, a.Key), eb = EscapedRank(m, b.Key); if (ea != eb) return ea.CompareTo(eb); } // 脱出した人が上
+            return a.Value != b.Value ? b.Value.CompareTo(a.Value) : a.Key.CompareTo(b.Key);
+        });
         for (int i = 0; i < rankTmp.Count; i++) if (rankTmp[i].Key == local) ri.Pos = i + 1;
-        ri.N = rankTmp.Count;
+        ri.N = vsB ? m.recs.Count : rankTmp.Count;
         if (ri.Pos <= 0) return ri;
         ri.Valid = true; ri.Versus = vs;
         ri.Running = me.State == PState.Alive || me.State == PState.Down;

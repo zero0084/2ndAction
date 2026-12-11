@@ -30,8 +30,29 @@ public partial class NetAutoTest
     {
         if (a == "-netAutoChatRounds") { int.TryParse(next, out chatRounds); return true; }
         if (a == "-netAutoChat") { chatTest = true; return true; }
+        if (a == "-netAutoChatBlock") { chatBlock = true; return true; } // 2026-12-11: JOIN が部屋の確認の途中でほかの人をブロック → 名前と定型メッセージが出ないこと
         if (a == "-netAutoChatLang") { chatLang = next; return true; }
         return false;
+    }
+
+    bool chatBlock; int chatBlockedN;
+    void ChatBlockOthers()
+    {
+        var where = NetSession.Connection == ConnectionType.Online ? PlayerBlockList.Where.Online : PlayerBlockList.Where.Local;
+        foreach (var p in NetPlayer.All)
+        {
+            if (p == null || p == NetPlayer.Local) continue;
+            string key = PlayerBlockList.KeyFor(p.ParticipantKey.Value.ToString(), p.RawCodename);
+            PlayerBlockList.Block(key, where, p.RawCodename);
+            chatBlockedN++;
+            L($"QCHAT BLOCK P{p.PlayerNumber} key={key.Substring(0, System.Math.Min(10, key.Length))}… raw='{p.RawCodename}' shown='{p.DisplayName}' tag='{p.Tag}' blocked={p.IsBlockedHere}");
+        }
+    }
+    string ChatBlockState()
+    {
+        var sb = new System.Text.StringBuilder();
+        foreach (var p in NetPlayer.All) if (p != null && p != NetPlayer.Local) sb.Append($" P{p.PlayerNumber}:blocked={p.IsBlockedHere}:shown='{p.DisplayName}'");
+        return sb.ToString();
     }
 
     int chatMeSeen;
@@ -100,7 +121,11 @@ public partial class NetAutoTest
             if (chatRound == 1)
             {
                 if (host) { if (ChatAt(r + "a", t, 1.0f)) ChatSend(1, "lobby"); if (ChatAt(r + "b", t, 3.2f)) ChatSend(4, "lobby"); }
-                else { if (ChatAt(r + "a", t, 2.1f)) ChatSend(2, "lobby"); if (ChatAt(r + "b", t, 4.3f)) ChatSend(5, "lobby"); }
+                else
+                {
+                    if (ChatAt(r + "a", t, 2.1f)) ChatSend(2, "lobby"); if (ChatAt(r + "b", t, 4.3f)) ChatSend(5, "lobby");
+                    if (chatBlock && ChatAt(r + "block", t, 2.6f)) ChatBlockOthers(); // HOST の 1 通目(1.0 秒)は見えて、2 通目(3.2 秒)から出ない
+                }
                 if (ChatAt(r + "shot", t, 4.8f)) ChatShot("lobby1");
             }
             else if (chatRound == 2)
@@ -147,6 +172,7 @@ public partial class NetAutoTest
     void ChatSummary()
     {
         if (!chatTest) return;
+        if (chatBlock) L($"QCHAT BLOCKSUMMARY role={role} blockedPlayers={chatBlockedN} hiddenMessages={QuickChat.BlockedHidden} listCount={PlayerBlockList.Count}{ChatBlockState()}");
         int meNow = ChatMe; L($"QCHAT SUMMARY role={role} me=P{(meNow > 0 ? meNow : chatMeSeen)} lang={Loc.Current} sent=[{string.Join(" ", chatSent)}] recv=[{string.Join(" ", chatRecv)}] ownShows={chatOwnShows} sendOk={chatSendOk} burstRefused={chatBurstRefused} rawSent={chatRawSent} spamDropped={QuickChat.DroppedBySpamGuard} badText={chatBadText} runChecks={chatRunChecks} runStalls={chatRunStalls} rounds={chatRound}");
     }
 }
