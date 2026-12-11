@@ -126,3 +126,21 @@
 | 画面の確認(PC) | -qaSafety を 8 言語(ja/en/ar/de/th/zh-Hans/my/ru)で: ALL CHECKS PASSED・例外 0。ブロックの一覧・「…」の小窓・通報の後の画面ははみ出し無し。お知らせ 469 を en(Android)/ja(iOS の見せ方)/ar で -qaTitleNotes: ALL CHECKS PASSED |
 | 回帰(PC、Tools/qa/regress.sh 全部) | 31 件中 27 件合格(保存・引き継ぎ・広告/購入の模擬・ログイン特典・CONTINUE・縦画面・RESULT・リトライ・ボス・停止戦・報酬・20km 通し・fps など)。失敗の4つ: 引き継ぎ tr4/5/7/8 → 試験の入れ方の問題(上)、直して再実行で合格(tr8 の「端末のランキングの送信待ちが残る」は tr8 が別の新しい保存で始まるので当てはまらない → B の保存の段階だけで確認するよう直した。再ビルド後の確認は次の段)/ rank_cont → 再実行で合格(1回目は初めての脱出の案内で 30 秒に間に合わなかった)/ records(ランキングの模擬)8 件 → 10-27 に「テスト用データのランは production だけ除外」へ変えた後に試験が古いまま(この更新はランキングの送信を変えていない。コードネームの部分 N は合格)。**どれもこの更新の不具合ではない** |
 | 製品版のコンパイル | ReleaseCompileCheck.RunAll: windows/android/ios OK |
+
+## 第5段(2026-12-11 夕・マスターの方針: 12/12 の初回公開の直後に 469 をできるだけ早く審査へ)
+まとめは [RELEASE_469.md](RELEASE_469.md)(版・確認・検証の結果・リスク・混在する期間の案内・マスターに行ってもらう事)。
+
+| 区分 | 内容 |
+|---|---|
+| お知らせ 469 | 日付を 2026/12/12 に。日付は表示だけ(版の日付。配るのが遅れても直さなくてよい) |
+| iOS | `IosVersion` を Version 1.0.1 / Build 10 に。初回公開用にブランチ `release/ios-1.0.0`(= 44497cdd、Build 9)を作って push。IosReleaseAudit の 1.0.0 決め打ちをやめた |
+| Android | `build_closedtest.ps1 -Production -Check`(パスワード不要)ですべて OK。versionCode 469(ProjectSettings は 468 のまま、スクリプトが +1)。468 の AAB は触らない |
+| 試験の直し | ランキング(records)を今の仕様へ(テスト用データは production だけ除外・受付の無い記録は送らない)/ 引き継ぎ tr8 / rank_cont(初めての脱出の説明と押したままの競合) |
+| 試験の入口 | `-netAutoHostOutMany 秒:番号,番号`(開発版だけ。HOST が同じフレームで脱落させる) |
+| ストアの文 | ja/en で確定。App Store 用の全文(iOS の LOCAL PLAY の行つき)を STORE_TEXT.md に |
+
+### 結果(自動試験 / PC の複数クライアント / 実機)
+- 自動試験: 回帰 31 件中 29 件 PASS → rank_cont は試験を直して PASS、halt は 468 からある揺れ(ボスのコードは変更なし)。引き継ぎ tr1〜tr8・records・カード 3 種 PASS。製品版のコンパイル windows/android/ios OK
+- PC の複数クライアント: 同じフレームの脱落(4 人)・全員同時の脱落(2 人)・WORLD EFFECT とマルチの画面の縦横 PASS(例外 0)
+- 実機: **すべて未確認**(468 → 469 の上書き更新、Build 9 → 10、Android ↔ iPhone の混在、通報のメール、本番広告・課金、ノッチ)
+- 気づき: 全員同時の脱落の試験で、JOIN の試験のプロセスが結果を書いた後もホームに残り、スクリプトの時間切れで終了した(試験の道具の終わり方。結果・保存は書かれていた)

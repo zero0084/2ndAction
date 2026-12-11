@@ -21,8 +21,9 @@ using UnityEngine;
 //  ・iPad にも出す時は IPhoneOnly を false にする(その時は 13 インチ iPad のスクリーンショットが必須)。
 public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithReport
 {
-    public const string MarketingVersion = "1.0.0";
-    public const string BuildNumber = "9"; // 2026-12-05 夜 マスター依頼: ATT を足した公開用の版は Build 9(8 = iPhone 専用・本番広告の Cloud #6、ATT 無しのため提出しない。7 は 11-22 の広告入りの版)
+    // 2026-12-11(マスター依頼): 初回アップデートは Version 1.0.1 / Build 10。初回公開の 1.0.0 / Build 9 はタグ release/ios-build9(44497cdd)とブランチ release/ios-1.0.0 から作る
+    public const string MarketingVersion = "1.0.1";
+    public const string BuildNumber = "10"; // 旧: "9" 2026-12-05 夜 マスター依頼: ATT を足した公開用の版は Build 9(8 = iPhone 専用・本番広告の Cloud #6、ATT 無しのため提出しない。7 は 11-22 の広告入りの版)
     public const bool IPhoneOnly = true;   // 2026-12-05: 公開は iPhone 専用
     // Apple の決まり: 1〜3 個の 0 以上の整数を点でつないだ物
     static readonly Regex Valid = new Regex(@"^\d+(\.\d+){0,2}$");

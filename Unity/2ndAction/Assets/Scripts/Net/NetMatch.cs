@@ -814,6 +814,30 @@ public partial class NetMatch : MonoBehaviour
         else SendToHost(w => w.WriteValueSafe(ReqDebugForceOut));
     }
 
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    // 2026-12-11 初回アップデートの試験(開発版だけ): HOST が同じフレームで複数の人を脱落させる(「同じ瞬間の脱落は距離の順」「全員同時は WIN なし」の確認)。
+    //  各端末からの要求では同じフレームにそろわないため HOST で行う。遠くの人へは死神の捕捉と同じ形(SendHitResult)で知らせる
+    public static int DebugHostForceOutMany(int[] pns)
+    {
+        if (Instance == null || !Active || !NetCombat.Authority || pns == null) return 0;
+        int n = 0;
+        foreach (int pn in pns)
+        {
+            Rec rec = Get(pn);
+            if (rec == null || rec.State != PState.Alive) continue;
+            if (pn == NetCombat.LocalPlayerNumber) { Instance.HostDebugForceOut(rec); n++; continue; }
+            Instance.Log($"P{rec.Pn} debug FORCE OUT (host, same frame)");
+            rec.Hp = 0;
+            Instance.SendHitResult(rec, -1, true, false, 1f, 0f, "DebugForceOutMany");
+            Instance.OnPlayerHpZero(rec, "DebugForceOutMany");
+            n++;
+        }
+        Instance.dirty = true;
+        Instance.SendTable();
+        return n;
+    }
+#endif
+
     void HostDebugForceOut(Rec rec)
     {
         if (rec == null || rec.State != PState.Alive) return;

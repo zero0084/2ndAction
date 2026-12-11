@@ -1,5 +1,7 @@
 # 初回アップデートのビルドの準備(2026-12-11)
 
+> **2026-12-11 夕の更新(マスターの方針: 12/12 の初回公開の直後に 469 をできるだけ早く審査へ):** 今の状態と、出す時の確認・リスク・混在する期間の案内は [RELEASE_469.md](RELEASE_469.md)。下の 4 の表は今の状態に直した。
+
 **Google Play へのアップロード・App Store への提出・公開の操作・UGS production の変更はしていない(マスターの最終承認の後)。鍵・パスワードはここにも Git にも書かない。**
 
 ## 1. 初回公開用と更新用の分け方
@@ -7,12 +9,12 @@
 | | 初回公開(12/12) | 更新(この作業) |
 |---|---|---|
 | Android | AAB 468 = タグ `release/android-v468`(89e700b0)。`Builds/Production/OneMoreMile_v468.*` は触らない | AAB 469(main)。出力は `OneMoreMile_v469.*` で 468 を上書きしない |
-| iOS | Build 9 = タグ `release/ios-build9`(44497cdd) | Build 10(main) |
+| iOS | Version 1.0.0 / Build 9 = タグ `release/ios-build9`(44497cdd)= **ブランチ `release/ios-1.0.0`**(同じ所。Unity Cloud の初回公開用の設定はこれへ向ける) | **Version 1.0.1 / Build 10**(main の `IosVersion.cs`) |
 | 通信の版 | OMM-NET-25 | OMM-NET-26 |
 
 - 初回公開のビルドを作り直す必要が出たら、main ではなく上のタグから作る(main には更新の変更が入っている)。
 - **Unity Cloud(iOS)の確認が要る:** App Store 用のビルドの設定が `main` を追っている場合、次にビルドを回すと更新の中身の Build になる。
-  初回公開の Build 9 を作り直す可能性がある間は、App Store 用の設定をタグ/専用のブランチ(例 `release/1.0`)に向けるか、更新用の設定を別に作る。マスターの画面で確認してほしい。
+  初回公開の Build 9 を作り直す可能性がある間は、App Store 用の設定をブランチ `release/ios-1.0.0`(2026-12-11 に作って push 済み。中身は Build 9 と同じ 44497cdd)に向け、更新用の設定(main)を別に作る。マスターの画面で行ってほしい。
 
 ## 2. 版の対応表(マルチの互換)
 
@@ -35,11 +37,11 @@
 ## 4. ビルドの前の確認(残り)
 | 項目 | 状態 |
 |---|---|
-| 新しい文 27 件(ID 11470〜11496)の 29 言語の訳 | **エステルの確認待ち**。入るまで製品版のビルドは止まる(ReleaseBuildGuard。今回から iOS の製品版も止まる) |
-| お知らせ 469 の日付 | 仮(`2026/12/--`)。配る日に直す。仮のままだと製品版のビルドが止まる |
+| 新しい文 27 件(ID 11470〜11496)の 29 言語の訳 | **済み**(エステルの確認の後に反映。訳待ち 0) |
+| お知らせ 469 の日付 | **2026/12/12**(表示だけ。配るのが遅れても直さなくてよい。RELEASE_469.md の 1) |
 | 製品版のコンパイル | `ReleaseCompileCheck.RunAll`(Windows・Android の AdMob/課金入り・iOS)OK |
-| Android versionCode | 469(手元の記録では 468 が最大。Play Console の最大値は画面で確認してほしい) |
-| iOS Build | 10(Version 1.0.0 のまま or 1.0.1 にするかはマスターの判断。App Store は版を上げなくても Build を上げれば出せるが、審査中の 1.0.0 と別の版にする方が分かりやすい) |
+| Android versionCode | 469。事前確認(`-Check`)ですべて OK(ProjectSettings は 468 のまま = スクリプトが +1 して 469 で作る。468 の AAB は上書きしない) |
+| iOS | **Version 1.0.1 / Build 10**(マスターの方針)。IosReleaseAudit の版の確認も 1.0.0 決め打ちをやめた |
 | Build 9 の審査 | 最終の回答を送った状態(Docs/Release_2026-12-08)。今の状態は App Store Connect の画面で確認が要る。**審査が終わるまで Build 10 は出さない** |
 
 ## 5. ビルドの手順(承認の後、マスターが行う)
@@ -53,7 +55,7 @@ powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystor
 ```powershell
 powershell -ExecutionPolicy Bypass -File Tools\ads\verify_closedtest.ps1 -VersionCode 469 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Dir "Unity\2ndAction\Builds\Production" -Prefix OneMoreMile_v
 ```
-iOS は Unity Cloud の App Store 用の設定で main(更新用)をビルド。ログで `[IosAdsVerify] OK: production ads` と、ReleaseBuildGuard で止まっていないことを確かめる。
+iOS は Unity Cloud の更新用の設定(main)でビルド。ログで `BuildIOS: version 1.0.1 buildNumber 10` を確かめる。ログで `[IosAdsVerify] OK: production ads` と、ReleaseBuildGuard で止まっていないことを確かめる。
 
 ## 6. 戻す方針(問題が出た時)
 | 状況 | 対応 |

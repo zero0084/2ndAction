@@ -26,8 +26,10 @@ public class PatchNotesUi : MonoBehaviour
         //  番号は本番用の AAB の versionCode と同じにする(BuildAndroid.BuildProduction が違うと止める)
         // 2026-11-19: クローズドテストへ上げる AAB(458)の版。広告なしパスの購入・ログイン特典・クレジット。456/457 は配っていない確認用
         // 2026-12-05: Google Play の正式公開の版(468)。459〜467 は配っていない確認用の版(Play の最後は 458)。文はエステルの確認済み
-        // 2026-12-11 初回アップデート(マルチプレイ改善)。日付は配る日が決まったら直す。文はエステルの確認待ち(LocPendingReview → 製品版のビルドは訳が入るまで止まる)
-        new Note { code = 469, date = "2026/12/--", changes = new[] {
+        // 2026-12-11 初回アップデート(マルチプレイ改善)。日付は 12/12 の初回公開の直後に出す予定の日(マスター指示 2026-12-11)。
+        //  日付は表示だけで、何とも比べない。468 も仕上げた日(12/05)で、公開(12/12)と違う。配るのが遅れても版の日付として出す(直す必要は無い)。
+        //  旧コメント: 日付は配る日が決まったら直す。文はエステルの確認待ち(LocPendingReview → 製品版のビルドは訳が入るまで止まる)
+        new Note { code = 469, date = "2026/12/12", changes = new[] {
             LocNotes.N469a, LocNotes.N469b, LocNotes.N469c, LocNotes.N469d, LocNotes.N469e, LocNotes.N469f, LocNotes.N469g, LocNotes.N469h } },
         new Note { code = 468, date = "2026/12/05", changes = new[] {
             LocNotes.N468a, LocNotes.N468b, LocNotes.N468c, LocNotes.N468d, LocNotes.N468e, LocNotes.N468f, LocNotes.N468g, LocNotes.N468h, LocNotes.N468i } },

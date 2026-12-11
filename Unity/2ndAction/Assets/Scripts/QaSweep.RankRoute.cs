@@ -70,6 +70,9 @@ public partial class QaSweep
             L($"[rr] ran {gm.MaxDistance:F0}m in {w:F0}s; ledger run={(run != null ? run.runId.Substring(0, 8) : "-")} debug={run?.debugUsed} '{run?.debugWhat}' official={run?.officialStage} test={run?.testProfile} multi={run?.multiplayer} support={run?.Support}");
             Check(!gm.IsGameOver, "run: the run is still going (not a game over)");
             if (gm.IsGameOver) yield break;
+            // 2026-12-11: 初めての脱出の説明(FirstRunGuide)が押したままの間に出ると、閉じた後は「一度離す」まで脱出しない(誤操作の防止)→ 試験が 30 秒待って失敗していた。
+            //  この試験はランキングの経路を見る物なので、説明は出した扱いにしてから押す(説明そのものは別の試験)
+            TutorialProgress.MarkEscapeGuideShown();
             SetPrivate(gm, "escapeUnlocked", true);
             PlayerController.QaEscapeHold = true; // 長押しの脱出(本物の入力の経路: TryConfirmEscape("hold") → 着地 → FinishRun)
             w = 0f; while (!gm.IsGameOver && w < 30f) { yield return null; w += Time.unscaledDeltaTime; }

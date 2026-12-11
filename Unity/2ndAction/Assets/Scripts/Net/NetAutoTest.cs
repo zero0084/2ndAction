@@ -81,6 +81,7 @@ public partial class NetAutoTest : MonoBehaviour
 
     // 2026-09-28: 開始同期 / カード選択中は本人だけ停止 / 結果の優先 の検証
     float forceOutAt = -1f; bool forceOutDone;
+    float hostOutManyAt = -1f; int[] hostOutManyPns; bool hostOutManyDone; // 2026-12-11: -netAutoHostOutMany "秒:1,2"(HOST が同じフレームで脱落させる)
     float queueAt = -1f; bool queueDone;
     float lateChoiceAt = -1f; bool lateChoiceDone; float lateChoiceCheckAt = -1f;
     // 開始前(GO!まで)の確認
@@ -398,6 +399,7 @@ public partial class NetAutoTest : MonoBehaviour
             else if (a == "-netAutoStartHp") { int.TryParse(next, out startHp); damageTest = true; }
             else if (a == "-netAutoCards") cardsArg = next;
             else if (a == "-netAutoForceOutAt") float.TryParse(next, out forceOutAt);
+            else if (a == "-netAutoHostOutMany") { var hp = next.Split(':'); if (hp.Length == 2 && float.TryParse(hp[0], out hostOutManyAt)) hostOutManyPns = System.Array.ConvertAll(hp[1].Split(','), int.Parse); }
             else if (a == "-netAutoQueueAt") float.TryParse(next, out queueAt);
             else if (a == "-netAutoLateChoiceAt") float.TryParse(next, out lateChoiceAt);
             else if (a == "-netAutoEncDist") float.TryParse(next, out encDist);
@@ -856,6 +858,12 @@ public partial class NetAutoTest : MonoBehaviour
         int local = NetCombat.LocalPlayerNumber;
         var me = NetMatch.Get(local);
         PlayerController pc = PlayerController.Instance;
+        if (hostOutManyAt >= 0f && !hostOutManyDone && runTime >= hostOutManyAt && NetCombat.Authority)
+        {
+            hostOutManyDone = true;
+            int n = NetMatch.DebugHostForceOutMany(hostOutManyPns);
+            L($"HOST FORCE OUT MANY (same frame) [{string.Join(",", hostOutManyPns)}] -> {n}");
+        }
         if (forceOutAt >= 0f && !forceOutDone && runTime >= forceOutAt)
         {
             forceOutDone = true;

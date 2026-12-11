@@ -37,7 +37,7 @@ public static class IosReleaseAudit
 
         // ---- 設定
         Row("設定", "Bundle ID", PlayerSettings.GetApplicationIdentifier(nt) == IosVersionCheck.ExpectedBundleId ? "OK" : "NG", PlayerSettings.GetApplicationIdentifier(nt));
-        Row("設定", "Version / Build(IosVersion。ビルドの間だけ差し替え)", IosVersion.MarketingVersion == "1.0.0" && IosVersion.IsValid(IosVersion.BuildNumber) ? "OK" : "NG", $"{IosVersion.MarketingVersion} / {IosVersion.BuildNumber}");
+        Row("設定", "Version / Build(IosVersion。ビルドの間だけ差し替え)", IosVersion.IsValid(IosVersion.MarketingVersion) && IosVersion.IsValid(IosVersion.BuildNumber) ? "OK" : "NG", $"{IosVersion.MarketingVersion} / {IosVersion.BuildNumber}");
         Row("設定", "iPhone 専用(IosVersion.IPhoneOnly + IosDeviceFamily)", IosVersion.IPhoneOnly ? "OK" : "NG", $"IPhoneOnly={IosVersion.IPhoneOnly}(ProjectSettings の値 {PlayerSettings.iOS.targetDevice} はビルドの間だけ iPhoneOnly に差し替え)");
         string defines = PlayerSettings.GetScriptingDefineSymbols(nt);
         var bad = new[] { "OMM_CAPTURE", "OMM_RELEASE_PROBE", "OMM_PROD_VERIFY" }.Where(d => defines.Split(';').Contains(d)).ToList();

@@ -48,13 +48,14 @@ public partial class QaSweep
             ("debug", new RunLedger.Run { runId = good.runId, stageId = good.stageId, maxReached = 1, officialStage = true, debugUsed = true }),
             ("legacy", new RunLedger.Run { runId = good.runId, stageId = good.stageId, maxReached = 1, officialStage = true, legacy = true }),
             ("multi", new RunLedger.Run { runId = good.runId, stageId = good.stageId, maxReached = 1, officialStage = true, multiplayer = true }),
-            ("test data", new RunLedger.Run { runId = good.runId, stageId = good.stageId, maxReached = 1, officialStage = true, testProfile = true }),
             ("arena map", new RunLedger.Run { runId = good.runId, stageId = "arena", maxReached = 1, officialStage = true }),
             ("dev-selected map", new RunLedger.Run { runId = good.runId, stageId = "natural_cave", maxReached = 1, officialStage = false }) };
         foreach (var b in bad) Check(!Leaderboard.IsEligible(b.Item2, out string why), $"R: {b.Item1} run is excluded ({why})");
-        // 実際の成功ラン(テストデータの印だけ外す)→ 参加前は送らない
+        // 2026-12-11: 今の仕様(2026-10-27〜)ではテスト用データのランは production のランキングにだけ載せない(development では普通のランと同じ)
+        var testRun = new RunLedger.Run { runId = good.runId, stageId = good.stageId, characterId = "swordsman", maxReached = 12345, walked = 12345, playSeconds = 600, officialStage = true, testProfile = true, startedUtc = good.startedUtc };
+        Check(Leaderboard.IsEligible(testRun, out string tWhy) == !UgsEnvironment.IsProduction, $"R: a test data run is excluded only on production (env {UgsEnvironment.Name}: eligible={!UgsEnvironment.IsProduction}, '{tWhy}')");
         yield return UnlockRun("wasteland_road", "swordsman", 8000f, win: true);
-        Check(gm.LastCommit.committed && !gm.LastCommit.rankingEligible, "R: a run in test data is recorded locally but not for the ranking");
+        Check(gm.LastCommit.committed && gm.LastCommit.rankingEligible == !UgsEnvironment.IsProduction, "R: a run in test data is recorded locally (ranking only off production)");
         yield return EndRun();
         yield return BeginRun("swordsman", "wasteland_road");
         typeof(GameManager).GetProperty("InvincibleMode").SetValue(gm, false);
@@ -65,12 +66,17 @@ public partial class QaSweep
         Check(gm.LastCommit.committed && gm.LastCommit.rankingEligible && Leaderboard.VerifiedBest("wasteland_road")?.meters == 9000, "R: a normal success is kept as a verified best");
         Check(Leaderboard.PendingCount == 0 && !System.IO.File.Exists(System.IO.Path.Combine(dir, "leaderboard.json")), "R: nothing is sent before joining");
         yield return EndRun();
-        // 参加 → 送る
+        // 参加 → 2026-11-25(ラン開始の受付)から、参加より前の自己ベストは送らない(受付の無い記録はサーバーも拒否する)
         Leaderboard.Join();
         yield return WaitTut(() => !Leaderboard.Sending && Leaderboard.PendingCount == 0, 5f);
         Leaderboard.Page page = null;
         yield return Await(me.Load("wasteland_road", 50), p => page = p);
-        Check(page != null && page.me != null && page.me.meters == 9000 && page.me.name == "QA Runner" && page.me.usedAuto, $"R: joining sends the verified best with the codename and the auto mark ({page?.me?.meters})");
+        Check(page != null && page.me == null && Leaderboard.PendingCount == 0, $"R: joining does not send bests from before joining (no run ticket) ({page?.me?.meters})");
+        // 受付のあるランの記録(サーバーへ直接): コードネームとオートの印が載る
+        var mine = MakeEntry("wasteland_road", "swordsman", 9000, 400); mine.usedAuto = true;
+        yield return Await(me.Submit(mine, "QA Runner"), _ => { });
+        yield return Await(me.Load("wasteland_road", 50), p => page = p);
+        Check(page != null && page.me != null && page.me.meters == 9000 && page.me.name == "QA Runner" && page.me.usedAuto, $"R: a posted record shows the codename and the auto mark ({page?.me?.meters})");
         // 別プレイヤー(同じ距離 = 同じ順位、長い記録は上)
         var e1 = MakeEntry("wasteland_road", "archer", 9000, 400); var e2 = MakeEntry("wasteland_road", "mage", 15000, 900);
         yield return Await(other.Submit(e1, "Other A"), _ => { });
@@ -98,7 +104,7 @@ public partial class QaSweep
         typeof(GameManager).GetProperty("InvincibleMode").SetValue(gm, false);
         WarpTo(25000f); yield return null;
         RunLedger.DevClearDebug(); UnlockRules.RunSkipped = false;
-        RunLedger.DevSet(r => { r.testProfile = false; r.maxReached = 25000; r.walked = 25000; r.playSeconds = 1100; r.startedUtc -= 1300; });
+        RunLedger.DevSet(r => { r.testProfile = false; r.maxReached = 25000; r.walked = 25000; r.playSeconds = 1100; r.startedUtc -= 1300; r.ticket = "qa-ticket-" + r.runId; }); // 2026-12-11: 受付のあるラン(参加中に始めたラン)として
         gm.Win(); yield return WaitTut(() => gm.ResultShown, 6f);
         yield return WaitTut(() => !Leaderboard.Sending, 4f);
         Check(gm.LastCommit.committed && Leaderboard.PendingCount == 1, $"R: offline -> the local record is saved and the post waits ({Leaderboard.PendingCount} pending)");
