@@ -1,0 +1,27 @@
+11470	Nahlásit
+11471	Zablokovat
+11472	Odblokovat
+11473	Otevře se koncept e-mailu s hlášením, který obsahuje kódové jméno hráče, jeho ID a místo, kde jste se s ním setkali. Napište důvod nahlášení a e-mail odešlete. Dokud e-mail neodešlete, hlášení se k týmu spravujícímu hru nedostane.
+11474	Vytvořit e-mail s hlášením
+11475	Zablokováním hráče se na tomto zařízení skryje jeho kódové jméno a zprávy rychlého chatu. Hráč na to nebude upozorněn. Zablokování můžete kdykoli zrušit v Nastavení.
+11476	Zablokovaní hráči
+11477	Žádní zablokovaní hráči
+11478	Zablokování platí pouze na tomto zařízení a skrývá kódové jméno hráče a jeho zprávy rychlého chatu. Nelze jím hráče odebrat z místnosti ani mu zabránit v připojení do stejné místnosti. Pokud hráč změní své kódové jméno nebo účet, zablokování může přestat fungovat.
+11479	Toto kódové jméno nelze použít. Zadejte jiné kódové jméno.
+11480	(Bez jména)
+11481	Otevřít seznam
+11482	Do konceptu e-mailu napište důvod nahlášení a e-mail odešlete. Pokud se koncept neotevře, pošlete na níže uvedenou adresu kódové jméno hráče, místo, kde jste se s ním setkali, a důvod nahlášení.
+11483	E-mailovou aplikaci se nepodařilo otevřít. Na níže uvedenou adresu pošlete kódové jméno hráče, místo, kde jste se s ním setkali, a důvod nahlášení.
+11484	O tomto hráči
+11485	Karty, MILE ani postup na tomto zařízení nebudou smazány.
+11486	Nastavení, přerušené běhy a registrace v žebříčku se nepřenášejí.
+11487	Nastavení a registrace v žebříčku se nepřenášejí.
+11488	Zkontrolujte připojení k internetu a zkuste to znovu.
+11489	Změnili jsme pravidla VERSUS. Když vás chytí Smrtka, jste okamžitě vyřazeni. Poslední zbývající hráč vítězí (WIN). Hráči, kteří zůstávají ve hře, se umisťují před vyřazenými. Čím déle vyřazený hráč přežil, tím lépe se umístí.
+11490	Ve VERSUS jsme přidali možnost nastavit příchod Smrtky po 3 minutách. Po vyřazení můžete dál sledovat hru nebo přejít rovnou na RESULT.
+11491	Z žebříčků a místností pro více hráčů lze nyní vytvářet koncepty e-mailů s hlášením nebo blokovat jiné hráče. Kódová jména a zprávy rychlého chatu zablokovaných hráčů se na tomto zařízení nezobrazují. V Nastavení můžete zobrazit jejich seznam a hráče odblokovat.
+11492	Kódová jména vyhodnocená jako nevhodná již nelze registrovat. Kódová jména ostatních hráčů vyhodnocená jako nevhodná se také nezobrazují.
+11493	Ostatní oznámení již ve hře více hráčů nepřekrývají panel vyřazení ani obrazovku RESULT.
+11494	Opravili jsme chybu, kvůli které karty ARCANE LANTERN, RETURN BLADE a SPLIT PACT někdy nefungovaly správně.
+11495	Hra více hráčů s hráči používajícími starší verze není možná. Abyste mohli hrát společně, musí všichni aktualizovat hru na nejnovější verzi.
+11496	Ve verzi pro iOS je LOCAL PLAY (hra více hráčů ve stejné síti Wi-Fi) dočasně nedostupný. ONLINE PLAY je nadále dostupný.

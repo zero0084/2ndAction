@@ -112,6 +112,14 @@ public partial class QaSweep
             }
             SaveStore.Save();
             SaveSystem.ReloadCaches();
+            // 2026-12-11: 入れた記録(BEST 23,456m)で常設チャレンジ(REACH 10 KM +30 MILE)が後から達成になり、起動時に読んだ MILE(0)+30 が
+            //  入れた MILE(123456)を上書きしていた(試験の入れ方の問題。11-07 のチャレンジ追加から)。記録が言う達成は「達成済み(復元)」として先に入れておく
+            var doneIds = System.Linq.Enumerable.ToList(System.Linq.Enumerable.Where(ChallengeDefs.All, d => ChallengeStore.RecordSays(d.id)));
+            SaveStore.SetString(ChallengeStore.DoneKey, string.Join(";", doneIds.Select(d => d.id + "@1765000000@r")));
+            SaveStore.SetInt(ChallengeStore.InitKey, 1);
+            ChallengeStore.Reload();
+            SaveStore.Save();
+            L($"[tr] seed: challenges pre-marked as done (restored): {string.Join(",", doneIds.Select(d => d.id))}");
             yield break;
         }
 
@@ -286,7 +294,8 @@ public partial class QaSweep
             Check(gm.TotalOwnedMile == 123456, $"{phase}: the reloaded game shows A's MILE ({gm.TotalOwnedMile})");
             Check(!RunCheckpoint.HasActiveRun && !SaveStore.HasKey(RunCheckpoint.Key), $"{phase}: the suspended run of this device is gone");
             Check(!CommitJournal.Pending, $"{phase}: no commit journal left (the old +500 is not applied)");
-            Check(SaveStore.HasKey(Leaderboard.PendingKey), $"{phase}: this device's ranking queue is kept (not transferred, not deleted)");
+            // 2026-12-11: "old" は別の新しい保存(trOld)で始まり、B の端末のランキングの送信待ちを入れていないので、この確認は B の保存を使う段階だけ
+            if (phase != "old") Check(SaveStore.HasKey(Leaderboard.PendingKey), $"{phase}: this device's ranking queue is kept (not transferred, not deleted)");
             Check(!System.IO.File.Exists(SaveTransfer.PendingPath), $"{phase}: the pending import file is removed");
             Check(SaveStore.GetInt(SaveKeys.SchemaVersion, 0) == SaveSystem.CurrentSchemaVersion, $"{phase}: save format is current");
             var files = System.IO.Directory.GetFiles(SaveSystem.BackupDirectory).Select(System.IO.Path.GetFileName).ToList();

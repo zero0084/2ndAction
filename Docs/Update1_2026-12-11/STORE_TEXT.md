@@ -1,4 +1,4 @@
-# 初回アップデートのストアの文(下書き・エステルの確認待ち)
+# 初回アップデートのストアの文(下書き・エステルの確認済み 2026-12-11)
 
 ゲーム内のお知らせ 469(PatchNotesUi、ID 11489〜11496)と同じ中身を、ストア向けに短くしたもの。
 **まだどこにも入力していない**(Google Play Console / App Store Connect への入力はマスターの最終承認の後)。
@@ -8,25 +8,24 @@
 ### ja-JP
 ```
 マルチプレイ改善アップデート
-・VERSUS の新ルール:死神に捕まるとその場で脱落、最後まで残った1人が勝利(WIN)。長く生き残った人ほど上の順位になります
-・死神の乱入までの時間に「3分」を追加。脱落後は観戦か、その場で RESULT へ
-・ランキングとマルチの部屋から、ほかのプレイヤーを通報・ブロックできるようになりました
-・不適切なコードネームを登録・表示しないようにしました
-・脱落時や RESULT の画面に通知が重ならないようにしました
-・ARCANE LANTERN / RETURN BLADE / SPLIT PACT の不具合を修正
-※以前のバージョンとはマルチプレイで一緒に遊べません。全員を最新版に更新してください
+・VERSUS：死神に捕まると即脱落。最後の1人が勝利（WIN）。長く生き残った人ほど上位になります。
+・死神の乱入までの時間に「3分」を追加。脱落後は観戦するか、RESULT へ進めます。
+・ランキングやマルチプレイの部屋から通報用メールの作成・ブロックが可能に。ブロックした相手のコードネームと定型メッセージは、この端末でのみ非表示になります。
+・不適切と判定されたコードネームの登録を拒否し、表示を制限しました。
+・脱落時や RESULT に通知が重なる不具合を修正。
+・ARCANE LANTERN / RETURN BLADE / SPLIT PACT の不具合を修正。
+※以前のバージョンとはマルチプレイで一緒に遊べません。全員が最新版に更新してください。
 ```
 
 ### en-US
 ```
 Multiplayer Update
-- New VERSUS rules: caught by the Reaper = out. Last runner standing WINS; survive longer to rank higher.
-- New 3-min Reaper time. When out, spectate or go to RESULT.
-- Report or block players from the ranking and rooms.
-- Inappropriate codenames are blocked and hidden.
-- Notifications no longer cover the elimination panel or RESULT.
-- Fixed ARCANE LANTERN, RETURN BLADE and SPLIT PACT.
-Multiplayer doesn't work with older versions. Everyone should update.
+- VERSUS: Caught by the Reaper = out. Last runner standing wins; longer survival ranks higher.
+- New 3-min Reaper option. Spectate or go to RESULT after elimination.
+- Draft report emails or block players from rankings and rooms. Blocks hide names and preset messages on this device only.
+- Flagged codenames are rejected or hidden.
+- Fixed overlapping notifications and bugs in ARCANE LANTERN, RETURN BLADE and SPLIT PACT.
+All players must update to play together.
 ```
 
 ## App Store「このバージョンの新機能」
@@ -35,15 +34,20 @@ Google Play の文に、iOS だけの1行を足す(LOCAL PLAY を一時的に出
 ### ja
 ```
 (上の Google Play の文)
-・iOS 版では、LOCAL PLAY(同じ Wi-Fi でのマルチプレイ)を一時的に表示していません。ONLINE PLAY はこれまでどおり遊べます
+・iOS 版では、LOCAL PLAY（同じ Wi-Fi でのマルチプレイ）を一時的に利用できません。ONLINE PLAY は引き続き遊べます。
 ```
 
 ### en
 ```
 (the Google Play text above)
-- On iOS, LOCAL PLAY (same Wi-Fi multiplayer) is temporarily hidden. ONLINE PLAY works as before.
+- On iOS, LOCAL PLAY (multiplayer over the same Wi-Fi network) is temporarily unavailable. ONLINE PLAY remains available.
 ```
 
 ## 決めてほしいこと
 - ストアの文を日本語・英語の 2 言語だけにするか、29 言語すべてにするか(ゲーム内のお知らせは 30 言語)
 - iOS の LOCAL PLAY の1行をストアに書くか(ゲーム内のお知らせには iOS だけに出る行として入れた)
+
+## エステルの確認(2026-12-11)
+- 通報は「その場で完了」と読めないように「通報用メールの作成」(英語 Draft report emails)。ブロックは「この端末でのみ」と範囲を書く。
+- 日本語の「死神に倒される」は、ゲーム内の脱落の板(11459「死神に捕まり脱落」)に合わせて「捕まる」にした(アイリーン)。
+- 文字数: ja 349 / en 484(500 まで)。

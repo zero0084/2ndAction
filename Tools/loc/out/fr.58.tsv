@@ -1,0 +1,27 @@
+11470	Signaler
+11471	Bloquer
+11472	Débloquer
+11473	Un brouillon d'e-mail de signalement s'ouvrira avec le nom de code du joueur, son ID et l'endroit où vous l'avez rencontré. Indiquez le motif du signalement et envoyez l'e-mail. L'équipe du jeu ne recevra le signalement qu'après l'envoi de l'e-mail.
+11474	Créer l'e-mail de signalement
+11475	Le blocage masque le nom de code et les messages rapides du joueur sur cet appareil. Le joueur n'en sera pas informé. Vous pouvez le débloquer à tout moment dans les Options.
+11476	Joueurs bloqués
+11477	Aucun joueur bloqué
+11478	Le blocage s'applique uniquement à cet appareil et masque le nom de code et les messages rapides du joueur. Il ne permet ni d'expulser le joueur d'un salon ni de l'empêcher de rejoindre le même salon. Si le joueur change de nom de code ou de compte, le blocage peut ne plus fonctionner.
+11479	Ce nom de code ne peut pas être utilisé. Veuillez saisir un autre nom de code.
+11480	(Sans nom)
+11481	Ouvrir la liste
+11482	Indiquez le motif du signalement dans le brouillon et envoyez l'e-mail. Si le brouillon ne s'ouvre pas, envoyez un e-mail à l'adresse ci-dessous en indiquant le nom de code du joueur, l'endroit où vous l'avez rencontré et le motif du signalement.
+11483	Impossible d'ouvrir l'application de messagerie. Veuillez envoyer un e-mail à l'adresse ci-dessous en indiquant le nom de code du joueur, l'endroit où vous l'avez rencontré et le motif du signalement.
+11484	À propos de ce joueur
+11485	Les cartes, les MILE et la progression sur cet appareil ne seront pas supprimés.
+11486	Les paramètres, les parties suspendues et l'inscription au classement ne sont pas transférés.
+11487	Les paramètres et l'inscription au classement ne sont pas transférés.
+11488	Veuillez vérifier votre connexion Internet et réessayer.
+11489	Les règles de VERSUS ont changé. Si la Faucheuse vous attrape, vous êtes immédiatement éliminé. Le dernier joueur encore en jeu remporte la victoire (WIN). Les joueurs encore en jeu sont classés devant les joueurs éliminés. Parmi les joueurs éliminés, ceux qui ont survécu le plus longtemps sont les mieux classés.
+11490	Une option de 3 minutes a été ajoutée pour l'arrivée de la Faucheuse dans VERSUS. Après votre élimination, vous pouvez continuer à observer la partie ou accéder directement à RESULT.
+11491	Vous pouvez désormais créer des brouillons d'e-mails pour signaler d'autres joueurs ou les bloquer depuis les classements et les salons multijoueurs. Les noms de code et les messages rapides des joueurs bloqués sont masqués sur cet appareil. Vous pouvez consulter la liste et débloquer les joueurs dans les Options.
+11492	Les noms de code jugés inappropriés ne peuvent plus être enregistrés. Les noms de code des autres joueurs jugés inappropriés sont également masqués.
+11493	En multijoueur, les autres notifications ne recouvrent plus le panneau d'élimination ni l'écran RESULT.
+11494	Correction d'un bug qui empêchait parfois les cartes ARCANE LANTERN, RETURN BLADE et SPLIT PACT de fonctionner correctement.
+11495	Il n'est pas possible de jouer en multijoueur avec des joueurs utilisant une version antérieure. Tous les joueurs doivent passer à la dernière version pour jouer ensemble.
+11496	Dans la version iOS, LOCAL PLAY (jeu multijoueur sur le même réseau Wi-Fi) est temporairement indisponible. ONLINE PLAY reste disponible.

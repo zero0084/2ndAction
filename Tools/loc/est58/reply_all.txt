@@ -1,0 +1,783 @@
+11470	[fa]	گزارش
+11471	[fa]	مسدود کردن
+11472	[fa]	رفع مسدودی
+11473	[fa]	پیش‌نویس ایمیل گزارش حاوی نام رمز بازیکن، ID و محلی که او را دیده‌اید باز می‌شود. دلیل گزارش را بنویسید و ایمیل را ارسال کنید. تا زمانی که ایمیل را ارسال نکنید، گزارش به تیم مدیریت بازی نمی‌رسد.
+11474	[fa]	ایجاد ایمیل گزارش
+11475	[fa]	با مسدود کردن بازیکن، نام رمز و پیام‌های سریع او در این دستگاه پنهان می‌شوند. به بازیکن اطلاع داده نمی‌شود. می‌توانید هر زمان از تنظیمات، مسدودی را لغو کنید.
+11476	[fa]	بازیکنان مسدودشده
+11477	[fa]	هیچ بازیکنی مسدود نشده است
+11478	[fa]	مسدود کردن فقط در این دستگاه مؤثر است و نام رمز و پیام‌های سریع بازیکن را پنهان می‌کند. این قابلیت نمی‌تواند بازیکن را از اتاق خارج کند یا مانع ورود او به همان اتاق شود. اگر بازیکن نام رمز یا حساب خود را تغییر دهد، ممکن است مسدودی دیگر مؤثر نباشد.
+11479	[fa]	این نام رمز قابل استفاده نیست. لطفاً نام رمز دیگری وارد کنید.
+11480	[fa]	(بدون نام)
+11481	[fa]	باز کردن فهرست
+11482	[fa]	دلیل گزارش را در پیش‌نویس ایمیل بنویسید و آن را ارسال کنید. اگر پیش‌نویس باز نشد، نام رمز بازیکن، محلی که او را دیده‌اید و دلیل گزارش را به نشانی ایمیل زیر ارسال کنید.
+11483	[fa]	برنامهٔ ایمیل باز نشد. لطفاً نام رمز بازیکن، محلی که او را دیده‌اید و دلیل گزارش را به نشانی ایمیل زیر ارسال کنید.
+11484	[fa]	دربارهٔ این بازیکن
+11485	[fa]	کارت‌ها، MILE و پیشرفت ذخیره‌شده در این دستگاه حذف نمی‌شوند.
+11486	[fa]	تنظیمات، دورهای نیمه‌تمام و ثبت در رتبه‌بندی منتقل نمی‌شوند.
+11487	[fa]	تنظیمات و ثبت در رتبه‌بندی منتقل نمی‌شوند.
+11488	[fa]	لطفاً اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید.
+11489	[fa]	قوانین VERSUS تغییر کرده‌اند. اگر دروگر مرگ شما را بگیرد، فوراً حذف می‌شوید. آخرین بازیکن باقی‌مانده برنده است (WIN). بازیکنان باقی‌مانده رتبهٔ بالاتری از بازیکنان حذف‌شده دارند. در میان بازیکنان حذف‌شده، هرکس مدت بیشتری دوام آورده باشد، رتبهٔ بالاتری خواهد داشت.
+11490	[fa]	گزینهٔ 3 دقیقه برای زمان رسیدن دروگر مرگ در VERSUS اضافه شده است. پس از حذف شدن می‌توانید به تماشای بازی ادامه دهید یا مستقیماً به RESULT بروید.
+11491	[fa]	اکنون می‌توانید از رتبه‌بندی و اتاق‌های بازی چندنفره، پیش‌نویس ایمیل گزارش برای سایر بازیکنان ایجاد کنید یا آن‌ها را مسدود کنید. نام رمز و پیام‌های سریع بازیکنان مسدودشده در این دستگاه پنهان می‌شوند. می‌توانید فهرست آن‌ها را در تنظیمات مشاهده کنید و مسدودی را لغو کنید.
+11492	[fa]	دیگر نمی‌توان نام‌های رمزی را که نامناسب تشخیص داده شده‌اند ثبت کرد. نام‌های رمز سایر بازیکنان نیز در صورت نامناسب تشخیص داده شدن پنهان می‌شوند.
+11493	[fa]	در بازی چندنفره، اعلان‌های دیگر روی پنل حذف یا صفحهٔ RESULT نمایش داده نمی‌شوند.
+11494	[fa]	مشکلی که گاهی باعث می‌شد کارت‌های ARCANE LANTERN، RETURN BLADE و SPLIT PACT به‌درستی عمل نکنند، برطرف شد.
+11495	[fa]	بازی چندنفره با بازیکنانی که از نسخه‌های قدیمی‌تر استفاده می‌کنند ممکن نیست. برای بازی با یکدیگر، همهٔ بازیکنان باید بازی را به آخرین نسخه به‌روزرسانی کنند.
+11496	[fa]	در نسخهٔ iOS، قابلیت LOCAL PLAY (بازی چندنفره از طریق شبکهٔ Wi-Fi مشترک) موقتاً در دسترس نیست. قابلیت ONLINE PLAY همچنان در دسترس است.
+11470	[fil]	I-report
+11471	[fil]	I-block
+11472	[fil]	I-unblock
+11473	[fil]	Magbubukas ang draft ng report email na naglalaman ng code name, ID, at kung saan mo nakita ang manlalaro. Isulat ang dahilan ng pag-report at ipadala ang email. Hindi matatanggap ng namamahala sa laro ang report hangga't hindi mo ito ipinapadala.
+11474	[fil]	Gumawa ng Report Email
+11475	[fil]	Kapag nag-block ng manlalaro, itatago ang code name at mga Mabilisang Mensahe niya sa device na ito. Hindi siya makakatanggap ng abiso. Maaari mo siyang i-unblock anumang oras sa Setting.
+11476	[fil]	Mga Naka-block na Manlalaro
+11477	[fil]	Walang naka-block na manlalaro
+11478	[fil]	Sa device na ito lamang gumagana ang pag-block. Itinatago nito ang code name at mga Mabilisang Mensahe ng manlalaro. Hindi nito maaalis ang manlalaro sa room o mapipigilan siyang sumali sa parehong room. Maaaring hindi na gumana ang pag-block kung papalitan niya ang kanyang code name o account.
+11479	[fil]	Hindi maaaring gamitin ang code name na ito. Maglagay ng ibang code name.
+11480	[fil]	(Walang pangalan)
+11481	[fil]	Buksan ang Listahan
+11482	[fil]	Isulat ang dahilan ng pag-report sa draft ng email at ipadala ito. Kung hindi magbukas ang draft, magpadala ng email sa address sa ibaba na naglalaman ng code name ng manlalaro, kung saan mo siya nakita, at ang dahilan ng pag-report.
+11483	[fil]	Hindi mabuksan ang email app. Magpadala ng email sa address sa ibaba na naglalaman ng code name ng manlalaro, kung saan mo siya nakita, at ang dahilan ng pag-report.
+11484	[fil]	Tungkol sa Manlalarong Ito
+11485	[fil]	Hindi mabubura ang mga card, MILE, at progreso sa device na ito.
+11486	[fil]	Hindi nalilipat ang settings, mga nakahintong run, at pagpaparehistro sa ranking.
+11487	[fil]	Hindi nalilipat ang settings at pagpaparehistro sa ranking.
+11488	[fil]	Suriin ang iyong koneksyon sa internet at subukang muli.
+11489	[fil]	Binago ang mga patakaran ng VERSUS. Kapag nahuli ng Reaper, tanggal agad sa laban. Ang huling manlalarong natitira ang panalo (WIN). Mas mataas ang ranking ng mga natitira sa laban kaysa sa mga naalis. Sa mga naalis, mas mataas ang ranking ng mas matagal na nakaligtas.
+11490	[fil]	Idinagdag ang opsyong 3 minuto para sa pagdating ng Reaper sa VERSUS. Kapag naalis sa laban, maaari kang magpatuloy sa panonood o dumiretso sa RESULT.
+11491	[fil]	Maaari ka nang gumawa ng draft ng report email tungkol sa ibang manlalaro o i-block sila mula sa ranking at mga multiplayer room. Itinatago sa device na ito ang code name at mga Mabilisang Mensahe ng mga naka-block na manlalaro. Maaari mong tingnan ang listahan at i-unblock ang mga manlalaro sa Setting.
+11492	[fil]	Hindi na maaaring irehistro ang mga code name na natukoy na hindi naaangkop. Itinatago rin ang mga code name ng ibang manlalaro na natukoy na hindi naaangkop.
+11493	[fil]	Sa multiplayer, hindi na natatakpan ng ibang mga notification ang panel kapag naalis sa laban o ang RESULT screen.
+11494	[fil]	Inayos ang bug na nagiging dahilan kung bakit minsan ay hindi gumagana nang tama ang mga card na ARCANE LANTERN, RETURN BLADE, at SPLIT PACT.
+11495	[fil]	Hindi maaaring makipaglaro sa multiplayer sa mga gumagamit ng mas lumang bersyon. Kailangang mag-update ang lahat sa pinakabagong bersyon upang makapaglaro nang magkakasama.
+11496	[fil]	Sa bersyon ng iOS, pansamantalang hindi magagamit ang LOCAL PLAY (multiplayer gamit ang parehong Wi-Fi network). Maaari pa ring maglaro sa ONLINE PLAY.
+11470	[fr]	Signaler
+11471	[fr]	Bloquer
+11472	[fr]	Débloquer
+11473	[fr]	Un brouillon d'e-mail de signalement s'ouvrira avec le nom de code du joueur, son ID et l'endroit où vous l'avez rencontré. Indiquez le motif du signalement et envoyez l'e-mail. L'équipe du jeu ne recevra le signalement qu'après l'envoi de l'e-mail.
+11474	[fr]	Créer l'e-mail de signalement
+11475	[fr]	Le blocage masque le nom de code et les messages rapides du joueur sur cet appareil. Le joueur n'en sera pas informé. Vous pouvez le débloquer à tout moment dans les Options.
+11476	[fr]	Joueurs bloqués
+11477	[fr]	Aucun joueur bloqué
+11478	[fr]	Le blocage s'applique uniquement à cet appareil et masque le nom de code et les messages rapides du joueur. Il ne permet ni d'expulser le joueur d'un salon ni de l'empêcher de rejoindre le même salon. Si le joueur change de nom de code ou de compte, le blocage peut ne plus fonctionner.
+11479	[fr]	Ce nom de code ne peut pas être utilisé. Veuillez saisir un autre nom de code.
+11480	[fr]	(Sans nom)
+11481	[fr]	Ouvrir la liste
+11482	[fr]	Indiquez le motif du signalement dans le brouillon et envoyez l'e-mail. Si le brouillon ne s'ouvre pas, envoyez un e-mail à l'adresse ci-dessous en indiquant le nom de code du joueur, l'endroit où vous l'avez rencontré et le motif du signalement.
+11483	[fr]	Impossible d'ouvrir l'application de messagerie. Veuillez envoyer un e-mail à l'adresse ci-dessous en indiquant le nom de code du joueur, l'endroit où vous l'avez rencontré et le motif du signalement.
+11484	[fr]	À propos de ce joueur
+11485	[fr]	Les cartes, les MILE et la progression sur cet appareil ne seront pas supprimés.
+11486	[fr]	Les paramètres, les parties suspendues et l'inscription au classement ne sont pas transférés.
+11487	[fr]	Les paramètres et l'inscription au classement ne sont pas transférés.
+11488	[fr]	Veuillez vérifier votre connexion Internet et réessayer.
+11489	[fr]	Les règles de VERSUS ont changé. Si la Faucheuse vous attrape, vous êtes immédiatement éliminé. Le dernier joueur encore en jeu remporte la victoire (WIN). Les joueurs encore en jeu sont classés devant les joueurs éliminés. Parmi les joueurs éliminés, ceux qui ont survécu le plus longtemps sont les mieux classés.
+11490	[fr]	Une option de 3 minutes a été ajoutée pour l'arrivée de la Faucheuse dans VERSUS. Après votre élimination, vous pouvez continuer à observer la partie ou accéder directement à RESULT.
+11491	[fr]	Vous pouvez désormais créer des brouillons d'e-mails pour signaler d'autres joueurs ou les bloquer depuis les classements et les salons multijoueurs. Les noms de code et les messages rapides des joueurs bloqués sont masqués sur cet appareil. Vous pouvez consulter la liste et débloquer les joueurs dans les Options.
+11492	[fr]	Les noms de code jugés inappropriés ne peuvent plus être enregistrés. Les noms de code des autres joueurs jugés inappropriés sont également masqués.
+11493	[fr]	En multijoueur, les autres notifications ne recouvrent plus le panneau d'élimination ni l'écran RESULT.
+11494	[fr]	Correction d'un bug qui empêchait parfois les cartes ARCANE LANTERN, RETURN BLADE et SPLIT PACT de fonctionner correctement.
+11495	[fr]	Il n'est pas possible de jouer en multijoueur avec des joueurs utilisant une version antérieure. Tous les joueurs doivent passer à la dernière version pour jouer ensemble.
+11496	[fr]	Dans la version iOS, LOCAL PLAY (jeu multijoueur sur le même réseau Wi-Fi) est temporairement indisponible. ONLINE PLAY reste disponible.
+11470	[hi]	रिपोर्ट करें
+11471	[hi]	ब्लॉक करें
+11472	[hi]	अनब्लॉक करें
+11473	[hi]	खिलाड़ी के कोडनेम, ID और उसे कहाँ देखा गया था, इसकी जानकारी वाला रिपोर्ट ईमेल का ड्राफ्ट खुलेगा। रिपोर्ट करने का कारण लिखकर ईमेल भेजें। ईमेल भेजने तक रिपोर्ट गेम की संचालन टीम तक नहीं पहुँचेगी।
+11474	[hi]	रिपोर्ट ईमेल बनाएँ
+11475	[hi]	ब्लॉक करने पर इस डिवाइस पर उस खिलाड़ी का कोडनेम और क्विक चैट संदेश नहीं दिखेंगे। खिलाड़ी को इसकी सूचना नहीं दी जाएगी। सेटिंग्स से किसी भी समय अनब्लॉक कर सकते हैं।
+11476	[hi]	ब्लॉक किए गए खिलाड़ी
+11477	[hi]	कोई खिलाड़ी ब्लॉक नहीं है
+11478	[hi]	ब्लॉक केवल इस डिवाइस पर लागू होता है और खिलाड़ी के कोडनेम और क्विक चैट संदेशों को छिपाता है। इससे खिलाड़ी को रूम से हटाया नहीं जा सकता और न ही उसे उसी रूम में शामिल होने से रोका जा सकता है। यदि खिलाड़ी अपना कोडनेम या अकाउंट बदलता है, तो ब्लॉक काम करना बंद कर सकता है।
+11479	[hi]	इस कोडनेम का उपयोग नहीं किया जा सकता। कृपया कोई दूसरा कोडनेम दर्ज करें।
+11480	[hi]	(कोई नाम नहीं)
+11481	[hi]	सूची खोलें
+11482	[hi]	ईमेल के ड्राफ्ट में रिपोर्ट करने का कारण लिखकर भेजें। यदि ड्राफ्ट नहीं खुलता है, तो नीचे दिए गए ईमेल पते पर खिलाड़ी का कोडनेम, उसे कहाँ देखा था और रिपोर्ट करने का कारण लिखकर भेजें।
+11483	[hi]	ईमेल ऐप नहीं खुल सका। कृपया नीचे दिए गए ईमेल पते पर खिलाड़ी का कोडनेम, उसे कहाँ देखा था और रिपोर्ट करने का कारण लिखकर भेजें।
+11484	[hi]	इस खिलाड़ी के बारे में
+11485	[hi]	इस डिवाइस के कार्ड, MILE और प्रगति नहीं मिटेंगे।
+11486	[hi]	सेटिंग्स, बीच में रोके गए रन और रैंकिंग पंजीकरण ट्रांसफ़र नहीं होते।
+11487	[hi]	सेटिंग्स और रैंकिंग पंजीकरण ट्रांसफ़र नहीं होते।
+11488	[hi]	कृपया अपना इंटरनेट कनेक्शन जाँचें और फिर से कोशिश करें।
+11489	[hi]	VERSUS के नियम बदल दिए गए हैं। यमदूत के हाथों पकड़े जाते ही खिलाड़ी मुकाबले से बाहर हो जाता है। आखिरी बचा खिलाड़ी विजेता होता है (WIN)। मुकाबले में बचे खिलाड़ी रैंकिंग में ऊपर रहते हैं। बाहर हुए खिलाड़ियों में जो अधिक समय तक टिके रहे, उनकी रैंक उतनी ही ऊपर होगी।
+11490	[hi]	VERSUS में यमदूत के आने के समय के लिए 3 मिनट का विकल्प जोड़ा गया है। मुकाबले से बाहर होने के बाद आप मुकाबला देखना जारी रख सकते हैं या सीधे RESULT पर जा सकते हैं।
+11491	[hi]	अब रैंकिंग और मल्टीप्लेयर रूम से दूसरे खिलाड़ियों की रिपोर्ट करने के लिए ईमेल का ड्राफ्ट बना सकते हैं या उन्हें ब्लॉक कर सकते हैं। ब्लॉक किए गए खिलाड़ियों के कोडनेम और क्विक चैट संदेश इस डिवाइस पर नहीं दिखेंगे। सेटिंग्स से सूची देख सकते हैं और खिलाड़ियों को अनब्लॉक कर सकते हैं।
+11492	[hi]	अनुचित पाए गए कोडनेम अब पंजीकृत नहीं किए जा सकते। दूसरे खिलाड़ियों के अनुचित पाए गए कोडनेम भी नहीं दिखाए जाएँगे।
+11493	[hi]	मल्टीप्लेयर में मुकाबले से बाहर होने वाले पैनल या RESULT स्क्रीन को अब अन्य नोटिफिकेशन नहीं ढकेंगे।
+11494	[hi]	ARCANE LANTERN, RETURN BLADE और SPLIT PACT कार्ड के कभी-कभी सही तरीके से काम न करने की समस्या ठीक कर दी गई है।
+11495	[hi]	पुराने संस्करण का उपयोग करने वाले खिलाड़ियों के साथ मल्टीप्लेयर नहीं खेल सकते। साथ खेलने के लिए सभी खिलाड़ियों को नवीनतम संस्करण में अपडेट करना होगा।
+11496	[hi]	iOS संस्करण में LOCAL PLAY (एक ही Wi-Fi नेटवर्क पर मल्टीप्लेयर) अस्थायी रूप से उपलब्ध नहीं है। ONLINE PLAY पहले की तरह उपलब्ध है।
+11470	[id]	Laporkan
+11471	[id]	Blokir
+11472	[id]	Buka Blokir
+11473	[id]	Draf email laporan yang berisi nama samaran pemain, ID, dan tempat kamu menemukannya akan dibuka. Tulis alasan pelaporan, lalu kirim email tersebut. Laporan tidak akan sampai ke tim pengelola game sebelum email dikirim.
+11474	[id]	Buat Email Laporan
+11475	[id]	Memblokir pemain akan menyembunyikan nama samaran dan Pesan Cepat pemain tersebut di perangkat ini. Pemain tersebut tidak akan diberi tahu. Kamu dapat membuka blokir kapan saja melalui Pengaturan.
+11476	[id]	Pemain yang Diblokir
+11477	[id]	Tidak ada pemain yang diblokir
+11478	[id]	Pemblokiran hanya berlaku di perangkat ini dan menyembunyikan nama samaran serta Pesan Cepat pemain tersebut. Pemblokiran tidak dapat mengeluarkan pemain dari ruangan atau mencegahnya bergabung ke ruangan yang sama. Jika pemain mengganti nama samaran atau akunnya, pemblokiran mungkin tidak lagi berfungsi.
+11479	[id]	Nama samaran ini tidak dapat digunakan. Masukkan nama samaran lain.
+11480	[id]	(Tanpa nama)
+11481	[id]	Buka Daftar
+11482	[id]	Tulis alasan pelaporan di draf email, lalu kirim. Jika draf tidak terbuka, kirim email ke alamat di bawah ini dengan menyertakan nama samaran pemain, tempat kamu menemukannya, dan alasan pelaporan.
+11483	[id]	Aplikasi email tidak dapat dibuka. Kirim email ke alamat di bawah ini dengan menyertakan nama samaran pemain, tempat kamu menemukannya, dan alasan pelaporan.
+11484	[id]	Tentang Pemain Ini
+11485	[id]	Kartu, MILE, dan progres di perangkat ini tidak akan terhapus.
+11486	[id]	Pengaturan, run yang ditangguhkan, dan pendaftaran peringkat tidak ditransfer.
+11487	[id]	Pengaturan dan pendaftaran peringkat tidak ditransfer.
+11488	[id]	Periksa koneksi internet kamu, lalu coba lagi.
+11489	[id]	Aturan VERSUS telah diubah. Pemain yang ditangkap Malaikat Maut langsung gugur. Pemain terakhir yang bertahan menjadi pemenang (WIN). Pemain yang masih bertahan menempati peringkat lebih tinggi daripada pemain yang gugur. Di antara pemain yang gugur, semakin lama bertahan, semakin tinggi peringkatnya.
+11490	[id]	Opsi 3 menit untuk waktu kedatangan Malaikat Maut telah ditambahkan ke VERSUS. Setelah gugur, kamu dapat terus menonton pertandingan atau langsung menuju RESULT.
+11491	[id]	Kini kamu dapat membuat draf email untuk melaporkan pemain lain atau memblokir mereka melalui daftar peringkat dan ruangan multipemain. Nama samaran dan Pesan Cepat pemain yang diblokir disembunyikan di perangkat ini. Kamu dapat melihat daftar dan membuka blokir melalui Pengaturan.
+11492	[id]	Nama samaran yang dinilai tidak pantas tidak lagi dapat didaftarkan. Nama samaran pemain lain yang dinilai tidak pantas juga disembunyikan.
+11493	[id]	Dalam mode multipemain, notifikasi lain tidak lagi menutupi panel saat gugur atau layar RESULT.
+11494	[id]	Memperbaiki bug yang terkadang menyebabkan kartu ARCANE LANTERN, RETURN BLADE, dan SPLIT PACT tidak berfungsi dengan benar.
+11495	[id]	Kamu tidak dapat bermain dalam mode multipemain bersama pemain yang menggunakan versi lama. Semua pemain harus memperbarui game ke versi terbaru agar dapat bermain bersama.
+11496	[id]	Pada versi iOS, LOCAL PLAY (mode multipemain melalui jaringan Wi-Fi yang sama) untuk sementara tidak tersedia. ONLINE PLAY tetap dapat dimainkan.
+11470	[it]	Segnala
+11471	[it]	Blocca
+11472	[it]	Sblocca
+11473	[it]	Si aprirà una bozza di e-mail di segnalazione contenente il nome in codice del giocatore, il suo ID e il luogo in cui lo hai incontrato. Scrivi il motivo della segnalazione e invia l'e-mail. La segnalazione non arriverà al team del gioco finché non invierai l'e-mail.
+11474	[it]	Crea e-mail di segnalazione
+11475	[it]	Bloccando il giocatore, il suo nome in codice e i suoi messaggi rapidi verranno nascosti su questo dispositivo. Il giocatore non riceverà alcuna notifica. Puoi sbloccarlo in qualsiasi momento dalle Opzioni.
+11476	[it]	Giocatori bloccati
+11477	[it]	Nessun giocatore bloccato
+11478	[it]	Il blocco è valido solo su questo dispositivo e nasconde il nome in codice e i messaggi rapidi del giocatore. Non permette di espellere il giocatore da una stanza né di impedirgli di entrare nella stessa stanza. Se il giocatore cambia nome in codice o account, il blocco potrebbe non funzionare più.
+11479	[it]	Questo nome in codice non può essere utilizzato. Inserisci un altro nome in codice.
+11480	[it]	(Senza nome)
+11481	[it]	Apri elenco
+11482	[it]	Scrivi il motivo della segnalazione nella bozza e invia l'e-mail. Se la bozza non si apre, invia un'e-mail all'indirizzo qui sotto indicando il nome in codice del giocatore, il luogo in cui lo hai incontrato e il motivo della segnalazione.
+11483	[it]	Impossibile aprire l'app di posta elettronica. Invia un'e-mail all'indirizzo qui sotto indicando il nome in codice del giocatore, il luogo in cui lo hai incontrato e il motivo della segnalazione.
+11484	[it]	Info sul giocatore
+11485	[it]	Le carte, i MILE e i progressi su questo dispositivo non verranno eliminati.
+11486	[it]	Impostazioni, partite sospese e registrazione in classifica non vengono trasferite.
+11487	[it]	Impostazioni e registrazione in classifica non vengono trasferite.
+11488	[it]	Controlla la connessione a Internet e riprova.
+11489	[it]	Abbiamo modificato le regole di VERSUS. Se il Mietitore ti cattura, vieni eliminato immediatamente. L'ultimo giocatore rimasto in gioco vince (WIN). I giocatori ancora in gioco occupano posizioni superiori rispetto a quelli eliminati. Tra i giocatori eliminati, chi è sopravvissuto più a lungo ottiene una posizione migliore.
+11490	[it]	Abbiamo aggiunto l'opzione di 3 minuti per l'arrivo del Mietitore in VERSUS. Dopo l'eliminazione, puoi continuare ad assistere alla partita o passare direttamente a RESULT.
+11491	[it]	Ora puoi creare bozze di e-mail per segnalare altri giocatori o bloccarli dalle classifiche e dalle stanze multiplayer. I nomi in codice e i messaggi rapidi dei giocatori bloccati vengono nascosti su questo dispositivo. Puoi consultare l'elenco e sbloccare i giocatori dalle Opzioni.
+11492	[it]	I nomi in codice identificati come inappropriati non possono più essere registrati. Anche i nomi in codice degli altri giocatori identificati come inappropriati vengono nascosti.
+11493	[it]	In multiplayer, le altre notifiche non si sovrappongono più al pannello di eliminazione o alla schermata RESULT.
+11494	[it]	Abbiamo corretto un bug che a volte impediva alle carte ARCANE LANTERN, RETURN BLADE e SPLIT PACT di funzionare correttamente.
+11495	[it]	Non è possibile giocare in multiplayer con chi utilizza versioni precedenti. Tutti i giocatori devono aggiornare il gioco all'ultima versione per poter giocare insieme.
+11496	[it]	Nella versione per iOS, LOCAL PLAY (multiplayer sulla stessa rete Wi-Fi) è temporaneamente non disponibile. ONLINE PLAY rimane disponibile.
+11470	[km]	រាយការណ៍
+11471	[km]	ទប់ស្កាត់
+11472	[km]	ដោះការទប់ស្កាត់
+11473	[km]	សេចក្តីព្រាងអ៊ីមែលរាយការណ៍ដែលមានឈ្មោះកូដរបស់អ្នកលេង ID និងកន្លែងដែលអ្នកបានជួបគេ នឹងត្រូវបានបើក។ សូមសរសេរមូលហេតុនៃការរាយការណ៍ រួចផ្ញើអ៊ីមែល។ របាយការណ៍នឹងមិនទៅដល់ក្រុមគ្រប់គ្រងហ្គេមទេ រហូតដល់អ្នកផ្ញើអ៊ីមែល។
+11474	[km]	បង្កើតអ៊ីមែលរាយការណ៍
+11475	[km]	ការទប់ស្កាត់នឹងលាក់ឈ្មោះកូដ និងសារលឿនរបស់អ្នកលេងនោះនៅលើឧបករណ៍នេះ។ អ្នកលេងនោះនឹងមិនទទួលបានការជូនដំណឹងទេ។ អ្នកអាចដោះការទប់ស្កាត់បានគ្រប់ពេលក្នុងការកំណត់។
+11476	[km]	អ្នកលេងដែលបានទប់ស្កាត់
+11477	[km]	មិនមានអ្នកលេងដែលបានទប់ស្កាត់ទេ
+11478	[km]	ការទប់ស្កាត់មានប្រសិទ្ធភាពតែលើឧបករណ៍នេះប៉ុណ្ណោះ ដោយលាក់ឈ្មោះកូដ និងសារលឿនរបស់អ្នកលេងនោះ។ វាមិនអាចដកអ្នកលេងចេញពីបន្ទប់ ឬរារាំងគេមិនឱ្យចូលបន្ទប់ដូចគ្នាបានទេ។ ប្រសិនបើអ្នកលេងប្តូរឈ្មោះកូដ ឬគណនី ការទប់ស្កាត់អាចលែងមានប្រសិទ្ធភាព។
+11479	[km]	មិនអាចប្រើឈ្មោះកូដនេះបានទេ។ សូមបញ្ចូលឈ្មោះកូដផ្សេង។
+11480	[km]	(គ្មានឈ្មោះ)
+11481	[km]	បើកបញ្ជី
+11482	[km]	សូមសរសេរមូលហេតុនៃការរាយការណ៍ក្នុងសេចក្តីព្រាងអ៊ីមែល រួចផ្ញើវា។ ប្រសិនបើសេចក្តីព្រាងមិនបើក សូមផ្ញើឈ្មោះកូដរបស់អ្នកលេង កន្លែងដែលអ្នកបានជួបគេ និងមូលហេតុនៃការរាយការណ៍ទៅអាសយដ្ឋានអ៊ីមែលខាងក្រោម។
+11483	[km]	មិនអាចបើកកម្មវិធីអ៊ីមែលបានទេ។ សូមផ្ញើឈ្មោះកូដរបស់អ្នកលេង កន្លែងដែលអ្នកបានជួបគេ និងមូលហេតុនៃការរាយការណ៍ទៅអាសយដ្ឋានអ៊ីមែលខាងក្រោម។
+11484	[km]	អំពីអ្នកលេងនេះ
+11485	[km]	កាត MILE និងវឌ្ឍនភាពនៅលើឧបករណ៍នេះនឹងមិនត្រូវបានលុបទេ។
+11486	[km]	ការកំណត់ ការរត់ដែលបានផ្អាក និងការចុះឈ្មោះចំណាត់ថ្នាក់ មិនត្រូវបានផ្ទេរទេ។
+11487	[km]	ការកំណត់ និងការចុះឈ្មោះចំណាត់ថ្នាក់ មិនត្រូវបានផ្ទេរទេ។
+11488	[km]	សូមពិនិត្យការតភ្ជាប់អ៊ីនធឺណិត ហើយព្យាយាមម្តងទៀត។
+11489	[km]	បានផ្លាស់ប្តូរច្បាប់នៃ VERSUS។ ប្រសិនបើត្រូវមច្ចុរាជចាប់ នឹងត្រូវជម្រុះចេញភ្លាមៗ។ អ្នកលេងចុងក្រោយដែលនៅសល់ជាអ្នកឈ្នះ (WIN)។ អ្នកលេងដែលនៅរស់មានចំណាត់ថ្នាក់ខ្ពស់ជាងអ្នកដែលត្រូវបានជម្រុះចេញ។ ក្នុងចំណោមអ្នកដែលត្រូវបានជម្រុះចេញ អ្នកដែលរស់បានយូរជាងនឹងមានចំណាត់ថ្នាក់ខ្ពស់ជាង។
+11490	[km]	បានបន្ថែមជម្រើស 3 នាទីសម្រាប់ពេលមច្ចុរាជមកដល់ក្នុង VERSUS។ បន្ទាប់ពីត្រូវបានជម្រុះចេញ អ្នកអាចបន្តទស្សនា ឬទៅកាន់ RESULT ភ្លាមៗ។
+11491	[km]	ឥឡូវនេះ អ្នកអាចបង្កើតសេចក្តីព្រាងអ៊ីមែលដើម្បីរាយការណ៍អំពីអ្នកលេងផ្សេងទៀត ឬទប់ស្កាត់ពួកគេពីតារាងចំណាត់ថ្នាក់ និងបន្ទប់លេងច្រើននាក់។ ឈ្មោះកូដ និងសារលឿនរបស់អ្នកលេងដែលបានទប់ស្កាត់នឹងមិនបង្ហាញលើឧបករណ៍នេះទេ។ អ្នកអាចមើលបញ្ជី និងដោះការទប់ស្កាត់ក្នុងការកំណត់។
+11492	[km]	ឈ្មោះកូដដែលត្រូវបានវាយតម្លៃថាមិនសមរម្យ មិនអាចចុះឈ្មោះបានទៀតទេ។ ឈ្មោះកូដរបស់អ្នកលេងផ្សេងទៀតដែលត្រូវបានវាយតម្លៃថាមិនសមរម្យ ក៏នឹងមិនត្រូវបានបង្ហាញដែរ។
+11493	[km]	ក្នុងការលេងច្រើននាក់ ការជូនដំណឹងផ្សេងៗលែងបាំងផ្ទាំងជម្រុះចេញ ឬអេក្រង់ RESULT ទៀតហើយ។
+11494	[km]	បានជួសជុលបញ្ហាដែលពេលខ្លះធ្វើឱ្យកាត ARCANE LANTERN, RETURN BLADE និង SPLIT PACT ដំណើរការមិនត្រឹមត្រូវ។
+11495	[km]	មិនអាចលេងច្រើននាក់ជាមួយអ្នកលេងដែលប្រើកំណែចាស់បានទេ។ អ្នកលេងទាំងអស់ត្រូវធ្វើបច្ចុប្បន្នភាពទៅកំណែចុងក្រោយបំផុត ដើម្បីលេងជាមួយគ្នា។
+11496	[km]	ក្នុងកំណែ iOS មុខងារ LOCAL PLAY (ការលេងច្រើននាក់តាមបណ្តាញ Wi-Fi ដូចគ្នា) មិនអាចប្រើបានជាបណ្តោះអាសន្ន។ ONLINE PLAY នៅតែអាចលេងបាន។
+11470	[ko]	신고하기
+11471	[ko]	차단하기
+11472	[ko]	차단 해제
+11473	[ko]	상대의 코드네임, ID, 상대를 본 위치가 기재된 신고 메일 초안을 엽니다. 신고 사유를 작성한 후 메일을 보내 주세요. 메일을 보내기 전까지는 신고가 운영진에게 전달되지 않습니다.
+11474	[ko]	신고 메일 작성
+11475	[ko]	차단하면 이 기기에서 상대의 코드네임과 퀵 채팅 메시지가 표시되지 않습니다. 상대에게는 알림이 전송되지 않습니다. 설정에서 언제든지 차단을 해제할 수 있습니다.
+11476	[ko]	차단한 플레이어
+11477	[ko]	차단한 플레이어가 없습니다
+11478	[ko]	차단은 이 기기에서만 적용되며, 상대의 코드네임과 퀵 채팅 메시지를 숨깁니다. 상대를 방에서 내보내거나 같은 방에 참가하지 못하게 할 수는 없습니다. 상대가 코드네임이나 계정을 변경하면 차단이 적용되지 않을 수 있습니다.
+11479	[ko]	이 코드네임은 사용할 수 없습니다. 다른 코드네임을 입력해 주세요.
+11480	[ko]	(이름 없음)
+11481	[ko]	목록 열기
+11482	[ko]	메일 초안에 신고 사유를 작성한 후 보내 주세요. 초안이 열리지 않으면 아래 주소로 상대의 코드네임, 상대를 본 위치, 신고 사유를 작성하여 보내 주세요.
+11483	[ko]	메일 앱을 열 수 없습니다. 아래 주소로 상대의 코드네임, 상대를 본 위치, 신고 사유를 작성하여 보내 주세요.
+11484	[ko]	플레이어 정보
+11485	[ko]	이 기기의 카드, MILE, 진행 상황은 삭제되지 않습니다.
+11486	[ko]	설정·중단된 런·랭킹 등록은 이전되지 않습니다.
+11487	[ko]	설정·랭킹 등록은 이전되지 않습니다.
+11488	[ko]	인터넷 연결을 확인한 후 다시 시도해 주세요.
+11489	[ko]	VERSUS의 규칙을 변경했습니다. 사신에게 붙잡히면 즉시 탈락하며, 마지막 1인이 되면 승리(WIN)합니다. 생존자가 탈락자보다 높은 순위를 차지하며, 탈락자 중에서는 오래 생존한 플레이어일수록 순위가 높아집니다.
+11490	[ko]	VERSUS의 사신 난입까지의 시간에 3분 옵션을 추가했습니다. 탈락 후에는 관전을 계속하거나 바로 RESULT로 이동할 수 있습니다.
+11491	[ko]	랭킹과 멀티플레이 방에서 다른 플레이어의 신고 메일 초안을 작성하거나 차단할 수 있게 되었습니다. 차단한 상대의 코드네임과 퀵 채팅 메시지는 이 기기에서 표시되지 않습니다. 설정에서 목록을 확인하고 차단을 해제할 수 있습니다.
+11492	[ko]	부적절하다고 판정된 코드네임은 등록할 수 없으며, 다른 플레이어의 코드네임도 부적절하다고 판정되면 표시되지 않도록 변경했습니다.
+11493	[ko]	멀티플레이에서 탈락했을 때의 화면이나 RESULT 화면에 다른 알림이 겹쳐 표시되지 않도록 수정했습니다.
+11494	[ko]	카드 「ARCANE LANTERN」「RETURN BLADE」「SPLIT PACT」가 간혹 정상적으로 작동하지 않는 문제를 수정했습니다.
+11495	[ko]	이전 버전을 사용하는 플레이어와는 멀티플레이를 함께 즐길 수 없습니다. 함께 플레이하려면 모든 플레이어가 최신 버전으로 업데이트해야 합니다.
+11496	[ko]	iOS 버전에서는 LOCAL PLAY(같은 Wi-Fi 네트워크에서의 멀티플레이)를 일시적으로 이용할 수 없습니다. ONLINE PLAY는 계속 이용할 수 있습니다.
+11470	[lo]	ລາຍງານ
+11471	[lo]	ບລັອກ
+11472	[lo]	ປົດບລັອກ
+11473	[lo]	ຈະເປີດອີເມວລາຍງານສະບັບຮ່າງທີ່ມີຊື່ລະຫັດ, ID ແລະບ່ອນທີ່ທ່ານພົບຜູ້ຫຼິ້ນນັ້ນ. ກະລຸນາຂຽນເຫດຜົນຂອງການລາຍງານແລ້ວສົ່ງອີເມວ. ລາຍງານຈະບໍ່ເຖິງທີມງານດູແລເກມຈົນກວ່າທ່ານຈະສົ່ງອີເມວ.
+11474	[lo]	ສ້າງອີເມວລາຍງານ
+11475	[lo]	ການບລັອກຈະເຊື່ອງຊື່ລະຫັດ ແລະຂໍ້ຄວາມດ່ວນຂອງຜູ້ຫຼິ້ນນັ້ນໃນອຸປະກອນນີ້. ຜູ້ຫຼິ້ນນັ້ນຈະບໍ່ໄດ້ຮັບການແຈ້ງເຕືອນ. ທ່ານສາມາດປົດບລັອກໄດ້ທຸກເວລາໃນຕັ້ງຄ່າ.
+11476	[lo]	ຜູ້ຫຼິ້ນທີ່ບລັອກໄວ້
+11477	[lo]	ບໍ່ມີຜູ້ຫຼິ້ນທີ່ບລັອກໄວ້
+11478	[lo]	ການບລັອກມີຜົນສະເພາະໃນອຸປະກອນນີ້ເທົ່ານັ້ນ ໂດຍເຊື່ອງຊື່ລະຫັດ ແລະຂໍ້ຄວາມດ່ວນຂອງຜູ້ຫຼິ້ນນັ້ນ. ບໍ່ສາມາດເອົາຜູ້ຫຼິ້ນອອກຈາກຫ້ອງ ຫຼືຫ້າມເຂົາເຂົ້າຮ່ວມຫ້ອງດຽວກັນໄດ້. ຖ້າຜູ້ຫຼິ້ນປ່ຽນຊື່ລະຫັດ ຫຼືບັນຊີ, ການບລັອກອາດຈະບໍ່ມີຜົນອີກຕໍ່ໄປ.
+11479	[lo]	ບໍ່ສາມາດໃຊ້ຊື່ລະຫັດນີ້ໄດ້. ກະລຸນາປ້ອນຊື່ລະຫັດອື່ນ.
+11480	[lo]	(ບໍ່ມີຊື່)
+11481	[lo]	ເປີດລາຍການ
+11482	[lo]	ກະລຸນາຂຽນເຫດຜົນຂອງການລາຍງານໃນອີເມວສະບັບຮ່າງແລ້ວສົ່ງ. ຖ້າສະບັບຮ່າງບໍ່ເປີດ, ກະລຸນາສົ່ງຊື່ລະຫັດຂອງຜູ້ຫຼິ້ນ, ບ່ອນທີ່ພົບເຂົາ ແລະເຫດຜົນຂອງການລາຍງານໄປຫາທີ່ຢູ່ອີເມວດ້ານລຸ່ມ.
+11483	[lo]	ບໍ່ສາມາດເປີດແອັບອີເມວໄດ້. ກະລຸນາສົ່ງຊື່ລະຫັດຂອງຜູ້ຫຼິ້ນ, ບ່ອນທີ່ພົບເຂົາ ແລະເຫດຜົນຂອງການລາຍງານໄປຫາທີ່ຢູ່ອີເມວດ້ານລຸ່ມ.
+11484	[lo]	ກ່ຽວກັບຜູ້ຫຼິ້ນນີ້
+11485	[lo]	ກາດ, MILE ແລະຄວາມຄືບໜ້າໃນອຸປະກອນນີ້ຈະບໍ່ຖືກລຶບ.
+11486	[lo]	ການຕັ້ງຄ່າ, ຮອບແລ່ນທີ່ຢຸດໄວ້ຊົ່ວຄາວ ແລະການລົງທະບຽນອັນດັບ ຈະບໍ່ຖືກຍ້າຍ.
+11487	[lo]	ການຕັ້ງຄ່າ ແລະການລົງທະບຽນອັນດັບ ຈະບໍ່ຖືກຍ້າຍ.
+11488	[lo]	ກະລຸນາກວດສອບການເຊື່ອມຕໍ່ອິນເຕີເນັດ ແລ້ວລອງໃໝ່.
+11489	[lo]	ໄດ້ປ່ຽນກົດຂອງ VERSUS. ຖ້າຖືກຍົມທູດຈັບຈະຕົກຮອບທັນທີ. ຜູ້ຫຼິ້ນຄົນສຸດທ້າຍທີ່ເຫຼືອຢູ່ເປັນຜູ້ຊະນະ (WIN). ຜູ້ຫຼິ້ນທີ່ຍັງຢູ່ລອດຈະມີອັນດັບສູງກວ່າຜູ້ທີ່ຕົກຮອບ. ໃນບັນດາຜູ້ທີ່ຕົກຮອບ, ຜູ້ທີ່ຢູ່ລອດໄດ້ດົນກວ່າຈະມີອັນດັບສູງກວ່າ.
+11490	[lo]	ໄດ້ເພີ່ມຕົວເລືອກ 3 ນາທີສຳລັບເວລາທີ່ຍົມທູດຈະມາໃນ VERSUS. ຫຼັງຈາກຕົກຮອບ ທ່ານສາມາດເບິ່ງການແຂ່ງຂັນຕໍ່ ຫຼືໄປທີ່ RESULT ໄດ້ທັນທີ.
+11491	[lo]	ຕອນນີ້ ທ່ານສາມາດສ້າງອີເມວສະບັບຮ່າງເພື່ອລາຍງານຜູ້ຫຼິ້ນຄົນອື່ນ ຫຼືບລັອກພວກເຂົາຈາກຕາຕະລາງອັນດັບ ແລະຫ້ອງຫຼິ້ນຫຼາຍຄົນ. ຊື່ລະຫັດ ແລະຂໍ້ຄວາມດ່ວນຂອງຜູ້ຫຼິ້ນທີ່ບລັອກໄວ້ຈະບໍ່ສະແດງໃນອຸປະກອນນີ້. ທ່ານສາມາດເບິ່ງລາຍການ ແລະປົດບລັອກໄດ້ໃນຕັ້ງຄ່າ.
+11492	[lo]	ຊື່ລະຫັດທີ່ຖືກປະເມີນວ່າບໍ່ເໝາະສົມຈະບໍ່ສາມາດລົງທະບຽນໄດ້. ຊື່ລະຫັດຂອງຜູ້ຫຼິ້ນຄົນອື່ນທີ່ຖືກປະເມີນວ່າບໍ່ເໝາະສົມກໍຈະບໍ່ຖືກສະແດງເຊັ່ນກັນ.
+11493	[lo]	ໃນການຫຼິ້ນຫຼາຍຄົນ ການແຈ້ງເຕືອນອື່ນໆຈະບໍ່ບັງໜ້າຈໍຕົກຮອບ ຫຼືໜ້າຈໍ RESULT ອີກຕໍ່ໄປ.
+11494	[lo]	ໄດ້ແກ້ໄຂບັນຫາທີ່ບາງຄັ້ງເຮັດໃຫ້ກາດ ARCANE LANTERN, RETURN BLADE ແລະ SPLIT PACT ເຮັດວຽກບໍ່ຖືກຕ້ອງ.
+11495	[lo]	ບໍ່ສາມາດຫຼິ້ນຫຼາຍຄົນຮ່ວມກັບຜູ້ຫຼິ້ນທີ່ໃຊ້ເວີຊັນເກົ່າໄດ້. ຜູ້ຫຼິ້ນທຸກຄົນຕ້ອງອັບເດດເປັນເວີຊັນຫຼ້າສຸດເພື່ອຫຼິ້ນຮ່ວມກັນ.
+11496	[lo]	ໃນເວີຊັນ iOS, LOCAL PLAY (ການຫຼິ້ນຫຼາຍຄົນຜ່ານເຄືອຂ່າຍ Wi-Fi ດຽວກັນ) ບໍ່ສາມາດໃຊ້ໄດ້ຊົ່ວຄາວ. ONLINE PLAY ຍັງສາມາດຫຼິ້ນໄດ້ຕາມປົກກະຕິ.
+11470	[ms]	Laporkan
+11471	[ms]	Sekat
+11472	[ms]	Nyahsekat
+11473	[ms]	Draf e-mel laporan yang mengandungi nama kod pemain, ID dan tempat anda menemuinya akan dibuka. Nyatakan sebab laporan dan hantar e-mel tersebut. Laporan tidak akan sampai kepada pasukan pengurusan permainan sehingga e-mel dihantar.
+11474	[ms]	Cipta E-mel Laporan
+11475	[ms]	Menyekat pemain akan menyembunyikan nama kod dan Mesej Pantas pemain tersebut pada peranti ini. Pemain tersebut tidak akan dimaklumkan. Anda boleh menyahsekatnya pada bila-bila masa melalui Tetapan.
+11476	[ms]	Pemain Disekat
+11477	[ms]	Tiada pemain yang disekat
+11478	[ms]	Sekatan hanya berkuat kuasa pada peranti ini dan menyembunyikan nama kod serta Mesej Pantas pemain tersebut. Sekatan tidak boleh mengeluarkan pemain dari bilik atau menghalangnya daripada menyertai bilik yang sama. Jika pemain menukar nama kod atau akaunnya, sekatan mungkin tidak lagi berfungsi.
+11479	[ms]	Nama kod ini tidak boleh digunakan. Sila masukkan nama kod lain.
+11480	[ms]	(Tiada nama)
+11481	[ms]	Buka Senarai
+11482	[ms]	Nyatakan sebab laporan dalam draf e-mel dan hantarkannya. Jika draf tidak dibuka, hantar e-mel ke alamat di bawah dengan menyertakan nama kod pemain, tempat anda menemuinya dan sebab laporan.
+11483	[ms]	Aplikasi e-mel tidak dapat dibuka. Sila hantar e-mel ke alamat di bawah dengan menyertakan nama kod pemain, tempat anda menemuinya dan sebab laporan.
+11484	[ms]	Mengenai Pemain Ini
+11485	[ms]	Kad, MILE dan kemajuan pada peranti ini tidak akan dipadamkan.
+11486	[ms]	Tetapan, larian yang dijeda dan pendaftaran kedudukan tidak dipindahkan.
+11487	[ms]	Tetapan dan pendaftaran kedudukan tidak dipindahkan.
+11488	[ms]	Sila semak sambungan internet anda dan cuba lagi.
+11489	[ms]	Peraturan VERSUS telah diubah. Jika ditangkap oleh Malaikat Maut, pemain tersingkir serta-merta. Pemain terakhir yang masih bertahan menjadi pemenang (WIN). Pemain yang masih bertahan mendapat kedudukan lebih tinggi daripada pemain yang tersingkir. Dalam kalangan pemain yang tersingkir, semakin lama mereka bertahan, semakin tinggi kedudukan mereka.
+11490	[ms]	Pilihan 3 minit untuk masa ketibaan Malaikat Maut telah ditambah dalam VERSUS. Selepas tersingkir, anda boleh terus menonton atau terus ke RESULT.
+11491	[ms]	Kini anda boleh mencipta draf e-mel untuk melaporkan pemain lain atau menyekat mereka melalui senarai kedudukan dan bilik berbilang pemain. Nama kod dan Mesej Pantas pemain yang disekat tidak akan dipaparkan pada peranti ini. Anda boleh melihat senarai dan menyahsekat pemain melalui Tetapan.
+11492	[ms]	Nama kod yang dikenal pasti sebagai tidak sesuai tidak lagi boleh didaftarkan. Nama kod pemain lain yang dikenal pasti sebagai tidak sesuai juga disembunyikan.
+11493	[ms]	Dalam mod berbilang pemain, pemberitahuan lain tidak lagi menutupi panel penyingkiran atau skrin RESULT.
+11494	[ms]	Masalah yang kadangkala menyebabkan kad ARCANE LANTERN, RETURN BLADE dan SPLIT PACT tidak berfungsi dengan betul telah diperbaiki.
+11495	[ms]	Anda tidak boleh bermain dalam mod berbilang pemain bersama pemain yang menggunakan versi lama. Semua pemain perlu mengemas kini permainan kepada versi terkini untuk bermain bersama.
+11496	[ms]	Dalam versi iOS, LOCAL PLAY (permainan berbilang pemain melalui rangkaian Wi-Fi yang sama) tidak tersedia buat sementara waktu. ONLINE PLAY masih boleh dimainkan.
+11470	[my]	တိုင်ကြားရန်
+11471	[my]	ပိတ်ဆို့ရန်
+11472	[my]	ပိတ်ဆို့မှုဖြုတ်ရန်
+11473	[my]	အဆိုပါကစားသူ၏ ကုဒ်အမည်၊ ID နှင့် တွေ့ခဲ့သည့်နေရာ ပါဝင်သော တိုင်ကြားရေးအီးမေးလ် မူကြမ်းကို ဖွင့်ပေးပါမည်။ တိုင်ကြားရသည့်အကြောင်းရင်းကို ရေးပြီး အီးမေးလ်ပို့ပါ။ အီးမေးလ်မပို့မချင်း တိုင်ကြားချက်သည် ဂိမ်းစီမံခန့်ခွဲရေးအဖွဲ့ထံ ရောက်ရှိမည်မဟုတ်ပါ။
+11474	[my]	တိုင်ကြားရေးအီးမေးလ် ရေးရန်
+11475	[my]	ပိတ်ဆို့လိုက်ပါက အဆိုပါကစားသူ၏ ကုဒ်အမည်နှင့် အမြန်စာတိုများကို ဤစက်တွင် ဖော်ပြတော့မည်မဟုတ်ပါ။ ထိုကစားသူထံ အကြောင်းကြားချက် ပို့မည်မဟုတ်ပါ။ ဆက်တင်မှ အချိန်မရွေး ပိတ်ဆို့မှုကို ဖြုတ်နိုင်ပါသည်။
+11476	[my]	ပိတ်ဆို့ထားသော ကစားသူများ
+11477	[my]	ပိတ်ဆို့ထားသော ကစားသူမရှိပါ
+11478	[my]	ပိတ်ဆို့မှုသည် ဤစက်တွင်သာ အကျိုးသက်ရောက်ပြီး အဆိုပါကစားသူ၏ ကုဒ်အမည်နှင့် အမြန်စာတိုများကို ဖျောက်ထားပါသည်။ ထိုကစားသူကို အခန်းမှ ထုတ်ပယ်ခြင်း သို့မဟုတ် အခန်းတစ်ခုတည်းသို့ ဝင်ရောက်ခြင်းကို တားဆီးနိုင်မည်မဟုတ်ပါ။ ကစားသူက ကုဒ်အမည် သို့မဟုတ် အကောင့်ကို ပြောင်းလဲပါက ပိတ်ဆို့မှု အလုပ်မလုပ်တော့နိုင်ပါ။
+11479	[my]	ဤကုဒ်အမည်ကို အသုံးပြု၍မရပါ။ အခြားကုဒ်အမည်တစ်ခု ထည့်ပါ။
+11480	[my]	(အမည်မရှိ)
+11481	[my]	စာရင်းဖွင့်ရန်
+11482	[my]	အီးမေးလ်မူကြမ်းတွင် တိုင်ကြားရသည့်အကြောင်းရင်းကို ရေးပြီး ပို့ပါ။ မူကြမ်းမဖွင့်ပါက အဆိုပါကစားသူ၏ ကုဒ်အမည်၊ တွေ့ခဲ့သည့်နေရာနှင့် တိုင်ကြားရသည့်အကြောင်းရင်းကို ရေး၍ အောက်ပါအီးမေးလ်လိပ်စာသို့ ပို့ပါ။
+11483	[my]	အီးမေးလ်အက်ပ်ကို ဖွင့်၍မရပါ။ အဆိုပါကစားသူ၏ ကုဒ်အမည်၊ တွေ့ခဲ့သည့်နေရာနှင့် တိုင်ကြားရသည့်အကြောင်းရင်းကို ရေး၍ အောက်ပါအီးမေးလ်လိပ်စာသို့ ပို့ပါ။
+11484	[my]	ဤကစားသူအကြောင်း
+11485	[my]	ဤစက်ရှိ ကတ်များ၊ MILE နှင့် တိုးတက်မှုတို့ကို ဖျက်မည်မဟုတ်ပါ။
+11486	[my]	ဆက်တင်၊ ခေတ္တရပ်ထားသော ပြေးပွဲနှင့် အဆင့်သတ်မှတ်ချက် မှတ်ပုံတင်ခြင်းတို့ကို လွှဲပြောင်းမည်မဟုတ်ပါ။
+11487	[my]	ဆက်တင်နှင့် အဆင့်သတ်မှတ်ချက် မှတ်ပုံတင်ခြင်းတို့ကို လွှဲပြောင်းမည်မဟုတ်ပါ။
+11488	[my]	အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်မံကြိုးစားပါ။
+11489	[my]	VERSUS ၏ စည်းမျဉ်းများကို ပြောင်းလဲထားပါသည်။ သေမင်းဖမ်းမိလျှင် ချက်ချင်းပြိုင်ပွဲမှထွက်ရမည်။ နောက်ဆုံးကျန်ရစ်သော ကစားသူတစ်ဦးက အနိုင်ရရှိမည် (WIN)။ ပြိုင်ပွဲတွင် ကျန်ရှိနေသူများသည် ထွက်ခဲ့ရသူများထက် အဆင့်ပိုမြင့်ပါမည်။ ပြိုင်ပွဲမှထွက်ခဲ့ရသူများအနက် ပိုကြာကြာရှင်သန်နိုင်သူက အဆင့်ပိုမြင့်ပါမည်။
+11490	[my]	VERSUS တွင် သေမင်းရောက်လာမည့်အချိန်အတွက် 3 မိနစ် ရွေးချယ်မှုကို ထည့်သွင်းထားပါသည်။ ပြိုင်ပွဲမှထွက်ရပြီးနောက် ဆက်လက်ကြည့်ရှုနိုင်သလို RESULT သို့ တိုက်ရိုက်သွားနိုင်ပါသည်။
+11491	[my]	အဆင့်သတ်မှတ်ချက်စာရင်းနှင့် အများနှင့်ကစားသည့်အခန်းများမှ အခြားကစားသူများကို တိုင်ကြားရန် အီးမေးလ်မူကြမ်းရေးခြင်း သို့မဟုတ် ပိတ်ဆို့ခြင်း ပြုလုပ်နိုင်ပါပြီ။ ပိတ်ဆို့ထားသော ကစားသူများ၏ ကုဒ်အမည်နှင့် အမြန်စာတိုများကို ဤစက်တွင် ဖော်ပြမည်မဟုတ်ပါ။ ဆက်တင်မှ စာရင်းကို ကြည့်ရှုနိုင်ပြီး ပိတ်ဆို့မှုကို ဖြုတ်နိုင်ပါသည်။
+11492	[my]	မသင့်လျော်ဟု သတ်မှတ်ခံရသော ကုဒ်အမည်များကို မှတ်ပုံတင်၍မရတော့ပါ။ အခြားကစားသူများ၏ မသင့်လျော်ဟု သတ်မှတ်ခံရသော ကုဒ်အမည်များကိုလည်း ဖော်ပြမည်မဟုတ်ပါ။
+11493	[my]	အများနှင့်ကစားရာတွင် ပြိုင်ပွဲမှထွက်ရကြောင်း ဖော်ပြသည့်မျက်နှာပြင် သို့မဟုတ် RESULT မျက်နှာပြင်ကို အခြားအကြောင်းကြားချက်များ ထပ်၍မဖုံးစေရန် ပြင်ဆင်ထားပါသည်။
+11494	[my]	ARCANE LANTERN၊ RETURN BLADE နှင့် SPLIT PACT ကတ်များ တစ်ခါတစ်ရံ မှန်ကန်စွာ အလုပ်မလုပ်သည့် ပြဿနာကို ပြင်ဆင်ထားပါသည်။
+11495	[my]	ဗားရှင်းအဟောင်း အသုံးပြုနေသော ကစားသူများနှင့် အတူကစားနိုင်မည်မဟုတ်ပါ။ အတူကစားရန် ကစားသူအားလုံး နောက်ဆုံးဗားရှင်းသို့ အပ်ဒိတ်လုပ်ပါ။
+11496	[my]	iOS ဗားရှင်းတွင် LOCAL PLAY (တူညီသော Wi-Fi ကွန်ရက်မှတစ်ဆင့် အများနှင့်ကစားခြင်း) ကို ယာယီအသုံးပြု၍မရပါ။ ONLINE PLAY ကို ဆက်လက်ကစားနိုင်ပါသည်။
+11470	[pl]	Zgłoś
+11471	[pl]	Zablokuj
+11472	[pl]	Odblokuj
+11473	[pl]	Otworzy się szkic wiadomości e-mail ze zgłoszeniem, zawierający pseudonim gracza, jego ID oraz miejsce, w którym go napotkano. Podaj powód zgłoszenia i wyślij wiadomość. Zgłoszenie nie dotrze do zespołu gry, dopóki nie wyślesz wiadomości.
+11474	[pl]	Utwórz e-mail zgłoszeniowy
+11475	[pl]	Zablokowanie gracza ukryje jego pseudonim i wiadomości szybkiego czatu na tym urządzeniu. Gracz nie zostanie o tym powiadomiony. Możesz go odblokować w dowolnym momencie w Ustawieniach.
+11476	[pl]	Zablokowani gracze
+11477	[pl]	Brak zablokowanych graczy
+11478	[pl]	Blokada działa tylko na tym urządzeniu i ukrywa pseudonim gracza oraz jego wiadomości szybkiego czatu. Nie pozwala usunąć gracza z pokoju ani uniemożliwić mu dołączenia do tego samego pokoju. Jeśli gracz zmieni pseudonim lub konto, blokada może przestać działać.
+11479	[pl]	Nie można użyć tego pseudonimu. Wprowadź inny pseudonim.
+11480	[pl]	(Bez nazwy)
+11481	[pl]	Otwórz listę
+11482	[pl]	Podaj powód zgłoszenia w szkicu wiadomości e-mail i wyślij ją. Jeśli szkic się nie otworzy, wyślij wiadomość na poniższy adres, podając pseudonim gracza, miejsce, w którym go napotkano, oraz powód zgłoszenia.
+11483	[pl]	Nie udało się otworzyć aplikacji pocztowej. Wyślij wiadomość na poniższy adres, podając pseudonim gracza, miejsce, w którym go napotkano, oraz powód zgłoszenia.
+11484	[pl]	O graczu
+11485	[pl]	Karty, MILE i postępy na tym urządzeniu nie zostaną usunięte.
+11486	[pl]	Ustawienia, wstrzymane biegi i rejestracja w rankingu nie są przenoszone.
+11487	[pl]	Ustawienia i rejestracja w rankingu nie są przenoszone.
+11488	[pl]	Sprawdź połączenie z internetem i spróbuj ponownie.
+11489	[pl]	Zmieniono zasady VERSUS. Schwytanie przez Żniwiarza oznacza natychmiastową eliminację. Ostatni gracz pozostający w grze wygrywa (WIN). Gracze pozostający w grze zajmują wyższe miejsca niż gracze wyeliminowani. Wśród wyeliminowanych graczy wyższe miejsca zajmują ci, którzy przetrwali dłużej.
+11490	[pl]	W VERSUS dodano opcję pojawienia się Żniwiarza po 3 minutach. Po eliminacji możesz nadal obserwować rozgrywkę lub przejść bezpośrednio do RESULT.
+11491	[pl]	Możesz teraz tworzyć szkice wiadomości e-mail ze zgłoszeniami innych graczy lub blokować ich z poziomu rankingu i pokojów gry wieloosobowej. Pseudonimy i wiadomości szybkiego czatu zablokowanych graczy są ukrywane na tym urządzeniu. W Ustawieniach możesz wyświetlić listę i odblokować graczy.
+11492	[pl]	Pseudonimów uznanych za nieodpowiednie nie można już rejestrować. Pseudonimy innych graczy uznane za nieodpowiednie również są ukrywane.
+11493	[pl]	W grze wieloosobowej inne powiadomienia nie zasłaniają już panelu eliminacji ani ekranu RESULT.
+11494	[pl]	Naprawiono błąd, przez który karty ARCANE LANTERN, RETURN BLADE i SPLIT PACT czasami nie działały prawidłowo.
+11495	[pl]	Nie można grać w trybie wieloosobowym z graczami korzystającymi ze starszych wersji. Aby grać razem, wszyscy gracze muszą zaktualizować grę do najnowszej wersji.
+11496	[pl]	W wersji na iOS tryb LOCAL PLAY (gra wieloosobowa w tej samej sieci Wi-Fi) jest tymczasowo niedostępny. Tryb ONLINE PLAY pozostaje dostępny.
+11470	[pt-BR]	Denunciar
+11471	[pt-BR]	Bloquear
+11472	[pt-BR]	Desbloquear
+11473	[pt-BR]	Será aberto um rascunho de e-mail de denúncia com o codinome do jogador, seu ID e o local onde você o encontrou. Escreva o motivo da denúncia e envie o e-mail. A denúncia não chegará à equipe responsável pelo jogo até que você envie o e-mail.
+11474	[pt-BR]	Criar e-mail de denúncia
+11475	[pt-BR]	Ao bloquear um jogador, seu codinome e suas mensagens rápidas serão ocultados neste dispositivo. O jogador não será notificado. Você pode desbloqueá-lo a qualquer momento em Ajustes.
+11476	[pt-BR]	Jogadores bloqueados
+11477	[pt-BR]	Nenhum jogador bloqueado
+11478	[pt-BR]	O bloqueio funciona apenas neste dispositivo e oculta o codinome e as mensagens rápidas do jogador. Ele não permite remover o jogador de uma sala nem impedir que ele entre na mesma sala. Se o jogador alterar seu codinome ou sua conta, o bloqueio poderá deixar de funcionar.
+11479	[pt-BR]	Este codinome não pode ser usado. Insira outro codinome.
+11480	[pt-BR]	(Sem nome)
+11481	[pt-BR]	Abrir lista
+11482	[pt-BR]	Escreva o motivo da denúncia no rascunho e envie o e-mail. Se o rascunho não abrir, envie um e-mail para o endereço abaixo com o codinome do jogador, o local onde você o encontrou e o motivo da denúncia.
+11483	[pt-BR]	Não foi possível abrir o aplicativo de e-mail. Envie um e-mail para o endereço abaixo com o codinome do jogador, o local onde você o encontrou e o motivo da denúncia.
+11484	[pt-BR]	Sobre este jogador
+11485	[pt-BR]	As cartas, os MILE e o progresso neste dispositivo não serão apagados.
+11486	[pt-BR]	Configurações, corridas suspensas e registro no ranking não são transferidos.
+11487	[pt-BR]	Configurações e registro no ranking não são transferidos.
+11488	[pt-BR]	Verifique sua conexão com a internet e tente novamente.
+11489	[pt-BR]	Alteramos as regras de VERSUS. Se for capturado pelo Ceifador, você será eliminado na hora. O último jogador restante vence (WIN). Os jogadores que continuam na partida ficam acima dos eliminados no ranking. Entre os eliminados, quem sobreviveu por mais tempo fica em uma posição mais alta.
+11490	[pt-BR]	Adicionamos a opção de 3 minutos para a chegada do Ceifador em VERSUS. Após ser eliminado, você pode continuar assistindo à partida ou ir diretamente para RESULT.
+11491	[pt-BR]	Agora você pode criar rascunhos de e-mail para denunciar outros jogadores ou bloqueá-los pelo ranking e pelas salas multiplayer. Os codinomes e as mensagens rápidas dos jogadores bloqueados são ocultados neste dispositivo. Você pode consultar a lista e desbloquear jogadores em Ajustes.
+11492	[pt-BR]	Codinomes identificados como inadequados não podem mais ser registrados. Os codinomes de outros jogadores identificados como inadequados também são ocultados.
+11493	[pt-BR]	No modo multiplayer, outras notificações não sobrepõem mais o painel de eliminação nem a tela RESULT.
+11494	[pt-BR]	Corrigimos um bug que às vezes impedia o funcionamento correto das cartas ARCANE LANTERN, RETURN BLADE e SPLIT PACT.
+11495	[pt-BR]	Não é possível jogar no modo multiplayer com jogadores que usam versões anteriores. Todos os jogadores devem atualizar para a versão mais recente para jogar juntos.
+11496	[pt-BR]	Na versão para iOS, LOCAL PLAY (multiplayer na mesma rede Wi-Fi) está temporariamente indisponível. ONLINE PLAY continua disponível.
+11470	[ro]	Raportează
+11471	[ro]	Blochează
+11472	[ro]	Deblochează
+11473	[ro]	Se va deschide o schiță de e-mail pentru raportare, care conține numele de cod al jucătorului, ID și locul în care l-ai întâlnit. Scrie motivul raportării și trimite e-mailul. Raportarea nu va ajunge la echipa care administrează jocul până când nu trimiți e-mailul.
+11474	[ro]	Creează e-mail de raportare
+11475	[ro]	Blocarea unui jucător ascunde numele său de cod și mesajele rapide pe acest dispozitiv. Jucătorul nu va fi notificat. Îl poți debloca oricând din Setări.
+11476	[ro]	Jucători blocați
+11477	[ro]	Niciun jucător blocat
+11478	[ro]	Blocarea se aplică doar pe acest dispozitiv și ascunde numele de cod și mesajele rapide ale jucătorului. Nu permite eliminarea jucătorului din cameră și nici împiedicarea acestuia să intre în aceeași cameră. Dacă jucătorul își schimbă numele de cod sau contul, blocarea poate să nu mai funcționeze.
+11479	[ro]	Acest nume de cod nu poate fi folosit. Introdu un alt nume de cod.
+11480	[ro]	(Fără nume)
+11481	[ro]	Deschide lista
+11482	[ro]	Scrie motivul raportării în schița de e-mail și trimite mesajul. Dacă schița nu se deschide, trimite un e-mail la adresa de mai jos, indicând numele de cod al jucătorului, locul în care l-ai întâlnit și motivul raportării.
+11483	[ro]	Aplicația de e-mail nu a putut fi deschisă. Trimite un e-mail la adresa de mai jos, indicând numele de cod al jucătorului, locul în care l-ai întâlnit și motivul raportării.
+11484	[ro]	Despre acest jucător
+11485	[ro]	Cărțile, MILE și progresul de pe acest dispozitiv nu vor fi șterse.
+11486	[ro]	Setările, cursele întrerupte și înregistrarea în clasament nu sunt transferate.
+11487	[ro]	Setările și înregistrarea în clasament nu sunt transferate.
+11488	[ro]	Verifică conexiunea la internet și încearcă din nou.
+11489	[ro]	Regulile VERSUS au fost modificate. Dacă Secerătoarea te prinde, ești eliminat imediat. Ultimul jucător rămas în joc câștigă (WIN). Jucătorii rămași în joc ocupă poziții mai bune decât cei eliminați. Dintre jucătorii eliminați, cei care au supraviețuit mai mult timp ocupă poziții mai bune.
+11490	[ro]	În VERSUS a fost adăugată opțiunea de 3 minute pentru sosirea Secerătoarei. După eliminare, poți continua să urmărești partida sau poți trece direct la RESULT.
+11491	[ro]	Acum poți crea schițe de e-mail pentru a raporta alți jucători sau îi poți bloca din clasamente și din camerele multiplayer. Numele de cod și mesajele rapide ale jucătorilor blocați sunt ascunse pe acest dispozitiv. Poți consulta lista și debloca jucătorii din Setări.
+11492	[ro]	Numele de cod identificate ca nepotrivite nu mai pot fi înregistrate. Numele de cod ale altor jucători identificate ca nepotrivite sunt, de asemenea, ascunse.
+11493	[ro]	În modul multiplayer, celelalte notificări nu mai acoperă panoul de eliminare sau ecranul RESULT.
+11494	[ro]	A fost remediată o eroare care împiedica uneori funcționarea corectă a cărților ARCANE LANTERN, RETURN BLADE și SPLIT PACT.
+11495	[ro]	Nu poți juca în modul multiplayer cu jucători care folosesc versiuni mai vechi. Toți jucătorii trebuie să actualizeze jocul la cea mai recentă versiune pentru a juca împreună.
+11496	[ro]	În versiunea pentru iOS, LOCAL PLAY (joc multiplayer în aceeași rețea Wi-Fi) este temporar indisponibil. ONLINE PLAY rămâne disponibil.
+11470	[ru]	Пожаловаться
+11471	[ru]	Заблокировать
+11472	[ru]	Разблокировать
+11473	[ru]	Откроется черновик письма с жалобой, содержащий кодовое имя игрока, его ID и место, где вы его встретили. Укажите причину жалобы и отправьте письмо. Пока вы не отправите письмо, жалоба не поступит команде, управляющей игрой.
+11474	[ru]	Создать письмо с жалобой
+11475	[ru]	При блокировке кодовое имя игрока и его сообщения быстрого чата будут скрыты на этом устройстве. Игрок не получит уведомления. Вы можете снять блокировку в любое время в Настройках.
+11476	[ru]	Заблокированные игроки
+11477	[ru]	Нет заблокированных игроков
+11478	[ru]	Блокировка действует только на этом устройстве и скрывает кодовое имя игрока и его сообщения быстрого чата. Она не позволяет удалить игрока из комнаты или помешать ему присоединиться к той же комнате. Если игрок изменит кодовое имя или аккаунт, блокировка может перестать действовать.
+11479	[ru]	Это кодовое имя нельзя использовать. Введите другое кодовое имя.
+11480	[ru]	(Без имени)
+11481	[ru]	Открыть список
+11482	[ru]	Укажите причину жалобы в черновике письма и отправьте его. Если черновик не открывается, отправьте письмо на указанный ниже адрес, указав кодовое имя игрока, место, где вы его встретили, и причину жалобы.
+11483	[ru]	Не удалось открыть почтовое приложение. Отправьте письмо на указанный ниже адрес, указав кодовое имя игрока, место, где вы его встретили, и причину жалобы.
+11484	[ru]	Об этом игроке
+11485	[ru]	Карты, MILE и прогресс на этом устройстве не будут удалены.
+11486	[ru]	Настройки, приостановленные забеги и регистрация в рейтинге не переносятся.
+11487	[ru]	Настройки и регистрация в рейтинге не переносятся.
+11488	[ru]	Проверьте подключение к интернету и попробуйте снова.
+11489	[ru]	Правила VERSUS изменены. Если Жнец поймает игрока, тот сразу выбывает. Последний оставшийся игрок побеждает (WIN). Оставшиеся в игре игроки занимают более высокие места, чем выбывшие. Среди выбывших игроков выше место у тех, кто продержался дольше.
+11490	[ru]	В VERSUS добавлена возможность выбрать появление Жнеца через 3 минуты. После выбывания можно продолжить наблюдать за матчем или сразу перейти к RESULT.
+11491	[ru]	Теперь можно создавать черновики писем с жалобами на других игроков или блокировать их из таблиц рейтинга и комнат многопользовательской игры. Кодовые имена и сообщения быстрого чата заблокированных игроков скрываются на этом устройстве. В Настройках можно просмотреть список и снять блокировку.
+11492	[ru]	Кодовые имена, признанные неприемлемыми, больше нельзя зарегистрировать. Кодовые имена других игроков, признанные неприемлемыми, также скрываются.
+11493	[ru]	В многопользовательской игре другие уведомления больше не перекрывают панель выбывания или экран RESULT.
+11494	[ru]	Исправлена ошибка, из-за которой карты ARCANE LANTERN, RETURN BLADE и SPLIT PACT иногда работали неправильно.
+11495	[ru]	Многопользовательская игра с игроками, использующими предыдущие версии, невозможна. Чтобы играть вместе, всем игрокам необходимо обновить игру до последней версии.
+11496	[ru]	В версии для iOS режим LOCAL PLAY (многопользовательская игра в одной сети Wi-Fi) временно недоступен. ONLINE PLAY по-прежнему доступен.
+11470	[sw]	Ripoti
+11471	[sw]	Zuia
+11472	[sw]	Simamisha kuzuia
+11473	[sw]	Rasimu ya barua pepe ya kuripoti itafunguliwa ikiwa na jina la msimbo la mchezaji, ID na mahali ulipokutana naye. Andika sababu ya kuripoti na utume barua pepe. Ripoti haitafika kwa timu inayosimamia mchezo hadi utume barua pepe.
+11474	[sw]	Unda barua pepe ya ripoti
+11475	[sw]	Ukimzuia mchezaji, jina lake la msimbo na Ujumbe wa Haraka vitafichwa kwenye kifaa hiki. Mchezaji huyo hataarifiwa. Unaweza kuondoa kizuizi wakati wowote kupitia Mipangilio.
+11476	[sw]	Wachezaji waliozuiwa
+11477	[sw]	Hakuna wachezaji waliozuiwa
+11478	[sw]	Kizuizi kinafanya kazi kwenye kifaa hiki pekee na huficha jina la msimbo na Ujumbe wa Haraka wa mchezaji. Hakiwezi kumwondoa mchezaji kwenye chumba au kumzuia kujiunga na chumba hicho hicho. Mchezaji akibadilisha jina lake la msimbo au akaunti yake, kizuizi kinaweza kuacha kufanya kazi.
+11479	[sw]	Jina hili la msimbo haliwezi kutumika. Tafadhali weka jina lingine la msimbo.
+11480	[sw]	(Hakuna jina)
+11481	[sw]	Fungua orodha
+11482	[sw]	Andika sababu ya kuripoti kwenye rasimu ya barua pepe na uitume. Ikiwa rasimu haifunguki, tuma barua pepe kwa anwani iliyo hapa chini, ukitaja jina la msimbo la mchezaji, mahali ulipokutana naye na sababu ya kuripoti.
+11483	[sw]	Programu ya barua pepe haikuweza kufunguliwa. Tuma barua pepe kwa anwani iliyo hapa chini, ukitaja jina la msimbo la mchezaji, mahali ulipokutana naye na sababu ya kuripoti.
+11484	[sw]	Kuhusu mchezaji huyu
+11485	[sw]	Kadi, MILE na maendeleo kwenye kifaa hiki havitafutwa.
+11486	[sw]	Mipangilio, mbio zilizosimamishwa kwa muda na usajili wa viwango havihamishwi.
+11487	[sw]	Mipangilio na usajili wa viwango havihamishwi.
+11488	[sw]	Tafadhali angalia muunganisho wako wa intaneti na ujaribu tena.
+11489	[sw]	Sheria za VERSUS zimebadilishwa. Ukikamatwa na Mvunaji, unaondolewa papo hapo. Mchezaji wa mwisho aliyebaki ndiye mshindi (WIN). Wachezaji ambao bado wako kwenye mchezo wanapata nafasi za juu kuliko walioondolewa. Miongoni mwa walioondolewa, waliodumu kwa muda mrefu zaidi wanapata nafasi za juu zaidi.
+11490	[sw]	Chaguo la dakika 3 limeongezwa kwa muda wa kuwasili kwa Mvunaji katika VERSUS. Baada ya kuondolewa, unaweza kuendelea kutazama mchezo au kwenda moja kwa moja kwenye RESULT.
+11491	[sw]	Sasa unaweza kuunda rasimu za barua pepe za kuripoti wachezaji wengine au kuwazuia kupitia orodha za viwango na vyumba vya mchezo wa wachezaji wengi. Majina ya msimbo na Ujumbe wa Haraka wa wachezaji waliozuiwa hufichwa kwenye kifaa hiki. Unaweza kutazama orodha na kuondoa vizuizi kupitia Mipangilio.
+11492	[sw]	Majina ya msimbo yaliyotambuliwa kuwa yasiyofaa hayawezi kusajiliwa tena. Majina ya msimbo ya wachezaji wengine yaliyotambuliwa kuwa yasiyofaa pia hufichwa.
+11493	[sw]	Katika mchezo wa wachezaji wengi, arifa nyingine hazifunikii tena paneli ya kuondolewa kwenye mchezo au skrini ya RESULT.
+11494	[sw]	Hitilafu iliyosababisha kadi za ARCANE LANTERN, RETURN BLADE na SPLIT PACT kutofanya kazi vizuri wakati mwingine imerekebishwa.
+11495	[sw]	Huwezi kucheza pamoja na wachezaji wanaotumia matoleo ya zamani katika hali ya wachezaji wengi. Wachezaji wote wanapaswa kusasisha mchezo hadi toleo la hivi karibuni ili kucheza pamoja.
+11496	[sw]	Katika toleo la iOS, LOCAL PLAY (mchezo wa wachezaji wengi kupitia mtandao mmoja wa Wi-Fi) haipatikani kwa muda. ONLINE PLAY bado inapatikana.
+11470	[ta]	புகாரளி
+11471	[ta]	தடு
+11472	[ta]	தடையை நீக்கு
+11473	[ta]	அந்த வீரரின் குறியீட்டுப் பெயர், ID மற்றும் அவரைச் சந்தித்த இடம் ஆகியவை அடங்கிய புகார் மின்னஞ்சல் வரைவு திறக்கப்படும். புகாருக்கான காரணத்தை எழுதி மின்னஞ்சலை அனுப்புங்கள். மின்னஞ்சலை அனுப்பும் வரை புகார் விளையாட்டு நிர்வாகக் குழுவைச் சென்றடையாது.
+11474	[ta]	புகார் மின்னஞ்சல் உருவாக்கு
+11475	[ta]	ஒரு வீரரைத் தடுத்தால், அவரது குறியீட்டுப் பெயரும் விரைவுச் செய்திகளும் இந்தச் சாதனத்தில் மறைக்கப்படும். அந்த வீரருக்கு இது குறித்து அறிவிக்கப்படாது. அமைப்புகளில் எப்போது வேண்டுமானாலும் தடையை நீக்கலாம்.
+11476	[ta]	தடுக்கப்பட்ட வீரர்கள்
+11477	[ta]	தடுக்கப்பட்ட வீரர்கள் யாரும் இல்லை
+11478	[ta]	தடை இந்தச் சாதனத்தில் மட்டுமே செயல்படும். அது அந்த வீரரின் குறியீட்டுப் பெயரையும் விரைவுச் செய்திகளையும் மறைக்கும். வீரரை அறையிலிருந்து வெளியேற்றவோ, அதே அறையில் சேர்வதைத் தடுக்கவோ முடியாது. வீரர் தனது குறியீட்டுப் பெயரையோ கணக்கையோ மாற்றினால், தடை செயல்படாமல் போகலாம்.
+11479	[ta]	இந்தக் குறியீட்டுப் பெயரைப் பயன்படுத்த முடியாது. வேறொரு குறியீட்டுப் பெயரை உள்ளிடுங்கள்.
+11480	[ta]	(பெயர் இல்லை)
+11481	[ta]	பட்டியலைத் திற
+11482	[ta]	மின்னஞ்சல் வரைவில் புகாருக்கான காரணத்தை எழுதி அனுப்புங்கள். வரைவு திறக்கவில்லை என்றால், கீழே உள்ள மின்னஞ்சல் முகவரிக்கு வீரரின் குறியீட்டுப் பெயர், அவரைச் சந்தித்த இடம் மற்றும் புகாருக்கான காரணம் ஆகியவற்றை எழுதி அனுப்புங்கள்.
+11483	[ta]	மின்னஞ்சல் செயலியைத் திறக்க முடியவில்லை. கீழே உள்ள மின்னஞ்சல் முகவரிக்கு வீரரின் குறியீட்டுப் பெயர், அவரைச் சந்தித்த இடம் மற்றும் புகாருக்கான காரணம் ஆகியவற்றை எழுதி அனுப்புங்கள்.
+11484	[ta]	இந்த வீரரைப் பற்றி
+11485	[ta]	இந்தச் சாதனத்தில் உள்ள கார்டுகள், MILE மற்றும் முன்னேற்றம் அழிக்கப்படாது.
+11486	[ta]	அமைப்புகள், இடையில் நிறுத்தப்பட்ட ஓட்டங்கள் மற்றும் தரவரிசைப் பதிவு ஆகியவை பரிமாறப்படாது.
+11487	[ta]	அமைப்புகள் மற்றும் தரவரிசைப் பதிவு ஆகியவை பரிமாறப்படாது.
+11488	[ta]	இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.
+11489	[ta]	VERSUS விதிகள் மாற்றப்பட்டுள்ளன. மரணதூதனிடம் சிக்கினால் உடனடி வெளியேற்றம். இறுதியாக எஞ்சியிருக்கும் ஒரே வீரர் வெற்றி பெறுவார் (WIN). விளையாட்டில் எஞ்சியிருக்கும் வீரர்கள் வெளியேற்றப்பட்ட வீரர்களைவிட உயர்ந்த தரவரிசையைப் பெறுவார்கள். வெளியேற்றப்பட்ட வீரர்களில் அதிக நேரம் உயிர் பிழைத்தவர்கள் உயர்ந்த தரவரிசையைப் பெறுவார்கள்.
+11490	[ta]	VERSUS முறையில் மரணதூதன் வரும் நேரத்திற்கு 3 நிமிடத் தேர்வு சேர்க்கப்பட்டுள்ளது. வெளியேற்றத்திற்குப் பிறகு போட்டியைத் தொடர்ந்து பார்வையிடலாம் அல்லது நேரடியாக RESULT திரைக்குச் செல்லலாம்.
+11491	[ta]	தரவரிசைப் பட்டியல்களிலும் பலர் விளையாடும் அறைகளிலும் மற்ற வீரர்களைப் பற்றிய புகார் மின்னஞ்சல் வரைவுகளை உருவாக்கவோ அவர்களைத் தடுக்கவோ இப்போது முடியும். தடுக்கப்பட்ட வீரர்களின் குறியீட்டுப் பெயர்களும் விரைவுச் செய்திகளும் இந்தச் சாதனத்தில் மறைக்கப்படும். அமைப்புகளில் பட்டியலைப் பார்க்கவும் தடையை நீக்கவும் முடியும்.
+11492	[ta]	பொருத்தமற்றவை எனக் கண்டறியப்பட்ட குறியீட்டுப் பெயர்களை இனி பதிவு செய்ய முடியாது. மற்ற வீரர்களின் குறியீட்டுப் பெயர்களும் பொருத்தமற்றவை எனக் கண்டறியப்பட்டால் மறைக்கப்படும்.
+11493	[ta]	பலர் விளையாடும் முறையில், வெளியேற்றத் திரையையோ RESULT திரையையோ மற்ற அறிவிப்புகள் இனி மறைக்காது.
+11494	[ta]	ARCANE LANTERN, RETURN BLADE மற்றும் SPLIT PACT ஆகிய கார்டுகள் சில நேரங்களில் சரியாகச் செயல்படாத பிழை சரிசெய்யப்பட்டுள்ளது.
+11495	[ta]	பழைய பதிப்புகளைப் பயன்படுத்தும் வீரர்களுடன் பலர் விளையாடும் முறையில் இணைந்து விளையாட முடியாது. ஒன்றாக விளையாட அனைத்து வீரர்களும் சமீபத்திய பதிப்பிற்குப் புதுப்பிக்க வேண்டும்.
+11496	[ta]	iOS பதிப்பில் LOCAL PLAY (ஒரே Wi-Fi நெட்வொர்க்கில் பலர் விளையாடும் முறை) தற்காலிகமாகக் கிடைக்காது. ONLINE PLAY தொடர்ந்து கிடைக்கும்.
+11470	[th]	รายงาน
+11471	[th]	บล็อก
+11472	[th]	ยกเลิกบล็อก
+11473	[th]	ระบบจะเปิดอีเมลรายงานฉบับร่างที่ระบุโค้ดเนมของผู้เล่น ID และสถานที่ที่พบผู้เล่น โปรดเขียนเหตุผลในการรายงานแล้วส่งอีเมล รายงานจะยังไม่ถึงทีมงานจนกว่าคุณจะส่งอีเมล
+11474	[th]	สร้างอีเมลรายงาน
+11475	[th]	เมื่อบล็อกผู้เล่น โค้ดเนมและข้อความด่วนของผู้เล่นคนนั้นจะถูกซ่อนบนอุปกรณ์นี้ ผู้เล่นคนนั้นจะไม่ได้รับการแจ้งเตือน คุณสามารถยกเลิกบล็อกได้ทุกเมื่อจากเมนูตั้งค่า
+11476	[th]	ผู้เล่นที่บล็อก
+11477	[th]	ไม่มีผู้เล่นที่บล็อก
+11478	[th]	การบล็อกมีผลเฉพาะบนอุปกรณ์นี้เท่านั้น โดยจะซ่อนโค้ดเนมและข้อความด่วนของผู้เล่น ไม่สามารถนำผู้เล่นออกจากห้องหรือป้องกันไม่ให้เข้าร่วมห้องเดียวกันได้ หากผู้เล่นเปลี่ยนโค้ดเนมหรือบัญชี การบล็อกอาจไม่มีผลอีกต่อไป
+11479	[th]	ไม่สามารถใช้โค้ดเนมนี้ได้ โปรดป้อนโค้ดเนมอื่น
+11480	[th]	(ไม่มีชื่อ)
+11481	[th]	เปิดรายการ
+11482	[th]	โปรดเขียนเหตุผลในการรายงานลงในอีเมลฉบับร่างแล้วส่ง หากฉบับร่างไม่เปิดขึ้น ให้ส่งอีเมลไปยังที่อยู่ด้านล่าง โดยระบุโค้ดเนมของผู้เล่น สถานที่ที่พบ และเหตุผลในการรายงาน
+11483	[th]	ไม่สามารถเปิดแอปอีเมลได้ โปรดส่งอีเมลไปยังที่อยู่ด้านล่าง โดยระบุโค้ดเนมของผู้เล่น สถานที่ที่พบ และเหตุผลในการรายงาน
+11484	[th]	เกี่ยวกับผู้เล่นนี้
+11485	[th]	การ์ด MILE และความคืบหน้าบนอุปกรณ์นี้จะไม่ถูกลบ
+11486	[th]	การตั้งค่า・รอบการวิ่งที่หยุดไว้ชั่วคราว・การลงทะเบียนอันดับ จะไม่ถูกย้าย
+11487	[th]	การตั้งค่า・การลงทะเบียนอันดับ จะไม่ถูกย้าย
+11488	[th]	โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง
+11489	[th]	เปลี่ยนกติกาของ VERSUS แล้ว หากถูกยมทูตจับจะตกรอบทันที ผู้เล่นคนสุดท้ายที่เหลืออยู่จะเป็นผู้ชนะ (WIN) ผู้เล่นที่ยังอยู่ในการแข่งขันจะมีอันดับสูงกว่าผู้ที่ตกรอบ สำหรับผู้ที่ตกรอบ ยิ่งรอดได้นานเท่าไร อันดับก็จะยิ่งสูงขึ้น
+11490	[th]	เพิ่มตัวเลือก 3 นาทีสำหรับเวลาที่ยมทูตจะปรากฏตัวใน VERSUS หลังจากตกรอบ สามารถชมการแข่งขันต่อหรือไปยัง RESULT ได้ทันที
+11491	[th]	ตอนนี้สามารถสร้างอีเมลฉบับร่างเพื่อรายงานผู้เล่นคนอื่นหรือบล็อกผู้เล่นได้จากตารางอันดับและห้องเล่นหลายคน โค้ดเนมและข้อความด่วนของผู้เล่นที่บล็อกจะไม่แสดงบนอุปกรณ์นี้ สามารถดูรายการและยกเลิกบล็อกได้จากเมนูตั้งค่า
+11492	[th]	โค้ดเนมที่ถูกตรวจพบว่าไม่เหมาะสมจะไม่สามารถลงทะเบียนได้อีกต่อไป และโค้ดเนมของผู้เล่นคนอื่นที่ถูกตรวจพบว่าไม่เหมาะสมจะถูกซ่อนเช่นกัน
+11493	[th]	ในการเล่นหลายคน การแจ้งเตือนอื่น ๆ จะไม่แสดงทับหน้าจอตกรอบหรือหน้าจอ RESULT อีกต่อไป
+11494	[th]	แก้ไขข้อผิดพลาดที่ทำให้การ์ด ARCANE LANTERN, RETURN BLADE และ SPLIT PACT ทำงานไม่ถูกต้องในบางครั้ง
+11495	[th]	ไม่สามารถเล่นหลายคนร่วมกับผู้เล่นที่ใช้เวอร์ชันเก่าได้ ผู้เล่นทุกคนต้องอัปเดตเป็นเวอร์ชันล่าสุดเพื่อเล่นด้วยกัน
+11496	[th]	ในเวอร์ชัน iOS ไม่สามารถใช้งาน LOCAL PLAY (การเล่นหลายคนผ่านเครือข่าย Wi-Fi เดียวกัน) ได้ชั่วคราว แต่ยังสามารถเล่น ONLINE PLAY ได้ตามปกติ
+11470	[tr]	Şikâyet et
+11471	[tr]	Engelle
+11472	[tr]	Engeli kaldır
+11473	[tr]	Oyuncunun kod adını, ID bilgisini ve onunla karşılaştığınız yeri içeren bir şikâyet e-postası taslağı açılacak. Şikâyet nedenini yazıp e-postayı gönderin. E-postayı göndermediğiniz sürece şikâyetiniz oyun yönetimine ulaşmaz.
+11474	[tr]	Şikâyet e-postası oluştur
+11475	[tr]	Bir oyuncuyu engellediğinizde, oyuncunun kod adı ve Hızlı Sohbet mesajları bu cihazda gizlenir. Oyuncuya bildirim gönderilmez. Ayarlar üzerinden istediğiniz zaman engeli kaldırabilirsiniz.
+11476	[tr]	Engellenen oyuncular
+11477	[tr]	Engellenen oyuncu yok
+11478	[tr]	Engelleme yalnızca bu cihazda geçerlidir ve oyuncunun kod adını ve Hızlı Sohbet mesajlarını gizler. Oyuncuyu odadan çıkaramaz veya aynı odaya katılmasını engelleyemez. Oyuncu kod adını veya hesabını değiştirirse engelleme artık işe yaramayabilir.
+11479	[tr]	Bu kod adı kullanılamaz. Lütfen başka bir kod adı girin.
+11480	[tr]	(İsim yok)
+11481	[tr]	Listeyi aç
+11482	[tr]	E-posta taslağına şikâyet nedenini yazıp gönderin. Taslak açılmazsa aşağıdaki e-posta adresine oyuncunun kod adını, onunla karşılaştığınız yeri ve şikâyet nedenini yazıp gönderin.
+11483	[tr]	E-posta uygulaması açılamadı. Aşağıdaki e-posta adresine oyuncunun kod adını, onunla karşılaştığınız yeri ve şikâyet nedenini yazıp gönderin.
+11484	[tr]	Bu oyuncu hakkında
+11485	[tr]	Bu cihazdaki kartlar, MILE ve ilerleme silinmez.
+11486	[tr]	Ayarlar, yarıda bırakılan koşular ve sıralama kaydı aktarılmaz.
+11487	[tr]	Ayarlar ve sıralama kaydı aktarılmaz.
+11488	[tr]	Lütfen internet bağlantınızı kontrol edip tekrar deneyin.
+11489	[tr]	VERSUS kuralları değiştirildi. Azrail'e yakalanan oyuncular anında elenir. Son kalan oyuncu kazanır (WIN). Hayatta kalan oyuncular elenenlerden daha üst sıralarda yer alır. Elenen oyuncular arasında daha uzun süre hayatta kalanlar daha üst sıralarda yer alır.
+11490	[tr]	VERSUS modunda Azrail'in geliş süresine 3 dakika seçeneği eklendi. Elendikten sonra maçı izlemeye devam edebilir veya doğrudan RESULT ekranına geçebilirsiniz.
+11491	[tr]	Artık sıralama listelerinden ve çok oyunculu oyun odalarından diğer oyuncular hakkında şikâyet e-postası taslağı oluşturabilir veya onları engelleyebilirsiniz. Engellenen oyuncuların kod adları ve Hızlı Sohbet mesajları bu cihazda gizlenir. Ayarlar üzerinden listeyi görüntüleyebilir ve engelleri kaldırabilirsiniz.
+11492	[tr]	Uygunsuz olduğu tespit edilen kod adları artık kaydedilemez. Diğer oyuncuların uygunsuz olduğu tespit edilen kod adları da gizlenir.
+11493	[tr]	Çok oyunculu modda diğer bildirimler artık elenme panelinin veya RESULT ekranının üzerini kapatmaz.
+11494	[tr]	ARCANE LANTERN, RETURN BLADE ve SPLIT PACT kartlarının bazen düzgün çalışmamasına neden olan hata düzeltildi.
+11495	[tr]	Eski sürümleri kullanan oyuncularla çok oyunculu modda birlikte oynanamaz. Birlikte oynamak için tüm oyuncuların oyunu en son sürüme güncellemesi gerekir.
+11496	[tr]	iOS sürümünde LOCAL PLAY (aynı Wi-Fi ağı üzerinden çok oyunculu oyun) geçici olarak kullanılamıyor. ONLINE PLAY oynamaya devam edebilirsiniz.
+11470	[uk]	Поскаржитися
+11471	[uk]	Заблокувати
+11472	[uk]	Розблокувати
+11473	[uk]	Відкриється чернетка електронного листа зі скаргою, що містить кодове ім'я гравця, його ID та місце, де ви його зустріли. Укажіть причину скарги й надішліть лист. Скарга не надійде до команди гри, доки ви не надішлете лист.
+11474	[uk]	Створити лист зі скаргою
+11475	[uk]	Блокування гравця приховує його кодове ім'я та повідомлення швидкого чату на цьому пристрої. Гравець не отримає сповіщення про блокування. Ви можете будь-коли розблокувати його в Налаштуваннях.
+11476	[uk]	Заблоковані гравці
+11477	[uk]	Немає заблокованих гравців
+11478	[uk]	Блокування діє лише на цьому пристрої та приховує кодове ім'я гравця і його повідомлення швидкого чату. Воно не дає змоги видалити гравця з кімнати або завадити йому приєднатися до тієї самої кімнати. Якщо гравець змінить кодове ім'я або обліковий запис, блокування може перестати діяти.
+11479	[uk]	Це кодове ім'я не можна використовувати. Введіть інше кодове ім'я.
+11480	[uk]	(Без імені)
+11481	[uk]	Відкрити список
+11482	[uk]	Укажіть причину скарги в чернетці електронного листа й надішліть його. Якщо чернетка не відкривається, надішліть лист на вказану нижче адресу, зазначивши кодове ім'я гравця, місце, де ви його зустріли, та причину скарги.
+11483	[uk]	Не вдалося відкрити поштовий застосунок. Надішліть лист на вказану нижче адресу, зазначивши кодове ім'я гравця, місце, де ви його зустріли, та причину скарги.
+11484	[uk]	Про цього гравця
+11485	[uk]	Картки, MILE та прогрес на цьому пристрої не будуть видалені.
+11486	[uk]	Налаштування, призупинені забіги та реєстрація в рейтингу не переносяться.
+11487	[uk]	Налаштування та реєстрація в рейтингу не переносяться.
+11488	[uk]	Перевірте підключення до інтернету та спробуйте ще раз.
+11489	[uk]	Правила VERSUS змінено. Якщо Жнець спіймає гравця, той одразу вибуває. Останній гравець, що залишився в грі, перемагає (WIN). Гравці, які залишаються в грі, посідають вищі місця за тих, хто вибув. Серед тих, хто вибув, вищі місця посідають гравці, які протрималися довше.
+11490	[uk]	У VERSUS додано можливість вибрати появу Женця через 3 хвилини. Після вибування можна продовжити спостерігати за грою або одразу перейти до RESULT.
+11491	[uk]	Тепер у таблицях рейтингу та кімнатах багатокористувацької гри можна створювати чернетки листів зі скаргами на інших гравців або блокувати їх. Кодові імена та повідомлення швидкого чату заблокованих гравців приховуються на цьому пристрої. У Налаштуваннях можна переглянути список і розблокувати гравців.
+11492	[uk]	Кодові імена, визначені як неприйнятні, більше не можна зареєструвати. Кодові імена інших гравців, визначені як неприйнятні, також приховуються.
+11493	[uk]	У багатокористувацькій грі інші сповіщення більше не перекривають панель вибування або екран RESULT.
+11494	[uk]	Виправлено помилку, через яку картки ARCANE LANTERN, RETURN BLADE та SPLIT PACT іноді працювали неправильно.
+11495	[uk]	Багатокористувацька гра з гравцями, які використовують попередні версії, неможлива. Щоб грати разом, усі гравці мають оновити гру до найновішої версії.
+11496	[uk]	У версії для iOS режим LOCAL PLAY (багатокористувацька гра в одній мережі Wi-Fi) тимчасово недоступний. ONLINE PLAY залишається доступним.
+11470	[vi]	Báo cáo
+11471	[vi]	Chặn
+11472	[vi]	Bỏ chặn
+11473	[vi]	Một email báo cáo ở dạng bản nháp sẽ được mở, chứa biệt danh, ID của người chơi và nơi bạn gặp họ. Hãy viết lý do báo cáo rồi gửi email. Báo cáo sẽ không đến được đội ngũ quản lý trò chơi nếu bạn chưa gửi email.
+11474	[vi]	Tạo email báo cáo
+11475	[vi]	Khi chặn một người chơi, biệt danh và tin nhắn nhanh của họ sẽ bị ẩn trên thiết bị này. Người chơi đó sẽ không nhận được thông báo. Bạn có thể bỏ chặn bất cứ lúc nào trong Cài đặt.
+11476	[vi]	Người chơi đã chặn
+11477	[vi]	Chưa chặn người chơi nào
+11478	[vi]	Tính năng chặn chỉ có hiệu lực trên thiết bị này và ẩn biệt danh cùng tin nhắn nhanh của người chơi đó. Tính năng này không thể đưa người chơi ra khỏi phòng hoặc ngăn họ tham gia cùng một phòng. Nếu người chơi đổi biệt danh hoặc tài khoản, việc chặn có thể không còn hiệu lực.
+11479	[vi]	Không thể sử dụng biệt danh này. Vui lòng nhập biệt danh khác.
+11480	[vi]	(Không có tên)
+11481	[vi]	Mở danh sách
+11482	[vi]	Hãy viết lý do báo cáo vào bản nháp email rồi gửi đi. Nếu bản nháp không mở, hãy gửi email đến địa chỉ bên dưới, ghi rõ biệt danh của người chơi, nơi bạn gặp họ và lý do báo cáo.
+11483	[vi]	Không thể mở ứng dụng email. Vui lòng gửi email đến địa chỉ bên dưới, ghi rõ biệt danh của người chơi, nơi bạn gặp họ và lý do báo cáo.
+11484	[vi]	Về người chơi này
+11485	[vi]	Thẻ, MILE và tiến trình trên thiết bị này sẽ không bị xóa.
+11486	[vi]	Cài đặt, các lượt chạy đang tạm dừng và đăng ký bảng xếp hạng không được chuyển.
+11487	[vi]	Cài đặt và đăng ký bảng xếp hạng không được chuyển.
+11488	[vi]	Vui lòng kiểm tra kết nối Internet rồi thử lại.
+11489	[vi]	Đã thay đổi luật của VERSUS. Người chơi bị Tử Thần bắt sẽ bị loại ngay lập tức. Người chơi cuối cùng còn trụ lại sẽ chiến thắng (WIN). Những người chơi còn trụ lại được xếp hạng cao hơn những người đã bị loại. Trong số những người bị loại, ai sống sót lâu hơn sẽ có thứ hạng cao hơn.
+11490	[vi]	Đã thêm tùy chọn 3 phút cho thời gian Tử Thần xuất hiện trong VERSUS. Sau khi bị loại, bạn có thể tiếp tục quan sát trận đấu hoặc chuyển thẳng đến RESULT.
+11491	[vi]	Giờ đây, bạn có thể tạo bản nháp email để báo cáo hoặc chặn người chơi khác từ bảng xếp hạng và phòng chơi nhiều người. Biệt danh và tin nhắn nhanh của người chơi đã chặn sẽ bị ẩn trên thiết bị này. Bạn có thể xem danh sách và bỏ chặn trong Cài đặt.
+11492	[vi]	Không thể đăng ký những biệt danh được xác định là không phù hợp. Biệt danh của người chơi khác cũng sẽ bị ẩn nếu được xác định là không phù hợp.
+11493	[vi]	Trong chế độ nhiều người chơi, các thông báo khác không còn che khuất bảng thông báo bị loại hoặc màn hình RESULT.
+11494	[vi]	Đã sửa lỗi khiến các thẻ ARCANE LANTERN, RETURN BLADE và SPLIT PACT đôi khi không hoạt động đúng.
+11495	[vi]	Không thể chơi cùng những người sử dụng phiên bản cũ trong chế độ nhiều người chơi. Tất cả người chơi cần cập nhật lên phiên bản mới nhất để chơi cùng nhau.
+11496	[vi]	Trên phiên bản iOS, LOCAL PLAY (chơi nhiều người qua cùng mạng Wi-Fi) tạm thời không khả dụng. ONLINE PLAY vẫn có thể chơi bình thường.
+11470	[zh-Hans]	举报
+11471	[zh-Hans]	屏蔽
+11472	[zh-Hans]	解除屏蔽
+11473	[zh-Hans]	将打开一封举报邮件的草稿，其中包含该玩家的代号、ID 及遇到该玩家的地点。请填写举报原因并发送邮件。发送邮件前，运营团队不会收到举报。
+11474	[zh-Hans]	创建举报邮件
+11475	[zh-Hans]	屏蔽后，该玩家的代号和快捷消息将在本设备上隐藏。对方不会收到通知。你可以随时在设置中解除屏蔽。
+11476	[zh-Hans]	已屏蔽的玩家
+11477	[zh-Hans]	没有已屏蔽的玩家
+11478	[zh-Hans]	屏蔽仅在本设备上有效，用于隐藏该玩家的代号和快捷消息。无法将该玩家移出房间，也无法阻止其加入同一房间。如果该玩家更改代号或账号，屏蔽可能会失效。
+11479	[zh-Hans]	无法使用此代号。请输入其他代号。
+11480	[zh-Hans]	（无名称）
+11481	[zh-Hans]	打开列表
+11482	[zh-Hans]	请在邮件草稿中填写举报原因并发送邮件。如果草稿未能打开，请向下方的邮箱地址发送邮件，并注明该玩家的代号、遇到该玩家的地点及举报原因。
+11483	[zh-Hans]	无法打开邮件应用。请向下方的邮箱地址发送邮件，并注明该玩家的代号、遇到该玩家的地点及举报原因。
+11484	[zh-Hans]	关于该玩家
+11485	[zh-Hans]	本设备上的卡牌、MILE 和游戏进度不会被删除。
+11486	[zh-Hans]	设置、中断的跑酷对局和排行榜登记不会被转移。
+11487	[zh-Hans]	设置和排行榜登记不会被转移。
+11488	[zh-Hans]	请检查网络连接后重试。
+11489	[zh-Hans]	调整了 VERSUS 的规则。被死神抓住即淘汰，最后剩下的1名玩家获胜（WIN）。仍存活的玩家排名高于已淘汰的玩家。已淘汰的玩家中，存活时间越长，排名越高。
+11490	[zh-Hans]	VERSUS 的死神乱入时间新增了“3分钟”选项。被淘汰后，可以继续观战或直接进入 RESULT。
+11491	[zh-Hans]	现在可以在排行榜和多人游戏房间中创建举报其他玩家的邮件草稿，或屏蔽其他玩家。已屏蔽玩家的代号和快捷消息不会在本设备上显示。可以在设置中查看列表并解除屏蔽。
+11492	[zh-Hans]	被判定为不恰当的代号将无法注册。其他玩家被判定为不恰当的代号也将被隐藏。
+11493	[zh-Hans]	调整了多人游戏中的通知显示，避免其他通知遮挡淘汰提示界面或 RESULT 界面。
+11494	[zh-Hans]	修复了卡牌“ARCANE LANTERN”“RETURN BLADE”“SPLIT PACT”有时无法正常生效的问题。
+11495	[zh-Hans]	无法与使用旧版本的玩家一起进行多人游戏。请所有参与游戏的玩家更新至最新版本。
+11496	[zh-Hans]	iOS 版暂时无法使用 LOCAL PLAY（同一 Wi-Fi 网络下的多人游戏）。ONLINE PLAY 仍可正常游玩。
+11470	[zh-Hant]	檢舉
+11471	[zh-Hant]	封鎖
+11472	[zh-Hant]	解除封鎖
+11473	[zh-Hant]	將開啟一封檢舉郵件的草稿，其中包含該玩家的代號、ID 及遇到該玩家的地點。請填寫檢舉原因並寄出郵件。寄出郵件前，營運團隊不會收到檢舉。
+11474	[zh-Hant]	建立檢舉郵件
+11475	[zh-Hant]	封鎖後，該玩家的代號和快捷訊息將在此裝置上隱藏。對方不會收到通知。你可以隨時在設定中解除封鎖。
+11476	[zh-Hant]	已封鎖的玩家
+11477	[zh-Hant]	沒有已封鎖的玩家
+11478	[zh-Hant]	封鎖僅在此裝置上有效，用於隱藏該玩家的代號和快捷訊息。無法將該玩家移出房間，也無法阻止其加入同一房間。如果該玩家變更代號或帳號，封鎖可能會失效。
+11479	[zh-Hant]	無法使用此代號。請輸入其他代號。
+11480	[zh-Hant]	（無名稱）
+11481	[zh-Hant]	開啟清單
+11482	[zh-Hant]	請在郵件草稿中填寫檢舉原因並寄出郵件。如果草稿未能開啟，請寄信至下方的電子郵件地址，並註明該玩家的代號、遇到該玩家的地點及檢舉原因。
+11483	[zh-Hant]	無法開啟電子郵件應用程式。請寄信至下方的電子郵件地址，並註明該玩家的代號、遇到該玩家的地點及檢舉原因。
+11484	[zh-Hant]	關於該玩家
+11485	[zh-Hant]	此裝置上的卡牌、MILE 和遊戲進度不會被刪除。
+11486	[zh-Hant]	設定、中斷的跑酷對局和排行榜登錄不會被轉移。
+11487	[zh-Hant]	設定和排行榜登錄不會被轉移。
+11488	[zh-Hant]	請確認網路連線後再試一次。
+11489	[zh-Hant]	調整了 VERSUS 的規則。被死神抓住即淘汰，最後剩下的1名玩家獲勝（WIN）。仍存活的玩家排名高於已淘汰的玩家。已淘汰的玩家中，存活時間越長，排名越高。
+11490	[zh-Hant]	VERSUS 的死神亂入時間新增了「3分鐘」選項。被淘汰後，可以繼續觀戰或直接進入 RESULT。
+11491	[zh-Hant]	現在可以在排行榜和多人遊戲房間中建立檢舉其他玩家的郵件草稿，或封鎖其他玩家。已封鎖玩家的代號和快捷訊息不會在此裝置上顯示。可以在設定中查看清單並解除封鎖。
+11492	[zh-Hant]	被判定為不恰當的代號將無法註冊。其他玩家被判定為不恰當的代號也將被隱藏。
+11493	[zh-Hant]	調整了多人遊戲中的通知顯示，避免其他通知遮擋淘汰提示畫面或 RESULT 畫面。
+11494	[zh-Hant]	修正了卡牌「ARCANE LANTERN」「RETURN BLADE」「SPLIT PACT」有時無法正常生效的問題。
+11495	[zh-Hant]	無法與使用舊版本的玩家一起進行多人遊戲。請所有參與遊戲的玩家更新至最新版本。
+11496	[zh-Hant]	iOS 版暫時無法使用 LOCAL PLAY（同一 Wi-Fi 網路下的多人遊戲）。ONLINE PLAY 仍可正常遊玩。
+11470	[en]	Report
+11471	[en]	Block
+11472	[en]	Unblock
+11473	[en]	A draft report email will open with the player's code name, ID, and where you encountered them. Add the reason for your report and send the email. The report will not reach the game team until you send it.
+11474	[en]	Draft Report Email
+11475	[en]	Blocking hides the player's code name and Quick Chat messages on this device. The player will not be notified. You can unblock them at any time in Settings.
+11476	[en]	Blocked Players
+11477	[en]	No blocked players
+11478	[en]	Blocking only applies to this device and hides the player's code name and Quick Chat messages. It cannot remove the player from a room or prevent them from joining the same room. The block may stop working if the player changes their code name or account.
+11479	[en]	This code name cannot be used. Please enter a different code name.
+11480	[en]	(No name)
+11481	[en]	Open List
+11482	[en]	Add the reason for your report to the draft email and send it. If the draft does not open, email the address below with the player's code name, where you encountered them, and the reason for your report.
+11483	[en]	Could not open the email app. Please email the address below with the player's code name, where you encountered them, and the reason for your report.
+11484	[en]	About This Player
+11485	[en]	Cards, MILE, and progress on this device will not be deleted.
+11486	[en]	Settings, suspended runs, and ranking registration are not transferred.
+11487	[en]	Settings and ranking registration are not transferred.
+11488	[en]	Please check your internet connection and try again.
+11489	[en]	The VERSUS rules have changed. Getting caught by the Reaper results in immediate elimination. The last player standing wins (WIN). Surviving players rank above eliminated players, who are ranked by how long they survived.
+11490	[en]	A 3-minute option has been added for the Reaper's arrival in VERSUS. After elimination, you can continue spectating or go straight to RESULT.
+11491	[en]	You can now draft report emails or block other players from rankings and multiplayer rooms. Blocked players' code names and Quick Chat messages are hidden on this device. You can view the blocked players list and unblock players in Settings.
+11492	[en]	Code names flagged as inappropriate can no longer be registered. Other players' code names flagged as inappropriate are also hidden.
+11493	[en]	Other notifications no longer overlap the elimination panel or RESULT screen in multiplayer.
+11494	[en]	Fixed an issue that sometimes prevented ARCANE LANTERN, RETURN BLADE, and SPLIT PACT from working correctly.
+11495	[en]	Multiplayer is not compatible with older versions. All players must update to the latest version to play together.
+11496	[en]	On iOS, LOCAL PLAY (multiplayer over the same Wi-Fi network) is temporarily unavailable. ONLINE PLAY remains available.
+11470	[ar]	إبلاغ
+11471	[ar]	حظر
+11472	[ar]	إلغاء الحظر
+11473	[ar]	سيتم فتح مسودة رسالة إبلاغ بالبريد الإلكتروني تتضمن الاسم الرمزي للاعب وID والمكان الذي صادفته فيه. اكتب سبب الإبلاغ وأرسل الرسالة. لن يصل البلاغ إلى إدارة اللعبة حتى ترسل الرسالة.
+11474	[ar]	إنشاء رسالة إبلاغ
+11475	[ar]	يؤدي الحظر إلى إخفاء الاسم الرمزي للاعب ورسائله السريعة على هذا الجهاز. لن يتم إشعار اللاعب بالحظر. يمكنك إلغاء الحظر في أي وقت من الإعدادات.
+11476	[ar]	اللاعبون المحظورون
+11477	[ar]	لا يوجد لاعبون محظورون
+11478	[ar]	يسري الحظر على هذا الجهاز فقط، ويخفي الاسم الرمزي للاعب ورسائله السريعة. لا يمكن للحظر إخراج اللاعب من الغرفة أو منعه من الانضمام إلى الغرفة نفسها. قد يتوقف الحظر عن العمل إذا غيّر اللاعب اسمه الرمزي أو حسابه.
+11479	[ar]	لا يمكن استخدام هذا الاسم الرمزي. يرجى إدخال اسم رمزي آخر.
+11480	[ar]	(بلا اسم)
+11481	[ar]	فتح القائمة
+11482	[ar]	اكتب سبب الإبلاغ في مسودة البريد الإلكتروني ثم أرسلها. إذا لم تُفتح المسودة، فأرسل رسالة إلى العنوان أدناه تتضمن الاسم الرمزي للاعب والمكان الذي صادفته فيه وسبب الإبلاغ.
+11483	[ar]	تعذر فتح تطبيق البريد الإلكتروني. يرجى إرسال رسالة إلى العنوان أدناه تتضمن الاسم الرمزي للاعب والمكان الذي صادفته فيه وسبب الإبلاغ.
+11484	[ar]	حول هذا اللاعب
+11485	[ar]	لن تُحذف البطاقات أو MILE أو التقدم المحفوظ على هذا الجهاز.
+11486	[ar]	الإعدادات والجولات المعلقة والتسجيل في الترتيب لا تُنقل.
+11487	[ar]	الإعدادات والتسجيل في الترتيب لا تُنقل.
+11488	[ar]	يرجى التحقق من اتصالك بالإنترنت والمحاولة مرة أخرى.
+11489	[ar]	تم تغيير قواعد VERSUS. الإمساك بك من قبل حاصد الأرواح يعني الإقصاء الفوري. يفوز آخر لاعب يبقى في اللعب (WIN). يحتل اللاعبون الباقون في اللعب المراتب الأعلى، ويُرتب اللاعبون المقصيون حسب مدة بقائهم في اللعب.
+11490	[ar]	تمت إضافة خيار 3 دقائق لوصول حاصد الأرواح في VERSUS. بعد الإقصاء، يمكنك مواصلة المشاهدة أو الانتقال مباشرة إلى RESULT.
+11491	[ar]	أصبح بإمكانك الآن إنشاء مسودات رسائل إبلاغ عن اللاعبين الآخرين أو حظرهم من قوائم الترتيب وغرف اللعب الجماعي. تُخفى الأسماء الرمزية والرسائل السريعة للاعبين المحظورين على هذا الجهاز. يمكنك عرض قائمة المحظورين وإلغاء الحظر من الإعدادات.
+11492	[ar]	لم يعد بالإمكان تسجيل الأسماء الرمزية التي يتم تصنيفها على أنها غير لائقة. كما تُخفى الأسماء الرمزية للاعبين الآخرين التي يتم تصنيفها على أنها غير لائقة.
+11493	[ar]	لم تعد الإشعارات الأخرى تتداخل مع لوحة الإقصاء أو شاشة RESULT في اللعب الجماعي.
+11494	[ar]	تم إصلاح خلل كان يمنع بطاقات ARCANE LANTERN وRETURN BLADE وSPLIT PACT من العمل بشكل صحيح في بعض الأحيان.
+11495	[ar]	لا يمكن اللعب الجماعي مع لاعبين يستخدمون إصدارات أقدم. يجب على جميع اللاعبين التحديث إلى أحدث إصدار للعب معًا.
+11496	[ar]	في إصدار iOS، أصبح LOCAL PLAY (اللعب الجماعي عبر شبكة Wi-Fi نفسها) غير متاح مؤقتًا. يظل ONLINE PLAY متاحًا.
+11470	[bn]	রিপোর্ট করুন
+11471	[bn]	ব্লক করুন
+11472	[bn]	আনব্লক করুন
+11473	[bn]	ওই খেলোয়াড়ের কোডনেম, ID এবং কোথায় তাকে দেখেছেন, তা উল্লেখ করে রিপোর্ট ইমেইলের একটি খসড়া খুলবে। রিপোর্ট করার কারণ লিখে ইমেইলটি পাঠান। ইমেইল না পাঠানো পর্যন্ত রিপোর্টটি গেম পরিচালনা দলের কাছে পৌঁছাবে না।
+11474	[bn]	রিপোর্ট ইমেইল তৈরি করুন
+11475	[bn]	ব্লক করলে এই ডিভাইসে ওই খেলোয়াড়ের কোডনেম ও দ্রুত বার্তা দেখানো হবে না। খেলোয়াড়কে এ বিষয়ে কোনো নোটিফিকেশন পাঠানো হবে না। সেটিংস থেকে যেকোনো সময় আনব্লক করতে পারবেন।
+11476	[bn]	ব্লক করা খেলোয়াড়
+11477	[bn]	কোনো খেলোয়াড়কে ব্লক করা হয়নি
+11478	[bn]	ব্লক শুধু এই ডিভাইসে কার্যকর এবং ওই খেলোয়াড়ের কোডনেম ও দ্রুত বার্তা লুকিয়ে রাখে। এর মাধ্যমে খেলোয়াড়কে রুম থেকে সরানো বা একই রুমে যোগ দেওয়া আটকানো যাবে না। খেলোয়াড় তার কোডনেম বা অ্যাকাউন্ট পরিবর্তন করলে ব্লক আর কাজ নাও করতে পারে।
+11479	[bn]	এই কোডনেম ব্যবহার করা যাবে না। অন্য একটি কোডনেম লিখুন।
+11480	[bn]	(নাম নেই)
+11481	[bn]	তালিকা খুলুন
+11482	[bn]	ইমেইলের খসড়ায় রিপোর্ট করার কারণ লিখে পাঠান। খসড়া না খুললে নিচের ঠিকানায় ওই খেলোয়াড়ের কোডনেম, কোথায় তাকে দেখেছেন এবং রিপোর্ট করার কারণ লিখে ইমেইল পাঠান।
+11483	[bn]	ইমেইল অ্যাপ খোলা যায়নি। নিচের ঠিকানায় ওই খেলোয়াড়ের কোডনেম, কোথায় তাকে দেখেছেন এবং রিপোর্ট করার কারণ লিখে ইমেইল পাঠান।
+11484	[bn]	এই খেলোয়াড় সম্পর্কে
+11485	[bn]	এই ডিভাইসের কার্ড, MILE ও অগ্রগতি মুছে যাবে না।
+11486	[bn]	সেটিংস, স্থগিত থাকা রান ও র‍্যাঙ্কিং নিবন্ধন ট্রান্সফার হয় না।
+11487	[bn]	সেটিংস ও র‍্যাঙ্কিং নিবন্ধন ট্রান্সফার হয় না।
+11488	[bn]	ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।
+11489	[bn]	VERSUS-এর নিয়ম পরিবর্তন করা হয়েছে। মৃত্যুদূতের হাতে ধরা পড়লেই সঙ্গে সঙ্গে বাদ পড়তে হবে। শেষ পর্যন্ত টিকে থাকা একমাত্র খেলোয়াড় বিজয়ী (WIN)। টিকে থাকা খেলোয়াড়রা র‍্যাঙ্কিংয়ে উপরে থাকবেন, আর বাদ পড়া খেলোয়াড়দের মধ্যে যারা বেশি সময় টিকে ছিলেন, তাদের র‍্যাঙ্ক হবে উপরে।
+11490	[bn]	VERSUS-এ মৃত্যুদূতের আসার সময় হিসেবে 3 মিনিটের বিকল্প যোগ করা হয়েছে। বাদ পড়ার পর খেলা দেখতে থাকতে পারবেন অথবা সরাসরি RESULT-এ যেতে পারবেন।
+11491	[bn]	র‍্যাঙ্কিং ও মাল্টিপ্লেয়ার রুম থেকে এখন অন্য খেলোয়াড়দের বিরুদ্ধে রিপোর্ট ইমেইলের খসড়া তৈরি করতে বা তাদের ব্লক করতে পারবেন। ব্লক করা খেলোয়াড়দের কোডনেম ও দ্রুত বার্তা এই ডিভাইসে দেখানো হবে না। সেটিংস থেকে তালিকা দেখতে ও আনব্লক করতে পারবেন।
+11492	[bn]	অনুপযুক্ত হিসেবে শনাক্ত করা কোডনেম আর নিবন্ধন করা যাবে না। অন্য খেলোয়াড়দের অনুপযুক্ত হিসেবে শনাক্ত করা কোডনেমও দেখানো হবে না।
+11493	[bn]	মাল্টিপ্লেয়ারে বাদ পড়ার প্যানেল বা RESULT পর্দার ওপর অন্য নোটিফিকেশন আর দেখানো হবে না।
+11494	[bn]	ARCANE LANTERN, RETURN BLADE ও SPLIT PACT কার্ড কখনো কখনো সঠিকভাবে কাজ না করার ত্রুটি সংশোধন করা হয়েছে।
+11495	[bn]	পুরোনো সংস্করণ ব্যবহারকারী খেলোয়াড়দের সঙ্গে মাল্টিপ্লেয়ারে খেলা যাবে না। একসঙ্গে খেলতে হলে সবাইকে সর্বশেষ সংস্করণে আপডেট করতে হবে।
+11496	[bn]	iOS সংস্করণে LOCAL PLAY (একই Wi-Fi নেটওয়ার্কে মাল্টিপ্লেয়ার) সাময়িকভাবে ব্যবহার করা যাবে না। ONLINE PLAY আগের মতোই খেলা যাবে।
+11470	[cs]	Nahlásit
+11471	[cs]	Zablokovat
+11472	[cs]	Odblokovat
+11473	[cs]	Otevře se koncept e-mailu s hlášením, který obsahuje kódové jméno hráče, jeho ID a místo, kde jste se s ním setkali. Napište důvod nahlášení a e-mail odešlete. Dokud e-mail neodešlete, hlášení se k týmu spravujícímu hru nedostane.
+11474	[cs]	Vytvořit e-mail s hlášením
+11475	[cs]	Zablokováním hráče se na tomto zařízení skryje jeho kódové jméno a zprávy rychlého chatu. Hráč na to nebude upozorněn. Zablokování můžete kdykoli zrušit v Nastavení.
+11476	[cs]	Zablokovaní hráči
+11477	[cs]	Žádní zablokovaní hráči
+11478	[cs]	Zablokování platí pouze na tomto zařízení a skrývá kódové jméno hráče a jeho zprávy rychlého chatu. Nelze jím hráče odebrat z místnosti ani mu zabránit v připojení do stejné místnosti. Pokud hráč změní své kódové jméno nebo účet, zablokování může přestat fungovat.
+11479	[cs]	Toto kódové jméno nelze použít. Zadejte jiné kódové jméno.
+11480	[cs]	(Bez jména)
+11481	[cs]	Otevřít seznam
+11482	[cs]	Do konceptu e-mailu napište důvod nahlášení a e-mail odešlete. Pokud se koncept neotevře, pošlete na níže uvedenou adresu kódové jméno hráče, místo, kde jste se s ním setkali, a důvod nahlášení.
+11483	[cs]	E-mailovou aplikaci se nepodařilo otevřít. Na níže uvedenou adresu pošlete kódové jméno hráče, místo, kde jste se s ním setkali, a důvod nahlášení.
+11484	[cs]	O tomto hráči
+11485	[cs]	Karty, MILE ani postup na tomto zařízení nebudou smazány.
+11486	[cs]	Nastavení, přerušené běhy a registrace v žebříčku se nepřenášejí.
+11487	[cs]	Nastavení a registrace v žebříčku se nepřenášejí.
+11488	[cs]	Zkontrolujte připojení k internetu a zkuste to znovu.
+11489	[cs]	Změnili jsme pravidla VERSUS. Když vás chytí Smrtka, jste okamžitě vyřazeni. Poslední zbývající hráč vítězí (WIN). Hráči, kteří zůstávají ve hře, se umisťují před vyřazenými. Čím déle vyřazený hráč přežil, tím lépe se umístí.
+11490	[cs]	Ve VERSUS jsme přidali možnost nastavit příchod Smrtky po 3 minutách. Po vyřazení můžete dál sledovat hru nebo přejít rovnou na RESULT.
+11491	[cs]	Z žebříčků a místností pro více hráčů lze nyní vytvářet koncepty e-mailů s hlášením nebo blokovat jiné hráče. Kódová jména a zprávy rychlého chatu zablokovaných hráčů se na tomto zařízení nezobrazují. V Nastavení můžete zobrazit jejich seznam a hráče odblokovat.
+11492	[cs]	Kódová jména vyhodnocená jako nevhodná již nelze registrovat. Kódová jména ostatních hráčů vyhodnocená jako nevhodná se také nezobrazují.
+11493	[cs]	Ostatní oznámení již ve hře více hráčů nepřekrývají panel vyřazení ani obrazovku RESULT.
+11494	[cs]	Opravili jsme chybu, kvůli které karty ARCANE LANTERN, RETURN BLADE a SPLIT PACT někdy nefungovaly správně.
+11495	[cs]	Hra více hráčů s hráči používajícími starší verze není možná. Abyste mohli hrát společně, musí všichni aktualizovat hru na nejnovější verzi.
+11496	[cs]	Ve verzi pro iOS je LOCAL PLAY (hra více hráčů ve stejné síti Wi-Fi) dočasně nedostupný. ONLINE PLAY je nadále dostupný.
+11470	[de]	Melden
+11471	[de]	Blockieren
+11472	[de]	Blockierung aufheben
+11473	[de]	Es wird ein E-Mail-Entwurf für die Meldung geöffnet, der den Codenamen, die ID und den Ort enthält, an dem du dem Spieler begegnet bist. Gib den Grund für die Meldung an und sende die E-Mail. Erst nach dem Absenden kann die Meldung das Spielteam erreichen.
+11474	[de]	Melde-E-Mail erstellen
+11475	[de]	Durch das Blockieren werden der Codename und die Schnellchat-Nachrichten des Spielers auf diesem Gerät ausgeblendet. Der Spieler wird darüber nicht benachrichtigt. Du kannst die Blockierung jederzeit in den Einstellungen aufheben.
+11476	[de]	Blockierte Spieler
+11477	[de]	Keine blockierten Spieler
+11478	[de]	Die Blockierung gilt nur auf diesem Gerät und blendet den Codenamen und die Schnellchat-Nachrichten des Spielers aus. Sie kann den Spieler weder aus einem Raum entfernen noch daran hindern, demselben Raum beizutreten. Wenn der Spieler seinen Codenamen oder sein Konto ändert, funktioniert die Blockierung möglicherweise nicht mehr.
+11479	[de]	Dieser Codename kann nicht verwendet werden. Bitte gib einen anderen Codenamen ein.
+11480	[de]	(Ohne Namen)
+11481	[de]	Liste öffnen
+11482	[de]	Gib den Grund für die Meldung im E-Mail-Entwurf an und sende die E-Mail. Falls sich der Entwurf nicht öffnet, sende den Codenamen des Spielers, den Ort, an dem du ihm begegnet bist, und den Grund für die Meldung an die unten angegebene E-Mail-Adresse.
+11483	[de]	Die E-Mail-App konnte nicht geöffnet werden. Sende den Codenamen des Spielers, den Ort, an dem du ihm begegnet bist, und den Grund für die Meldung an die unten angegebene E-Mail-Adresse.
+11484	[de]	Über diesen Spieler
+11485	[de]	Karten, MILE und Fortschritt auf diesem Gerät werden nicht gelöscht.
+11486	[de]	Einstellungen, unterbrochene Läufe und Ranglisten-Registrierung werden nicht übertragen.
+11487	[de]	Einstellungen und Ranglisten-Registrierung werden nicht übertragen.
+11488	[de]	Bitte überprüfe deine Internetverbindung und versuche es erneut.
+11489	[de]	Die Regeln für VERSUS wurden geändert. Wer vom Schnitter erwischt wird, scheidet sofort aus. Wer als Letzter übrig bleibt, gewinnt (WIN). Überlebende Spieler stehen in der Rangliste vor ausgeschiedenen Spielern. Je länger ausgeschiedene Spieler überlebt haben, desto höher ist ihr Rang.
+11490	[de]	In VERSUS wurde die Option hinzugefügt, den Schnitter nach 3 Minuten erscheinen zu lassen. Nach dem Ausscheiden kannst du weiter zuschauen oder direkt zu RESULT wechseln.
+11491	[de]	Über Ranglisten und Mehrspieler-Räume kannst du jetzt E-Mail-Entwürfe zur Meldung anderer Spieler erstellen oder diese blockieren. Die Codenamen und Schnellchat-Nachrichten blockierter Spieler werden auf diesem Gerät ausgeblendet. In den Einstellungen kannst du die Liste einsehen und Blockierungen aufheben.
+11492	[de]	Als unangemessen eingestufte Codenamen können nicht mehr registriert werden. Auch die als unangemessen eingestuften Codenamen anderer Spieler werden ausgeblendet.
+11493	[de]	Andere Benachrichtigungen überdecken im Mehrspielermodus nicht mehr die Anzeige beim Ausscheiden oder den RESULT-Bildschirm.
+11494	[de]	Ein Fehler wurde behoben, durch den die Karten ARCANE LANTERN, RETURN BLADE und SPLIT PACT manchmal nicht richtig funktionierten.
+11495	[de]	Mehrspieler-Partien mit Spielern, die ältere Versionen verwenden, sind nicht möglich. Alle Spieler müssen auf die neueste Version aktualisieren, um gemeinsam spielen zu können.
+11496	[de]	In der iOS-Version ist LOCAL PLAY (Mehrspielermodus im selben Wi-Fi-Netzwerk) vorübergehend nicht verfügbar. ONLINE PLAY bleibt verfügbar.
+11470	[es]	Denunciar
+11471	[es]	Bloquear
+11472	[es]	Desbloquear
+11473	[es]	Se abrirá un borrador de correo de denuncia con el nombre en clave del jugador, su ID y el lugar donde lo encontraste. Escribe el motivo de la denuncia y envía el correo. El equipo del juego no recibirá la denuncia hasta que envíes el correo.
+11474	[es]	Crear correo de denuncia
+11475	[es]	Al bloquear al jugador, su nombre en clave y sus mensajes rápidos se ocultarán en este dispositivo. No se notificará al jugador. Puedes desbloquearlo en cualquier momento desde Ajustes.
+11476	[es]	Jugadores bloqueados
+11477	[es]	No hay jugadores bloqueados
+11478	[es]	El bloqueo solo se aplica a este dispositivo y oculta el nombre en clave y los mensajes rápidos del jugador. No permite expulsarlo de una sala ni impedir que entre en la misma sala. Si el jugador cambia su nombre en clave o su cuenta, es posible que el bloqueo deje de funcionar.
+11479	[es]	No se puede usar este nombre en clave. Introduce otro nombre en clave.
+11480	[es]	(Sin nombre)
+11481	[es]	Abrir lista
+11482	[es]	Escribe el motivo de la denuncia en el borrador y envía el correo. Si el borrador no se abre, envía un correo a la dirección indicada abajo con el nombre en clave del jugador, el lugar donde lo encontraste y el motivo de la denuncia.
+11483	[es]	No se pudo abrir la aplicación de correo. Envía un correo a la dirección indicada abajo con el nombre en clave del jugador, el lugar donde lo encontraste y el motivo de la denuncia.
+11484	[es]	Sobre este jugador
+11485	[es]	Las cartas, los MILE y el progreso de este dispositivo no se eliminarán.
+11486	[es]	Los ajustes, las partidas suspendidas y el registro en la clasificación no se transfieren.
+11487	[es]	Los ajustes y el registro en la clasificación no se transfieren.
+11488	[es]	Comprueba tu conexión a Internet e inténtalo de nuevo.
+11489	[es]	Hemos cambiado las reglas de VERSUS. Si la Parca te atrapa, quedas eliminado al instante. El último jugador que quede en pie gana (WIN). Los jugadores que siguen en juego ocupan los puestos superiores. Entre los eliminados, cuanto más tiempo hayan sobrevivido, mejor será su posición.
+11490	[es]	Hemos añadido a VERSUS la opción de que la Parca aparezca a los 3 minutos. Tras la eliminación, puedes seguir observando la partida o ir directamente a RESULT.
+11491	[es]	Ahora puedes crear borradores de correos para denunciar a otros jugadores o bloquearlos desde las clasificaciones y las salas multijugador. Los nombres en clave y los mensajes rápidos de los jugadores bloqueados se ocultan en este dispositivo. Puedes consultar la lista y desbloquear jugadores desde Ajustes.
+11492	[es]	Ya no se pueden registrar nombres en clave considerados inapropiados. También se ocultan los nombres en clave de otros jugadores que hayan sido considerados inapropiados.
+11493	[es]	En el modo multijugador, las demás notificaciones ya no se superponen al panel de eliminación ni a la pantalla RESULT.
+11494	[es]	Hemos corregido un error que impedía que las cartas ARCANE LANTERN, RETURN BLADE y SPLIT PACT funcionaran correctamente en algunas ocasiones.
+11495	[es]	No es posible jugar en modo multijugador con jugadores que utilicen versiones anteriores. Todos deben actualizar a la última versión para jugar juntos.
+11496	[es]	En la versión para iOS, LOCAL PLAY (multijugador en la misma red Wi-Fi) no está disponible temporalmente. ONLINE PLAY sigue estando disponible.
