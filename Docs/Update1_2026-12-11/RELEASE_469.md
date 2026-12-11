@@ -20,12 +20,13 @@
 | 項目 | 結果 |
 |---|---|
 | Android の事前確認(`build_closedtest.ps1 -Production -Check`、パスワード不要) | **すべて OK**: Unity 6000.6.10f1 とツール / 鍵のファイルと別名 upload / 定義 OMM_ADMOB;OMM_UNITY_IAP;OMM_IAP_TANGLE / レシート検証の鍵 / **versionCode 469 = お知らせ 469** / 空き 311 GB |
-| 製品版のコンパイル(ReleaseCompileCheck.RunAll: Windows・Android(広告/課金入り)・iOS) | **OK**(最終の変更の後、logs/compile6.log) |
+| 製品版のコンパイル(ReleaseCompileCheck.RunAll: Windows・Android(広告/課金入り)・iOS) | **OK**(第6段の初回ガイドの後にも RunAll で windows/android/ios OK、guide/logs/compile_all.log。その後の変更は試験のコードだけ) |
+| ストアのリリースノート | ja/en(Google Play・App Store)に初回ガイドの1行を追加・エステルの確認済み。Google Play ja 407 / en 490 文字(500 まで)。[STORE_TEXT.md](STORE_TEXT.md) |
 | 30 言語 | 新しい 27 文(通報・ブロック等)と、各画面の初回ガイドの 31 文(ID 11497〜11527)は 29 言語の訳を反映済み(どちらもエステルの確認)。訳待ち 0(ReleaseBuildGuard が止めない) |
 | 広告 | Android は本番広告(BuildProduction が OMM_ADS_PROD を付ける。前回 468 と同じ)。iOS は Unity Cloud の App Store 用の設定に OMM_ADS_PROD(468 の時と同じ。ログの `[IosAdsVerify] OK: production ads` で確認) |
 | 課金 | Android: 広告なしパス(買い切り)の購入・復元が有効(レシート検証の鍵あり)。iOS: 課金なし(Build 9 と同じ。文言も iOS 用) |
 | 通信の版 | 26(`LanDiscovery.MultiplayerProtocolVersion`)。この更新で通信の中身は変えていない |
-| セーブの互換 | 形式(schema)は変えていない。新しい保存の項目は `Safety.BlockListV1`(ブロックの一覧、設定の扱い=引き継ぎのファイルに入らない)と、初回ガイドの印 `Guide.<画面>` 12 個(進行・Int、0/1。無い = まだ)だけ。468 の保存を 469 が読むのは、既存の項目を読むだけ |
+| セーブの互換 | 形式(schema)は変えていない。新しい保存の項目は `Safety.BlockListV1`(ブロックの一覧、設定の扱い=引き継ぎのファイルに入らない)と、初回ガイドの印 `Guide.<画面>` 12 個(進行・Int、1 = 出した・無い = まだ。引き継ぎのファイルに入る)の 13 個だけ(一覧は BUILD_PLAN.md の 3)。468 の保存を 469 が読むのは、既存の項目を読むだけ |
 
 ## 3. 検証の結果(自動試験 / PC の複数クライアント / 実機 を分ける)
 ### 自動試験(PC、Windows の開発版・専用の保存)
