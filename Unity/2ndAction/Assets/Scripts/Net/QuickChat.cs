@@ -135,8 +135,13 @@ public class QuickChat : MonoBehaviour
         return 0;
     }
 
+    public static int BlockedHidden { get; private set; } // 確認用: ブロックした相手の定型メッセージを出さなかった回数
+    static bool FromBlocked(int player) { var p = NetSession.IsActive ? NetPlayer.OfNumber(player) : null; return p != null && p.IsBlockedHere; }
+
     static void Show(int player, byte id)
     {
+        // 2026-12-11: ブロックした相手の定型メッセージはこの端末に出さない(HOST の中継は続ける = ほかの人には届く)
+        if (FromBlocked(player)) { BlockedHidden++; Debug.Log($"[QuickChat] P{player}: hidden (blocked)"); return; }
         lines.Add(new Line { player = player, id = id, until = Time.unscaledTime + ShowSeconds });
         while (lines.Count > 4) lines.RemoveAt(0);
         Received++;
@@ -166,6 +171,7 @@ public class QuickChat : MonoBehaviour
         for (int i = lines.Count - 1; i >= 0; i--)
         {
             var l = lines[i];
+            if (FromBlocked(l.player)) continue; // 表示中にブロックした
             float a = Mathf.Clamp01((l.until - Time.unscaledTime) / 0.4f);
             string who = NetSession.IsActive ? NetPlayer.TagOf(l.player) : "P" + l.player;
             string text = Loc.T(LocProfile.ChatText(l.id));

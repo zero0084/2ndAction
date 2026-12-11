@@ -61,19 +61,25 @@ public static class AppInfo
     public static int MailOpened { get; private set; } // 確認用
 
     // メールアプリを開く(件名と本文の下書きつき)。開けない時は false(画面にアドレスを出してコピーできるようにする)
-    public static bool OpenContactMail()
+    public static bool OpenContactMail() => OpenMail(ContactSubject, ContactBody, "contact");
+
+    // 2026-12-11 初回アップデート: プレイヤーの通報(PlayerSafetyUi)。お問い合わせと同じ宛先で、件名で見分ける
+    public const string ReportSubject = "[OneMoreMile] お問い合わせ(通報) / Player report";
+    public static bool OpenReportMail(string body) => OpenMail(ReportSubject, body, "report");
+
+    static bool OpenMail(string subject, string body, string kind)
     {
         LastError = "";
-        string url = "mailto:" + PrivacyLinks.ContactEmail + "?subject=" + Uri.EscapeDataString(ContactSubject) + "&body=" + Uri.EscapeDataString(ContactBody);
+        string url = "mailto:" + PrivacyLinks.ContactEmail + "?subject=" + Uri.EscapeDataString(subject) + "&body=" + Uri.EscapeDataString(body);
         try
         {
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             // 自動テスト: 本当にメールアプリを開かず、開いたことだけ記録する
-            if (Array.IndexOf(System.Environment.GetCommandLineArgs(), "-noOpenUrl") >= 0 || Array.IndexOf(QaArgs.All, "-noOpenUrl") >= 0) { MailOpened++; Debug.Log("[AppInfo] open contact mail (test, not opened): " + url); return true; }
+            if (Array.IndexOf(System.Environment.GetCommandLineArgs(), "-noOpenUrl") >= 0 || Array.IndexOf(QaArgs.All, "-noOpenUrl") >= 0) { MailOpened++; Debug.Log($"[AppInfo] open {kind} mail (test, not opened): " + url); return true; }
 #endif
             Application.OpenURL(url);
             MailOpened++;
-            Debug.Log("[AppInfo] open contact mail");
+            Debug.Log($"[AppInfo] open {kind} mail");
             return true;
         }
         catch (Exception e)

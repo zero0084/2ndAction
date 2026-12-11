@@ -36,6 +36,9 @@ public class PatchNotesUi : MonoBehaviour
             LocNotes.N450a, LocNotes.N450b, LocNotes.N450c, LocNotes.N450d, LocNotes.N450e } },
     };
     public static int Latest => Notes.Length > 0 ? Notes[0].code : 0;
+    // 2026-12-11 初回アップデート: その OS に無い物の項目は出さない(iOS は広告なしパスの購入が無く、Windows 版の特典も関係ない)
+    static readonly HashSet<string> NotOnIos = new HashSet<string> { LocNotes.N458a, LocNotes.N458b };
+    public static bool ShowsOnThisPlatform(string item) => !(PlatformCaps.IsIos && NotOnIos.Contains(item));
     public static bool HasUnread => SaveStore.GetInt(ReadKey, 0) < Latest;
 
     static PatchNotesUi instance;
@@ -102,7 +105,7 @@ public class PatchNotesUi : MonoBehaviour
         {
             lines.Add((Loc.F(LocNotes.VersionLine, n.code.ToString(), n.date), head, 0f, 6f));
             lines.Add((Loc.T(LocNotes.Changes), sub, 0f, 2f));
-            foreach (var c in n.changes) lines.Add((Loc.T(c), body, Bullet, 9f));
+            foreach (var c in n.changes) if (ShowsOnThisPlatform(c)) lines.Add((Loc.T(c), body, Bullet, 9f));
             if (n.known != null && n.known.Length > 0)
             {
                 lines.Add((Loc.T(LocNotes.Known), sub, 0f, 2f));

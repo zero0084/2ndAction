@@ -98,6 +98,7 @@ public class LanDiscovery : MonoBehaviour
     public static void StartAdvertising()
     {
         if (Instance == null) return;
+        if (!PlatformCaps.SupportsLocalPlay) { Debug.Log("[LAN] local play is not available on this platform"); return; } // 2026-12-11: iOS(入口も出さない。念のため)
         if (string.IsNullOrEmpty(RoomId)) RoomId = Guid.NewGuid().ToString("N").Substring(0, 8);
         LanSecurity.Prewarm();
         if (!Advertising) Debug.Log($"[LAN] Advertising room {RoomId} '{RoomName}' {NetRunLauncher.SelectedMode} port {NetSession.Instance?.LastPort}");
@@ -119,6 +120,7 @@ public class LanDiscovery : MonoBehaviour
     public static void StartDiscovery()
     {
         if (Instance == null) return;
+        if (!PlatformCaps.SupportsLocalPlay) { Debug.Log("[LAN] local play is not available on this platform"); return; } // 2026-12-11: iOS
         Rooms.Clear();
         DiscoveryStartedAt = Time.unscaledTime;
         if (!Discovering) Debug.Log("[LAN] Discovery started");

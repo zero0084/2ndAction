@@ -49,11 +49,13 @@ public class AdMobAdService : IAdService
         // UMP の通知は Java のスレッドから来る(RaiseAdEventsOnUnityMainThread=false の時)→ 必ず主スレッドへ戻してから次へ
         ConsentInformation.Update(req, err => AdManager.Post(() =>
         {
-            if (err != null) Debug.LogWarning($"[AdMob] consent update failed: {err.Message}");
+            if (err != null) { Debug.LogWarning($"[AdMob] consent update failed: {err.Message}"); AdTrace.Note($"consent update failed code={err.ErrorCode} {Short(err.Message)}"); }
             ConsentForm.LoadAndShowConsentFormIfRequired(formErr => AdManager.Post(() =>
             {
-                if (formErr != null) Debug.LogWarning($"[AdMob] consent form: {formErr.Message}");
+                if (formErr != null) { Debug.LogWarning($"[AdMob] consent form: {formErr.Message}"); AdTrace.Note($"consent form error code={formErr.ErrorCode} {Short(formErr.Message)}"); }
                 Debug.Log($"[AdMob] consent: canRequestAds={ConsentInformation.CanRequestAds()} privacyOptions={ConsentInformation.PrivacyOptionsRequirementStatus}");
+                // 2026-12-11 初回アップデート: 広告が出ない時の切り分け用に、同意の結果を控え(AdTrace、お問い合わせのメールの末尾に入る)
+                AdTrace.Note($"consent status={ConsentInformation.ConsentStatus} canRequestAds={ConsentInformation.CanRequestAds()} privacyOptions={ConsentInformation.PrivacyOptionsRequirementStatus}");
                 if (ConsentInformation.CanRequestAds()) InitAds();
                 else Debug.Log("[AdMob] consent does not allow ads yet");
             }));
@@ -70,7 +72,50 @@ public class AdMobAdService : IAdService
         if (initialized) return;
         initialized = true;
         MobileAds.RaiseAdEventsOnUnityMainThread = false; // 通知は AdManager.Post で主スレッドへ(収益の計測のずれを避ける)
-        MobileAds.Initialize(status => AdManager.Post(() => { Debug.Log("[AdMob] initialized"); Load(AdKind.Interstitial); Load(AdKind.Rewarded); }));
+        AdTrace.Note("init start");
+        MobileAds.Initialize(status => AdManager.Post(() => { Debug.Log("[AdMob] initialized"); AdTrace.Note("init done " + AdapterSummary(status)); Load(AdKind.Interstitial); Load(AdKind.Rewarded); }));
+    }
+
+    // 2026-12-11 初回アップデート: 診断用の短い文(ログの1行を長くしない)
+    static string Short(string s) { if (string.IsNullOrEmpty(s)) return ""; s = s.Replace('\n', ' ').Replace('\r', ' '); return s.Length > 120 ? s.Substring(0, 120) + "…" : s; }
+    static string AdapterSummary(InitializationStatus st)
+    {
+        try
+        {
+            if (st == null) return "status=null";
+            int ok = 0, ng = 0; string first = "";
+            var m = st.getAdapterStatusMap();
+            if (m == null) return "adapters=?";
+            foreach (var kv in m)
+            {
+                if (kv.Value != null && kv.Value.InitializationState == AdapterState.Ready) ok++;
+                else { ng++; if (first.Length == 0) first = $" first-not-ready={kv.Key}: {Short(kv.Value != null ? kv.Value.Description : "")}"; }
+            }
+            return $"adapters ready={ok} notReady={ng}{first}";
+        }
+        catch (Exception e) { return "adapters=" + e.GetType().Name; }
+    }
+    static string LoadErr(LoadAdError err)
+    {
+        if (err == null) return "err=null";
+        string resp = "";
+        try { var ri = err.GetResponseInfo(); if (ri != null) resp = $" response={ri.GetResponseId()} adapter={ri.GetMediationAdapterClassName()}"; } catch (Exception) { }
+        return $"code={err.GetCode()} domain={err.GetDomain()} {Short(err.GetMessage())}{resp}";
+    }
+    // 同じ失敗が続く時に控えを埋めないよう、種類ごとに「前と同じ code」は数えるだけ(次に違う結果の時にまとめて書く)
+    int lastFailCodeI = int.MinValue, lastFailCodeR = int.MinValue, repeatI, repeatR;
+    void NoteLoad(AdKind k, LoadAdError err, bool ok)
+    {
+        bool inter = k == AdKind.Interstitial;
+        string kind = inter ? "interstitial" : "rewarded";
+        int code = ok ? int.MinValue : (err != null ? err.GetCode() : -1);
+        int last = inter ? lastFailCodeI : lastFailCodeR;
+        int rep = inter ? repeatI : repeatR;
+        if (!ok && code == last) { if (inter) repeatI++; else repeatR++; return; }
+        string again = rep > 0 ? $" (previous failure x{rep + 1})" : "";
+        if (ok) { if (last != int.MinValue) AdTrace.Note($"load {kind} ok{again}"); }
+        else AdTrace.Note($"load {kind} failed {LoadErr(err)}{again}");
+        if (inter) { lastFailCodeI = code; repeatI = 0; } else { lastFailCodeR = code; repeatR = 0; }
     }
 
     public bool IsReady(AdKind k) => k == AdKind.Interstitial ? interstitial != null && interstitial.CanShowAd() : rewarded != null && rewarded.CanShowAd();
@@ -86,7 +131,8 @@ public class AdMobAdService : IAdService
             InterstitialAd.Load(MonetizationConfig.InterstitialUnit, new AdRequest(), (ad, err) => AdManager.Post(() =>
             {
                 loadingI = false;
-                if (err != null || ad == null) { Debug.Log($"[AdMob] interstitial load failed: {err?.GetMessage()}"); return; }
+                if (err != null || ad == null) { Debug.Log($"[AdMob] interstitial load failed: {err?.GetMessage()}"); NoteLoad(AdKind.Interstitial, err, false); return; }
+                NoteLoad(AdKind.Interstitial, null, true);
                 interstitial?.Destroy(); interstitial = ad;
             }));
         }
@@ -97,7 +143,8 @@ public class AdMobAdService : IAdService
             RewardedAd.Load(MonetizationConfig.RewardedUnit, new AdRequest(), (ad, err) => AdManager.Post(() =>
             {
                 loadingR = false;
-                if (err != null || ad == null) { Debug.Log($"[AdMob] rewarded load failed: {err?.GetMessage()}"); return; }
+                if (err != null || ad == null) { Debug.Log($"[AdMob] rewarded load failed: {err?.GetMessage()}"); NoteLoad(AdKind.Rewarded, err, false); return; }
+                NoteLoad(AdKind.Rewarded, null, true);
                 rewarded?.Destroy(); rewarded = ad;
             }));
         }
@@ -110,14 +157,14 @@ public class AdMobAdService : IAdService
         {
             var ad = interstitial; interstitial = null;
             ad.OnAdFullScreenContentClosed += () => AdManager.Post(() => { onFinished(AdOutcome.Shown, ""); ad.Destroy(); });
-            ad.OnAdFullScreenContentFailed += e => { string m = e?.GetMessage(); AdManager.Post(() => { onFinished(AdOutcome.Failed, m); ad.Destroy(); }); };
+            ad.OnAdFullScreenContentFailed += e => { string m = e?.GetMessage(); string c = e != null ? $"code={e.GetCode()} domain={e.GetDomain()}" : ""; AdManager.Post(() => { AdTrace.Note($"show interstitial failed {c} {Short(m)}"); onFinished(AdOutcome.Failed, m); ad.Destroy(); }); };
             ad.Show();
         }
         else
         {
             var ad = rewarded; rewarded = null;
             ad.OnAdFullScreenContentClosed += () => AdManager.Post(() => { onFinished(AdOutcome.Shown, ""); ad.Destroy(); });
-            ad.OnAdFullScreenContentFailed += e => { string m = e?.GetMessage(); AdManager.Post(() => { onFinished(AdOutcome.Failed, m); ad.Destroy(); }); };
+            ad.OnAdFullScreenContentFailed += e => { string m = e?.GetMessage(); string c = e != null ? $"code={e.GetCode()} domain={e.GetDomain()}" : ""; AdManager.Post(() => { AdTrace.Note($"show rewarded failed {c} {Short(m)}"); onFinished(AdOutcome.Failed, m); ad.Destroy(); }); };
             ad.Show(reward => onReward()); // 正規の報酬通知(AdManager 側で主スレッドへ)
         }
     }

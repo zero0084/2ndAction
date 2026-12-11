@@ -18,6 +18,13 @@ public static class PlatformCaps
     public static bool SupportsVibration { get; private set; }
     public static bool SupportsOrientation { get; private set; }   // 画面の向き(横/縦/自動)・縦画面のラン表示
     public static string Profile { get; private set; } = "";
+    // 2026-12-11 初回アップデート(iOS の更新用): ストアと OS ごとの出し分け。開発版だけ -storeOs ios|android|windows で見せ方を確かめられる
+    //  ・IsIos: iOS(App Store)。アプリ内課金なし(広告なしパス・購入の復元の文を出さない)
+    //  ・SupportsLocalPlay: LOCAL PLAY(同じ Wi-Fi の UDP ブロードキャストで部屋を探す)。iOS はローカルネットワークの権限と
+    //    マルチキャストの entitlement(Apple の承認が要る)が無いので一時的に出さない(Docs/Update1_2026-12-11/iOS_LocalPlay.md)
+    public static bool IsIos { get; private set; }
+    public static bool SupportsLocalPlay => !IsIos;
+    public static bool ShowsPurchaseText => !IsIos;
 
     static bool ready;
     public static void EnsureReady() { if (!ready) Detect(); }
@@ -32,6 +39,10 @@ public static class PlatformCaps
         for (int i = 0; i < a.Length - 1; i++) if (a[i] == "-caps") profile = a[i + 1] == "android" ? "mobile" : "pc";
 #endif
         Profile = profile;
+        IsIos = Application.platform == RuntimePlatform.IPhonePlayer;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        for (int i = 0; i < a.Length - 1; i++) if (a[i] == "-storeOs") IsIos = a[i + 1] == "ios";
+#endif
         if (profile == "mobile")
         {
             SupportsTouch = true; SupportsVibration = true; SupportsOrientation = true;
@@ -49,5 +60,5 @@ public static class PlatformCaps
 
     public static string Describe() =>
         $"profile={Profile} touch={SupportsTouch} keyboard={SupportsKeyboard} mouse={SupportsMouse} gamepad={SupportsGamepad} rebind={SupportsKeyRebind} " +
-        $"window={SupportsWindowMode} resolution={SupportsResolutionChange} fps={SupportsFrameRateSettings} vibration={SupportsVibration} orientation={SupportsOrientation}";
+        $"window={SupportsWindowMode} resolution={SupportsResolutionChange} fps={SupportsFrameRateSettings} vibration={SupportsVibration} orientation={SupportsOrientation} ios={IsIos} localPlay={SupportsLocalPlay}";
 }

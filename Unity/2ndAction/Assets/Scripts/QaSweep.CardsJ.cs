@@ -21,6 +21,9 @@ public partial class QaSweep
 {
     struct CjAtk { public long dealt, weapon, element; public int hits; public int heal; public string counters; public string cls; }
 
+    static float cjDistCache = -1f;
+    static float CjDist { get { if (cjDistCache < 0f) cjDistCache = float.Parse(Arg("-cjDist", "1.6"), System.Globalization.CultureInfo.InvariantCulture); return cjDistCache; } }
+
     void CjClearEnemies() { foreach (var e in FindObjectsByType<EnemyController>(FindObjectsSortMode.None)) Destroy(e.gameObject); }
 
     void CjReflat()
@@ -42,7 +45,7 @@ public partial class QaSweep
         V3LivesSet.Invoke(gm, new object[] { hold });
         var c0 = QaCardProbe.Counters();
         long w0 = QaCardProbe.WeaponDamage(), e0 = ElementSystem.ElementDamage;
-        var dummy = HaSpawn(1.6f);
+        var dummy = HaSpawn(CjDist); // 2026-12-11: -cjDist で的までの距離(既定 1.6m。RANGE MARK の 3.5m 以上・ARCANE LANTERN の遠い的の確認)
         if (dummy == null) { result(new CjAtk { counters = "NO_DUMMY" }); yield break; }
         HaEnemyHp.SetValue(dummy, 10000000);
         pc.autoRunEnabled = false;

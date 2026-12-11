@@ -56,17 +56,19 @@ public partial class QaSweep
                 bool pred = id == "predator";
                 int hold = Mathf.Max(1, gm.maxLives / 2);
                 if (pred) V3LivesSet.Invoke(gm, new object[] { hold });
-                int heal = 0;
+                int heal = 0, healN = 0;
+                float predSecs = float.Parse(Arg("-cj2PredSecs", "40"), System.Globalization.CultureInfo.InvariantCulture); // 2026-12-11: Lv1 は 1% なので 40 秒では 0 回が普通(-cj2PredSecs で長く)
                 float t0 = Time.time, lastFlick = 0f;
-                while (Time.time - t0 < (pred ? 40f : 5f) && boss != null && !boss.IsDead) // PREDATOR は確率(1 撃の 1/4 × 吸収率)なので長く
+                while (Time.time - t0 < (pred ? predSecs : 5f) && boss != null && !boss.IsDead) // PREDATOR は確率(1 撃の 1/4 × 吸収率)なので長く
                 {
                     yield return null;
                     if (Time.time - lastFlick > 0.12f) { lastFlick = Time.time; StartCoroutine(Flick(PlayerController.FlickDirection.Forward)); }
                     int h = boss.Hp;
                     if (h < prev) vals.Add(prev - h);
                     prev = h;
-                    if (pred) { int lvNow = gm.Lives; if (lvNow > hold) { heal += lvNow - hold; V3LivesSet.Invoke(gm, new object[] { hold }); } }
+                    if (pred) { int lvNow = gm.Lives; if (lvNow > hold) { heal += lvNow - hold; healN++; V3LivesSet.Invoke(gm, new object[] { hold }); } }
                 }
+                if (pred) L($"[cardj] B predator Lv{lv}: heals {healN} (+{heal} HP) over {vals.Count} boss hits in {Time.time - t0:F0}s");
                 V3LivesSet.Invoke(gm, new object[] { gm.maxLives });
                 var info = new GameObject("qa-attack").AddComponent<PlayerAttackInfo>();
                 float ct = boss != null ? pc.CardTargetCondition(info, boss) : 0f; // 参考(コードの値。判定には使わない)

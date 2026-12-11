@@ -36,7 +36,7 @@ public class ChallengeToast : MonoBehaviour
         bool inRun = g != null && g.HasStarted;
         if (now != null && inRun != shownInRun) t = Mathf.Min(t, 0.3f); // ラン⇔ホームが切り替わったら今の1件はすぐ薄れて消える(シーンを読み直さない遷移の分)
         if (now != null) { t -= Time.unscaledDeltaTime; if (t <= 0f) now = null; }
-        if (now == null && queue.Count > 0)
+        if (now == null && queue.Count > 0 && !NetMatch.ElimOverlayShown) // 2026-12-11: マルチの脱落の板を出している間は待たせる(観戦にした・RESULT へ進んだら出す)
         {
             now = queue.Dequeue(); t = Seconds; ShownCount++; shownInRun = inRun;
             var am = AudioManager.Instance;
@@ -55,7 +55,12 @@ public class ChallengeToast : MonoBehaviour
         float y = 150f * ts;
         var gm = GameManager.Instance;
         if (gm != null && gm.HasStarted && !gm.IsGameOver && !TextFit.Legacy) y = Mathf.Max(y, GameManager.NoticeTopPx + 54f * ts); // HUD とお知らせの帯の下
-        if (gm != null && gm.IsGameOver && gm.LastResultPanelRect.height > 0f)
+        if (NetMatch.ElimOverlayShown && NetMatch.LastElimPanelRect.height > 0f)
+        {
+            Rect ep = NetMatch.LastElimPanelRect; // 2026-12-11: 出ている途中で脱落した時は、脱落の板の上(入らなければ下)
+            y = ep.y - h - 8f >= 4f ? ep.y - h - 8f : Mathf.Min(Screen.height - h - 4f, ep.yMax + 8f);
+        }
+        else if (gm != null && gm.IsGameOver && gm.LastResultPanelRect.height > 0f)
         {
             Rect rp = gm.LastResultPanelRect; // 結果画面: 板の下(入らなければ上)
             y = rp.yMax + 8f + h <= Screen.height - 4f ? rp.yMax + 8f : Mathf.Max(4f, rp.y - h - 8f);

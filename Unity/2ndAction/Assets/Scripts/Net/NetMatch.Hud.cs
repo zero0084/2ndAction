@@ -49,12 +49,18 @@ public partial class NetMatch
     public static Rect LastRankRect { get; private set; } // 2026-11-28 依頼②: 順位の行(確認用)
 
     static readonly List<Rec> rowsTmp = new List<Rec>();
+    // 2026-12-11: 脱落の板/中央の ELIMINATED を出している(最後の描画で)。ChallengeToast が通知を待たせる
+    //  描いた最後のフレームを控え、2 フレーム描かれなければ false(NetMatch が消えた後に通知が止まったままにならない)
+    static int elimOverlayFrame = -10;
+    public static bool ElimOverlayShown { get => Time.frameCount - elimOverlayFrame <= 2; private set { if (value) elimOverlayFrame = Time.frameCount; else elimOverlayFrame = -10; } }
+    public static int BannersHeldForElim { get; private set; } // 確認用
     float reaperArrivedShownAt = -99f; bool reaperArrivedSeen;
 
     void OnGUI()
     {
         LastPartyRowsDrawn = 0; LastPartyHudRect = Rect.zero; LastRevivePanelRect = Rect.zero; LastRankRect = Rect.zero; LastWorldLineRect = Rect.zero; LastWorldDetailRect = Rect.zero;
         LastElimPanelRect = Rect.zero;
+        if (Event.current.type == EventType.Repaint) ElimOverlayShown = false;
         if (!Active || !NetRunLauncher.IsMultiplayerRun) return;
         GameManager gm = GameManager.Instance;
         if (gm == null || !gm.HasStarted || gm.IsGameOver) return;
@@ -86,6 +92,10 @@ public partial class NetMatch
         bool downCoop = Mode == MultiplayerGameMode.Coop && me != null && me.State == PState.Down && !runOver;
         if (downCoop) DrawRevivePanel(me, k); // 長押しの数え方は Update(UpdateRules2)
 
+        // 2026-12-11 初回アップデート: 脱落の板(または中央の ELIMINATED)を出している間は、死神の予告/乱入・時間切れの予告の帯と
+        //  チャレンジ達成の通知(ChallengeToast)を重ねない(SPEC 2026-12-06「気づいた点」)。観戦で小さくした時は今までどおり出す
+        bool elimBig = !runOver && me != null && me.State == PState.Eliminated && (Mode == MultiplayerGameMode.Coop || LegacyVersusRules || EarlyPay == null || !elimPanelMinimized);
+        if (Event.current.type == EventType.Repaint) ElimOverlayShown = elimBig;
         // 2026-11-28 依頼③: CO-OP で死神に倒された自分(復活できない脱落。救助の欄は出さない)
         if (Mode == MultiplayerGameMode.Coop && !runOver && me != null && me.State == PState.Eliminated) DrawCenterNote("ELIMINATED", ReaperOutSub(me), k, 0.62f, new Color(1f, 0.55f, 0.5f));
         // ③ VERSUS: 脱落した自分 / 死神の予告 / 乱入
@@ -96,7 +106,7 @@ public partial class NetMatch
                 if (LegacyVersusRules) DrawCenterNote("ELIMINATED", ReaperOutSub(me), k, 0.62f, new Color(1f, 0.55f, 0.5f));
                 else DrawVersusElimPanel(gm, me, k); // 2026-12-06: その場で自分の順位の RESULT(観戦 / 終了して RESULT へ)
             }
-            DrawReaperBanner(k);
+            if (!elimBig) DrawReaperBanner(k); else BannersHeldForElim++;
         }
         // 2026-12-03: VERSUS の時間切れ(結果が出るまで)。生存者は時間切れの瞬間の距離を出す
         if (Mode == MultiplayerGameMode.Versus && timeUpLocal && me != null && me.State == PState.Alive)

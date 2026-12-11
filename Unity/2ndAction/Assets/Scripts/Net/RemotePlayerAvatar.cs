@@ -68,6 +68,7 @@ public class RemotePlayerAvatar : MonoBehaviour
         if (aura != null)
         {
             aura.PnSource = () => owner != null ? owner.PlayerNumber : 0;
+            aura.LabelSource = () => owner != null ? owner.DisplayName : ""; // 2026-12-11: ブロック/フィルターをすぐ反映
             // 名前の高さ: 自分の端末のプレイヤーと同じ「当たり判定の上端」(分身は判定を持たないので、元のプレイヤーの判定の大きさから)
             var tbox = template != null ? template.GetComponent<BoxCollider2D>() : null;
             if (tbox != null) aura.HeadLocalY = (tbox.offset.y + tbox.size.y * 0.5f) * Mathf.Abs(template.transform.lossyScale.y);

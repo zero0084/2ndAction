@@ -28,6 +28,7 @@ public class ParticipantAura : MonoBehaviour
     public SpriteRenderer Body { get; private set; }
     public System.Func<bool> Hidden; // 倒れて消えている等(名前も出さない)
     public System.Func<int> PnSource; // マルチ: 番号を毎回読み直す(つなぎ直しで HOST が元の番号へ戻した時に追従)
+    public System.Func<string> LabelSource; // 2026-12-11: マルチ: 名前を毎回読み直す(ブロック/解除・フィルターをすぐ反映)
 
     SpriteRenderer[] glow;
     SpriteRenderer ring;
@@ -276,7 +277,7 @@ public class ParticipantLabels : MonoBehaviour
     // 人間の仲間: 「P3 コードネーム」。コードネームが無い人(既定の表示名 = "P3" 等)は番号だけ
     static string HumanLabel(ParticipantAura a)
     {
-        string n = a.Label ?? "";
+        string n = (a.LabelSource != null ? a.LabelSource() : a.Label) ?? "";
         bool numberOnly = n.Length == 0 || (n.Length >= 2 && n[0] == 'P' && int.TryParse(n.Substring(1), out _));
         return numberOnly ? $"P{a.Pn}" : $"P{a.Pn} {n}";
     }

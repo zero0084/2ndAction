@@ -668,7 +668,7 @@ public partial class SettingsPanel : MonoBehaviour
 
     // ---------------------------------------------------------------- プロフィール(2026-10-08: コードネーム)
     string nameEdit; bool nameEditing;
-    float MeasureProfile() => HeadH + 4f + RowH + 22f * 2f;
+    float MeasureProfile() => HeadH + 4f + RowH * 2f + 22f * 2f;
     float DrawProfile(float x, float y, float w, bool interactive)
     {
         y = Head(x, y, w, "プロフィール");
@@ -683,6 +683,8 @@ public partial class SettingsPanel : MonoBehaviour
         if (edited != nameEdit) { nameEdit = edited; nameEditing = true; }
         if (GUI.GetNameOfFocusedControl() == "codename") nameEditing = true;
         bool changed = nameEditing && Codename.Sanitize(nameEdit) != Codename.Current;
+        bool rejected = changed && !NameFilter.IsOk(Codename.Sanitize(nameEdit)); // 2026-12-11: ランキングのサーバーと同じフィルター
+        if (rejected) changed = false;
         if (UiKit.Button(new Rect(x + LabelW + fw + 8f, y + 7f, 112f, RowH - 14f), "保存", 18f, changed, true, changed) && interactive && changed)
         {
             nameEdit = Codename.Set(nameEdit);
@@ -692,9 +694,17 @@ public partial class SettingsPanel : MonoBehaviour
             nameSavedUntil = Time.realtimeSinceStartup + 3f; // 2026-11-24: 押した結果が分かるように
         }
         y += RowH;
+        if (rejected) y = NoteLocalized(x, y, w, LocSafety.T(LocSafety.NameRejected), new Color(1f, 0.6f, 0.5f));
         if (Time.realtimeSinceStartup < nameSavedUntil && Loc.Ready(NameSavedText)) y = NoteLocalized(x, y, w, Loc.Auto(NameSavedText), new Color(0.55f, 1f, 0.65f));
         y = Note(x, y, w, $"ランキングとマルチで表示する名前(最大{Codename.MaxLength}文字)。未設定でも遊べます。");
-        return Note(x, y, w, "本名などの個人情報は入れないでください。");
+        y = Note(x, y, w, "本名などの個人情報は入れないでください。");
+        // 2026-12-11 初回アップデート: ブロックしたプレイヤーの一覧(確認・解除)
+        string blTitle = LocSafety.T(LocSafety.BlockedTitle) + $" ({PlayerBlockList.Count})";
+        var blSt = new GUIStyle(UiKit.Label(17f, TextAnchor.MiddleLeft, false, Color.white));
+        while (blSt.fontSize > 11 && blSt.CalcSize(new GUIContent(blTitle)).x > LabelW + 40f) blSt.fontSize--;
+        GUI.Label(new Rect(x, y, LabelW + 40f, RowH), blTitle, blSt);
+        if (UiKit.Button(new Rect(x + LabelW + 48f, y + 7f, Mathf.Max(140f, w - LabelW - 48f), RowH - 14f), LocSafety.T(LocSafety.BlockedOpen), 17f, false, true) && interactive) PlayerSafetyUi.OpenList();
+        return y + RowH;
     }
 
     // データ引き継ぎ(2026-10-14): 機種変更に備えた手動の書き出し/読み込み(SaveTransfer)。ホームでだけ
@@ -712,7 +722,7 @@ public partial class SettingsPanel : MonoBehaviour
         if (!can) y = Note(x, y, w, why);
         y = Note(x, y, w, "MILE・カード・デッキ・解放・記録をファイルにして、別の端末へ移せます。読み込むと今の進行はファイルの内容に置き換わります。");
         y = Note(x, y, w, "端末の故障に備えるには、書き出したファイルを別の端末やパソコン、外部ストレージなどに保管してください。");
-        return Note(x, y, w, "設定・中断中のラン・広告なしパス(ストアで復元)・ランキングの登録は引き継がれません。");
+        return Note(x, y, w, PlatformCaps.ShowsPurchaseText ? "設定・中断中のラン・広告なしパス(ストアで復元)・ランキングの登録は引き継がれません。" : LocSafety.T(LocSafety.IosTransferNotSettings)); // 2026-12-11: iOS はアプリ内課金なし
     }
 
     // 広告なしパス/購入の復元/プライバシー(2026-10-10、依頼I)。Steam/PC(広告も課金も無い)では出さない

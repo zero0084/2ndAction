@@ -266,7 +266,7 @@ public class SaveTransferUi : MonoBehaviour
             var warn = new GUIStyle(UiKit.Label(16f, TextAnchor.UpperLeft, true, new Color(1f, 0.65f, 0.5f))) { wordWrap = true };
             string msg = Loc.T("今の進行(MILE・カード・デッキ・解放・記録)は、このファイルの内容に置き換わります。合算はされません。");
             if (nowHasSuspended) msg += "\n" + Loc.T("この端末の中断中のランは破棄されます。");
-            msg += "\n" + Loc.T("設定・広告なしパス・ランキングの登録は引き継がれません。");
+            msg += "\n" + (PlatformCaps.ShowsPurchaseText ? Loc.T("設定・広告なしパス・ランキングの登録は引き継がれません。") : LocSafety.T(LocSafety.IosTransferNotImport)); // 2026-12-11: iOS はアプリ内課金なし
             float mh = warn.CalcHeight(new GUIContent(msg), cw);
             GUI.Label(new Rect(x, y, cw, mh), msg, warn);
             float bw = (cw - 12f) * 0.5f, by = panel.yMax - 70f;

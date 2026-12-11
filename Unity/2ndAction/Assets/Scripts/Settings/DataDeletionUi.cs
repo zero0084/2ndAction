@@ -56,7 +56,8 @@ public class DataDeletionUi : MonoBehaviour
         {
             y += Line("本当に削除しますか?", new GUIStyle(head) { fontSize = 20 }, 8f);
             y += Line("サーバー上のランキングの記録・送った記録の履歴・オンライン用の匿名のプレイヤーIDを削除します。この操作は取り消せません。", new GUIStyle(body) { normal = { textColor = UiTheme.Danger } }, 8f);
-            y += Line("この端末のカード・MILE・進行と、広告なしパスの購入は消えません。", body, 8f);
+            if (PlatformCaps.ShowsPurchaseText) y += Line("この端末のカード・MILE・進行と、広告なしパスの購入は消えません。", body, 8f);
+            else y += Line(LocSafety.T(LocSafety.IosDeleteKeeps), body, 8f); // 2026-12-11: iOS はアプリ内課金が無い
             float bw = (full - 12f) / 2f, by = Mathf.Max(y + 10f, p.yMax - 24f - 52f);
             if (UiKit.Button(new Rect(x, by, bw, 52f), "削除する", 18f, true, false)) AccountDeletion.Run();
             if (UiKit.Button(new Rect(x + bw + 12f, by, bw, 52f), "やめる", 18f, false, false)) AccountDeletion.CancelConfirm();
@@ -68,8 +69,8 @@ public class DataDeletionUi : MonoBehaviour
             y += Line("・ランキングへ送った記録の履歴", body, 1f);
             y += Line("・オンライン用の匿名のプレイヤーID", body, 8f);
             y += Line("削除しないもの(この端末のデータ)", head, 2f);
-            y += Line("・カード・MILE・解放したキャラクター・進行・設定・コードネーム", body, 1f);
-            y += Line("・広告なしパス(ストアのアカウントで管理。削除した後も「購入を復元」で使えます)", body, 8f);
+            y += Line("・カード・MILE・解放したキャラクター・進行・設定・コードネーム", body, PlatformCaps.ShowsPurchaseText ? 1f : 8f);
+            if (PlatformCaps.ShowsPurchaseText) y += Line("・広告なしパス(ストアのアカウントで管理。削除した後も「購入を復元」で使えます)", body, 8f);
 
             y += Line("あなたのプレイヤーID", head, 2f);
             string idText = phase == AccountDeletion.Phase.Checking ? Loc.T("確認中…")

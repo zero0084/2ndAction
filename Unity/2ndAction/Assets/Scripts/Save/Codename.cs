@@ -20,12 +20,15 @@ public static class Codename
     public static string DisplayOr(string fallback) => IsSet ? Current : fallback;
 
     public static event System.Action Changed;
+    public static int Rejected { get; private set; } // 確認用
 
     // 保存。戻り値: 保存した名前(空 = 未設定に戻した)
     public static string Set(string raw)
     {
         string v = Sanitize(raw);
         if (v == Current) return v;
+        // 2026-12-11 初回アップデート: ランキングのサーバーと同じフィルター(NameFilter)に引っかかる名前は保存しない(画面でも先に止める)
+        if (v.Length > 0 && !NameFilter.IsOk(v)) { Rejected++; Debug.Log("[Codename] rejected by the name filter"); return Current; }
         SaveStore.SetString(Key, v);
         SaveStore.Save();
         Debug.Log($"[Codename] changed ({LengthOf(v)} chars)");

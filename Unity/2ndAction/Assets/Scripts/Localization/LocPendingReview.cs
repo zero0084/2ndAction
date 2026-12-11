@@ -168,7 +168,6 @@ public static class LocPendingReview
     //  (Tools/loc/est40/src40_for_estelle.txt・keys_extra40.tsv)。日本語と英語だけ入っている。名前(10557〜10576)は英字のまま
     // 2026-12-04 依頼J 第2弾: 11420〜11423 はエステルの日本語の確認と 29 言語の訳を反映済み(Tools/loc/keys_extra54・est54・collect54.py・merge_add.py 54)→ 外した
     // 2026-12-06: VERSUS の新しい決まり(ID 11459〜11467)はエステルの日本語の確認と 29 言語の訳を反映済み(Tools/loc/keys_extra57・est57・collect57.py・merge_add.py 57)→ 外した
-    public static readonly (string id, string key)[] Pending = new (string id, string key)[]
-    {
-    };
+    // 2026-12-11 初回アップデート: 通報・ブロック・コードネームの確認(ID 11470〜11484、LocSafety)→ エステルの訳待ち
+    public static readonly (string id, string key)[] Pending = LocSafety.Keys;
 }

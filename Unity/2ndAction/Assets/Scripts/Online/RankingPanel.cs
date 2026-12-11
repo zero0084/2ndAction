@@ -189,8 +189,10 @@ public class RankingPanel : MonoBehaviour
         LocGUI.Label(new Rect(r.x, y, r.width, 26f), $"最大{Codename.MaxLength}文字。本名などの個人情報は入れないでください。", UiKit.Label(15f, TextAnchor.UpperLeft, false, new Color(0.75f, 0.8f, 0.9f)));
         y += 34f;
         string clean = Codename.Sanitize(nameEdit);
-        bool ok = !string.IsNullOrEmpty(clean);
-        if (!ok) LocGUI.Label(new Rect(r.x, y, r.width, 26f), "参加にはコードネームが必要です", UiKit.Label(16f, TextAnchor.UpperLeft, false, new Color(1f, 0.7f, 0.5f)));
+        bool rejected = !string.IsNullOrEmpty(clean) && !NameFilter.IsOk(clean); // 2026-12-11: サーバーと同じフィルター(引っかかる名前では参加しない)
+        bool ok = !string.IsNullOrEmpty(clean) && !rejected;
+        if (rejected) GUI.Label(new Rect(r.x, y, r.width, 26f), LocSafety.T(LocSafety.NameRejected), UiKit.Label(16f, TextAnchor.UpperLeft, false, new Color(1f, 0.6f, 0.5f)));
+        else if (!ok) LocGUI.Label(new Rect(r.x, y, r.width, 26f), "参加にはコードネームが必要です", UiKit.Label(16f, TextAnchor.UpperLeft, false, new Color(1f, 0.7f, 0.5f)));
         y += 30f;
         // 2026-10-09(依頼G-2): 中央に置く。確認の段では「戻る」(左)と「参加する」(右)の2つを1組で中央に
         float bw = 260f, bgap = 20f, bx = joinStep ? r.x + (r.width - (bw * 2f + bgap)) * 0.5f : r.x + (r.width - bw) * 0.5f;
@@ -209,6 +211,16 @@ public class RankingPanel : MonoBehaviour
     }
 
     // ---------------------------------------------------------------- 一覧
+    // 2026-12-11 初回アップデート: ランキングの名前。サーバーのフィルターの前に載った名前・ブロックした相手は「-」(記録の行は残す)
+    static string ShownName(Leaderboard.Row row)
+    {
+        if (row == null || string.IsNullOrEmpty(row.name)) return "-";
+        if (row.isMe) return row.name;
+        if (!NameFilter.IsOk(row.name)) return "-";
+        if (PlayerBlockList.IsBlockedKey(PlayerBlockList.KeyForRanking(row.playerId, row.name))) return "-";
+        return row.name;
+    }
+
     void DrawBoard(Rect r)
     {
         var tabs = Tabs();
@@ -273,11 +285,14 @@ public class RankingPanel : MonoBehaviour
                 UiKit.Fill(rr, row.isMe ? new Color(1f, 0.8f, 0.3f, 0.22f) : new Color(1f, 1f, 1f, i % 2 == 0 ? 0.05f : 0.02f));
                 var cs = new GUIStyle(UiKit.Label(18f, TextAnchor.MiddleLeft, row.isMe, row.isMe ? new Color(1f, 0.9f, 0.55f) : Color.white));
                 GUI.Label(new Rect(rr.x + 8f, rr.y, 64f, rr.height), row.rank.ToString(), cs);
-                GUI.Label(new Rect(rr.x + 72f, rr.y, rr.width * 0.42f, rr.height), string.IsNullOrEmpty(row.name) ? "-" : row.name, cs); // 名前は訳さない
+                GUI.Label(new Rect(rr.x + 72f, rr.y, rr.width * 0.42f, rr.height), ShownName(row), cs); // 名前は訳さない
                 LocGUI.Label(new Rect(rr.x + 72f + rr.width * 0.42f, rr.y, rr.width * 0.2f, rr.height), $"{row.meters:N0}m", cs);
                 string ch = !string.IsNullOrEmpty(row.characterId) && UnlockRules.IsCharacterVisible(row.characterId) ? Loc.Auto(UnlockRules.CharName(row.characterId)) : "";
                 string marks = (row.usedAuto ? " AUTO" : "") + (row.usedSprint ? " 疾走" : "");
-                LocGUI.Label(new Rect(rr.x + 72f + rr.width * 0.62f, rr.y, rr.width * 0.38f - 72f, rr.height), ch + marks, UiKit.Label(15f, TextAnchor.MiddleLeft, false, new Color(0.8f, 0.85f, 0.95f)));
+                LocGUI.Label(new Rect(rr.x + 72f + rr.width * 0.62f, rr.y, rr.width * 0.38f - 72f - 58f, rr.height), ch + marks, UiKit.Label(15f, TextAnchor.MiddleLeft, false, new Color(0.8f, 0.85f, 0.95f)));
+                // 2026-12-11 初回アップデート: 自分以外の行は「…」から通報/ブロック(PlayerSafetyUi)。スクロールのドラッグ中は押さない(UiScroll が取り消す)
+                if (!row.isMe && UiKit.Button(new Rect(rr.xMax - 54f, rr.y + 2f, 52f, rr.height - 4f), "…", 16f, false, false) && !list.Dragging)
+                    PlayerSafetyUi.OpenForRanking(row, st, UnlockRules.StageName(st));
             }
             list.End(view, contentH);
         }

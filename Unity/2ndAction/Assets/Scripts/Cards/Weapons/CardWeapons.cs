@@ -452,6 +452,7 @@ public class CardWeapons : MonoBehaviour
                 c = Straight(s.cardId, s.transform.position, facing, 1f, KitProjectile.SkyBolt, new Color(1f, 1f, 1f, 0.7f), s.autoFire, false, 0.7f, ang, true);
             if (c == null) continue;
             c.want = s.want * k; c.pierce = 0;
+            c.ResyncDamage(); // 2026-12-11: 以前は最初の Update まで 1 発分(want 20 前後)のまま → 生まれた直後に当たると分身が本体並みに強かった(依頼J の実測 64/65/49 の原因)
             c.transform.localScale = Vector3.one * 0.7f;
             Copies++;
         }

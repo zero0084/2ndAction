@@ -143,6 +143,7 @@ public static class SaveKeys
         new Entry(TrustedClock.LastSeenKey, SaveCategory.Settings, SaveType.String, "見た一番新しい時刻(UTC ticks。時計を戻して広告ガチャの回数を復活させない)"),
         new Entry(DailyLoginBonus.SharedDayKey, SaveCategory.Settings, SaveType.String, "ログイン特典を最後に受け取った日(日本時間 \"yyyy-MM-dd\")。セーブの初期化/はじめからでも残し、同じ日に2回受け取らない(2026-11-18)"),
         new Entry("net.roomName", SaveCategory.Settings, SaveType.String, "マルチ: LAN の部屋の名前(空なら汎用の「ROOM xxxx」。2026-10-19 からコードネームは使わない)"),
+        new Entry(PlayerBlockList.Key, SaveCategory.Settings, SaveType.String, "ブロックしたプレイヤー(この端末で名前と定型メッセージを出さない。1行 = 鍵 TAB 場所 TAB 時刻 TAB 名前、最大200。2026-12-11 初回アップデート)"),
         new Entry(NetPlayer.LocalKeyPref, SaveCategory.Settings, SaveType.String, "マルチ: この端末の参加者の鍵(再接続で同じ番号/色に戻すため。オンラインはサービスの ID を使う、2026-10-14)"),
         new Entry(GameSettings.AuraKey, SaveCategory.Settings, SaveType.Float, "識別用オーラ(マルチ/CPU サポート)の濃さ 0〜1(2026-10-14、既定 0.6)"),
         new Entry(SupportDeparturePanel.PrefKey, SaveCategory.Settings, SaveType.String, "CPU サポート: 前回選んだ仲間(キャラの ID のカンマ区切り、最大3人。2026-10-14)"),

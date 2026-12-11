@@ -258,9 +258,13 @@ public class NetDebugUI : MonoBehaviour
     {
         TitleWithIcon("MULTIPLAYER");
         GUILayout.Space(10f);
-        if (PadNav.LayoutButton(GUILayout.Button("LOCAL PLAY", buttonStyle, GUILayout.Height(70f)))) { online = false; Go(MultiScreen.Mode); }
-        GUILayout.Label(L("同じWi-Fi、またはスマホのテザリングにつないだ端末どうしで遊びます(最大" + NetSession.MaxPlayers + "人)。"), smallStyle);
-        GUILayout.Space(10f);
+        // 2026-12-11 初回アップデート: iOS は LOCAL PLAY を一時的に出さない(ローカルネットワークの権限とマルチキャストの承認が無い。Docs/Update1_2026-12-11/iOS_LocalPlay.md)
+        if (PlatformCaps.SupportsLocalPlay)
+        {
+            if (PadNav.LayoutButton(GUILayout.Button("LOCAL PLAY", buttonStyle, GUILayout.Height(70f)))) { online = false; Go(MultiScreen.Mode); }
+            GUILayout.Label(L("同じWi-Fi、またはスマホのテザリングにつないだ端末どうしで遊びます(最大" + NetSession.MaxPlayers + "人)。"), smallStyle);
+            GUILayout.Space(10f);
+        }
         if (PadNav.LayoutButton(GUILayout.Button("ONLINE PLAY", buttonStyle, GUILayout.Height(70f)))) StartOnline();
         GUILayout.Label(L("インターネットで、離れた場所の人と遊びます(最大" + NetSession.MaxPlayers + "人)。"), smallStyle);
         GUILayout.FlexibleSpace();
@@ -438,7 +442,7 @@ public class NetDebugUI : MonoBehaviour
             {
                 GUILayout.BeginHorizontal(UiKit.RowBox);
                 GUILayout.BeginVertical();
-                GUILayout.Label(r.name, labelStyle);
+                GUILayout.Label(SafeRoomName(r.name), labelStyle);
                 GUILayout.Label($"{(r.GameMode == MultiplayerGameMode.Coop ? "CO-OP" : "VERSUS")}   {r.players}/{r.maxPlayers}   {r.StateLabel}", smallStyle);
                 GUILayout.EndVertical();
                 GUI.enabled = r.Joinable && !joining && !NetSession.IsActive;
@@ -460,7 +464,7 @@ public class NetDebugUI : MonoBehaviour
     async void JoinOnline(OnlineServices.Room r)
     {
         if (r == null || !r.Joinable || OnlineServices.Busy) return;
-        joiningOnline = r.name;
+        joiningOnline = SafeRoomName(r.name);
         bool ok = await OnlineServices.JoinAsync(r);
         if (ok) screen = MultiScreen.Room;
     }
@@ -470,7 +474,7 @@ public class NetDebugUI : MonoBehaviour
         GUILayout.Label("ONLINE SERVICE UNAVAILABLE", titleStyle);
         GUILayout.Space(10f);
         GUILayout.Label(L("通信を確認してください"), labelStyle);
-        GUILayout.Label(L("インターネットにつながっているか確認して、もう一度お試しください。LOCAL PLAY(同じWi-Fi)はこのまま遊べます。"), smallStyle);
+        GUILayout.Label(PlatformCaps.SupportsLocalPlay ? L("インターネットにつながっているか確認して、もう一度お試しください。LOCAL PLAY(同じWi-Fi)はこのまま遊べます。") : LocSafety.T(LocSafety.OnlineRetryOnly), smallStyle);
         if (Debug.isDebugBuild && !string.IsNullOrEmpty(OnlineServices.ErrorDetail)) GUILayout.Label("DEV: " + OnlineServices.ErrorDetail, smallStyle);
         GUILayout.FlexibleSpace();
         GUI.enabled = OnlineServices.Status != OnlineServices.State.Initializing;
@@ -515,7 +519,7 @@ public class NetDebugUI : MonoBehaviour
             {
                 GUILayout.BeginHorizontal(UiKit.RowBox);
                 GUILayout.BeginVertical();
-                GUILayout.Label(r.roomName, labelStyle);
+                GUILayout.Label(SafeRoomName(r.roomName), labelStyle);
                 GUILayout.Label($"{(r.mode == MultiplayerGameMode.Coop ? "CO-OP" : "VERSUS")}   {r.players}/{r.maxPlayers}   {r.StateLabel}", smallStyle);
                 GUILayout.EndVertical();
                 GUI.enabled = r.Joinable && !joining && !NetSession.IsActive;
@@ -534,10 +538,19 @@ public class NetDebugUI : MonoBehaviour
     void JoinRoom(LanRoom r)
     {
         if (r == null || !r.Joinable) return;
-        joiningRoom = r.roomName;
+        joiningRoom = SafeRoomName(r.roomName);
         joinStartedAt = Time.unscaledTime;
         Debug.Log($"[LAN] Join requested {r.roomId} '{r.roomName}' {r.address}:{r.port}");
         NetSession.Instance.StartClient(r.address, r.port); // 既存の JOIN の経路へ(別のネットワークの仕組みは作らない)
+    }
+
+    // 2026-12-11 初回アップデート: 部屋の名前は相手の端末が決めて送ってくる(LAN の知らせ / ONLINE の Session の名前)。
+    //  表示の前に、コードネームと同じ整え方(制御文字・タグの < > を除く・16文字)とフィルターを通す。引っかかったら「ROOM」
+    public static string SafeRoomName(string raw)
+    {
+        string s = Codename.Sanitize(raw);
+        if (string.IsNullOrEmpty(s)) return "ROOM";
+        return NameFilter.IsOk(s) ? s : "ROOM";
     }
 
     void DrawRoom()
@@ -545,7 +558,7 @@ public class NetDebugUI : MonoBehaviour
         bool host = NetSession.IsHost;
         bool onl = NetSession.Connection == ConnectionType.Online;
         string m = (host ? NetRunLauncher.SelectedMode : NetRunLauncher.ActiveMode) == MultiplayerGameMode.Coop ? "CO-OP" : "VERSUS";
-        string roomName = onl && OnlineServices.Current != null ? OnlineServices.Current.Name : host ? LanDiscovery.RoomName : L("参加中の部屋");
+        string roomName = onl && OnlineServices.Current != null ? SafeRoomName(OnlineServices.Current.Name) : host ? SafeRoomName(LanDiscovery.RoomName) : L("参加中の部屋");
         GUILayout.Label(roomName, titleStyle);
         GUILayout.Label((onl ? "ONLINE  " : "LOCAL  ") + (host ? $"MODE: {m}" + L("(HOSTが決めます)") : L("MODE: HOSTが決めます(Run開始時に自動で揃います)")), smallStyle);
         // 2026-11-05: VERSUS の死神の乱入時間。HOST は出発前まで変えられる / JOIN は見るだけ(HOST の NetPlayer の部屋の設定)
@@ -557,11 +570,18 @@ public class NetDebugUI : MonoBehaviour
         }
         GUILayout.Space(8f);
         GUILayout.Label($"WAITING FOR PLAYERS {NetSession.ConnectedPlayerCount}/{NetSession.MaxPlayers}", titleStyle);
-        var sb = new StringBuilder();
         NetCombat.RememberPlayerNumbers(); // 2026-10-29: 抜けた人の番号を通知で出せるように
+        // 2026-12-11 初回アップデート: 参加者ごとの行。自分以外は「…」から通報/ブロック(PlayerSafetyUi)
         foreach (NetPlayer p in NetPlayer.All)
-            sb.Append($"{p.Tag}  {(p.OwnerClientId == 0 ? "HOST" : "JOIN")}  {CharLabel(p.CharacterId.Value.ToString())}{(p.IsOwner ? "  (" + L("自分") + ")" : "")}").Append('\n');
-        GUILayout.Label(sb.ToString(), smallStyle);
+        {
+            if (p == null) continue;
+            GUILayout.BeginHorizontal();
+            string blockedMark = p.IsBlockedHere ? "  [BLOCKED]" : "";
+            GUILayout.Label($"{p.Tag}  {(p.OwnerClientId == 0 ? "HOST" : "JOIN")}  {CharLabel(p.CharacterId.Value.ToString())}{(p.IsOwner ? "  (" + L("自分") + ")" : "")}{blockedMark}", smallStyle);
+            if (!p.IsOwner && PadNav.LayoutButton(GUILayout.Button("…", buttonStyle, GUILayout.Width(64f), GUILayout.Height(34f))))
+                PlayerSafetyUi.OpenForNetPlayer(p, onl ? PlayerBlockList.Where.Online : PlayerBlockList.Where.Local, roomName);
+            GUILayout.EndHorizontal();
+        }
         DrawRoomDeck(roomName); // 2026-10-31: 使うデッキ(出発前だけ選べる)
         if (host && LanDiscovery.Advertising) GUILayout.Label(L(LocRoomUi.T(LocRoomUi.ListedLocal)), smallStyle);
         if (host && onl && OnlineServices.Current != null) GUILayout.Label(L(LocRoomUi.T(LocRoomUi.ListedOnline)), smallStyle);

@@ -59,7 +59,17 @@ public static class NameFilter
         return Issue.None;
     }
 
-    public static bool IsOk(string name) => Check(name) == Issue.None;
+    // 画面の描画から毎フレーム呼ばれるので、同じ名前の結果を控える(名前の種類は部屋の人数・ランキングの行数ほど)
+    static readonly Dictionary<string, bool> okCache = new Dictionary<string, bool>(StringComparer.Ordinal);
+    public static bool IsOk(string name)
+    {
+        if (string.IsNullOrEmpty(name)) return true;
+        if (okCache.TryGetValue(name, out bool ok)) return ok;
+        if (okCache.Count >= 512) okCache.Clear();
+        ok = Check(name) == Issue.None;
+        okCache[name] = ok;
+        return ok;
+    }
 
     // 表示用: 問題がある名前は fallback(例: "P2")に置き換える
     public static string Display(string name, string fallback) => string.IsNullOrEmpty(name) || IsOk(name) ? name : fallback;

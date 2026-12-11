@@ -7076,6 +7076,11 @@ public partial class GameManager : MonoBehaviour
         Rect wl = NetMatch.LastWorldLineRect;
         if (wl.width > 0f && new Rect(wl.x - 6f, wl.y - 6f, wl.width + 12f, wl.height + 12f).Contains(p)) return true;
         if (NetMatch.WorldDetailOpen && NetMatch.LastWorldDetailRect.Contains(p)) return true;
+        // 2026-12-11 初回アップデート: マルチの脱落の板(観戦/RESULT のボタン・観戦中の小さな札)と CO-OP の復活の欄で始まった指は攻撃にしない
+        Rect ep = NetMatch.LastElimPanelRect;
+        if (ep.width > 0f && new Rect(ep.x - 8f, ep.y - 8f, ep.width + 16f, ep.height + 16f).Contains(p)) return true;
+        Rect rv = NetMatch.LastRevivePanelRect;
+        if (rv.width > 0f && rv.Contains(p)) return true;
         return false;
     }
 

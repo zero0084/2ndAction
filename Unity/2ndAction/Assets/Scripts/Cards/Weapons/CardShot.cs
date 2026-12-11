@@ -40,6 +40,7 @@ public class CardShot : MonoBehaviour
     public System.Action<CardShot, Vector3> onLand; // 山なり/落下の着地
     public System.Action<CardShot, Component> onHitVictim;
     public int Hits { get; private set; }
+    int legHits; // 2026-12-11 初回アップデート: 貫通の減りを数える命中(RETURN BLADE は帰りで 0 に戻す = 行き/帰りの最初の命中は同じ威力。カードの説明「行きと帰りで 9/13/17」どおり)
     public bool Returning => returning;
     public PlayerAttackInfo Info { get; private set; }
 
@@ -103,7 +104,7 @@ public class CardShot : MonoBehaviour
     // 当たる直前(相手の側の ScaleDamage): 貫いた後の減り・印・遠撃(CardWeapons)
     float VictimScale(Component victim)
     {
-        float k = Mathf.Pow(1f - Mathf.Clamp01(pierceFalloff), Hits);
+        float k = Mathf.Pow(1f - Mathf.Clamp01(pierceFalloff), legHits);
         return k * CardWeapons.ShotVictimMul(this, victim);
     }
 
@@ -112,11 +113,14 @@ public class CardShot : MonoBehaviour
     {
         if (victim == null) return;
         if (!hitSet.Add(victim)) return;
-        Hits++;
+        Hits++; legHits++;
         if (Hits > 1) PierceHits++;
         CardWeapons.OnShotHit(this, victim, dmg);
         onHitVictim?.Invoke(this, victim);
     }
+
+    // 2026-12-11 初回アップデート: want を作った後で書き換えた時に、すぐ当たっても新しい値になるよう合わせ直す(SPLIT PACT の分身)
+    public void ResyncDamage() => SyncScale();
 
     void SyncScale()
     {
@@ -177,7 +181,7 @@ public class CardShot : MonoBehaviour
             case ShotMotion.Return:
                 {
                     var pc = PlayerController.Instance;
-                    if (!returning && age >= life * 0.5f) { returning = true; hitSet.Clear(); touched.Clear(); if (Info != null) Info.Rearm(); } // 帰りは別の命中(行き/帰りで1回ずつ)
+                    if (!returning && age >= life * 0.5f) { returning = true; hitSet.Clear(); touched.Clear(); legHits = 0; if (Info != null) Info.Rearm(); } // 帰りは別の命中(行き/帰りで1回ずつ。貫通の減りも帰りは数え直す)
                     if (!returning) transform.position += (Vector3)(dir * speed * Mathf.Lerp(1f, 0.35f, age / (life * 0.5f)) + new Vector2(run, 0f)) * dt;
                     else if (pc != null)
                     {

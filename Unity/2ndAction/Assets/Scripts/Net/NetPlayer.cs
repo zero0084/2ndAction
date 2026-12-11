@@ -101,8 +101,31 @@ public class NetPlayer : NetworkBehaviour
         return $"P{playerNumber}";
     }
     // 表示名: コードネーム(未設定なら P1 等)
-    public string DisplayName { get { string n = global::Codename.Sanitize(CodenameVar.Value.ToString()); return string.IsNullOrEmpty(n) ? $"P{PlayerNumber}" : n; } }
-    public string Tag => $"P{PlayerNumber}" + (string.IsNullOrEmpty(global::Codename.Sanitize(CodenameVar.Value.ToString())) ? "" : " " + DisplayName);
+    public string DisplayName { get { string n = ShownCodename; return string.IsNullOrEmpty(n) ? $"P{PlayerNumber}" : n; } }
+    public string Tag { get { string n = ShownCodename; return $"P{PlayerNumber}" + (string.IsNullOrEmpty(n) ? "" : " " + n); } }
+    // 2026-12-11 初回アップデート: 他の人のコードネームは、フィルター(NameFilter)に引っかかる時とブロックした相手の時は出さない(番号だけ)。自分の名前はそのまま
+    public string RawCodename => global::Codename.Sanitize(CodenameVar.Value.ToString());
+    public string ShownCodename
+    {
+        get
+        {
+            string n = RawCodename;
+            if (string.IsNullOrEmpty(n) || IsOwner) return n;
+            if (!NameFilter.IsOk(n) || IsBlockedHere) return "";
+            return n;
+        }
+    }
+    public bool IsBlockedHere => !IsOwner && PlayerBlockList.IsBlocked(ParticipantKey.Value.ToString(), RawCodename);
+    // 通報の下書きに入れる ID: ONLINE は部屋のメンバーと照合できた UGS の PlayerId だけ(本人が書く値なので、照合できない時は「未確認」)
+    public string ReportPlayerId(out bool verified)
+    {
+        verified = false;
+        string k = ParticipantKey.Value.ToString();
+        if (!k.StartsWith("u:")) return "";
+        string pid = k.Substring(2);
+        verified = OnlineServices.IsSessionMember(pid);
+        return pid;
+    }
 
     // 位置を送る回数(毎秒)。開発版だけ -netSnapRate N で比べられる(2026-10-12、中継のまとめ送りの回数も同じにする)
     static float sendRateCached = -1f;
