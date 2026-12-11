@@ -306,6 +306,19 @@ public partial class NetMatch
         gm.NetForceGameOver("VERSUS ELIMINATED (result)");
     }
 
+    // 2026-12-11 初回アップデート: HOST との接続が切れた時、VERSUS で脱落済み(EarlyPay = HOST が決めた順位とボーナスを受け取り済み)の本人は
+    //  その場で RESULT へ(持ち帰りは「終了して RESULT へ」と同じ)。それ以外(CO-OP・走っている人・順位をまだ受け取っていない)は false = 今までどおり
+    public static int HostLostElimFinishes { get; private set; } // 確認用
+    public static bool FinishEliminatedAfterHostLost(GameManager gm, string via)
+    {
+        var m = Instance;
+        if (m == null || gm == null || !gm.HasStarted || gm.IsGameOver || m.EarlyPay == null) return false;
+        if (Mode != MultiplayerGameMode.Versus || LegacyVersusRules || NetCombat.Authority) return false;
+        m.FinishEliminatedNow(gm, "host lost (" + via + ")");
+        if (gm.IsGameOver) HostLostElimFinishes++;
+        return gm.IsGameOver;
+    }
+
     // RESULT の一覧(試合が続いている間 = 早く終えた人の画面): 決まった順位 + まだ走っている人
     void VersusLiveLines(List<ResultLine> into)
     {

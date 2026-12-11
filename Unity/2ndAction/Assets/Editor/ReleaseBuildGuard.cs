@@ -4,7 +4,7 @@ using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
 
-// 製品版(開発版でない)の Android ビルドの前の確認(2026-10-14)。公開の準備が終わっていない設定のまま製品版を作らない。
+// 製品版(開発版でない)の Android ビルドの前の確認(2026-10-14。2026-12-11 から iOS も翻訳・お知らせの日付だけ)。公開の準備が終わっていない設定のまま製品版を作らない。
 //  ・広告: 本番のアプリ ID(MonetizationSetup.ProdAndroidAppId)。本番広告の版(OMM_ADS_PROD)は本番の広告枠 ID も。
 //    2026-10-26: OMM_ADS_PROD の無い製品版は「テスト広告の版」(クローズドテスト用)として作れる。ビルドの記録に広告の設定を出す。
 //  ・課金: レシートの検証(GooglePlayTangle + OMM_IAP_TANGLE)。無いと本物の購入を確かめられず、購入の画面は「準備中」になる。
@@ -16,9 +16,22 @@ public class ReleaseBuildGuard : IPreprocessBuildWithReport
 
     public void OnPreprocessBuild(BuildReport report)
     {
-        if (report.summary.platform != BuildTarget.Android) return;
+        // 2026-12-11 初回アップデート: iOS(Unity Cloud の製品版)も翻訳・お知らせの日付だけは確かめる(広告・課金の確認は Android だけ)
+        bool android = report.summary.platform == BuildTarget.Android, ios = report.summary.platform == BuildTarget.iOS;
+        if (!android && !ios) return;
         if ((report.summary.options & BuildOptions.Development) != 0) return;
         var missing = new List<string>();
+        if (android) CheckAndroidMonetization(missing);
+        CheckTextsAndNotes(missing);
+        if (missing.Count == 0) return;
+        string msg = $"[ReleaseBuildGuard] 製品版の {(ios ? "iOS" : "Android")} ビルドを止めました。公開の前に次の設定が必要です:\n - " + string.Join("\n - ", missing)
+            + "\n(開発版のビルドは Development Build にすれば今までどおり作れます)";
+        Debug.LogError(msg);
+        throw new BuildFailedException(msg);
+    }
+
+    static void CheckAndroidMonetization(List<string> missing)
+    {
         string defines = PlayerSettings.GetScriptingDefineSymbols(UnityEditor.Build.NamedBuildTarget.Android);
         // 2026-10-26: 広告の設定は2つ。OMM_ADS_PROD なし = テスト広告(実際のアプリ ID + Google のテスト用広告ユニット。クローズドテスト用)、
         //  あり = 本番広告(マスターの指示の後だけ)。テスト広告の版では課金の検証(GooglePlayTangle)が無くても作れる(購入の画面は「購入の準備中」のまま)
@@ -35,6 +48,12 @@ public class ReleaseBuildGuard : IPreprocessBuildWithReport
             // 2026-11-14: 検証が無い間は製品版でパスを出さない(SettingsPanel.PassRows)ので、本番広告の版も作れる
             Debug.Log($"[ReleaseBuildGuard] no receipt validation (OMM_IAP_TANGLE) - the no-ads pass is hidden in this {(prodAds ? "production" : "test")}-ads build");
         }
+    }
+
+    static void CheckTextsAndNotes(List<string> missing)
+    {
+        // 2026-12-11: お知らせの日付が仮(「--」)のまま配らない
+        if (PatchNotesUi.Notes.Length > 0 && PatchNotesUi.Notes[0].date.Contains("--")) missing.Add($"お知らせ {PatchNotesUi.Notes[0].code} の日付が仮のまま({PatchNotesUi.Notes[0].date})。配る日に直す(PatchNotesUi.Notes)");
         // 2026-10-15: 翻訳の反映待ち(LocPendingReview)。訳が無い言語では前の仕様の説明が出るので、公開版は止める
         foreach (var pr in LocPendingReview.Pending)
         {
@@ -53,10 +72,5 @@ public class ReleaseBuildGuard : IPreprocessBuildWithReport
             foreach (var lang in Loc.Languages) if (lang.code != "ja" && !Loc.HasTranslation(lang.code, c.description)) langs.Add(lang.code);
             if (langs.Count > 0) missing.Add($"カードの説明の訳が未反映: {cid}({langs.Count} 言語)。エステルのレビュー後に反映(Docs/LocReview_2026-10-30b)");
         }
-        if (missing.Count == 0) return;
-        string msg = "[ReleaseBuildGuard] 製品版の Android ビルドを止めました。公開の前に次の設定が必要です:\n - " + string.Join("\n - ", missing)
-            + "\n(開発版のビルドは Development Build にすれば今までどおり作れます)";
-        Debug.LogError(msg);
-        throw new BuildFailedException(msg);
     }
 }

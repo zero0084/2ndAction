@@ -848,7 +848,7 @@ public class NetDebugUI : MonoBehaviour
             {
                 NetSession.Instance.ClearConnectionLost();
                 connLostCountdown = -1f; TimeControl.Resume(ConnLostPauseOwner);
-                gm.ReturnToHome();
+                if (!NetMatch.FinishEliminatedAfterHostLost(gm, "home button")) gm.ReturnToHome(); // 2026-12-11: VERSUS で脱落済み(順位と MILE は確定)なら RESULT へ
             }
             if (PadNav.Button(cont) | GUI.Button(cont, "このまま走る", buttonStyle)) ContinueAfterConnectionLost();
         }
@@ -873,6 +873,9 @@ public class NetDebugUI : MonoBehaviour
     {
         if (NetSession.Instance != null) NetSession.Instance.ClearConnectionLost();
         var gm = GameManager.Instance;
+        // 2026-12-11 初回アップデート: VERSUS で脱落して順位・MILE が HOST から確定済み(観戦中)の人は、負け(持ち帰り 0)ではなく
+        //  「終了して RESULT へ」と同じに終える(部屋の説明「脱落した時点で順位が確定し…持ち帰ります」のとおり)。前は HostLostWhileDown で 0 になった
+        if (NetMatch.FinishEliminatedAfterHostLost(gm, "continue button")) { TimeControl.Resume(ConnLostPauseOwner); if (instance != null) instance.connLostCountdown = -1f; return; }
         // 2026-12-04 依頼H: DOWN(CO-OP)/脱落(VERSUS)の間に HOST が切れた。復活させる HOST も結果を配る HOST も居ないので、
         //  そのまま走らせると倒れた姿勢のまま(被弾もしない・ランが終わらない)になっていた → 倒れた時と同じくランを終えて結果を出す
         var pcDown = PlayerController.Instance;

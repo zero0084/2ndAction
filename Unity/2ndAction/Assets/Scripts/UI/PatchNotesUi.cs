@@ -26,6 +26,9 @@ public class PatchNotesUi : MonoBehaviour
         //  番号は本番用の AAB の versionCode と同じにする(BuildAndroid.BuildProduction が違うと止める)
         // 2026-11-19: クローズドテストへ上げる AAB(458)の版。広告なしパスの購入・ログイン特典・クレジット。456/457 は配っていない確認用
         // 2026-12-05: Google Play の正式公開の版(468)。459〜467 は配っていない確認用の版(Play の最後は 458)。文はエステルの確認済み
+        // 2026-12-11 初回アップデート(マルチプレイ改善)。日付は配る日が決まったら直す。文はエステルの確認待ち(LocPendingReview → 製品版のビルドは訳が入るまで止まる)
+        new Note { code = 469, date = "2026/12/--", changes = new[] {
+            LocNotes.N469a, LocNotes.N469b, LocNotes.N469c, LocNotes.N469d, LocNotes.N469e, LocNotes.N469f, LocNotes.N469g, LocNotes.N469h } },
         new Note { code = 468, date = "2026/12/05", changes = new[] {
             LocNotes.N468a, LocNotes.N468b, LocNotes.N468c, LocNotes.N468d, LocNotes.N468e, LocNotes.N468f, LocNotes.N468g, LocNotes.N468h, LocNotes.N468i } },
         new Note { code = 458, date = "2026/11/19", changes = new[] {
@@ -38,7 +41,8 @@ public class PatchNotesUi : MonoBehaviour
     public static int Latest => Notes.Length > 0 ? Notes[0].code : 0;
     // 2026-12-11 初回アップデート: その OS に無い物の項目は出さない(iOS は広告なしパスの購入が無く、Windows 版の特典も関係ない)
     static readonly HashSet<string> NotOnIos = new HashSet<string> { LocNotes.N458a, LocNotes.N458b };
-    public static bool ShowsOnThisPlatform(string item) => !(PlatformCaps.IsIos && NotOnIos.Contains(item));
+    static readonly HashSet<string> OnlyOnIos = new HashSet<string> { LocNotes.N469h };
+    public static bool ShowsOnThisPlatform(string item) => PlatformCaps.IsIos ? !NotOnIos.Contains(item) : !OnlyOnIos.Contains(item);
     public static bool HasUnread => SaveStore.GetInt(ReadKey, 0) < Latest;
 
     static PatchNotesUi instance;
@@ -160,6 +164,19 @@ public static class LocNotes
     public const string N468g = "ラストダンジョンの名前を「終焉ノ路」に変更し、ボスの出現間隔と報酬を見直しました。"; // ID 11455
     public const string N468h = "最後に走ったマップの風景が、タイトル画面の背景に表示されるようになりました。"; // ID 11457
     public const string N468i = "画面表示や操作性を改善し、さまざまな不具合を修正しました。"; // ID 11458
+    // 469(初回アップデート、ID 11489〜11496)。N469h は iOS だけに出す
+    public const string N469a = "VERSUS のルールを新しくしました。死神に捕まるとその場で脱落し、最後まで残った1人が勝利（WIN）です。順位は、長く生き残った人ほど上になります。"; // ID 11489
+    public const string N469b = "VERSUS の死神の乱入までの時間に「3分」を追加しました。脱落した後は、観戦を続けるか、その場で RESULT へ進めます。"; // ID 11490
+    public const string N469c = "ランキングとマルチプレイの部屋から、ほかのプレイヤーを通報・ブロックできるようになりました。ブロックした人の名前と定型メッセージは、この端末に表示されません。設定から一覧の確認と解除ができます。"; // ID 11491
+    public const string N469d = "不適切なコードネームを登録できないようにし、ほかのプレイヤーの不適切な名前は表示しないようにしました。"; // ID 11492
+    public const string N469e = "マルチプレイで脱落したときや RESULT の画面に、ほかの通知が重ならないようにしました。"; // ID 11493
+    public const string N469f = "カード「ARCANE LANTERN」「RETURN BLADE」「SPLIT PACT」が正しく効かないことがある不具合を修正しました。"; // ID 11494
+    public const string N469g = "このバージョンと以前のバージョンでは、マルチプレイで一緒に遊べません。一緒に遊ぶ全員が最新のバージョンに更新してください。"; // ID 11495
+    public const string N469h = "iOS 版では、LOCAL PLAY（同じ Wi-Fi でのマルチプレイ）を一時的に表示していません。ONLINE PLAY はこれまでどおり遊べます。"; // ID 11496
+    public static readonly (string id, string key)[] Keys469 =
+    {
+        ("11489", N469a), ("11490", N469b), ("11491", N469c), ("11492", N469d), ("11493", N469e), ("11494", N469f), ("11495", N469g), ("11496", N469h),
+    };
     public const string N458a = "Android 版で、広告なしパス（買い切り）を購入できるようになりました。設定の「広告なしパス」から購入、または購入の復元ができます。"; // ID 11062
     public const string N458b = "Windows 版と、広告なしパスをお持ちの方は、毎日はじめてホームに入ったときに 5,000 MILE を受け取れるようになりました。"; // ID 11063
     public const string N458c = "制作クレジットを英語表記にそろえ、テストプレイヤーのお名前を追加しました。"; // ID 11064

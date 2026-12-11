@@ -104,3 +104,12 @@
 - 試験の終わりに JOIN のログへ「Session close failed (session not found)」= HOST が先に部屋を閉じた後の後片付けの警告(害なし・既存)
 - 未: 同時脱落・HOST 切断の再確認 / 30 言語の新しい画面の撮影 / 新しい文(ID 11470〜11488)のエステルの訳 / お知らせ 469・ストアの文 / ビルドの手順書
 - 実機: すべて**未確認**(Android・iPhone の実機での 2〜8 人、iPhone の表示、AdMob の診断の中身)
+
+## 第3段(2026-12-11 夜)
+| 区分 | 内容 |
+|---|---|
+| 不具合の修正 | VERSUS で脱落して観戦中(順位・MILE は HOST が確定済み)の JOIN が、HOST の切断で「負け・持ち帰り 0」になっていた(HostLostWhileDown)→「このまま走る」「ホームへ戻る」のどちらでも「終了して RESULT へ」と同じに終える。試験: P3 を 50 秒で脱落 → 110 秒で HOST を強制終了 → P3 は #3/3 で 44 MILE(= 42 + 順位ボーナス)を保存(前は 0)。走っている JOIN は今までどおり「このまま走る」で 1 人で続く |
+| お知らせ 469 | 8 行(ID 11489〜11496)。N469h(iOS の LOCAL PLAY)は iOS だけに出す。日付は仮(`2026/12/--`) |
+| ビルドの止め | ReleaseBuildGuard を iOS の製品版にも(翻訳の反映待ち・お知らせの日付が仮)。広告・課金の確認は Android だけのまま |
+| 訳の準備 | Tools/loc/make_keys58.py → keys_extra58.tsv(27 件。日本語は C# から読む) |
+| 資料 | [BUILD_PLAN.md](BUILD_PLAN.md)(初回と更新の分け方・版の対応表・保存・手順・戻す方針)/ [STORE_TEXT.md](STORE_TEXT.md)(Play・App Store の文の下書き ja/en) |
