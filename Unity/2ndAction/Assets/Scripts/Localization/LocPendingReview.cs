@@ -170,5 +170,6 @@ public static class LocPendingReview
     // 2026-12-06: VERSUS の新しい決まり(ID 11459〜11467)はエステルの日本語の確認と 29 言語の訳を反映済み(Tools/loc/keys_extra57・est57・collect57.py・merge_add.py 57)→ 外した
     // 2026-12-11 初回アップデート: 通報・ブロック・コードネームの確認・iOS 用の言い換え・お知らせ 469(ID 11470〜11496)はエステルの日本語の確認(14 文を直した)と
     //  29 言語の訳を反映済み(Tools/loc/keys_extra58・est58・make_queue58.py・collect58.py・merge_add.py 58)→ 外した
+    // 2026-12-11 夜: 各画面の初回ガイド(ID 11497〜11527、LocGuide)はエステルの日本語の確認(59)と 29 言語の訳を反映済み → 訳待ちなし
     public static readonly (string id, string key)[] Pending = new (string id, string key)[0];
 }

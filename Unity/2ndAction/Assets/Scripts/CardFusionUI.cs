@@ -1483,6 +1483,20 @@ public class CardFusionUI : MonoBehaviour
         return rowTops.Count;
     }
 
+    // 2026-12-11 各画面の初回ガイド(ScreenGuide): 選ぶ段の時だけ(合成の演出・結果の間は出さない)。
+    //  0 = 一覧 / 1 = メインと素材の枠 / 2 = 合成のボタン
+    public bool GuideCalm => phase == Phase.Select && (overlay == null || !overlay.gameObject.activeSelf);
+    public Rect GuideRect(int k)
+    {
+        switch (k)
+        {
+            case 0: return ScreenGuide.GuiRectOf(gridScroll != null ? gridScroll.viewport : null);
+            case 1: return ScreenGuide.Union(ScreenGuide.GuiRectOf(slots[0] != null ? slots[0].frame : null), ScreenGuide.GuiRectOf(slots[1] != null ? slots[1].frame : null));
+            case 2: return ScreenGuide.GuiRectOf(fuseButton);
+        }
+        return Rect.zero;
+    }
+
     // 言語を切り替えた時(2026-10-07): 一覧を開いていれば今の言語で書き直す
     void OnEnable() { Loc.Changed += OnLocChanged; }
     void OnDisable() { Loc.Changed -= OnLocChanged; }

@@ -37,6 +37,9 @@ public partial class SettingsPanel : MonoBehaviour
     public static void OpenStatic() { if (Instance != null) Instance.Open(); }
     public static void CloseStatic() { if (Instance != null) Instance.Close(); }
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    public static float DebugGuideRowY = -1f; // 撮影用(2026-12-11): 「画面のガイド」の行の位置(中身の座標)
+#endif
     public static void DebugScroll(float y) { if (Instance != null) Instance.scroll.y = y; } // 撮影用(2026-10-31)
 #endif
 
@@ -599,7 +602,7 @@ public partial class SettingsPanel : MonoBehaviour
     // ---------------------------------------------------------------- 操作(2026-10-08: オートの個別設定)
     // 全体の ON/OFF と開始の速さ(今までの「補助開始速度」。距離ではなく走る速さで始まる)は今までどおり。
     // ボス戦でもオート / 自動攻撃 / 自動回避 を個別に切り替える。説明は実際に対応している範囲だけ(必ず避けられるとは書かない)
-    float MeasureControls() => HeadH + 4f + MeasureKeyRow() + MeasureMaxSpeed() + RowH * 5f + 22f * 6f + 12f + RowH + 22f;
+    float MeasureControls() => HeadH + 4f + MeasureKeyRow() + MeasureMaxSpeed() + RowH * 5f + 22f * 6f + 12f + RowH + 22f + RowH + 22f * 2f; // 2026-12-11: 画面のガイドの行
     float DrawControls(float x, float y, float w, bool interactive)
     {
         var hsa = HighSpeedAssist.Instance;
@@ -852,6 +855,19 @@ public partial class SettingsPanel : MonoBehaviour
             TutorialLauncher.Launch(false, "settings");
         }
         y += RowH;
-        return Note(x, y, w, can ? "前後攻撃・ジャンプ・下攻撃・打ち上げ・カード選択を練習できます(報酬・記録なし)。" : "練習はホームでのみ始められます(マルチ接続中は不可)");
+        y = Note(x, y, w, can ? "前後攻撃・ジャンプ・下攻撃・打ち上げ・カード選択を練習できます(報酬・記録なし)。" : "練習はホームでのみ始められます(マルチ接続中は不可)");
+        // 2026-12-11 各画面の初回ガイド(ScreenGuide): 全部の画面のガイドの印を外す → 閉じた後の今の画面と、次に開いた画面で出る
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        DebugGuideRowY = y;
+#endif
+        RowLabel(x, y, LocGuide.Src(LocGuide.SettingsRow));
+        if (UiKit.Button(new Rect(x + LabelW, y + 6f, w - LabelW, RowH - 12f), LocGuide.Src(LocGuide.SettingsButton), 19f, false, true) && interactive)
+        {
+            ScreenGuide.ResetAll();
+            if (AudioManager.Instance != null) AudioManager.Instance.PlaySe(SeId.Decide);
+            Close();
+        }
+        y += RowH;
+        return Note(x, y, w, LocGuide.Src(LocGuide.SettingsNote));
     }
 }

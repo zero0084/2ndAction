@@ -110,8 +110,12 @@ public class RankingPanel : MonoBehaviour
         UiKit.Fill(new Rect(0f, 0f, w, h), new Color(0.02f, 0.03f, 0.08f, 0.6f));
         float pw = Mathf.Min(900f, w - sl - sr - 24f), ph = Mathf.Min(h - st - sb - 24f, 680f);
         var panel = new Rect(sl + (w - sl - sr - pw) * 0.5f, st + (h - st - sb - ph) * 0.5f, pw, ph);
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        DebugPanelScreen = new Rect(panel.x * s, panel.y * s, panel.width * s, panel.height * s); // 確認用(ガイドの枠が窓の中か)
+#endif
         OrnateUi.DrawPanel(panel, 0.95f);
-        LocGUI.Label(new Rect(panel.x + 28f, panel.y + 14f, panel.width - 120f, 44f), "ランキング", UiKit.Label(28f, TextAnchor.MiddleLeft, true, new Color(1f, 0.86f, 0.45f)));
+        LocGUI.Label(new Rect(panel.x + 28f, panel.y + 14f, panel.width - 180f, 44f), "ランキング", UiKit.Label(28f, TextAnchor.MiddleLeft, true, new Color(1f, 0.86f, 0.45f)));
+        if (GuideHelpButton.Draw(new Rect(panel.xMax - 130f, panel.y + 14f, 50f, 46f), 26f)) ScreenGuide.Replay(ScreenGuide.Id.Ranking); // 2026-12-11 初回ガイドをもう一度
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
         // 2026-10-14: 開発版は公開のランキング(production)へは送らない。今の環境を必ず見せる(開発者向けなので訳さない)
         GUI.Label(new Rect(panel.x + 200f, panel.y + 14f, panel.width - 300f, 44f), $"DEV  UGS env: {UgsEnvironment.Name}  (not the public ranking)" + (Leaderboard.HeldCount > 0 ? $"  held {Leaderboard.HeldCount}" : ""),
@@ -120,6 +124,10 @@ public class RankingPanel : MonoBehaviour
         if (UiIcons.CloseButton(new Rect(panel.xMax - 70f, panel.y + 14f, 50f, 46f))) Close();
 
         var body = new Rect(panel.x + 24f, panel.y + 70f, panel.width - 48f, panel.height - 70f - 80f);
+        if (Event.current.type == EventType.Repaint) { guideBody = ScreenGuide.ToScreen(body); guideFrame = Time.frameCount; }
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        if (Event.current.type == EventType.Repaint) ScreenGuide.DebugLogToScreen("rankingBody", body);
+#endif
         if (!Leaderboard.Joined) DrawJoin(body);
         else DrawBoard(body);
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
@@ -139,7 +147,7 @@ public class RankingPanel : MonoBehaviour
     bool diagOn = true;
     void DrawDiag(Rect panel, Rect body)
     {
-        if (GUI.Button(new Rect(panel.xMax - 150f, panel.y + 18f, 70f, 36f), diagOn ? "DIAG ON" : "DIAG")) diagOn = !diagOn;
+        if (GUI.Button(new Rect(panel.xMax - 220f, panel.y + 18f, 80f, 36f), diagOn ? "DIAG ON" : "DIAG")) diagOn = !diagOn; // 2026-12-11: 「?」の左へ
         if (!diagOn) return;
         var tabs = Tabs();
         string st = tabs.Count > 0 ? tabs[Mathf.Clamp(tab, 0, tabs.Count - 1)] : "-";
@@ -167,6 +175,19 @@ public class RankingPanel : MonoBehaviour
 #endif
 
     // ---------------------------------------------------------------- 参加の案内
+    // 2026-12-11 各画面の初回ガイド(ScreenGuide): 0 = 説明の文(参加前)/ 表(参加後)、1 = 同じ所(公開されることの説明)。画面の GUI 座標
+    //  参加前: 0 = 名前と参加のボタン(参加は自由)、1 = 説明の文(公開される物)
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    public static Rect DebugPanelScreen;
+#endif
+    static Rect guideBody, guideNote, guideForm; static int guideFrame = -100, guideNoteFrame = -100;
+    public static Rect GuideRect(int k)
+    {
+        if (!IsOpen || Time.frameCount - guideFrame > 3) return Rect.zero;
+        if (!Leaderboard.Joined && Time.frameCount - guideNoteFrame <= 3) return k == 0 && guideForm.width > 0f ? guideForm : guideNote;
+        return guideBody;
+    }
+
     void DrawJoin(Rect r)
     {
         var note = new GUIStyle(UiKit.Label(19f, TextAnchor.UpperLeft, false, new Color(0.9f, 0.93f, 1f))); note.wordWrap = true;
@@ -176,7 +197,9 @@ public class RankingPanel : MonoBehaviour
             : "ランキングに参加すると、コードネームと記録(マップ別の最高到達距離・使ったキャラ・オート/疾走出発の使用)が公開されます。参加しなくても、通常プレイと手元の記録はそのまま使えます。";
         float th = Mathf.Min(r.height * 0.5f, note.CalcHeight(new GUIContent(Loc.Auto(text)), r.width) + 8f);
         LocGUI.Label(new Rect(r.x, y, r.width, th), text, note);
+        if (Event.current.type == EventType.Repaint) { guideNote = ScreenGuide.ToScreen(new Rect(r.x - 6f, y - 4f, r.width + 12f, th + 8f)); guideNoteFrame = Time.frameCount; }
         y += th + 10f;
+        float formTop = y;
         // 2026-10-28: 見出しが長い訳(タミル語など)で入力欄に重なっていた → 入らない時は見出しを上の行に、入力欄は幅いっぱい
         var nameLbl = UiKit.Label(20f);
         bool nameOwnRow = nameLbl.CalcSize(new GUIContent(Loc.T("コードネーム"))).x + 12f > 180f;
@@ -196,6 +219,7 @@ public class RankingPanel : MonoBehaviour
         y += 30f;
         // 2026-10-09(依頼G-2): 中央に置く。確認の段では「戻る」(左)と「参加する」(右)の2つを1組で中央に
         float bw = 260f, bgap = 20f, bx = joinStep ? r.x + (r.width - (bw * 2f + bgap)) * 0.5f : r.x + (r.width - bw) * 0.5f;
+        if (Event.current.type == EventType.Repaint) guideForm = ScreenGuide.ToScreen(new Rect(r.x - 6f, formTop - 4f, r.width + 12f, y + 64f - formTop + 10f));
         if (joinStep && UiKit.Button(new Rect(bx, y, bw, 64f), "戻る", 21f, false)) joinStep = false;
         if (UiKit.Button(new Rect(joinStep ? bx + bw + bgap : bx, y, bw, 64f), joinStep ? "参加する" : "次へ", 22f, ok, true, ok) && ok)
         {

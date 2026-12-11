@@ -93,7 +93,8 @@ public class ProfilePanel : MonoBehaviour
         var panel = new Rect(sl + (w - sl - sr - pw) * 0.5f, st + (h - st - sb - ph) * 0.5f, pw, ph);
         OrnateUi.DrawPanel(panel, 0.96f);
         string title = page == Page.Reason ? LocProfile.ReasonPickTitle : page == Page.Badges ? LocProfile.OpenBadges : LocProfile.Title;
-        LocGUI.Label(new Rect(panel.x + 28f, panel.y + 12f, panel.width - 110f, 44f), title, UiKit.Label(28f, TextAnchor.MiddleLeft, true, UiTheme.GoldText));
+        LocGUI.Label(new Rect(panel.x + 28f, panel.y + 12f, panel.width - (page == Page.Profile ? 170f : 110f), 44f), title, UiKit.Label(28f, TextAnchor.MiddleLeft, true, UiTheme.GoldText));
+        if (page == Page.Profile && GuideHelpButton.Draw(new Rect(panel.xMax - 128f, panel.y + 12f, 50f, 46f), 26f)) ScreenGuide.Replay(ScreenGuide.Id.Profile); // 2026-12-11 初回ガイドをもう一度
         if (UiIcons.CloseButton(new Rect(panel.xMax - 68f, panel.y + 12f, 50f, 46f))) Close();
         if (card == null) card = PlayerProfileCard.FromLocal();
 
@@ -131,6 +132,7 @@ public class ProfilePanel : MonoBehaviour
     {
         float recH = RecordsHeight(b.width);
         float contentH = PCharH + 12f + PWhyH + 12f + PBadgeH + 16f + recH + 8f;
+        if (Event.current.type == EventType.Repaint) guideClip = ScreenGuide.ToScreen(b);
         mainScroll.Begin(b, contentH, "profile");
         float cw = b.width - 10f, y = 0f;
         DrawCharCard(new Rect(0f, y, cw, PCharH)); y += PCharH + 12f;
@@ -138,6 +140,7 @@ public class ProfilePanel : MonoBehaviour
         DrawBadgeSlots(new Rect(0f, y, cw, PBadgeH), true); y += PBadgeH + 16f;
         DrawRecords(new Rect(0f, y, cw, recH));
         mainScroll.End(b, contentH);
+        if (Event.current.type == EventType.Repaint) guideClip = Rect.zero;
     }
 
     // キャラの絵と名前(縦長なら絵の下に名前 / 横長なら絵の右に名前)
@@ -164,8 +167,23 @@ public class ProfilePanel : MonoBehaviour
     // 戦績
     const float RecHead = 40f;
     static float RecordsHeight(float w) => RecHead + 7f * 40f;
+    // 2026-12-11 各画面の初回ガイド(ScreenGuide): 0 = 戦績 / 1 = バッヂの枠。画面の GUI 座標(描いたフレームだけ有効。縦画面のスクロールの外は光らせない)
+    static readonly Rect[] guideRects = new Rect[2];
+    static readonly int[] guideFrames = { -100, -100 };
+    public static bool OnMainPage => IsOpen && Instance != null && Instance.page == Page.Profile;
+    public static Rect GuideRect(int k) => k >= 0 && k < 2 && OnMainPage && Time.frameCount - guideFrames[k] <= 3 ? guideRects[k] : Rect.zero;
+    static Rect guideClip; // 縦画面: スクロールの見えている範囲(画面の GUI 座標)。外は光らせない
+    static void NoteGuide(int k, Rect r)
+    {
+        if (Event.current == null || Event.current.type != EventType.Repaint) return;
+        Rect g = ScreenGuide.ToScreen(r);
+        if (guideClip.width > 0f) g = Rect.MinMaxRect(Mathf.Max(g.xMin, guideClip.xMin), Mathf.Max(g.yMin, guideClip.yMin), Mathf.Min(g.xMax, guideClip.xMax), Mathf.Min(g.yMax, guideClip.yMax));
+        guideRects[k] = g.width > 0f && g.height > 0f ? g : Rect.zero; guideFrames[k] = Time.frameCount;
+    }
+
     void DrawRecords(Rect r)
     {
+        NoteGuide(0, r);
         Head(new Rect(r.x, r.y, r.width, RecHead), LocProfile.Records, null);
         float rowH = Mathf.Clamp((r.height - RecHead) / 7f, 30f, 46f), y = r.y + RecHead;
         var inv = CultureInfo.InvariantCulture;
@@ -227,6 +245,7 @@ public class ProfilePanel : MonoBehaviour
     // 装備中のバッヂ3個(+獲得数と一覧へのボタン)
     void DrawBadgeSlots(Rect r, bool withButton)
     {
+        NoteGuide(1, r);
         UiBackdrop.Draw(r, 0.6f);
         Head(new Rect(r.x + 14f, r.y + 6f, r.width * 0.5f, 38f), LocProfile.BadgesHeader, null);
         LocGUI.Label(new Rect(r.x + r.width * 0.5f, r.y + 6f, r.width * 0.5f - 14f, 38f), Loc.Src(LocProfile.BadgeCount, card.badgeCount, ChallengeStore.Total), UiKit.Label(17f, TextAnchor.MiddleRight, false, UiTheme.TextSub));

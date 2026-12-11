@@ -6858,6 +6858,7 @@ public partial class GameManager : MonoBehaviour
         if (key == "result" && LastResultHomeRect.width > 0f) return LastResultHomeRect.center; // RESULT は「ホームへ戻る」から(画面の画素の矩形)
         if (key == "pause") return null; // 一時停止: 一番上の「再開」(左上から = 既定)
         if (key == "exit") return AppExit.CancelRect.width > 0f ? AppExit.CancelRect.center : (Vector2?)null; // 2026-10-31: 終了の確認は「キャンセル」から
+        if (key == "guide") return ScreenGuide.PrimaryButtonRect.width > 0f ? ScreenGuide.PrimaryButtonRect.center : (Vector2?)null; // 2026-12-11: 初回ガイドは「次へ」(最後は「OK」)から
         return null;
     }
 
@@ -6865,6 +6866,7 @@ public partial class GameManager : MonoBehaviour
     string ScreenKeyNow()
     {
         if (AppExit.Open) return "exit"; // 2026-10-31: 終了の確認(初めはキャンセル)
+        if (ScreenGuide.Open) return "guide#" + ScreenGuide.Showing + ScreenGuide.StepIndex; // 2026-12-11: 初回ガイド(手順ごと。閉じたら元の画面の項目へ戻る)
         if (SettingsPanel.IsVisible) return SettingsPanel.CapturingInput ? "keys" : "settings";
         if (LicensesUi.IsOpen) return "licenses";
         if (RankingPanel.IsOpen) return "ranking";
@@ -6902,6 +6904,7 @@ public partial class GameManager : MonoBehaviour
     void DoBack()
     {
         if (ScreenTransitionManager.Instance != null && ScreenTransitionManager.Instance.IsTransitioning) return;
+        if (ScreenGuide.HandleBack()) return; // 2026-12-11: 初回ガイドを開いている時はガイドだけを閉じる(背後の画面は戻さない)
         if (AppExit.Open) { AppExit.Cancel(); return; } // 2026-10-31: 終了の確認はキャンセル(1段だけ)
         if (PatchNotesUi.IsOpen) { PatchNotesUi.Close(); return; } // 2026-11-14: お知らせを閉じてタイトルへ
         if (UpdateCheck.PromptOpen) { UpdateCheck.Later(); return; } // 2026-11-14: 更新の案内は「あとで」と同じ

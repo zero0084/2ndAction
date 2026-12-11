@@ -1,0 +1,899 @@
+11497	[ar]	إرشادات الشاشات
+11497	[bn]	স্ক্রিন গাইড
+11497	[cs]	Průvodci obrazovkami
+11497	[de]	Bildschirmhilfen
+11497	[en]	Screen Guides
+11497	[es]	Guías de pantalla
+11497	[fa]	راهنمای صفحه‌ها
+11497	[fil]	Mga Gabay sa Screen
+11497	[fr]	Guides d’écran
+11497	[hi]	स्क्रीन गाइड
+11497	[id]	Panduan Layar
+11497	[it]	Guide schermate
+11497	[km]	ការណែនាំតាមអេក្រង់
+11497	[ko]	화면 가이드
+11497	[lo]	ຄູ່ມືໜ້າຈໍ
+11497	[ms]	Panduan Skrin
+11497	[my]	မျက်နှာပြင်လမ်းညွှန်
+11497	[pl]	Poradniki ekranowe
+11497	[pt-BR]	Guias de tela
+11497	[ro]	Ghiduri pentru ecrane
+11497	[ru]	Подсказки экранов
+11497	[sw]	Miongozo ya Skrini
+11497	[ta]	திரை வழிகாட்டிகள்
+11497	[th]	คู่มือหน้าจอ
+11497	[tr]	Ekran Rehberleri
+11497	[uk]	Підказки на екранах
+11497	[vi]	Hướng dẫn màn hình
+11497	[zh-Hans]	画面指引
+11497	[zh-Hant]	畫面指引
+11498	[ar]	عرض الإرشادات مجددًا
+11498	[bn]	গাইড আবার দেখো
+11498	[cs]	Zobrazit průvodce znovu
+11498	[de]	Hilfen erneut anzeigen
+11498	[en]	Show Guides Again
+11498	[es]	Volver a ver guías
+11498	[fa]	نمایش دوبارهٔ راهنماها
+11498	[fil]	Ipakita Ulit ang mga Gabay
+11498	[fr]	Revoir les guides
+11498	[hi]	गाइड फिर से देखें
+11498	[id]	Tampilkan Ulang Panduan
+11498	[it]	Mostra di nuovo le guide
+11498	[km]	បង្ហាញការណែនាំម្តងទៀត
+11498	[ko]	가이드 다시 보기
+11498	[lo]	ເບິ່ງຄູ່ມືອີກຄັ້ງ
+11498	[ms]	Lihat Semula Panduan
+11498	[my]	လမ်းညွှန်ပြန်ကြည့်ရန်
+11498	[pl]	Pokaż poradniki ponownie
+11498	[pt-BR]	Rever guias
+11498	[ro]	Revezi ghidurile
+11498	[ru]	Показать подсказки снова
+11498	[sw]	Onyesha Miongozo Tena
+11498	[ta]	வழிகாட்டிகளை மீண்டும் பார்
+11498	[th]	ดูคู่มืออีกครั้ง
+11498	[tr]	Rehberleri Tekrar Göster
+11498	[uk]	Показати підказки знову
+11498	[vi]	Xem lại hướng dẫn
+11498	[zh-Hans]	再次查看指引
+11498	[zh-Hant]	再次查看指引
+11499	[ar]	ستظهر الإرشادات مجددًا عند فتح كل شاشة في المرة القادمة.
+11499	[bn]	প্রতিটি স্ক্রিন পরের বার খুললে গাইড আবার দেখানো হবে।
+11499	[cs]	Průvodci se znovu zobrazí při příštím otevření každé obrazovky.
+11499	[de]	Beim nächsten Öffnen jedes Bildschirms werden die Hilfen erneut angezeigt.
+11499	[en]	Guides will appear again the next time you open each screen.
+11499	[es]	Las guías volverán a aparecer la próxima vez que abras cada pantalla.
+11499	[fa]	با باز کردن دوبارهٔ هر صفحه، راهنمای آن نمایش داده می‌شود.
+11499	[fil]	Lalabas ulit ang gabay sa susunod na pagbukas ng bawat screen.
+11499	[fr]	Les guides réapparaîtront à la prochaine ouverture de chaque écran.
+11499	[hi]	हर स्क्रीन को अगली बार खोलने पर उसका गाइड फिर दिखेगा।
+11499	[id]	Panduan akan muncul lagi saat setiap layar dibuka berikutnya.
+11499	[it]	Le guide riappariranno alla prossima apertura di ogni schermata.
+11499	[km]	ការណែនាំនឹងបង្ហាញម្តងទៀត នៅពេលបើកអេក្រង់នីមួយៗលើកក្រោយ។
+11499	[ko]	각 화면을 다음에 열면 가이드가 다시 표시됩니다.
+11499	[lo]	ຄູ່ມືຈະສະແດງອີກຄັ້ງເມື່ອເປີດແຕ່ລະໜ້າຈໍໃນຄັ້ງຕໍ່ໄປ.
+11499	[ms]	Panduan akan dipaparkan semula apabila setiap skrin dibuka kali berikutnya.
+11499	[my]	မျက်နှာပြင်တစ်ခုစီကို နောက်တစ်ကြိမ်ဖွင့်လျှင် လမ်းညွှန်ကို ပြန်ပြပါမည်။
+11499	[pl]	Poradniki pojawią się ponownie przy następnym otwarciu każdego ekranu.
+11499	[pt-BR]	Os guias serão exibidos novamente na próxima vez que você abrir cada tela.
+11499	[ro]	Ghidurile vor apărea din nou la următoarea deschidere a fiecărui ecran.
+11499	[ru]	Подсказки появятся снова при следующем открытии каждого экрана.
+11499	[sw]	Miongozo itaonekana tena utakapofungua kila skrini mara inayofuata.
+11499	[ta]	ஒவ்வொரு திரையையும் அடுத்த முறை திறக்கும்போது வழிகாட்டி மீண்டும் காட்டப்படும்.
+11499	[th]	คู่มือจะแสดงอีกครั้งเมื่อเปิดแต่ละหน้าจอในครั้งถัดไป
+11499	[tr]	Her ekranı bir sonraki açışınızda rehberi tekrar gösterilir.
+11499	[uk]	Підказки з'являться знову під час наступного відкриття кожного екрана.
+11499	[vi]	Hướng dẫn sẽ hiện lại khi bạn mở từng màn hình vào lần sau.
+11499	[zh-Hans]	下次打开各个画面时，将再次显示指引。
+11499	[zh-Hant]	下次開啟各個畫面時，將再次顯示指引。
+11500	[ar]	غاتشا: استخدم MILE التي تجمعها أثناء الركض لسحب البطاقات.
+11500	[bn]	গাচা: দৌড়ে সংগ্রহ করা MILE দিয়ে কার্ড ড্র করো।
+11500	[cs]	Gacha: Za MILE získané během běhů můžeš losovat karty.
+11500	[de]	Gacha: Ziehe Karten mit den MILE, die du beim Laufen sammelst.
+11500	[en]	Gacha: Use MILE earned from runs to draw cards.
+11500	[es]	Gacha: Usa los MILE que consigues al correr para obtener cartas.
+11500	[fa]	گاچا: با MILE جمع‌آوری‌شده هنگام دویدن، کارت بگیرید.
+11500	[fil]	Gacha: Gamitin ang MILE na nakuha sa pagtakbo para bumunot ng mga card.
+11500	[fr]	Gacha : Utilisez les MILE gagnés en courant pour tirer des cartes.
+11500	[hi]	गाचा: दौड़कर कमाए गए MILE से कार्ड निकालें।
+11500	[id]	Gacha: Gunakan MILE yang dikumpulkan saat berlari untuk menarik kartu.
+11500	[it]	Gacha: Usa i MILE raccolti durante le corse per estrarre carte.
+11500	[km]	ហ្គាចា៖ ប្រើ MILE ដែលប្រមូលបានពេលរត់ ដើម្បីចាប់កាត។
+11500	[ko]	뽑기: 달리면서 모은 MILE로 카드를 뽑을 수 있습니다.
+11500	[lo]	ກາຊາ: ໃຊ້ MILE ທີ່ສະສົມຈາກການແລ່ນເພື່ອສຸ່ມກາດ.
+11500	[ms]	Gacha: Gunakan MILE yang dikumpul semasa berlari untuk mencabut kad.
+11500	[my]	ဂါချာ: ပြေးရင်း စုဆောင်းထားသော MILE ဖြင့် ကတ်များ ဆွဲယူနိုင်ပါသည်။
+11500	[pl]	Gacha: Losuj karty za MILE zdobyte podczas biegu.
+11500	[pt-BR]	Gacha: Use os MILE coletados durante as corridas para tirar cartas.
+11500	[ro]	Gacha: Folosește MILE adunate în timpul curselor pentru a extrage cărți.
+11500	[ru]	Гача: Используйте MILE, собранные во время забегов, чтобы получать карты.
+11500	[sw]	Gacha: Tumia MILE ulizokusanya wakati wa mbio kupata kadi.
+11500	[ta]	காச்சா: ஓட்டத்தில் சேகரித்த MILE மூலம் கார்டுகளைப் பெறலாம்.
+11500	[th]	กาชา: ใช้ MILE ที่สะสมจากการวิ่งเพื่อสุ่มการ์ด
+11500	[tr]	Gacha: Koşarken topladığınız MILE ile kart çekebilirsiniz.
+11500	[uk]	Гача: Отримуйте картки за MILE, зібрані під час забігів.
+11500	[vi]	Gacha: Dùng MILE tích lũy khi chạy để rút thẻ.
+11500	[zh-Hans]	扭蛋：使用奔跑时积累的 MILE 抽取卡牌。
+11500	[zh-Hant]	轉蛋：使用奔跑時累積的 MILE 抽取卡牌。
+11501	[ar]	تعديل المجموعة: أضف البطاقات التي تسحبها إلى مجموعتك لاستخدامها أثناء الركض.
+11501	[bn]	ডেক সাজানো: ড্র করা কার্ড ডেকে যোগ করে রানে ব্যবহার করো।
+11501	[cs]	Úprava balíčku: Přidej získané karty do balíčku a používej je při běhu.
+11501	[de]	Deck ändern: Füge gezogene Karten deinem Deck hinzu, um sie beim Laufen zu nutzen.
+11501	[en]	Edit Deck: Add the cards you draw to your deck to use them during runs.
+11501	[es]	Editar mazo: Añade las cartas obtenidas a tu mazo para usarlas durante las partidas.
+11501	[fa]	ویرایش دسته: کارت‌های دریافتی را به دسته اضافه کنید تا در طول دویدن از آن‌ها استفاده کنید.
+11501	[fil]	Ayusin deck: Idagdag sa deck ang mga nabunot na card para magamit sa run.
+11501	[fr]	Éditer deck : Ajoutez les cartes obtenues à votre deck pour les utiliser en partie.
+11501	[hi]	डेक संपादन: प्राप्त कार्डों को डेक में जोड़ें और रन में इस्तेमाल करें।
+11501	[id]	Edit Dek: Masukkan kartu yang diperoleh ke dek untuk digunakan saat run.
+11501	[it]	Modifica mazzo: Aggiungi le carte ottenute al mazzo per usarle durante le corse.
+11501	[km]	កែសំណុំកាត៖ បន្ថែមកាតដែលទទួលបានទៅក្នុងសំណុំកាត ដើម្បីប្រើពេលរត់។
+11501	[ko]	덱 편집: 뽑은 카드를 덱에 넣어 런에서 사용합니다.
+11501	[lo]	ແກ້ໄຂຊຸດບັດ: ເພີ່ມກາດທີ່ໄດ້ຮັບໃສ່ຊຸດບັດເພື່ອໃຊ້ໃນຮອບແລ່ນ.
+11501	[ms]	Edit Dek: Masukkan kad yang diperoleh ke dalam dek untuk digunakan semasa larian.
+11501	[my]	ဒက်ခ်ပြင်ဆင်: ရရှိထားသောကတ်များကို ဒက်ခ်ထဲထည့်၍ ပြေးပွဲတွင် အသုံးပြုပါ။
+11501	[pl]	Edycja talii: Dodaj zdobyte karty do talii, aby używać ich podczas biegu.
+11501	[pt-BR]	Editar deck: Adicione as cartas obtidas ao deck para usá-las nas corridas.
+11501	[ro]	Editare pachet: Adaugă cărțile obținute în pachet pentru a le folosi în timpul curselor.
+11501	[ru]	Правка колоды: Добавляйте полученные карты в колоду, чтобы использовать их в забегах.
+11501	[sw]	Hariri Deki: Ongeza kadi ulizopata kwenye deki ili kuzitumia wakati wa mbio.
+11501	[ta]	டெக் திருத்தம்: பெற்ற கார்டுகளை டெக்கில் சேர்த்து ஓட்டத்தில் பயன்படுத்தலாம்.
+11501	[th]	แก้ไขเด็ค: นำการ์ดที่สุ่มได้ใส่เด็คเพื่อใช้ระหว่างวิ่ง
+11501	[tr]	Deste düzenle: Çektiğiniz kartları desteye ekleyip koşularda kullanın.
+11501	[uk]	Змінити колоду: Додавайте отримані картки до колоди, щоб використовувати їх у забігах.
+11501	[vi]	Chỉnh bộ bài: Thêm thẻ đã rút vào bộ bài để sử dụng trong lượt chạy.
+11501	[zh-Hans]	编辑卡组：将抽到的卡牌加入卡组，在对局中使用。
+11501	[zh-Hant]	編輯牌組：將抽到的卡牌加入牌組，在對局中使用。
+11502	[ar]	انطلاق: اختر خريطة وابدأ الركض.
+11502	[bn]	রওনা: ম্যাপ বেছে দৌড় শুরু করো।
+11502	[cs]	Vyrazit: Vyber mapu a začni běžet.
+11502	[de]	Los: Wähle ein Gebiet und lauf los.
+11502	[en]	Depart: Choose a map and start running.
+11502	[es]	Salir: Elige un mapa y empieza a correr.
+11502	[fa]	حرکت: نقشه‌ای انتخاب کنید و شروع به دویدن کنید.
+11502	[fil]	Lumarga: Pumili ng mapa at magsimulang tumakbo.
+11502	[fr]	Départ : Choisissez une zone et commencez à courir.
+11502	[hi]	रवाना: मैप चुनें और दौड़ना शुरू करें।
+11502	[id]	Berangkat: Pilih peta dan mulai berlari.
+11502	[it]	Parti: Scegli una mappa e inizia a correre.
+11502	[km]	ចេញដំណើរ៖ ជ្រើសផែនទី ហើយចាប់ផ្តើមរត់។
+11502	[ko]	출발: 맵을 선택하고 달리기 시작합니다.
+11502	[lo]	ອອກເດີນທາງ: ເລືອກແຜນທີ່ແລ້ວເລີ່ມແລ່ນ.
+11502	[ms]	Bertolak: Pilih peta dan mula berlari.
+11502	[my]	စထွက်: မြေပုံရွေးပြီး စတင်ပြေးပါ။
+11502	[pl]	Wyrusz: Wybierz mapę i rozpocznij bieg.
+11502	[pt-BR]	Partir: Escolha um mapa e comece a correr.
+11502	[ro]	Pornește: Alege o hartă și începe să alergi.
+11502	[ru]	В путь: Выберите карту местности и начните забег.
+11502	[sw]	Anza Safari: Chagua ramani na uanze kukimbia.
+11502	[ta]	புறப்படு: வரைபடத்தைத் தேர்ந்தெடுத்து ஓடத் தொடங்கு.
+11502	[th]	ออกเดินทาง: เลือกแผนที่แล้วเริ่มวิ่ง
+11502	[tr]	Yola çık: Bir harita seçin ve koşmaya başlayın.
+11502	[uk]	У путь: Виберіть мапу й почніть забіг.
+11502	[vi]	Xuất phát: Chọn bản đồ và bắt đầu chạy.
+11502	[zh-Hans]	出发：选择地图，开始奔跑。
+11502	[zh-Hant]	出發：選擇地圖，開始奔跑。
+11503	[ar]	اسحب بطاقة واحدة مقابل {0} MILE. ستحصل على بطاقة من آخر خريطة انطلقت إليها أو بطاقة من فئة «مشترك».
+11503	[bn]	{0} MILE দিয়ে 1টি কার্ড ড্র করা যায়। শেষবার যে ম্যাপে রওনা হয়েছিলে, সেই ম্যাপের কার্ড অথবা সাধারণ কার্ড পাবে।
+11503	[cs]	Za {0} MILE vylosuješ 1 kartu. Získáš kartu z mapy, na kterou ses naposledy vydal, nebo společnou kartu.
+11503	[de]	Ziehe 1 Karte für {0} MILE. Du erhältst eine Karte aus dem Gebiet, in dem du zuletzt gestartet bist, oder eine allgemeine Karte.
+11503	[en]	Draw 1 card for {0} MILE. You'll get a card from the map you last set out on or a Common card.
+11503	[es]	Obtén 1 carta por {0} MILE. Recibirás una carta del último mapa en el que iniciaste una partida o una carta de la categoría «Común».
+11503	[fa]	با {0} MILE یک کارت بگیرید. کارت از آخرین نقشه‌ای که راهی آن شده‌اید یا از دستهٔ «مشترک» خواهد بود.
+11503	[fil]	Bumunot ng 1 card gamit ang {0} MILE. Makakakuha ka ng card mula sa huling mapang sinimulan mo o sa kategoryang “Pangkalahatan”.
+11503	[fr]	Tirez 1 carte pour {0} MILE. Vous obtiendrez une carte de la dernière zone où vous avez lancé une partie ou une carte « Commun ».
+11503	[hi]	{0} MILE में 1 कार्ड निकालें। पिछली बार चुने गए मैप का कार्ड या “साझा” श्रेणी का कार्ड मिलेगा।
+11503	[id]	Tarik 1 kartu seharga {0} MILE. Kamu akan mendapat kartu dari peta tempat terakhir kali berangkat atau kartu kategori “Umum”.
+11503	[it]	Estrai 1 carta per {0} MILE. Otterrai una carta dell'ultima mappa in cui hai avviato una partita o una carta della categoria «Comune».
+11503	[km]	ប្រើ {0} MILE ដើម្បីចាប់កាត 1 សន្លឹក។ អ្នកនឹងទទួលបានកាតពីផែនទីដែលបានចេញដំណើរចុងក្រោយ ឬកាតទូទៅ។
+11503	[ko]	1회 {0} MILE로 카드 1장을 뽑습니다. 마지막으로 출발한 맵의 카드 또는 공통 카드가 나옵니다.
+11503	[lo]	ໃຊ້ {0} MILE ເພື່ອສຸ່ມກາດ 1 ໃບ. ຈະໄດ້ກາດຈາກແຜນທີ່ທີ່ອອກເດີນທາງຄັ້ງຫຼ້າສຸດ ຫຼືກາດທົ່ວໄປ.
+11503	[ms]	Cabut 1 kad dengan {0} MILE. Anda akan mendapat kad daripada peta tempat anda terakhir bertolak atau kad umum.
+11503	[my]	{0} MILE ဖြင့် ကတ် 1 ခု ဆွဲယူနိုင်ပါသည်။ နောက်ဆုံးစထွက်ခဲ့သော မြေပုံ၏ကတ် သို့မဟုတ် ဘုံကတ်ကို ရရှိပါမည်။
+11503	[pl]	Wylosuj 1 kartę za {0} MILE. Otrzymasz kartę z mapy, na której ostatnio rozpocząłeś bieg, lub kartę wspólną.
+11503	[pt-BR]	Tire 1 carta por {0} MILE. Você receberá uma carta do último mapa em que iniciou uma corrida ou uma carta da categoria “Comum”.
+11503	[ro]	Extrage 1 carte pentru {0} MILE. Vei primi o carte de pe ultima hartă pe care ai pornit sau o carte comună.
+11503	[ru]	Получите 1 карту за {0} MILE. Выпадет карта с последней карты местности, на которой вы начали забег, или общая карта.
+11503	[sw]	Pata kadi 1 kwa {0} MILE. Utapata kadi kutoka ramani uliyoanzia mbio mara ya mwisho au kadi ya kawaida.
+11503	[ta]	{0} MILE செலவில் 1 கார்டைப் பெறலாம். கடைசியாகப் புறப்பட்ட வரைபடத்தின் கார்டு அல்லது பொதுக் கார்டு கிடைக்கும்.
+11503	[th]	ใช้ {0} MILE เพื่อสุ่มการ์ด 1 ใบ จะได้รับการ์ดจากแผนที่ที่ออกเดินทางล่าสุดหรือการ์ดทั่วไป
+11503	[tr]	{0} MILE karşılığında 1 kart çekin. Son yola çıktığınız haritadan bir kart veya ortak kart alırsınız.
+11503	[uk]	Отримайте 1 картку за {0} MILE. Випаде картка з мапи, на якій ви востаннє почали забіг, або спільна картка.
+11503	[vi]	Rút 1 thẻ với {0} MILE. Bạn sẽ nhận được thẻ của bản đồ đã xuất phát gần nhất hoặc thẻ chung.
+11503	[zh-Hans]	每次消耗 {0} MILE 抽取1张卡牌。可获得上次出发的地图卡牌或共通卡牌。
+11503	[zh-Hant]	每次消耗 {0} MILE 抽取1張卡牌。可獲得上次出發的地圖卡牌或共通卡牌。
+11504	[ar]	اطّلع هنا على البطاقات المتاحة ونسب الظهور.
+11504	[bn]	এখানে পাওয়া যাবে এমন কার্ড ও প্রাপ্তির হার দেখো।
+11504	[cs]	Zde najdeš dostupné karty a jejich šance na získání.
+11504	[de]	Hier findest du die verfügbaren Karten und ihre Chancen.
+11504	[en]	Check available cards and Drop Rates here.
+11504	[es]	Consulta aquí las cartas disponibles y sus probabilidades.
+11504	[fa]	کارت‌های قابل دریافت و احتمال دریافت آن‌ها را اینجا ببینید.
+11504	[fil]	Tingnan dito ang mga card na maaaring makuha at ang kanilang tsansa.
+11504	[fr]	Consultez ici les cartes disponibles et leurs taux d’obtention.
+11504	[hi]	यहाँ उपलब्ध कार्ड और उनकी प्राप्ति दर देखें।
+11504	[id]	Lihat kartu yang tersedia dan peluang mendapatkannya di sini.
+11504	[it]	Consulta qui le carte disponibili e le loro probabilità.
+11504	[km]	មើលកាតដែលអាចទទួលបាន និងអត្រាទទួលបាននៅទីនេះ។
+11504	[ko]	여기서 획득 가능한 카드와 획득 확률을 확인할 수 있습니다.
+11504	[lo]	ເບິ່ງກາດທີ່ສາມາດໄດ້ຮັບ ແລະອັດຕາອອກໄດ້ທີ່ນີ້.
+11504	[ms]	Lihat kad yang tersedia dan kadar cabutan di sini.
+11504	[my]	ရရှိနိုင်သောကတ်များနှင့် ရရှိနိုင်ခြေကို ဤနေရာတွင် ကြည့်နိုင်ပါသည်။
+11504	[pl]	Sprawdź tutaj dostępne karty i szanse ich zdobycia.
+11504	[pt-BR]	Confira aqui as cartas disponíveis e suas chances de obtenção.
+11504	[ro]	Consultă aici cărțile disponibile și șansele de obținere.
+11504	[ru]	Здесь можно посмотреть доступные карты и шансы их получения.
+11504	[sw]	Tazama hapa kadi zinazopatikana na uwezekano wa kuzipata.
+11504	[ta]	கிடைக்கக்கூடிய கார்டுகளையும் அவற்றின் கிடைக்கும் விகிதத்தையும் இங்கே பார்க்கலாம்.
+11504	[th]	ตรวจสอบการ์ดที่มีโอกาสได้รับและอัตราออกได้ที่นี่
+11504	[tr]	Alınabilecek kartları ve olasılıkları burada görebilirsiniz.
+11504	[uk]	Тут можна переглянути доступні картки та шанси їх отримання.
+11504	[vi]	Xem các thẻ có thể nhận và tỷ lệ nhận tại đây.
+11504	[zh-Hans]	可在此查看可抽取的卡牌及抽取概率。
+11504	[zh-Hant]	可在此查看可抽取的卡牌及抽取機率。
+11505	[ar]	اضغط على البطاقات المملوكة لإضافتها إلى المجموعة أو إزالتها منها. اضغط مطولًا لعرض التفاصيل.
+11505	[bn]	নিজের কার্ডে ট্যাপ করে ডেকে যোগ করো বা সরাও। বিস্তারিত দেখতে চেপে ধরে রাখো।
+11505	[cs]	Klepnutím na vlastněné karty je přidáš do balíčku nebo odebereš. Podržením zobrazíš podrobnosti.
+11505	[de]	Tippe auf eigene Karten, um sie dem Deck hinzuzufügen oder daraus zu entfernen. Gedrückt halten für Details.
+11505	[en]	Tap Owned Cards to add or remove them from your deck. Hold for details.
+11505	[es]	Toca las cartas obtenidas para añadirlas al mazo o quitarlas. Mantén pulsado para ver los detalles.
+11505	[fa]	روی کارت‌های موجود بزنید تا آن‌ها را به دسته اضافه یا از آن حذف کنید. برای دیدن جزئیات، لمس را نگه دارید.
+11505	[fil]	I-tap ang mga card na pag-aari para idagdag o alisin sa deck. Pindutin nang matagal para sa detalye.
+11505	[fr]	Touchez les cartes possédées pour les ajouter au deck ou les retirer. Maintenez appuyé pour voir les détails.
+11505	[hi]	स्वामित्व वाले कार्ड पर टैप करके उन्हें डेक में जोड़ें या हटाएँ। जानकारी के लिए दबाकर रखें।
+11505	[id]	Ketuk Kartu Dimiliki untuk menambahkan atau mengeluarkannya dari dek. Tekan lama untuk melihat detail.
+11505	[it]	Tocca le carte possedute per aggiungerle al mazzo o rimuoverle. Tieni premuto per i dettagli.
+11505	[km]	ចុចកាតដែលមាន ដើម្បីបន្ថែមទៅក្នុងសំណុំកាត ឬដកចេញ។ ចុចឱ្យជាប់ដើម្បីមើលព័ត៌មានលម្អិត។
+11505	[ko]	보유 카드를 탭해 덱에 넣거나 뺄 수 있습니다. 길게 누르면 상세 정보를 확인할 수 있습니다.
+11505	[lo]	ແຕະກາດທີ່ມີເພື່ອເພີ່ມໃສ່ຊຸດບັດ ຫຼືເອົາອອກ. ກົດຄ້າງເພື່ອເບິ່ງລາຍລະອຽດ.
+11505	[ms]	Ketik kad dimiliki untuk menambah atau mengeluarkannya daripada dek. Tekan lama untuk butiran.
+11505	[my]	ပိုင်ဆိုင်သောကတ်များကို နှိပ်၍ ဒက်ခ်ထဲထည့်ပါ သို့မဟုတ် ဖယ်ပါ။ အသေးစိတ်ကြည့်ရန် ဖိထားပါ။
+11505	[pl]	Dotknij posiadanych kart, aby dodać je do talii lub usunąć. Przytrzymaj, aby zobaczyć szczegóły.
+11505	[pt-BR]	Toque nas cartas obtidas para adicioná-las ao deck ou removê-las. Mantenha pressionado para ver os detalhes.
+11505	[ro]	Atinge cărțile deținute pentru a le adăuga în pachet sau a le elimina din acesta. Ține apăsat pentru detalii.
+11505	[ru]	Нажимайте на имеющиеся карты, чтобы добавлять их в колоду или убирать из неё. Удерживайте для просмотра подробностей.
+11505	[sw]	Gusa kadi ulizonazo ili kuziongeza au kuziondoa kwenye deki. Bonyeza kwa muda kuona maelezo.
+11505	[ta]	சொந்த அட்டைகளைத் தட்டி டெக்கில் சேர்க்கலாம் அல்லது நீக்கலாம். விவரங்களைப் பார்க்க அழுத்திப் பிடி.
+11505	[th]	แตะการ์ดที่มีเพื่อเพิ่มเข้าเด็คหรือนำออก กดค้างเพื่อดูรายละเอียด
+11505	[tr]	Sahip olduğunuz kartlara dokunarak desteye ekleyin veya desteden çıkarın. Ayrıntılar için basılı tutun.
+11505	[uk]	Торкайтеся наявних карток, щоб додати їх до колоди або вилучити з неї. Утримуйте для перегляду деталей.
+11505	[vi]	Chạm vào thẻ sở hữu để thêm vào hoặc bỏ khỏi bộ bài. Nhấn giữ để xem chi tiết.
+11505	[zh-Hans]	点击持有卡牌，将其加入卡组或移出卡组。长按查看详情。
+11505	[zh-Hant]	點擊持有卡牌，將其加入牌組或移出牌組。長按查看詳細資訊。
+11506	[ar]	تتسع المجموعة لـ {0} بطاقة كحد أقصى. خيارات البطاقات أثناء الركض تأتي من مجموعتك.
+11506	[bn]	ডেকে সর্বোচ্চ {0}টি কার্ড রাখা যায়। রানের সময় বেছে নেওয়ার কার্ডগুলো ডেক থেকেই আসে।
+11506	[cs]	Balíček pojme až {0} karet. Karty nabízené během běhu pocházejí z balíčku.
+11506	[de]	Bis zu {0} Karten pro Deck. Die Kartenauswahl während eines Laufs stammt aus deinem Deck.
+11506	[en]	Up to {0} cards per deck. Card choices during runs come from your deck.
+11506	[es]	Hasta {0} cartas por mazo. Las cartas que puedes elegir durante la partida salen de tu mazo.
+11506	[fa]	هر دسته حداکثر {0} کارت دارد. گزینه‌های انتخاب کارت هنگام دویدن از دستهٔ شما می‌آیند.
+11506	[fil]	Hanggang {0} card bawat deck. Mula sa deck ang mga pagpipiliang card habang tumatakbo.
+11506	[fr]	Jusqu’à {0} cartes par deck. Les cartes proposées en cours de partie viennent de votre deck.
+11506	[hi]	डेक में अधिकतम {0} कार्ड रख सकते हैं। रन के दौरान कार्ड चुनने के विकल्प इसी डेक से आते हैं।
+11506	[id]	Maksimal {0} kartu per dek. Pilihan kartu saat run berasal dari dekmu.
+11506	[it]	Fino a {0} carte per mazzo. Le carte proposte durante la corsa provengono dal tuo mazzo.
+11506	[km]	សំណុំកាតនីមួយៗអាចមានរហូតដល់ {0} សន្លឹក។ កាតសម្រាប់ជ្រើសរើសពេលរត់បានមកពីសំណុំកាតរបស់អ្នក។
+11506	[ko]	덱에는 최대 {0}장까지 넣을 수 있습니다. 런 중 카드 선택 후보는 덱에서 나옵니다.
+11506	[lo]	ແຕ່ລະຊຸດບັດມີໄດ້ສູງສຸດ {0} ໃບ. ກາດທີ່ໃຫ້ເລືອກລະຫວ່າງແລ່ນມາຈາກຊຸດບັດຂອງທ່ານ.
+11506	[ms]	Maksimum {0} kad setiap dek. Pilihan kad semasa larian datang daripada dek anda.
+11506	[my]	ဒက်ခ်တစ်ခုတွင် ကတ် {0} ခုအထိ ထည့်နိုင်ပါသည်။ ပြေးပွဲအတွင်း ရွေးချယ်ရသောကတ်များသည် ဒက်ခ်မှ လာပါသည်။
+11506	[pl]	Maksymalnie {0} kart w talii. Karty do wyboru podczas biegu pochodzą z twojej talii.
+11506	[pt-BR]	Até {0} cartas por deck. As cartas oferecidas durante a corrida vêm do seu deck.
+11506	[ro]	Maximum {0} cărți per pachet. Cărțile oferite spre alegere în timpul cursei provin din pachetul tău.
+11506	[ru]	До {0} карт в колоде. Карты для выбора во время забега берутся из вашей колоды.
+11506	[sw]	Hadi kadi {0} kwa kila deki. Kadi za kuchagua wakati wa mbio hutoka kwenye deki yako.
+11506	[ta]	ஒரு டெக்கில் அதிகபட்சம் {0} கார்டுகள். ஓட்டத்தின்போது தேர்வுக்கு வரும் கார்டுகள் டெக்கிலிருந்து வரும்.
+11506	[th]	เด็คใส่การ์ดได้สูงสุด {0} ใบ การ์ดที่ให้เลือกระหว่างวิ่งจะมาจากเด็คของคุณ
+11506	[tr]	Her destede en fazla {0} kart olabilir. Koşu sırasında sunulan kartlar destenizden gelir.
+11506	[uk]	До {0} карток у колоді. Картки для вибору під час забігу беруться з вашої колоди.
+11506	[vi]	Mỗi bộ bài có tối đa {0} thẻ. Các thẻ được đưa ra để chọn trong lượt chạy đều lấy từ bộ bài.
+11506	[zh-Hans]	每个卡组最多可放入{0}张卡牌。对局中的卡牌选择来自卡组。
+11506	[zh-Hant]	每個牌組最多可放入{0}張卡牌。對局中的卡牌選擇來自牌組。
+11507	[ar]	بدّل المجموعات أو غيّر أسماءها هنا. يمكنك حفظ {0} مجموعات كحد أقصى.
+11507	[bn]	এখানে ডেক বদলাও বা নাম পরিবর্তন করো। সর্বোচ্চ {0}টি ডেক সেভ করা যায়।
+11507	[cs]	Zde můžeš přepínat a přejmenovávat balíčky. Uložit lze až {0} balíčků.
+11507	[de]	Wechsle oder benenne hier deine Decks um. Du kannst bis zu {0} Decks speichern.
+11507	[en]	Switch or rename decks here. Save up to {0} decks.
+11507	[es]	Cambia de mazo o renómbralo aquí. Puedes guardar hasta {0} mazos.
+11507	[fa]	اینجا دسته‌ها را عوض کنید یا نامشان را تغییر دهید. حداکثر {0} دسته قابل ذخیره است.
+11507	[fil]	Magpalit ng deck o baguhin ang pangalan nito rito. Hanggang {0} deck ang maaaring i-save.
+11507	[fr]	Changez de deck ou renommez-le ici. Vous pouvez sauvegarder jusqu’à {0} decks.
+11507	[hi]	यहाँ डेक बदलें या उसका नाम बदलें। अधिकतम {0} डेक सेव कर सकते हैं।
+11507	[id]	Ganti dek atau ubah namanya di sini. Simpan hingga {0} dek.
+11507	[it]	Cambia o rinomina i mazzi qui. Puoi salvare fino a {0} mazzi.
+11507	[km]	ប្តូរសំណុំកាត ឬប្តូរឈ្មោះនៅទីនេះ។ អាចរក្សាទុកបានរហូតដល់ {0} សំណុំ។
+11507	[ko]	여기서 덱을 바꾸거나 이름을 변경할 수 있습니다. 최대 {0}개까지 저장할 수 있습니다.
+11507	[lo]	ສະຫຼັບຊຸດບັດ ຫຼືປ່ຽນຊື່ໄດ້ທີ່ນີ້. ບັນທຶກໄດ້ສູງສຸດ {0} ຊຸດ.
+11507	[ms]	Tukar dek atau namanya di sini. Simpan sehingga {0} dek.
+11507	[my]	ဤနေရာတွင် ဒက်ခ်ပြောင်းနိုင်ပြီး အမည်လည်း ပြောင်းနိုင်ပါသည်။ ဒက်ခ် {0} ခုအထိ သိမ်းနိုင်ပါသည်။
+11507	[pl]	Tutaj możesz zmieniać talie i ich nazwy. Zapisz do {0} talii.
+11507	[pt-BR]	Troque ou renomeie seus decks aqui. Você pode salvar até {0} decks.
+11507	[ro]	Schimbă sau redenumește pachetele aici. Poți salva până la {0} pachete.
+11507	[ru]	Здесь можно переключать и переименовывать колоды. Можно сохранить до {0} колод.
+11507	[sw]	Badilisha deki au majina yake hapa. Unaweza kuhifadhi hadi deki {0}.
+11507	[ta]	இங்கே டெக்கை மாற்றலாம் அல்லது பெயரை மாற்றலாம். அதிகபட்சம் {0} டெக்குகளைச் சேமிக்கலாம்.
+11507	[th]	สลับเด็คหรือเปลี่ยนชื่อได้ที่นี่ บันทึกได้สูงสุด {0} เด็ค
+11507	[tr]	Burada desteleri değiştirebilir veya yeniden adlandırabilirsiniz. En fazla {0} deste kaydedebilirsiniz.
+11507	[uk]	Тут можна перемикати й перейменовувати колоди. Можна зберегти до {0} колод.
+11507	[vi]	Đổi bộ bài hoặc đổi tên tại đây. Có thể lưu tối đa {0} bộ bài.
+11507	[zh-Hans]	可在此切换卡组或修改名称。最多可保存{0}个卡组。
+11507	[zh-Hant]	可在此切換牌組或變更名稱。最多可儲存{0}個牌組。
+11508	[ar]	اختر البطاقة الرئيسية وبطاقة المادة من القائمة.
+11508	[bn]	তালিকা থেকে মূল কার্ড ও উপাদান কার্ড বেছে নাও।
+11508	[cs]	Vyber ze seznamu hlavní kartu a materiálovou kartu.
+11508	[de]	Wähle eine Hauptkarte und eine Materialkarte aus der Liste.
+11508	[en]	Choose a Main Card and a Material Card from the list.
+11508	[es]	Elige la carta principal y la carta de material de la lista.
+11508	[fa]	کارت اصلی و کارت ماده را از فهرست انتخاب کنید.
+11508	[fil]	Piliin ang Pangunahing Card at Materyal na Card mula sa listahan.
+11508	[fr]	Choisissez la carte principale et la carte matériau dans la liste.
+11508	[hi]	सूची से मुख्य कार्ड और सामग्री कार्ड चुनें।
+11508	[id]	Pilih kartu utama dan kartu bahan dari daftar.
+11508	[it]	Scegli la carta principale e la carta materiale dall'elenco.
+11508	[km]	ជ្រើសកាតចម្បង និងកាតវត្ថុធាតុពីបញ្ជី។
+11508	[ko]	목록에서 메인 카드와 재료 카드를 선택합니다.
+11508	[lo]	ເລືອກບັດຫຼັກ ແລະບັດວັດຖຸດິບຈາກລາຍການ.
+11508	[ms]	Pilih kad utama dan kad bahan daripada senarai.
+11508	[my]	စာရင်းမှ အဓိကကတ်နှင့် ပစ္စည်းကတ်ကို ရွေးပါ။
+11508	[pl]	Wybierz z listy kartę główną i kartę materiału.
+11508	[pt-BR]	Escolha a carta principal e a carta de material na lista.
+11508	[ro]	Alege din listă cartea principală și cartea-material.
+11508	[ru]	Выберите основную карту и карту-материал из списка.
+11508	[sw]	Chagua kadi kuu na kadi ya malighafi kutoka kwenye orodha.
+11508	[ta]	பட்டியலிலிருந்து முதன்மைக் கார்டையும் மூலக் கார்டையும் தேர்ந்தெடு.
+11508	[th]	เลือกการ์ดหลักและการ์ดวัตถุดิบจากรายการ
+11508	[tr]	Listeden ana kartı ve malzeme kartını seçin.
+11508	[uk]	Виберіть основну картку та картку-матеріал зі списку.
+11508	[vi]	Chọn thẻ chính và thẻ nguyên liệu từ danh sách.
+11508	[zh-Hans]	从列表中选择主卡和素材卡。
+11508	[zh-Hant]	從清單中選擇主卡和素材卡。
+11509	[ar]	نسبة نجاح دمج البطاقات المتطابقة 100%. أما البطاقات المختلفة فلها احتمال لنقل القدرات.
+11509	[bn]	একই কার্ডের ফিউশনে সাফল্যের হার 100%। ভিন্ন কার্ডের ক্ষেত্রে ক্ষমতা স্থানান্তরের একটি সম্ভাবনা থাকে।
+11509	[cs]	Stejné karty mají úspěšnost 100%. U různých karet se schopnosti přenášejí s určitou pravděpodobností.
+11509	[de]	Gleiche Karten: 100% Erfolgschance. Bei verschiedenen Karten werden Fähigkeiten nur mit einer bestimmten Wahrscheinlichkeit übertragen.
+11509	[en]	Matching cards have a 100% success rate. Different cards have a chance to pass on abilities.
+11509	[es]	Cartas iguales: 100% de éxito. Con cartas distintas, existe una probabilidad de transferir habilidades.
+11509	[fa]	احتمال موفقیت کارت‌های یکسان 100% است. در کارت‌های متفاوت، انتقال توانایی‌ها احتمالی است.
+11509	[fil]	100% ang tsansa ng tagumpay kung magkapareho ang mga card. Kung magkaiba, may tsansang mailipat ang mga kakayahan.
+11509	[fr]	Cartes identiques : 100% de réussite. Avec des cartes différentes, le transfert des capacités est aléatoire.
+11509	[hi]	एक जैसे कार्ड: सफलता दर 100%। अलग-अलग कार्डों में क्षमताएँ ट्रांसफ़र होने की संभावना रहती है।
+11509	[id]	Kartu yang sama: peluang berhasil 100%. Kartu berbeda memiliki peluang untuk mewariskan kemampuan.
+11509	[it]	Carte identiche: 100% di successo. Con carte diverse, c'è una probabilità di trasferire le abilità.
+11509	[km]	កាតដូចគ្នាមានអត្រាជោគជ័យ 100%។ កាតខុសគ្នាមានឱកាសផ្ទេរសមត្ថភាព។
+11509	[ko]	같은 카드는 성공률 100%. 다른 카드는 확률에 따라 능력을 계승합니다.
+11509	[lo]	ກາດຄືກັນມີອັດຕາສຳເລັດ 100%. ກາດຕ່າງກັນມີໂອກາດຖ່າຍໂອນຄວາມສາມາດ.
+11509	[ms]	Kad yang sama: kadar kejayaan 100%. Kad berbeza mempunyai peluang untuk mewariskan keupayaan.
+11509	[my]	တူညီသောကတ်များဆိုလျှင် အောင်မြင်နိုင်ခြေ 100% ဖြစ်ပါသည်။ မတူသောကတ်များဆိုလျှင် စွမ်းရည်လွှဲပြောင်းနိုင်ခြေ ရှိပါသည်။
+11509	[pl]	Identyczne karty: 100% szans na sukces. Przy różnych kartach istnieje szansa na przeniesienie zdolności.
+11509	[pt-BR]	Cartas iguais: 100% de chance de sucesso. Cartas diferentes têm uma chance de transferir habilidades.
+11509	[ro]	Cărți identice: șansă de reușită 100%. Cărțile diferite au o șansă de a transfera abilități.
+11509	[ru]	Одинаковые карты: шанс успеха 100%. Разные карты могут передать способности с определённой вероятностью.
+11509	[sw]	Kadi za aina moja: uwezekano wa kufanikiwa ni 100%. Kadi tofauti zina uwezekano wa kurithisha uwezo.
+11509	[ta]	ஒரே வகை கார்டுகள்: வெற்றி விகிதம் 100%. வெவ்வேறு கார்டுகளின் திறன்கள் குறிப்பிட்ட வாய்ப்பின் அடிப்படையில் மாற்றப்படும்.
+11509	[th]	การ์ดเหมือนกันมีอัตราสำเร็จ 100% การ์ดต่างกันมีโอกาสถ่ายทอดความสามารถ
+11509	[tr]	Aynı kartlarda başarı oranı 100%. Farklı kartlarda yeteneklerin aktarılması olasılığa bağlıdır.
+11509	[uk]	Однакові картки: шанс успіху 100%. Різні картки можуть передавати здібності з певною ймовірністю.
+11509	[vi]	Thẻ giống nhau: tỷ lệ thành công 100%. Thẻ khác nhau có xác suất kế thừa năng lực.
+11509	[zh-Hans]	相同卡牌的合成成功率为100%。不同卡牌有一定概率继承能力。
+11509	[zh-Hant]	相同卡牌的合成成功率為100%。不同卡牌有一定機率繼承能力。
+11510	[ar]	تحقق من نسبة النجاح قبل الدمج. تُستهلك البطاقات المستخدمة في الدمج.
+11510	[bn]	সাফল্যের হার দেখে ফিউশন করো। ফিউশনে ব্যবহৃত কার্ডগুলো আর থাকবে না।
+11510	[cs]	Před fúzí zkontroluj šanci na úspěch. Karty použité při fúzi se spotřebují.
+11510	[de]	Prüfe die Erfolgschance vor der Fusion. Verwendete Karten werden verbraucht.
+11510	[en]	Check the success rate before fusion. Cards used in fusion are consumed.
+11510	[es]	Comprueba la probabilidad de éxito antes de fusionar. Las cartas utilizadas se consumen.
+11510	[fa]	پیش از ادغام، احتمال موفقیت را بررسی کنید. کارت‌های استفاده‌شده در ادغام مصرف می‌شوند.
+11510	[fil]	Suriin ang tsansa ng tagumpay bago mag-fusion. Nauubos ang mga card na ginamit sa fusion.
+11510	[fr]	Vérifiez le taux de réussite avant la fusion. Les cartes utilisées sont consommées.
+11510	[hi]	फ्यूज़न से पहले सफलता दर जाँचें। फ्यूज़न में इस्तेमाल किए गए कार्ड समाप्त हो जाते हैं।
+11510	[id]	Periksa peluang berhasil sebelum fusi. Kartu yang digunakan dalam fusi akan habis.
+11510	[it]	Controlla la probabilità di successo prima della fusione. Le carte utilizzate vengono consumate.
+11510	[km]	ពិនិត្យអត្រាជោគជ័យមុនផ្សំកាត។ កាតដែលប្រើក្នុងការផ្សំនឹងត្រូវបាត់បង់។
+11510	[ko]	성공률을 확인한 후 합성합니다. 합성에 사용한 카드는 사라집니다.
+11510	[lo]	ກວດອັດຕາສຳເລັດກ່ອນລວມບັດ. ກາດທີ່ໃຊ້ໃນການລວມຈະຫາຍໄປ.
+11510	[ms]	Semak kadar kejayaan sebelum menggabungkan kad. Kad yang digunakan akan habis.
+11510	[my]	အောင်မြင်နိုင်ခြေကို စစ်ဆေးပြီး ကတ်ပေါင်းစပ်ပါ။ ပေါင်းစပ်ရာတွင် အသုံးပြုသောကတ်များ ပျောက်သွားပါမည်။
+11510	[pl]	Sprawdź szansę na sukces przed fuzją. Użyte karty zostaną zużyte.
+11510	[pt-BR]	Confira a chance de sucesso antes da fusão. As cartas usadas serão consumidas.
+11510	[ro]	Verifică șansa de reușită înainte de fuziune. Cărțile folosite vor fi consumate.
+11510	[ru]	Проверьте шанс успеха перед слиянием. Использованные карты расходуются.
+11510	[sw]	Angalia uwezekano wa kufanikiwa kabla ya kuunganisha kadi. Kadi zilizotumika zitatoweka.
+11510	[ta]	வெற்றி விகிதத்தைச் சரிபார்த்த பிறகு கார்டுகளை இணை. இணைப்பில் பயன்படுத்திய கார்டுகள் மறைந்துவிடும்.
+11510	[th]	ตรวจสอบอัตราสำเร็จก่อนฟิวชัน การ์ดที่ใช้ฟิวชันจะหายไป
+11510	[tr]	Birleştirmeden önce başarı oranını kontrol edin. Kullanılan kartlar tüketilir.
+11510	[uk]	Перевірте шанс успіху перед злиттям. Використані картки витрачаються.
+11510	[vi]	Kiểm tra tỷ lệ thành công trước khi dung hợp. Các thẻ dùng để dung hợp sẽ bị tiêu hao.
+11510	[zh-Hans]	确认成功率后进行合成。参与合成的卡牌将被消耗。
+11510	[zh-Hant]	確認成功率後進行合成。參與合成的卡牌將被消耗。
+11511	[ar]	اختر خريطة للركض. يختلف الأعداء والبطاقات المتاحة في غاتشا حسب الخريطة.
+11511	[bn]	দৌড়ানোর ম্যাপ বেছে নাও। ম্যাপভেদে শত্রু ও গাচায় পাওয়া কার্ড আলাদা।
+11511	[cs]	Vyber mapu pro běh. Nepřátelé a karty dostupné v Gacha se liší podle mapy.
+11511	[de]	Wähle ein Gebiet für deinen Lauf. Gegner und verfügbare Gacha-Karten unterscheiden sich je nach Gebiet.
+11511	[en]	Choose a map to run on. Enemies and available Gacha cards vary by map.
+11511	[es]	Elige un mapa para correr. Los enemigos y las cartas disponibles en Gacha varían según el mapa.
+11511	[fa]	نقشه‌ای برای دویدن انتخاب کنید. دشمنان و کارت‌های قابل دریافت در گاچا بسته به نقشه متفاوت‌اند.
+11511	[fil]	Pumili ng mapang tatakbuhan. Iba-iba ang mga kalaban at card sa Gacha depende sa mapa.
+11511	[fr]	Choisissez une zone. Les ennemis et les cartes disponibles dans le Gacha varient selon la zone.
+11511	[hi]	दौड़ने के लिए मैप चुनें। हर मैप के दुश्मन और गाचा में मिलने वाले कार्ड अलग होते हैं।
+11511	[id]	Pilih peta untuk berlari. Musuh dan kartu yang tersedia di Gacha berbeda di setiap peta.
+11511	[it]	Scegli una mappa. I nemici e le carte disponibili nel Gacha variano in base alla mappa.
+11511	[km]	ជ្រើសផែនទីសម្រាប់រត់។ សត្រូវ និងកាតដែលអាចទទួលបានពីហ្គាចាខុសគ្នាតាមផែនទី។
+11511	[ko]	달릴 맵을 선택합니다. 맵마다 적과 뽑기에서 나오는 카드가 다릅니다.
+11511	[lo]	ເລືອກແຜນທີ່ສຳລັບແລ່ນ. ສັດຕູ ແລະກາດທີ່ໄດ້ຈາກກາຊາແຕກຕ່າງກັນຕາມແຜນທີ່.
+11511	[ms]	Pilih peta untuk berlari. Musuh dan kad yang tersedia dalam Gacha berbeza mengikut peta.
+11511	[my]	ပြေးမည့်မြေပုံကို ရွေးပါ။ မြေပုံအလိုက် ရန်သူများနှင့် ဂါချာမှ ရနိုင်သောကတ်များ ကွာခြားပါသည်။
+11511	[pl]	Wybierz mapę do biegu. Wrogowie i karty dostępne w Gacha zależą od mapy.
+11511	[pt-BR]	Escolha um mapa. Os inimigos e as cartas disponíveis no Gacha variam conforme o mapa.
+11511	[ro]	Alege o hartă. Inamicii și cărțile disponibile în Gacha diferă în funcție de hartă.
+11511	[ru]	Выберите карту местности для забега. Враги и доступные в Гача карты зависят от выбранной местности.
+11511	[sw]	Chagua ramani ya kukimbia. Maadui na kadi zinazopatikana kwenye Gacha hutofautiana kulingana na ramani.
+11511	[ta]	ஓட வேண்டிய வரைபடத்தைத் தேர்ந்தெடு. எதிரிகளும் காச்சாவில் கிடைக்கும் கார்டுகளும் வரைபடத்தைப் பொறுத்து மாறும்.
+11511	[th]	เลือกแผนที่ที่จะวิ่ง ศัตรูและการ์ดที่สุ่มได้จากกาชาจะแตกต่างกันตามแผนที่
+11511	[tr]	Koşacağınız haritayı seçin. Düşmanlar ve Gacha kartları haritaya göre değişir.
+11511	[uk]	Виберіть мапу для забігу. Вороги та доступні в Гача картки залежать від мапи.
+11511	[vi]	Chọn bản đồ để chạy. Kẻ địch và thẻ nhận được từ Gacha khác nhau tùy bản đồ.
+11511	[zh-Hans]	选择要奔跑的地图。不同地图的敌人和扭蛋卡牌有所不同。
+11511	[zh-Hant]	選擇要奔跑的地圖。不同地圖的敵人和轉蛋卡牌有所不同。
+11512	[ar]	انطلاق: ابدأ الركض من بداية الخريطة المختارة.
+11512	[bn]	রওনা: বেছে নেওয়া ম্যাপের শুরু থেকে দৌড়াও।
+11512	[cs]	Vyrazit: Začni běžet od začátku vybrané mapy.
+11512	[de]	Los: Starte am Anfang des gewählten Gebiets.
+11512	[en]	Depart: Start from the beginning of the selected map.
+11512	[es]	Salir: Empieza a correr desde el inicio del mapa elegido.
+11512	[fa]	حرکت: دویدن را از ابتدای نقشهٔ انتخاب‌شده آغاز کنید.
+11512	[fil]	Lumarga: Tumakbo mula sa simula ng napiling mapa.
+11512	[fr]	Départ : Commencez au début de la zone sélectionnée.
+11512	[hi]	रवाना: चुने गए मैप की शुरुआत से दौड़ें।
+11512	[id]	Berangkat: Mulai berlari dari awal peta yang dipilih.
+11512	[it]	Parti: Inizia a correre dall'inizio della mappa scelta.
+11512	[km]	ចេញដំណើរ៖ រត់ពីចំណុចចាប់ផ្តើមនៃផែនទីដែលបានជ្រើស។
+11512	[ko]	출발: 선택한 맵의 처음부터 달립니다.
+11512	[lo]	ອອກເດີນທາງ: ເລີ່ມແລ່ນຈາກຈຸດເລີ່ມຕົ້ນຂອງແຜນທີ່ທີ່ເລືອກ.
+11512	[ms]	Bertolak: Mula berlari dari permulaan peta yang dipilih.
+11512	[my]	စထွက်: ရွေးထားသောမြေပုံ၏ အစမှ စတင်ပြေးပါ။
+11512	[pl]	Wyrusz: Rozpocznij bieg od początku wybranej mapy.
+11512	[pt-BR]	Partir: Comece a correr do início do mapa escolhido.
+11512	[ro]	Pornește: Începe să alergi de la începutul hărții alese.
+11512	[ru]	В путь: Начните забег с начала выбранной карты местности.
+11512	[sw]	Anza Safari: Anza kukimbia kutoka mwanzo wa ramani uliyochagua.
+11512	[ta]	புறப்படு: தேர்ந்தெடுத்த வரைபடத்தின் தொடக்கத்திலிருந்து ஓடு.
+11512	[th]	ออกเดินทาง: เริ่มวิ่งจากจุดเริ่มต้นของแผนที่ที่เลือก
+11512	[tr]	Yola çık: Seçilen haritanın başından koşmaya başlayın.
+11512	[uk]	У путь: Почніть забіг із початку вибраної мапи.
+11512	[vi]	Xuất phát: Bắt đầu chạy từ đầu bản đồ đã chọn.
+11512	[zh-Hans]	出发：从所选地图的起点开始奔跑。
+11512	[zh-Hant]	出發：從所選地圖的起點開始奔跑。
+11513	[ar]	انطلاق خاطف: تجاوز المقاطع التي اجتزتها سابقًا تلقائيًا وابدأ الركض من نقطة متقدمة (للعب الفردي فقط).
+11513	[bn]	স্প্রিন্ট রওনা: আগে পার করা অংশ স্বয়ংক্রিয়ভাবে দ্রুত পেরিয়ে মাঝপথ থেকে দৌড় শুরু করো (শুধু একক খেলায়)।
+11513	[cs]	Sprintový start: Automaticky proběhneš již zdolané úseky a začneš běžet dál na trase (pouze sólo).
+11513	[de]	Sprintstart: Durchlaufe bereits geschaffte Abschnitte automatisch im Sprint und starte weiter vorne (nur solo).
+11513	[en]	Sprint Start: Automatically race through cleared sections and start partway through (solo only).
+11513	[es]	Salida sprint: Recorre rápidamente y de forma automática los tramos ya superados para empezar más adelante (solo en solitario).
+11513	[fa]	حرکت سریع: بخش‌های قبلاً طی‌شده را خودکار و با سرعت پشت سر بگذارید و از جلوتر شروع کنید (فقط تک‌نفره).
+11513	[fil]	Sprint na Larga: Awtomatikong mabilis na daanan ang mga natapos na bahagi at magsimula sa bandang unahan (solo lamang).
+11513	[fr]	Départ sprint : Traversez rapidement et automatiquement les sections déjà franchies pour commencer plus loin (en solo uniquement).
+11513	[hi]	स्प्रिंट रवानगी: पहले पार किए गए हिस्सों को अपने आप तेज़ी से पार करके आगे से दौड़ें (केवल एकल खिलाड़ी मोड में)।
+11513	[id]	Berangkat Kilat: Lewati bagian yang sudah ditaklukkan secara otomatis dengan cepat, lalu mulai berlari dari titik yang lebih jauh (hanya solo).
+11513	[it]	Partenza Sprint: Percorri automaticamente e ad alta velocità i tratti già superati per partire più avanti (solo in solitaria).
+11513	[km]	ចេញដំណើរលឿន៖ រត់យ៉ាងលឿនដោយស្វ័យប្រវត្តិឆ្លងកាត់ផ្នែកដែលបានឆ្លងផុត ដើម្បីចាប់ផ្តើមពីចំណុចខាងមុខ (លេងទោលប៉ុណ្ណោះ)។
+11513	[ko]	질주 출발: 공략한 구간을 자동으로 빠르게 통과해 중간부터 달립니다(솔로 한정).
+11513	[lo]	ອອກເດີນທາງດ່ວນ: ແລ່ນຜ່ານຊ່ວງທີ່ເຄີຍຜ່ານແລ້ວຢ່າງໄວໂດຍອັດຕະໂນມັດ ແລະເລີ່ມແລ່ນຈາກຈຸດທາງໜ້າ (ຫຼິ້ນຄົນດຽວເທົ່ານັ້ນ).
+11513	[ms]	Pelepasan Pantas: Lalui bahagian yang telah ditakluki secara automatik dan pantas, lalu mula dari titik yang lebih jauh (solo sahaja).
+11513	[my]	အမြန်ပြေးထွက်: ကျော်ဖြတ်ပြီးသောအပိုင်းများကို အလိုအလျောက် အမြန်ပြေးကျော်၍ ရှေ့ပိုင်းမှ စတင်ပြေးနိုင်ပါသည် (တစ်ဦးတည်းကစားရာတွင်သာ)။
+11513	[pl]	Szybki start: Automatycznie przebiegnij szybko pokonane już odcinki i zacznij dalej na trasie (tylko solo).
+11513	[pt-BR]	Partida Veloz: Percorra rapidamente e de forma automática os trechos já superados para começar mais adiante (apenas no modo solo).
+11513	[ro]	Start în sprint: Parcurgi automat și rapid secțiunile deja depășite, apoi începi cursa mai departe pe traseu (doar solo).
+11513	[ru]	Спринт-старт: Автоматически пробегите уже пройденные участки на высокой скорости и начните забег дальше по маршруту (только в одиночной игре).
+11513	[sw]	Mbio za kasi: Pita kiotomatiki kwa kasi sehemu ulizokwisha shinda, kisha anza kukimbia kutoka mbele zaidi (mchezaji mmoja pekee).
+11513	[ta]	விரைவுப் புறப்பாடு: ஏற்கெனவே கடந்த பகுதிகளைத் தானாகவே வேகமாகக் கடந்து, பாதையின் இடையிலிருந்து ஓடலாம் (தனி விளையாட்டில் மட்டும்).
+11513	[th]	พุ่งทะยานออกตัว: วิ่งผ่านช่วงที่เคยผ่านแล้วอย่างรวดเร็วโดยอัตโนมัติ เพื่อเริ่มวิ่งจากจุดที่ไกลขึ้น (เฉพาะเล่นคนเดียว)
+11513	[tr]	Hızlı çıkış: Daha önce tamamladığınız bölümleri otomatik olarak hızla geçip ileriden başlayın (yalnızca tek oyunculu).
+11513	[uk]	Спринт-старт: Автоматично пробіжіть уже пройдені ділянки на високій швидкості й почніть забіг далі на маршруті (лише в одиночній грі).
+11513	[vi]	Xuất phát tốc hành: Tự động chạy nhanh qua các đoạn đã vượt qua để bắt đầu từ vị trí xa hơn (chỉ chơi đơn).
+11513	[zh-Hans]	疾驰出发：自动快速通过已攻略的路段，从途中开始奔跑（仅限单人模式）。
+11513	[zh-Hant]	疾馳出發：自動快速通過已攻略的路段，從途中開始奔跑（僅限單人模式）。
+11514	[ar]	اسحب يمينًا أو يسارًا لاختيار شخصية.
+11514	[bn]	ডানে বা বাঁয়ে সোয়াইপ করে চরিত্র বেছে নাও।
+11514	[cs]	Posunutím doleva nebo doprava vyber postavu.
+11514	[de]	Wische nach links oder rechts, um einen Charakter auszuwählen.
+11514	[en]	Swipe left or right to choose a character.
+11514	[es]	Desliza a izquierda o derecha para elegir un personaje.
+11514	[fa]	برای انتخاب شخصیت، به چپ یا راست بکشید.
+11514	[fil]	Mag-swipe pakaliwa o pakanan para pumili ng character.
+11514	[fr]	Balayez vers la gauche ou la droite pour choisir un personnage.
+11514	[hi]	बाएँ या दाएँ स्वाइप करके पात्र चुनें।
+11514	[id]	Geser ke kiri atau kanan untuk memilih karakter.
+11514	[it]	Scorri a sinistra o a destra per scegliere un personaggio.
+11514	[km]	អូសទៅឆ្វេង ឬស្តាំ ដើម្បីជ្រើសតួអង្គ។
+11514	[ko]	좌우로 움직여 캐릭터를 선택합니다.
+11514	[lo]	ປັດໄປຊ້າຍ ຫຼືຂວາເພື່ອເລືອກຕົວລະຄອນ.
+11514	[ms]	Leret ke kiri atau kanan untuk memilih watak.
+11514	[my]	ဘယ်ညာပွတ်ဆွဲ၍ ဇာတ်ကောင်ရွေးပါ။
+11514	[pl]	Przesuń w lewo lub w prawo, aby wybrać postać.
+11514	[pt-BR]	Deslize para a esquerda ou direita para escolher um personagem.
+11514	[ro]	Glisează spre stânga sau dreapta pentru a alege un personaj.
+11514	[ru]	Листайте влево или вправо, чтобы выбрать персонажа.
+11514	[sw]	Swipe kushoto au kulia ili kuchagua mhusika.
+11514	[ta]	இடது அல்லது வலதுபுறம் நகர்த்தி கதாபாத்திரத்தைத் தேர்ந்தெடு.
+11514	[th]	เลื่อนไปทางซ้ายหรือขวาเพื่อเลือกตัวละคร
+11514	[tr]	Karakter seçmek için sola veya sağa kaydırın.
+11514	[uk]	Гортайте ліворуч або праворуч, щоб вибрати персонажа.
+11514	[vi]	Vuốt sang trái hoặc phải để chọn nhân vật.
+11514	[zh-Hans]	左右滑动，选择角色。
+11514	[zh-Hant]	左右滑動，選擇角色。
+11515	[ar]	قارن الشخصيات حسب الحياة والقوة والسرعة وCOMBO.
+11515	[bn]	জীবন, শক্তি, গতি ও COMBO দেখে চরিত্রগুলোর তুলনা করো।
+11515	[cs]	Porovnej postavy podle životů, síly, rychlosti a COMBO.
+11515	[de]	Vergleiche Charaktere anhand von Leben, Kraft, Tempo und COMBO.
+11515	[en]	Compare characters by Life, Power, Speed, and COMBO.
+11515	[es]	Compara los personajes según vida, poder, velocidad y COMBO.
+11515	[fa]	شخصیت‌ها را بر اساس جان، قدرت، سرعت و COMBO مقایسه کنید.
+11515	[fil]	Ihambing ang mga character ayon sa buhay, lakas, bilis at COMBO.
+11515	[fr]	Comparez les personnages selon leur vie, puissance, vitesse et COMBO.
+11515	[hi]	लाइफ, पावर, गति और COMBO से पात्रों की तुलना करें।
+11515	[id]	Bandingkan karakter berdasarkan nyawa, kekuatan, kecepatan, dan COMBO.
+11515	[it]	Confronta i personaggi in base a vita, potenza, velocità e COMBO.
+11515	[km]	ប្រៀបធៀបតួអង្គតាមជីវិត ថាមពល ល្បឿន និង COMBO។
+11515	[ko]	라이프, 파워, 속도, COMBO로 성능을 비교할 수 있습니다.
+11515	[lo]	ປຽບທຽບຕົວລະຄອນຈາກພະລັງຊີວິດ, ພະລັງໂຈມຕີ, ຄວາມໄວ ແລະ COMBO.
+11515	[ms]	Bandingkan watak berdasarkan nyawa, kuasa, kelajuan dan COMBO.
+11515	[my]	အသက်၊ စွမ်းအား၊ အမြန်နှုန်းနှင့် COMBO ကို ကြည့်၍ ဇာတ်ကောင်များကို နှိုင်းယှဉ်ပါ။
+11515	[pl]	Porównaj postacie według życia, mocy, prędkości i COMBO.
+11515	[pt-BR]	Compare os personagens pela vida, poder, velocidade e COMBO.
+11515	[ro]	Compară personajele după viață, putere, viteză și COMBO.
+11515	[ru]	Сравнивайте персонажей по здоровью, силе, скорости и COMBO.
+11515	[sw]	Linganisha wahusika kwa afya, nguvu, kasi na COMBO.
+11515	[ta]	உயிர், சக்தி, வேகம் மற்றும் COMBO மூலம் கதாபாத்திரங்களை ஒப்பிடலாம்.
+11515	[th]	เปรียบเทียบตัวละครจากพลังชีวิต พลังโจมตี ความเร็ว และ COMBO
+11515	[tr]	Karakterleri can, güç, hız ve COMBO değerlerine göre karşılaştırın.
+11515	[uk]	Порівнюйте персонажів за здоров'ям, силою, швидкістю та COMBO.
+11515	[vi]	So sánh nhân vật dựa trên sinh lực, sức mạnh, tốc độ và COMBO.
+11515	[zh-Hans]	通过生命、力量、速度和 COMBO 比较角色性能。
+11515	[zh-Hant]	透過生命、力量、速度和 COMBO 比較角色性能。
+11516	[ar]	أكد الاختيار لاستخدام هذه الشخصية في جولتك القادمة.
+11516	[bn]	নিশ্চিত করলে পরের রানে এই চরিত্রটি ব্যবহার করা হবে।
+11516	[cs]	Potvrď výběr a tuto postavu použiješ při příštím běhu.
+11516	[de]	Bestätige die Auswahl, um diesen Charakter beim nächsten Lauf zu nutzen.
+11516	[en]	Confirm to use this character in your next run.
+11516	[es]	Confirma la selección para usar este personaje en tu próxima partida.
+11516	[fa]	انتخاب را تأیید کنید تا در دور بعدی با این شخصیت بدوید.
+11516	[fil]	Kumpirmahin ang pagpili para gamitin ang character na ito sa susunod na run.
+11516	[fr]	Validez votre choix pour utiliser ce personnage lors de votre prochaine partie.
+11516	[hi]	पुष्टि करें ताकि अगले रन में इसी पात्र का इस्तेमाल हो।
+11516	[id]	Konfirmasi pilihan untuk menggunakan karakter ini pada run berikutnya.
+11516	[it]	Conferma la scelta per usare questo personaggio nella prossima corsa.
+11516	[km]	បញ្ជាក់ការជ្រើសរើស ដើម្បីប្រើតួអង្គនេះក្នុងការរត់លើកក្រោយ។
+11516	[ko]	결정하면 다음 런에서 이 캐릭터를 사용합니다.
+11516	[lo]	ຢືນຢັນການເລືອກເພື່ອໃຊ້ຕົວລະຄອນນີ້ໃນຮອບແລ່ນຕໍ່ໄປ.
+11516	[ms]	Sahkan pilihan untuk menggunakan watak ini dalam larian seterusnya.
+11516	[my]	အတည်ပြုပါက နောက်ပြေးပွဲတွင် ဤဇာတ်ကောင်ကို အသုံးပြုပါမည်။
+11516	[pl]	Zatwierdź wybór, aby użyć tej postaci w następnym biegu.
+11516	[pt-BR]	Confirme a escolha para usar este personagem na próxima corrida.
+11516	[ro]	Confirmă alegerea pentru a folosi acest personaj în următoarea cursă.
+11516	[ru]	Подтвердите выбор, чтобы использовать этого персонажа в следующем забеге.
+11516	[sw]	Thibitisha chaguo ili kutumia mhusika huyu katika mbio zinazofuata.
+11516	[ta]	உறுதிசெய்தால் அடுத்த ஓட்டத்தில் இந்தக் கதாபாத்திரம் பயன்படுத்தப்படும்.
+11516	[th]	เมื่อยืนยันแล้ว จะใช้ตัวละครนี้ในการวิ่งครั้งถัดไป
+11516	[tr]	Bu karakteri sonraki koşuda kullanmak için seçiminizi onaylayın.
+11516	[uk]	Підтвердьте вибір, щоб використати цього персонажа в наступному забігу.
+11516	[vi]	Xác nhận để sử dụng nhân vật này trong lượt chạy tiếp theo.
+11516	[zh-Hans]	确定后，下次对局将使用此角色。
+11516	[zh-Hant]	確定後，下次對局將使用此角色。
+11517	[ar]	يعمل LOCAL PLAY عبر شبكة Wi-Fi نفسها، وONLINE PLAY عبر الإنترنت. يجب على الجميع التحديث إلى أحدث إصدار.
+11517	[bn]	LOCAL PLAY একই Wi-Fi নেটওয়ার্কে, আর ONLINE PLAY ইন্টারনেটের মাধ্যমে খেলা যায়। সবাই সর্বশেষ সংস্করণে আপডেট করো।
+11517	[cs]	LOCAL PLAY využívá stejnou síť Wi-Fi, ONLINE PLAY internet. Všichni musí aktualizovat hru na nejnovější verzi.
+11517	[de]	LOCAL PLAY nutzt dasselbe Wi-Fi-Netzwerk, ONLINE PLAY das Internet. Alle müssen auf die neueste Version aktualisieren.
+11517	[en]	LOCAL PLAY uses the same Wi-Fi network; ONLINE PLAY uses the internet. Everyone must update to the latest version.
+11517	[es]	LOCAL PLAY usa la misma red Wi-Fi y ONLINE PLAY usa Internet. Todos deben actualizar a la última versión.
+11517	[fa]	LOCAL PLAY از شبکهٔ Wi-Fi مشترک و ONLINE PLAY از اینترنت استفاده می‌کند. همه باید بازی را به آخرین نسخه به‌روزرسانی کنند.
+11517	[fil]	LOCAL PLAY: parehong Wi-Fi network. ONLINE PLAY: internet. Kailangang mag-update ang lahat sa pinakabagong bersyon.
+11517	[fr]	LOCAL PLAY utilise le même réseau Wi-Fi et ONLINE PLAY utilise Internet. Tous les joueurs doivent passer à la dernière version.
+11517	[hi]	LOCAL PLAY एक ही Wi-Fi नेटवर्क पर और ONLINE PLAY इंटरनेट पर खेल सकते हैं। सभी नवीनतम वर्ज़न में अपडेट करें।
+11517	[id]	LOCAL PLAY menggunakan jaringan Wi-Fi yang sama, sedangkan ONLINE PLAY menggunakan internet. Semua pemain harus memperbarui game ke versi terbaru.
+11517	[it]	LOCAL PLAY usa la stessa rete Wi-Fi, ONLINE PLAY usa Internet. Tutti devono aggiornare il gioco all'ultima versione.
+11517	[km]	LOCAL PLAY ប្រើបណ្តាញ Wi-Fi ដូចគ្នា។ ONLINE PLAY ប្រើអ៊ីនធឺណិត។ អ្នកលេងទាំងអស់ត្រូវអាប់ដេតទៅកំណែចុងក្រោយ។
+11517	[ko]	LOCAL PLAY는 같은 Wi-Fi에서, ONLINE PLAY는 인터넷으로 플레이합니다. 모두 최신 버전으로 업데이트해 주세요.
+11517	[lo]	LOCAL PLAY ໃຊ້ເຄືອຂ່າຍ Wi-Fi ດຽວກັນ. ONLINE PLAY ໃຊ້ອິນເຕີເນັດ. ທຸກຄົນຕ້ອງອັບເດດເປັນລຸ້ນລ່າສຸດ.
+11517	[ms]	LOCAL PLAY menggunakan rangkaian Wi-Fi yang sama, manakala ONLINE PLAY menggunakan internet. Semua pemain mesti mengemas kini ke versi terkini.
+11517	[my]	LOCAL PLAY ကို တူညီသော Wi-Fi ကွန်ရက်တွင်၊ ONLINE PLAY ကို အင်တာနက်မှတစ်ဆင့် ကစားနိုင်ပါသည်။ အားလုံး နောက်ဆုံးဗားရှင်းသို့ အပ်ဒိတ်လုပ်ပါ။
+11517	[pl]	LOCAL PLAY korzysta z tej samej sieci Wi-Fi, a ONLINE PLAY z internetu. Wszyscy muszą zaktualizować grę do najnowszej wersji.
+11517	[pt-BR]	LOCAL PLAY usa a mesma rede Wi-Fi e ONLINE PLAY usa a internet. Todos devem atualizar para a versão mais recente.
+11517	[ro]	LOCAL PLAY folosește aceeași rețea Wi-Fi, iar ONLINE PLAY folosește internetul. Toți jucătorii trebuie să actualizeze jocul la cea mai recentă versiune.
+11517	[ru]	LOCAL PLAY работает в одной сети Wi-Fi, а ONLINE PLAY — через интернет. Все игроки должны обновиться до последней версии.
+11517	[sw]	LOCAL PLAY hutumia mtandao uleule wa Wi-Fi, na ONLINE PLAY hutumia intaneti. Wachezaji wote wanapaswa kusasisha mchezo hadi toleo jipya zaidi.
+11517	[ta]	LOCAL PLAY ஒரே Wi-Fi நெட்வொர்க்கிலும், ONLINE PLAY இணையம் வழியாகவும் விளையாடலாம். அனைவரும் சமீபத்திய பதிப்பிற்குப் புதுப்பிக்க வேண்டும்.
+11517	[th]	LOCAL PLAY ใช้เครือข่าย Wi-Fi เดียวกัน ส่วน ONLINE PLAY ใช้อินเทอร์เน็ต ผู้เล่นทุกคนต้องอัปเดตเป็นเวอร์ชันล่าสุด
+11517	[tr]	LOCAL PLAY aynı Wi-Fi ağını, ONLINE PLAY interneti kullanır. Herkes oyunu en son sürüme güncellemelidir.
+11517	[uk]	LOCAL PLAY працює в одній мережі Wi-Fi, а ONLINE PLAY — через інтернет. Усі гравці мають оновити гру до найновішої версії.
+11517	[vi]	LOCAL PLAY dùng cùng mạng Wi-Fi, còn ONLINE PLAY dùng Internet. Tất cả người chơi phải cập nhật lên phiên bản mới nhất.
+11517	[zh-Hans]	LOCAL PLAY 使用同一 Wi-Fi 网络，ONLINE PLAY 通过互联网游玩。所有玩家均需更新至最新版本。
+11517	[zh-Hant]	LOCAL PLAY 使用同一 Wi-Fi 網路，ONLINE PLAY 透過網際網路遊玩。所有玩家均需更新至最新版本。
+11518	[ar]	يتيح ONLINE PLAY اللعب مع الآخرين عبر الإنترنت. يجب على الجميع التحديث إلى أحدث إصدار.
+11518	[bn]	ONLINE PLAY-এ ইন্টারনেটের মাধ্যমে দূরের খেলোয়াড়দের সঙ্গে খেলো। সবাই সর্বশেষ সংস্করণে আপডেট করো।
+11518	[cs]	ONLINE PLAY umožňuje hrát s ostatními přes internet. Všichni musí aktualizovat hru na nejnovější verzi.
+11518	[de]	Mit ONLINE PLAY spielst du über das Internet mit anderen. Alle müssen auf die neueste Version aktualisieren.
+11518	[en]	ONLINE PLAY lets you play with others over the internet. Everyone must update to the latest version.
+11518	[es]	ONLINE PLAY permite jugar con otras personas por Internet. Todos deben actualizar a la última versión.
+11518	[fa]	در ONLINE PLAY از طریق اینترنت با دیگران بازی کنید. همه باید بازی را به آخرین نسخه به‌روزرسانی کنند.
+11518	[fil]	Sa ONLINE PLAY, makipaglaro sa iba gamit ang internet. Kailangang mag-update ang lahat sa pinakabagong bersyon.
+11518	[fr]	ONLINE PLAY permet de jouer avec d’autres joueurs via Internet. Tous doivent passer à la dernière version.
+11518	[hi]	ONLINE PLAY में इंटरनेट से दूर के खिलाड़ियों के साथ खेलें। सभी नवीनतम वर्ज़न में अपडेट करें।
+11518	[id]	ONLINE PLAY memungkinkanmu bermain dengan pemain lain melalui internet. Semua pemain harus memperbarui game ke versi terbaru.
+11518	[it]	ONLINE PLAY permette di giocare con altri tramite Internet. Tutti devono aggiornare il gioco all'ultima versione.
+11518	[km]	ONLINE PLAY អនុញ្ញាតឱ្យលេងជាមួយអ្នកដទៃតាមអ៊ីនធឺណិត។ អ្នកលេងទាំងអស់ត្រូវអាប់ដេតទៅកំណែចុងក្រោយ។
+11518	[ko]	ONLINE PLAY는 인터넷으로 다른 플레이어와 함께 즐길 수 있습니다. 모두 최신 버전으로 업데이트해 주세요.
+11518	[lo]	ONLINE PLAY ໃຫ້ຫຼິ້ນກັບຄົນອື່ນຜ່ານອິນເຕີເນັດ. ທຸກຄົນຕ້ອງອັບເດດເປັນລຸ້ນລ່າສຸດ.
+11518	[ms]	ONLINE PLAY membolehkan anda bermain dengan pemain lain melalui internet. Semua pemain mesti mengemas kini ke versi terkini.
+11518	[my]	ONLINE PLAY ဖြင့် အဝေးရှိသူများနှင့် အင်တာနက်မှတစ်ဆင့် ကစားနိုင်ပါသည်။ အားလုံး နောက်ဆုံးဗားရှင်းသို့ အပ်ဒိတ်လုပ်ပါ။
+11518	[pl]	ONLINE PLAY umożliwia grę z innymi przez internet. Wszyscy muszą zaktualizować grę do najnowszej wersji.
+11518	[pt-BR]	ONLINE PLAY permite jogar com outras pessoas pela internet. Todos devem atualizar para a versão mais recente.
+11518	[ro]	ONLINE PLAY permite jocul cu alte persoane prin internet. Toți jucătorii trebuie să actualizeze jocul la cea mai recentă versiune.
+11518	[ru]	ONLINE PLAY позволяет играть с другими через интернет. Все игроки должны обновиться до последней версии.
+11518	[sw]	ONLINE PLAY hukuwezesha kucheza na wengine kupitia intaneti. Wachezaji wote wanapaswa kusasisha mchezo hadi toleo jipya zaidi.
+11518	[ta]	ONLINE PLAY மூலம் இணையத்தில் மற்றவர்களுடன் விளையாடலாம். அனைவரும் சமீபத்திய பதிப்பிற்குப் புதுப்பிக்க வேண்டும்.
+11518	[th]	ONLINE PLAY ให้เล่นกับผู้เล่นคนอื่นผ่านอินเทอร์เน็ต ผู้เล่นทุกคนต้องอัปเดตเป็นเวอร์ชันล่าสุด
+11518	[tr]	ONLINE PLAY ile internet üzerinden başkalarıyla oynayın. Herkes oyunu en son sürüme güncellemelidir.
+11518	[uk]	ONLINE PLAY дає змогу грати з іншими через інтернет. Усі гравці мають оновити гру до найновішої версії.
+11518	[vi]	ONLINE PLAY cho phép chơi với người khác qua Internet. Tất cả người chơi phải cập nhật lên phiên bản mới nhất.
+11518	[zh-Hans]	ONLINE PLAY 可通过互联网与其他玩家一起游玩。所有玩家均需更新至最新版本。
+11518	[zh-Hant]	ONLINE PLAY 可透過網際網路與其他玩家一起遊玩。所有玩家均需更新至最新版本。
+11519	[ar]	CO-OP: تعاونوا واركضوا معًا على الطريق نفسه.
+11519	[bn]	CO-OP: সবাই মিলে সহযোগিতা করে একই পথে দৌড়াও।
+11519	[cs]	CO-OP: Spolupracujte a běžte společně po stejné trase.
+11519	[de]	CO-OP: Arbeitet zusammen und lauft gemeinsam dieselbe Strecke.
+11519	[en]	CO-OP: Work together and run along the same path.
+11519	[es]	CO-OP: Cooperad y recorred juntos el mismo camino.
+11519	[fa]	CO-OP: با همکاری یکدیگر در مسیر مشترک بدوید.
+11519	[fil]	CO-OP: Magtulungan at tumakbo sa iisang daan.
+11519	[fr]	CO-OP : Coopérez et courez ensemble sur le même parcours.
+11519	[hi]	CO-OP: मिलकर सहयोग करें और एक ही रास्ते पर दौड़ें।
+11519	[id]	CO-OP: Bekerja sama dan berlari di jalur yang sama.
+11519	[it]	CO-OP: Collaborate e correte insieme lungo lo stesso percorso.
+11519	[km]	CO-OP៖ សហការគ្នា ហើយរត់តាមផ្លូវតែមួយ។
+11519	[ko]	CO-OP: 모두 협력하여 같은 길을 달립니다.
+11519	[lo]	CO-OP: ຮ່ວມມືກັນ ແລະແລ່ນໄປຕາມເສັ້ນທາງດຽວກັນ.
+11519	[ms]	CO-OP: Bekerjasama dan berlari di laluan yang sama.
+11519	[my]	CO-OP: အားလုံး ပူးပေါင်း၍ လမ်းတစ်လမ်းတည်းတွင် ပြေးပါ။
+11519	[pl]	CO-OP: Współpracujcie i biegnijcie razem tą samą trasą.
+11519	[pt-BR]	CO-OP: Cooperem e corram juntos pelo mesmo caminho.
+11519	[ro]	CO-OP: Cooperați și alergați împreună pe același traseu.
+11519	[ru]	CO-OP: Сотрудничайте и бегите вместе по одному пути.
+11519	[sw]	CO-OP: Shirikianeni na mkimbie pamoja kwenye njia moja.
+11519	[ta]	CO-OP: அனைவரும் ஒத்துழைத்து ஒரே பாதையில் ஓடுங்கள்.
+11519	[th]	CO-OP: ร่วมมือกันและวิ่งไปตามเส้นทางเดียวกัน
+11519	[tr]	CO-OP: İş birliği yaparak aynı yolda birlikte koşun.
+11519	[uk]	CO-OP: Співпрацюйте та біжіть разом одним шляхом.
+11519	[vi]	CO-OP: Cùng hợp tác và chạy trên một con đường.
+11519	[zh-Hans]	CO-OP：所有玩家互相合作，沿同一路线前进。
+11519	[zh-Hant]	CO-OP：所有玩家互相合作，沿同一路線前進。
+11520	[ar]	VERSUS: يفوز آخر لاعب يبقى في اللعب. يستهدف حاصد الأرواح آخر عداء، والإمساك به يعني الإقصاء الفوري.
+11520	[bn]	VERSUS: শেষ পর্যন্ত টিকে থাকা খেলোয়াড়ই বিজয়ী। মৃত্যুদূত সবচেয়ে পিছনের খেলোয়াড়কে লক্ষ্য করে, ধরা পড়লেই বাদ।
+11520	[cs]	VERSUS: Poslední zbývající hráč vítězí. Smrtka míří na hráče úplně vzadu. Chycení znamená okamžité vyřazení.
+11520	[de]	VERSUS: Wer zuletzt übrig bleibt, gewinnt. Der Schnitter verfolgt den hintersten Läufer. Wer erwischt wird, scheidet sofort aus.
+11520	[en]	VERSUS: Last player standing wins. The Reaper targets the last runner; getting caught means instant elimination.
+11520	[es]	VERSUS: Gana el último jugador que quede en pie. La Parca persigue al jugador que va último. Si te atrapa, quedas eliminado al instante.
+11520	[fa]	VERSUS: آخرین بازیکن باقی‌مانده برنده است. دروگر مرگ عقب‌ترین بازیکن را هدف می‌گیرد. گرفتار شوید، فوراً حذف می‌شوید.
+11520	[fil]	VERSUS: Panalo ang huling natitirang manlalaro. Tinutugis ng Reaper ang pinakahuli. Kapag nahuli, tanggal agad sa laban.
+11520	[fr]	VERSUS : Le dernier joueur en jeu gagne. La Faucheuse cible le joueur le plus en arrière. Si elle vous attrape, vous êtes immédiatement éliminé.
+11520	[hi]	VERSUS: आखिरी बचा खिलाड़ी जीतता है। यमदूत सबसे पीछे वाले खिलाड़ी को निशाना बनाता है। पकड़े गए तो तुरंत मुकाबले से बाहर!
+11520	[id]	VERSUS: Pemain terakhir yang bertahan menang. Malaikat Maut mengincar pemain paling belakang. Tertangkap berarti langsung gugur.
+11520	[it]	VERSUS: Vince l'ultimo giocatore rimasto. Il Mietitore prende di mira chi è più indietro. Se ti cattura, vieni subito eliminato.
+11520	[km]	VERSUS៖ អ្នកលេងចុងក្រោយដែលនៅសល់ជាអ្នកឈ្នះ។ មច្ចុរាជដេញតាមអ្នកដែលនៅក្រោយគេ។ បើត្រូវចាប់ នឹងត្រូវជម្រុះចេញភ្លាមៗ។
+11520	[ko]	VERSUS: 마지막 1인이 승리합니다. 사신은 가장 뒤에 있는 플레이어를 노리며, 붙잡히면 즉시 탈락합니다.
+11520	[lo]	VERSUS: ຜູ້ຫຼິ້ນຄົນສຸດທ້າຍທີ່ເຫຼືອຢູ່ເປັນຜູ້ຊະນະ. ຍົມທູດໄລ່ຕາມຜູ້ທີ່ຢູ່ຫຼັງສຸດ. ຖືກຈັບຈະຕົກຮອບທັນທີ.
+11520	[ms]	VERSUS: Pemain terakhir yang bertahan menang. Malaikat Maut menyasarkan pemain paling belakang. Ditangkap bermakna tersingkir serta-merta.
+11520	[my]	VERSUS: နောက်ဆုံးကျန်သူက အနိုင်ရပါသည်။ သေမင်းသည် နောက်ဆုံးမှပြေးနေသူကို ပစ်မှတ်ထားပြီး ဖမ်းမိလျှင် ချက်ချင်းပြိုင်ပွဲမှထွက်ရပါမည်။
+11520	[pl]	VERSUS: Wygrywa ostatni pozostały gracz. Żniwiarz ściga gracza na końcu stawki. Schwytanie oznacza natychmiastową eliminację.
+11520	[pt-BR]	VERSUS: O último jogador restante vence. O Ceifador persegue quem está mais atrás. Ser capturado significa eliminação imediata.
+11520	[ro]	VERSUS: Ultimul jucător rămas câștigă. Secerătoarea urmărește jucătorul aflat cel mai în urmă. Dacă te prinde, ești eliminat imediat.
+11520	[ru]	VERSUS: Побеждает последний оставшийся игрок. Жнец преследует самого отстающего. Поимка означает немедленное выбывание.
+11520	[sw]	VERSUS: Mchezaji wa mwisho aliyebaki ndiye mshindi. Mvunaji humlenga aliye nyuma kabisa. Ukikamatwa, unaondolewa papo hapo.
+11520	[ta]	VERSUS: இறுதியாக எஞ்சியிருக்கும் வீரர் வெற்றி பெறுவார். மரணதூதன் கடைசியில் ஓடுபவரைக் குறிவைப்பான். சிக்கினால் உடனடி வெளியேற்றம்.
+11520	[th]	VERSUS: ผู้เล่นคนสุดท้ายที่เหลืออยู่เป็นผู้ชนะ ยมทูตจะเล็งผู้เล่นที่อยู่ท้ายสุด หากถูกจับจะตกรอบทันที
+11520	[tr]	VERSUS: Son kalan oyuncu kazanır. Azrail en arkadaki oyuncuyu hedef alır. Yakalanırsanız anında elenirsiniz.
+11520	[uk]	VERSUS: Перемагає останній гравець, що залишився в грі. Жнець переслідує того, хто біжить останнім. Спіймає вас — одразу вибуваєте.
+11520	[vi]	VERSUS: Người chơi cuối cùng còn trụ lại sẽ thắng. Tử Thần nhắm vào người chạy cuối. Bị bắt là bị loại ngay.
+11520	[zh-Hans]	VERSUS：最后剩下的1名玩家获胜。死神会瞄准最后方的玩家，被抓住即淘汰。
+11520	[zh-Hant]	VERSUS：最後剩下的1名玩家獲勝。死神會瞄準最後方的玩家，被抓住即淘汰。
+11521	[ar]	ينشئ أحد اللاعبين غرفة وينضم إليها الآخرون.
+11521	[bn]	একজন রুম তৈরি করবে, বাকিরা সেই রুমে যোগ দেবে।
+11521	[cs]	Jeden hráč vytvoří místnost a ostatní se připojí.
+11521	[de]	Ein Spieler erstellt einen Raum, die anderen treten ihm bei.
+11521	[en]	One player creates a room, and the others join it.
+11521	[es]	Un jugador crea una sala y los demás se unen a ella.
+11521	[fa]	یک بازیکن اتاق می‌سازد و دیگران به آن می‌پیوندند.
+11521	[fil]	Isang manlalaro ang gagawa ng room at sasali rito ang iba.
+11521	[fr]	Un joueur crée un salon et les autres le rejoignent.
+11521	[hi]	एक खिलाड़ी रूम बनाता है और बाकी खिलाड़ी उससे जुड़ते हैं।
+11521	[id]	Satu pemain membuat ruang, lalu pemain lain bergabung.
+11521	[it]	Un giocatore crea una stanza e gli altri vi entrano.
+11521	[km]	អ្នកលេងម្នាក់បង្កើតបន្ទប់ ហើយអ្នកផ្សេងទៀតចូលបន្ទប់នោះ។
+11521	[ko]	한 명이 방을 만들고 나머지 플레이어가 참가합니다.
+11521	[lo]	ຜູ້ຫຼິ້ນຄົນໜຶ່ງສ້າງຫ້ອງ ແລ້ວຄົນອື່ນເຂົ້າຮ່ວມຫ້ອງນັ້ນ.
+11521	[ms]	Seorang pemain mencipta bilik dan pemain lain menyertainya.
+11521	[my]	ကစားသူတစ်ဦးက အခန်းဖွဲ့ပြီး ကျန်သူများက ဝင်ရောက်ပါ။
+11521	[pl]	Jeden gracz tworzy pokój, a pozostali do niego dołączają.
+11521	[pt-BR]	Um jogador cria uma sala e os outros entram nela.
+11521	[ro]	Un jucător creează o cameră, iar ceilalți intră în ea.
+11521	[ru]	Один игрок создаёт комнату, остальные присоединяются к ней.
+11521	[sw]	Mchezaji mmoja huunda chumba, kisha wengine hujiunga nacho.
+11521	[ta]	ஒரு வீரர் அறையை உருவாக்குவார். மற்றவர்கள் அந்த அறையில் சேர்வார்கள்.
+11521	[th]	ผู้เล่นหนึ่งคนสร้างห้อง แล้วผู้เล่นคนอื่นเข้าร่วมห้องนั้น
+11521	[tr]	Bir oyuncu oda oluşturur, diğerleri odaya katılır.
+11521	[uk]	Один гравець створює кімнату, решта приєднується до неї.
+11521	[vi]	Một người chơi tạo phòng, những người còn lại vào phòng đó.
+11521	[zh-Hans]	一名玩家创建房间，其他玩家加入该房间。
+11521	[zh-Hant]	一名玩家建立房間，其他玩家加入該房間。
+11522	[ar]	المشاركة في الترتيب اختيارية. تظل أوضاع اللعب نفسها متاحة سواء شاركت أم لا.
+11522	[bn]	র‍্যাঙ্কিংয়ে অংশ নেওয়া ঐচ্ছিক। অংশ নাও বা না নাও, একই গেম মোডগুলো খেলতে পারবে।
+11522	[cs]	Účast v žebříčku je dobrovolná. Dostupné herní režimy se tím nemění.
+11522	[de]	Die Teilnahme an der Rangliste ist freiwillig. Die verfügbaren Spielmodi bleiben gleich.
+11522	[en]	Joining Rankings is optional. The same game modes are available either way.
+11522	[es]	Participar en la clasificación es opcional. Los modos de juego disponibles son los mismos.
+11522	[fa]	شرکت در رتبه‌بندی اختیاری است. حالت‌های بازی در هر صورت یکسان‌اند.
+11522	[fil]	Opsyonal ang pagsali sa Ranking. Pareho ang mga mode na maaaring laruin, sumali man o hindi.
+11522	[fr]	Participer au classement est facultatif. Les mêmes modes de jeu restent disponibles.
+11522	[hi]	रैंकिंग में शामिल होना वैकल्पिक है। शामिल हों या न हों, उपलब्ध गेम मोड वही रहेंगे।
+11522	[id]	Keikutsertaan dalam Peringkat bersifat opsional. Mode permainan yang tersedia tetap sama.
+11522	[it]	Partecipare alla Classifica è facoltativo. Le modalità di gioco disponibili restano le stesse.
+11522	[km]	ការចូលរួមក្នុងចំណាត់ថ្នាក់គឺស្រេចចិត្ត។ ទោះចូលរួមឬអត់ ក៏អាចលេងរបៀបដដែលបាន។
+11522	[ko]	랭킹 참가는 자유입니다. 참가 여부와 관계없이 같은 모드를 즐길 수 있습니다.
+11522	[lo]	ການເຂົ້າຮ່ວມອັນດັບແມ່ນຕາມຄວາມສະໝັກໃຈ. ບໍ່ວ່າຈະເຂົ້າຮ່ວມຫຼືບໍ່ ກໍຫຼິ້ນໂໝດເກມໄດ້ຄືກັນ.
+11522	[ms]	Penyertaan dalam Kedudukan adalah pilihan. Mod permainan yang tersedia tetap sama.
+11522	[my]	အဆင့်ဇယားတွင် ပါဝင်ရန် မလိုအပ်ပါ။ ပါဝင်သည်ဖြစ်စေ၊ မပါဝင်သည်ဖြစ်စေ ကစားနိုင်သောမုဒ်များ မပြောင်းလဲပါ။
+11522	[pl]	Udział w rankingu jest dobrowolny. Dostępne tryby gry pozostają takie same.
+11522	[pt-BR]	Participar do Ranking é opcional. Os modos de jogo disponíveis permanecem os mesmos.
+11522	[ro]	Participarea la clasament este opțională. Modurile de joc disponibile rămân aceleași.
+11522	[ru]	Участие в рейтинге добровольное. Доступные режимы игры не меняются.
+11522	[sw]	Kushiriki kwenye Viwango ni hiari. Hali zilezile za mchezo zinapatikana hata usiposhiriki.
+11522	[ta]	தரவரிசையில் பங்கேற்பது விருப்பத்திற்குரியது. பங்கேற்காவிட்டாலும் அதே விளையாட்டு முறைகள் கிடைக்கும்.
+11522	[th]	การเข้าร่วมจัดอันดับเป็นทางเลือก ไม่เข้าร่วมก็ยังเล่นโหมดเดิมได้ทั้งหมด
+11522	[tr]	Sıralamaya katılmak isteğe bağlıdır. Katılmasanız da aynı oyun modlarını oynayabilirsiniz.
+11522	[uk]	Участь у рейтингу добровільна. Доступні режими гри залишаються незмінними.
+11522	[vi]	Tham gia bảng xếp hạng là tùy chọn. Các chế độ chơi vẫn giữ nguyên dù có tham gia hay không.
+11522	[zh-Hans]	可自由选择是否参加排行榜。不参加也不会影响可游玩的模式。
+11522	[zh-Hant]	可自由選擇是否參加排行榜。不參加也不會影響可遊玩的模式。
+11523	[ar]	عند المشاركة، يُعرض اسمك الرمزي وسجلاتك علنًا، مثل أفضل مسافة في كل خريطة.
+11523	[bn]	অংশ নিলে কোডনেম ও রেকর্ড (যেমন প্রতি ম্যাপের সর্বোচ্চ দূরত্ব) সবার কাছে প্রকাশ করা হবে।
+11523	[cs]	Při účasti se zveřejní tvé kódové jméno a záznamy (například nejlepší vzdálenost na každé mapě).
+11523	[de]	Bei Teilnahme werden dein Codename und deine Rekorde (z. B. die Bestdistanz pro Gebiet) veröffentlicht.
+11523	[en]	Joining makes your code name and records (such as best distance per map) public.
+11523	[es]	Si participas, tu nombre en clave y tus récords (como la mejor distancia por mapa) serán públicos.
+11523	[fa]	با شرکت در رتبه‌بندی، نام رمز و رکوردهای شما (مانند بیشترین مسافت هر نقشه) عمومی می‌شوند.
+11523	[fil]	Kapag sumali, makikita ng publiko ang iyong code name at mga rekord (gaya ng pinakamalayong distansya sa bawat mapa).
+11523	[fr]	Si vous participez, votre nom de code et vos records (comme la meilleure distance par zone) seront publics.
+11523	[hi]	शामिल होने पर आपका कोडनेम और रिकॉर्ड (जैसे हर मैप की अधिकतम दूरी) सार्वजनिक हो जाएँगे।
+11523	[id]	Jika ikut, nama samaran dan rekormu (seperti jarak terjauh tiap peta) akan ditampilkan kepada publik.
+11523	[it]	Se partecipi, il tuo nome in codice e i tuoi record (come la distanza massima per mappa) saranno pubblici.
+11523	[km]	ពេលចូលរួម ឈ្មោះកូដ និងកំណត់ត្រារបស់អ្នក (ដូចជាចម្ងាយឆ្ងាយបំផុតតាមផែនទី) នឹងត្រូវបង្ហាញជាសាធារណៈ។
+11523	[ko]	참가하면 코드네임과 기록(맵별 최고 도달 거리 등)이 공개됩니다.
+11523	[lo]	ເມື່ອເຂົ້າຮ່ວມ ຊື່ລະຫັດ ແລະສະຖິຕິ (ເຊັ່ນ ໄລຍະທາງໄກສຸດຂອງແຕ່ລະແຜນທີ່) ຈະຖືກເຜີຍແຜ່ຕໍ່ສາທາລະນະ.
+11523	[ms]	Jika menyertai Kedudukan, nama kod dan rekod anda (seperti jarak terbaik setiap peta) akan dipaparkan kepada umum.
+11523	[my]	ပါဝင်ပါက ကုဒ်အမည်နှင့် မှတ်တမ်းများ (မြေပုံအလိုက် အဝေးဆုံးရောက်ရှိသည့် အကွာအဝေး စသည်) ကို အများမြင်နိုင်ပါမည်။
+11523	[pl]	Po dołączeniu twój pseudonim i rekordy (np. najlepszy dystans na każdej mapie) będą publiczne.
+11523	[pt-BR]	Ao participar, seu codinome e seus recordes (como a maior distância em cada mapa) se tornam públicos.
+11523	[ro]	Dacă participi, numele tău de cod și recordurile tale (precum distanța maximă pe fiecare hartă) devin publice.
+11523	[ru]	При участии ваше кодовое имя и рекорды (например, максимальная дистанция на каждой карте местности) станут общедоступными.
+11523	[sw]	Ukishiriki, jina lako la msimbo na rekodi zako (kama umbali bora kwa kila ramani) zitaonekana hadharani.
+11523	[ta]	பங்கேற்றால் உங்கள் குறியீட்டுப் பெயரும் சாதனைப் பதிவுகளும் (ஒவ்வொரு வரைபடத்திலும் அதிகபட்ச தூரம் போன்றவை) பொதுவில் காட்டப்படும்.
+11523	[th]	เมื่อเข้าร่วม โค้ดเนมและสถิติของคุณ (เช่น ระยะทางไกลที่สุดของแต่ละแผนที่) จะถูกเปิดเผยต่อสาธารณะ
+11523	[tr]	Katılırsanız kod adınız ve rekorlarınız (örneğin her haritadaki en uzun mesafeniz) herkese açık olur.
+11523	[uk]	Якщо ви берете участь, ваше кодове ім'я та рекорди (наприклад, найбільша дистанція на кожній мапі) стануть загальнодоступними.
+11523	[vi]	Khi tham gia, biệt danh và kỷ lục của bạn (như quãng đường xa nhất trên mỗi bản đồ) sẽ được công khai.
+11523	[zh-Hans]	参加后，代号和记录（如各地图的最远到达距离）将被公开。
+11523	[zh-Hant]	參加後，代號和紀錄（如各地圖的最遠到達距離）將被公開。
+11524	[ar]	اطّلع على سجلك هنا.
+11524	[bn]	এখানে নিজের রেকর্ড দেখো।
+11524	[cs]	Zde najdeš své statistiky.
+11524	[de]	Hier kannst du deine Bilanz einsehen.
+11524	[en]	View your Records here.
+11524	[es]	Consulta aquí tu historial.
+11524	[fa]	کارنامهٔ خود را اینجا ببینید.
+11524	[fil]	Tingnan dito ang iyong rekord.
+11524	[fr]	Consultez votre palmarès ici.
+11524	[hi]	यहाँ अपने रिकॉर्ड देखें।
+11524	[id]	Lihat rekormu di sini.
+11524	[it]	Consulta qui le tue statistiche.
+11524	[km]	មើលលទ្ធផលរបស់អ្នកនៅទីនេះ។
+11524	[ko]	여기서 전적을 확인할 수 있습니다.
+11524	[lo]	ເບິ່ງຜົນງານຂອງທ່ານໄດ້ທີ່ນີ້.
+11524	[ms]	Lihat rekod anda di sini.
+11524	[my]	ဤနေရာတွင် မိမိ၏မှတ်တမ်းကို ကြည့်နိုင်ပါသည်။
+11524	[pl]	Tutaj możesz sprawdzić swoje statystyki.
+11524	[pt-BR]	Confira seu histórico aqui.
+11524	[ro]	Consultă statisticile tale aici.
+11524	[ru]	Здесь можно посмотреть вашу статистику.
+11524	[sw]	Tazama rekodi zako hapa.
+11524	[ta]	இங்கே உங்கள் சாதனைகளைப் பார்க்கலாம்.
+11524	[th]	ดูผลงานของคุณได้ที่นี่
+11524	[tr]	İstatistiklerinizi burada görebilirsiniz.
+11524	[uk]	Тут можна переглянути вашу статистику.
+11524	[vi]	Xem thành tích của bạn tại đây.
+11524	[zh-Hans]	可在此查看战绩。
+11524	[zh-Hant]	可在此查看戰績。
+11525	[ar]	أكمل التحديات لكسب الشارات وMILE. يمكنك عرض 3 شارات كحد أقصى.
+11525	[bn]	চ্যালেঞ্জ পূরণ করে ব্যাজ ও MILE অর্জন করো। সর্বোচ্চ 3টি ব্যাজ প্রদর্শন করা যায়।
+11525	[cs]	Plň výzvy a získávej odznaky a MILE. Vystavit můžeš až 3 odznaky.
+11525	[de]	Schließe Herausforderungen ab, um Abzeichen und MILE zu erhalten. Zeige bis zu 3 Abzeichen.
+11525	[en]	Complete challenges to earn badges and MILE. Display up to 3 badges.
+11525	[es]	Completa desafíos para conseguir insignias y MILE. Puedes mostrar hasta 3 insignias.
+11525	[fa]	با تکمیل چالش‌ها، نشان و MILE بگیرید. حداکثر 3 نشان قابل نمایش است.
+11525	[fil]	Kumpletuhin ang mga hamon para makakuha ng badge at MILE. Hanggang 3 badge ang maaaring ipakita.
+11525	[fr]	Relevez des défis pour gagner des badges et des MILE. Vous pouvez afficher jusqu’à 3 badges.
+11525	[hi]	चुनौतियाँ पूरी करके बैज और MILE पाएँ। अधिकतम 3 बैज प्रदर्शित कर सकते हैं।
+11525	[id]	Selesaikan tantangan untuk mendapatkan lencana dan MILE. Tampilkan hingga 3 lencana.
+11525	[it]	Completa le sfide per ottenere medaglie e MILE. Puoi esporre fino a 3 medaglie.
+11525	[km]	បំពេញបេសកកម្មប្រកួតប្រជែង ដើម្បីទទួលបានផ្លាកសញ្ញា និង MILE។ អាចបង្ហាញផ្លាកសញ្ញាបានរហូតដល់ 3។
+11525	[ko]	챌린지를 달성하면 배지와 MILE을 획득합니다. 배지는 최대 3개까지 장식할 수 있습니다.
+11525	[lo]	ສຳເລັດການທ້າທາຍເພື່ອຮັບຫຼຽນກາ ແລະ MILE. ສະແດງຫຼຽນກາໄດ້ສູງສຸດ 3 ອັນ.
+11525	[ms]	Selesaikan cabaran untuk memperoleh lencana dan MILE. Paparkan sehingga 3 lencana.
+11525	[my]	စိန်ခေါ်မှုများ ပြီးမြောက်လျှင် တံဆိပ်နှင့် MILE ရရှိပါမည်။ တံဆိပ် 3 ခုအထိ ပြသနိုင်ပါသည်။
+11525	[pl]	Ukończ wyzwania, aby zdobyć odznaki i MILE. Możesz wyświetlić do 3 odznak.
+11525	[pt-BR]	Complete desafios para ganhar emblemas e MILE. Você pode exibir até 3 emblemas.
+11525	[ro]	Finalizează provocările pentru a obține insigne și MILE. Poți afișa până la 3 insigne.
+11525	[ru]	Выполняйте испытания, чтобы получать значки и MILE. Можно отображать до 3 значков.
+11525	[sw]	Kamilisha changamoto ili kupata beji na MILE. Unaweza kuonyesha hadi beji 3.
+11525	[ta]	சவால்களை முடித்து பதக்கங்களையும் MILE-ஐயும் பெறலாம். அதிகபட்சம் 3 பதக்கங்களைக் காட்சிப்படுத்தலாம்.
+11525	[th]	ทำภารกิจท้าทายให้สำเร็จเพื่อรับเหรียญตราและ MILE สามารถแสดงเหรียญตราได้สูงสุด 3 เหรียญ
+11525	[tr]	Mücadeleleri tamamlayarak rozet ve MILE kazanın. En fazla 3 rozet sergileyebilirsiniz.
+11525	[uk]	Виконуйте випробування, щоб отримувати значки та MILE. Можна показувати до 3 значків.
+11525	[vi]	Hoàn thành thử thách để nhận huy hiệu và MILE. Có thể trưng bày tối đa 3 huy hiệu.
+11525	[zh-Hans]	完成挑战可获得徽章和 MILE。最多可展示3枚徽章。
+11525	[zh-Hant]	完成挑戰可獲得徽章和 MILE。最多可展示3枚徽章。
+11526	[ar]	WORLD EFFECT: تُجمع قيم Lv لبطاقات العالم لدى الجميع لتقوية الأعداء لدى جميع اللاعبين وزيادة مكافآت هزيمتهم. اضغط للتفاصيل.
+11526	[bn]	WORLD EFFECT: সবার বিশ্ব কার্ডের Lv যোগ করে সব খেলোয়াড়ের শত্রুদের শক্তিশালী করা হয় এবং শত্রু হারানোর পুরস্কার বাড়ে। বিস্তারিত দেখতে ট্যাপ করো।
+11526	[cs]	WORLD EFFECT: Lv karet světa všech hráčů se sčítají. Nepřátelé jsou pro všechny silnější a dávají větší odměny. Klepni pro podrobnosti.
+11526	[de]	WORLD EFFECT: Die Lv aller Weltkarten werden addiert. Gegner werden für alle Spieler stärker und bringen höhere Belohnungen. Tippe für Details.
+11526	[en]	WORLD EFFECT: Everyone's World Card Lv are combined, strengthening enemies for all players and increasing defeat rewards. Tap for details.
+11526	[es]	WORLD EFFECT: Se suman los Lv de las cartas del mundo de todos. Los enemigos de todos los jugadores se fortalecen y dan más recompensas. Toca para ver detalles.
+11526	[fa]	WORLD EFFECT: Lv کارت‌های جهان همهٔ بازیکنان جمع می‌شود. دشمنان برای همه قوی‌تر می‌شوند و پاداش شکست آن‌ها افزایش می‌یابد. برای جزئیات لمس کنید.
+11526	[fil]	WORLD EFFECT: Pinagsasama ang Lv ng World Card ng lahat. Lumalakas ang mga kalaban para sa lahat at tumataas ang gantimpala sa pagtalo sa kanila. I-tap para sa detalye.
+11526	[fr]	WORLD EFFECT : Les Lv des cartes du monde de tous les joueurs se cumulent. Les ennemis sont plus forts pour tous et rapportent plus de récompenses. Touchez pour les détails.
+11526	[hi]	WORLD EFFECT: सभी के विश्व कार्ड के Lv जुड़ते हैं। सभी खिलाड़ियों के दुश्मन मज़बूत होते हैं और उन्हें हराने का इनाम बढ़ता है। जानकारी के लिए टैप करें।
+11526	[id]	WORLD EFFECT: Lv kartu dunia semua pemain dijumlahkan. Musuh menjadi lebih kuat bagi semua pemain dan hadiah mengalahkannya meningkat. Ketuk untuk detail.
+11526	[it]	WORLD EFFECT: I Lv delle carte del mondo di tutti si sommano. I nemici diventano più forti per tutti e le ricompense per sconfiggerli aumentano. Tocca per i dettagli.
+11526	[km]	WORLD EFFECT៖ Lv នៃកាតពិភពលោករបស់អ្នកលេងទាំងអស់ត្រូវបានបូក។ សត្រូវរបស់អ្នកលេងទាំងអស់កាន់តែខ្លាំង ហើយរង្វាន់ពីការកម្ចាត់សត្រូវក៏កើនឡើង។ ចុចដើម្បីមើលព័ត៌មានលម្អិត។
+11526	[ko]	WORLD EFFECT: 모든 플레이어의 세계 카드 Lv를 합산해 모두의 적이 강해지고 처치 보상도 증가합니다. 탭하면 상세 정보를 확인할 수 있습니다.
+11526	[lo]	WORLD EFFECT: ລວມ Lv ຂອງກາດໂລກຈາກຜູ້ຫຼິ້ນທຸກຄົນ. ສັດຕູຂອງທຸກຄົນແຂງແກ່ງຂຶ້ນ ແລະລາງວັນຈາກການລົ້ມສັດຕູກໍເພີ່ມຂຶ້ນ. ແຕະເພື່ອເບິ່ງລາຍລະອຽດ.
+11526	[ms]	WORLD EFFECT: Lv kad dunia semua pemain dijumlahkan. Musuh menjadi lebih kuat untuk semua pemain dan ganjaran menewaskannya meningkat. Ketik untuk butiran.
+11526	[my]	WORLD EFFECT: ကစားသူအားလုံး၏ ကမ္ဘာကတ် Lv ကို ပေါင်း၍ အားလုံးအတွက် ရန်သူများ ပိုအားကောင်းလာပြီး အနိုင်ယူသည့်ဆုလည်း တိုးလာပါသည်။ အသေးစိတ်အတွက် နှိပ်ပါ။
+11526	[pl]	WORLD EFFECT: Lv kart świata wszystkich graczy sumują się. Wrogowie stają się silniejsi dla wszystkich, a nagrody za ich pokonanie rosną. Dotknij, aby zobaczyć szczegóły.
+11526	[pt-BR]	WORLD EFFECT: Os Lv das cartas do mundo de todos são somados. Os inimigos ficam mais fortes para todos e concedem mais recompensas ao serem derrotados. Toque para ver detalhes.
+11526	[ro]	WORLD EFFECT: Lv cărților lumii de la toți jucătorii se adună. Inamicii devin mai puternici pentru toți, iar recompensele pentru învingerea lor cresc. Atinge pentru detalii.
+11526	[ru]	WORLD EFFECT: Lv карт мира всех игроков суммируются. Враги становятся сильнее для всех, а награды за их победу над ними увеличиваются. Нажмите для подробностей.
+11526	[sw]	WORLD EFFECT: Lv za kadi za dunia za wachezaji wote hujumlishwa. Maadui huwa na nguvu zaidi kwa wote na zawadi za kuwashinda huongezeka. Gusa kuona maelezo.
+11526	[ta]	WORLD EFFECT: அனைவரின் உலக அட்டைகளின் Lv கூட்டப்படும். அனைவருக்கும் எதிரிகள் வலுவடைவதுடன், அவர்களை வீழ்த்தும் வெகுமதிகளும் அதிகரிக்கும். விவரங்களுக்குத் தட்டு.
+11526	[th]	WORLD EFFECT: รวม Lv การ์ดโลกของทุกคน ทำให้ศัตรูของทุกคนแข็งแกร่งขึ้นและรางวัลจากการกำจัดศัตรูเพิ่มขึ้น แตะเพื่อดูรายละเอียด
+11526	[tr]	WORLD EFFECT: Herkesin dünya kartlarının Lv değerleri toplanır. Düşmanlar herkes için güçlenir ve onları yenme ödülleri artar. Ayrıntılar için dokunun.
+11526	[uk]	WORLD EFFECT: Lv карт світу всіх гравців підсумовуються. Вороги стають сильнішими для всіх, а нагороди за перемогу над ними зростають. Торкніться для деталей.
+11526	[vi]	WORLD EFFECT: Cộng Lv thẻ thế giới của mọi người. Kẻ địch của tất cả người chơi mạnh hơn và phần thưởng khi hạ địch cũng tăng. Chạm để xem chi tiết.
+11526	[zh-Hans]	WORLD EFFECT：合计所有玩家的世界卡牌Lv，强化所有玩家的敌人，并提高击败敌人的奖励。点击查看详情。
+11526	[zh-Hant]	WORLD EFFECT：合計所有玩家的世界卡牌Lv，強化所有玩家的敵人，並提高擊敗敵人的獎勵。點擊查看詳細資訊。
+11527	[ar]	تظهر الآن إرشادات قصيرة عند فتح كل شاشة لأول مرة. اختر «عرض الإرشادات مجددًا» في الإعدادات لعرضها مرة أخرى.
+11527	[bn]	এখন প্রতিটি স্ক্রিন প্রথমবার খুললে ছোট গাইড দেখানো হবে। আবার দেখতে সেটিংস থেকে “গাইড আবার দেখো” বেছে নাও।
+11527	[cs]	Při prvním otevření každé obrazovky se nyní zobrazí krátký průvodce. V Nastavení je můžeš zobrazit znovu pomocí tlačítka „Zobrazit průvodce znovu“.
+11527	[de]	Beim ersten Öffnen jedes Bildschirms erscheinen jetzt kurze Hilfen. Unter „Hilfen erneut anzeigen“ in den Einstellungen kannst du sie erneut aufrufen.
+11527	[en]	Short guides now appear when you first open each screen. Select “Show Guides Again” in Settings to see them again.
+11527	[es]	Ahora se muestran guías breves al abrir cada pantalla por primera vez. Puedes volver a verlas desde «Volver a ver guías» en Ajustes.
+11527	[fa]	اکنون هنگام باز کردن هر صفحه برای اولین بار، راهنمای کوتاهی نمایش داده می‌شود. برای مشاهدهٔ مجدد، «نمایش دوبارهٔ راهنماها» را در تنظیمات انتخاب کنید.
+11527	[fil]	May maiikling gabay na ngayon sa unang pagbukas ng bawat screen. Piliin ang “Ipakita Ulit ang mga Gabay” sa Setting para makita ulit ang mga ito.
+11527	[fr]	De courts guides apparaissent désormais à la première ouverture de chaque écran. Sélectionnez « Revoir les guides » dans les Options pour les afficher à nouveau.
+11527	[hi]	अब हर स्क्रीन पहली बार खोलने पर छोटा गाइड दिखेगा। दोबारा देखने के लिए सेटिंग्स में “गाइड फिर से देखें” चुनें।
+11527	[id]	Panduan singkat kini muncul saat setiap layar pertama kali dibuka. Pilih “Tampilkan Ulang Panduan” di Pengaturan untuk melihatnya lagi.
+11527	[it]	Ora vengono mostrate brevi guide alla prima apertura di ogni schermata. Seleziona «Mostra di nuovo le guide» nelle Opzioni per rivederle.
+11527	[km]	ឥឡូវនេះ ការណែនាំខ្លីៗនឹងបង្ហាញនៅពេលបើកអេក្រង់នីមួយៗជាលើកដំបូង។ ជ្រើស «បង្ហាញការណែនាំម្តងទៀត» ក្នុងការកំណត់ ដើម្បីមើលម្តងទៀត។
+11527	[ko]	각 화면을 처음 열 때 짧은 가이드가 표시됩니다. 설정의 「가이드 다시 보기」에서 다시 표시할 수 있습니다.
+11527	[lo]	ຕອນນີ້ຈະສະແດງຄູ່ມືສັ້ນໆເມື່ອເປີດແຕ່ລະໜ້າຈໍຄັ້ງທຳອິດ. ເລືອກ «ເບິ່ງຄູ່ມືອີກຄັ້ງ» ໃນເມນູຕັ້ງຄ່າເພື່ອສະແດງຄູ່ມືອີກຄັ້ງ.
+11527	[ms]	Panduan ringkas kini dipaparkan apabila setiap skrin dibuka buat kali pertama. Pilih “Lihat Semula Panduan” dalam Tetapan untuk melihatnya lagi.
+11527	[my]	မျက်နှာပြင်တစ်ခုစီကို ပထမဆုံးဖွင့်သည့်အခါ လမ်းညွှန်အတို ပြသပေးပါသည်။ ဆက်တင်ရှိ «လမ်းညွှန်ပြန်ကြည့်ရန်» မှ ပြန်ကြည့်နိုင်ပါသည်။
+11527	[pl]	Przy pierwszym otwarciu każdego ekranu pojawia się teraz krótki poradnik. Wybierz „Pokaż poradniki ponownie” w Ustawieniach, aby zobaczyć je jeszcze raz.
+11527	[pt-BR]	Agora, guias rápidos aparecem ao abrir cada tela pela primeira vez. Selecione “Rever guias” em Ajustes para exibi-los novamente.
+11527	[ro]	Acum apar ghiduri scurte la prima deschidere a fiecărui ecran. Selectează „Revezi ghidurile” din Setări pentru a le afișa din nou.
+11527	[ru]	Теперь при первом открытии каждого экрана появляются короткие подсказки. Чтобы увидеть их снова, выберите «Показать подсказки снова» в Настройках.
+11527	[sw]	Miongozo mifupi sasa huonekana unapofungua kila skrini kwa mara ya kwanza. Chagua “Onyesha Miongozo Tena” kwenye Mipangilio ili kuiona tena.
+11527	[ta]	ஒவ்வொரு திரையையும் முதன்முறையாகத் திறக்கும்போது இப்போது குறுகிய வழிகாட்டிகள் காட்டப்படும். அமைப்புகளில் «வழிகாட்டிகளை மீண்டும் பார்» என்பதைத் தேர்ந்தெடுத்து மீண்டும் பார்க்கலாம்.
+11527	[th]	เพิ่มคู่มือสั้น ๆ เมื่อเปิดแต่ละหน้าจอเป็นครั้งแรก สามารถเลือก “ดูคู่มืออีกครั้ง” ในเมนูตั้งค่าเพื่อแสดงคู่มืออีกครั้ง
+11527	[tr]	Artık her ekran ilk açıldığında kısa bir rehber gösteriliyor. Tekrar görmek için Ayarlar'dan “Rehberleri Tekrar Göster” seçeneğini kullanın.
+11527	[uk]	Тепер під час першого відкриття кожного екрана з'являються короткі підказки. Щоб переглянути їх знову, виберіть «Показати підказки знову» в Налаштуваннях.
+11527	[vi]	Hướng dẫn ngắn sẽ xuất hiện khi mở mỗi màn hình lần đầu. Chọn “Xem lại hướng dẫn” trong Cài đặt để hiển thị lại.
+11527	[zh-Hans]	首次打开各个画面时，将显示简短指引。可通过设置中的“再次查看指引”重新显示。
+11527	[zh-Hant]	首次開啟各個畫面時，將顯示簡短指引。可透過設定中的「再次查看指引」重新顯示。

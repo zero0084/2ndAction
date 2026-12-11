@@ -21,6 +21,39 @@ public class NetDebugUI : MonoBehaviour
     public static void OpenPanel() { if (!(instance != null && instance.BannerVisible)) PanelOpen = true; LanSecurity.Prewarm(); } // 2026-10-19: LOCAL の暗号化の証明書を先に作る
     public static void ClosePanel() { PanelOpen = false; }
 
+    // 2026-12-11 各画面の初回ガイド(ScreenGuide): 今の段(最初 / モード / 部屋を作る・参加)と、光らせるボタン(画面の GUI 座標、描いたフレームだけ有効)
+    //  0 = LOCAL/ONLINE のボタン / 1 = CO-OP / 2 = VERSUS / 3 = 部屋を作る・参加する
+    static readonly Rect[] guideRects = new Rect[4];
+    static readonly int[] guideFrames = { -100, -100, -100, -100 };
+    static void NoteGuideRect(int i, Rect r)
+    {
+        if (Event.current == null || Event.current.type != EventType.Repaint) return;
+        guideRects[i] = ScreenGuide.Union(guideRects[i], ScreenGuide.ToScreen(r)); guideFrames[i] = Time.frameCount;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        ScreenGuide.DebugLogToScreen("multi" + i, r);
+#endif
+    }
+    static void ClearGuideRect(int i) { if (Event.current != null && Event.current.type == EventType.Repaint) guideRects[i] = Rect.zero; }
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    public static Rect DebugPanelScreen;
+#endif
+    public static Rect GuideRect(int i) => i >= 0 && i < guideRects.Length && Time.frameCount - guideFrames[i] <= 3 ? guideRects[i] : Rect.zero;
+    public static bool BannerShown => instance != null && instance.BannerVisible;
+    public static ScreenGuide.Id GuideScreen
+    {
+        get
+        {
+            if (instance == null || !PanelOpen || instance.BannerVisible) return ScreenGuide.Id.None;
+            switch (instance.screen)
+            {
+                case MultiScreen.Top: return ScreenGuide.Id.MultiTop;
+                case MultiScreen.Mode: return instance.online && OnlineServices.Status != OnlineServices.State.Ready ? ScreenGuide.Id.None : ScreenGuide.Id.MultiMode;
+                case MultiScreen.Choose: return ScreenGuide.Id.MultiRoom;
+            }
+            return ScreenGuide.Id.None;
+        }
+    }
+
     string hostIpInput = "";
     string portInput = "";
     List<string> localIps = new List<string>();
@@ -187,6 +220,9 @@ public class NetDebugUI : MonoBehaviour
 
         float pw = Mathf.Min(640f, w - 32f), ph = Mathf.Min(700f, h - 32f);
         Rect panel = new Rect((w - pw) * 0.5f, (h - ph) * 0.5f, pw, ph);
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        if (Event.current.type == EventType.Repaint) { float sc = GUI.matrix.m00; DebugPanelScreen = new Rect(panel.x * sc, panel.y * sc, panel.width * sc, panel.height * sc); } // 確認用(ガイドの枠が窓の中か)
+#endif
         // 後ろのホーム画面(ロゴ/CONTINUE)が透けて文字が読みにくいので、画面を暗くしてパネルの裏を濃い色で塗る
         Color keep = GUI.color;
         GUI.color = new Color(0f, 0f, 0f, 0.55f);
@@ -236,6 +272,9 @@ public class NetDebugUI : MonoBehaviour
             GUI.DrawTexture(new Rect(area.xMax + 8f, by, 5f, barH), Texture2D.whiteTexture);
             GUI.color = kc;
         }
+        // 2026-12-11 各画面の初回ガイド: 右上の「?」でこの段のガイドをもう一度(最初 / モード / 部屋を作る・参加の段だけ)
+        var gid = GuideScreen;
+        if (gid != ScreenGuide.Id.None && GuideHelpButton.Draw(new Rect(panel.xMax - 34f - 52f, panel.y + 24f, 52f, 46f), 26f)) ScreenGuide.Replay(gid);
         ConsumePointer(panel);
     }
 
@@ -272,14 +311,17 @@ public class NetDebugUI : MonoBehaviour
     {
         TitleWithIcon("MULTIPLAYER");
         GUILayout.Space(10f);
+        ClearGuideRect(0);
         // 2026-12-11 初回アップデート: iOS は LOCAL PLAY を一時的に出さない(ローカルネットワークの権限とマルチキャストの承認が無い。Docs/Update1_2026-12-11/iOS_LocalPlay.md)
         if (PlatformCaps.SupportsLocalPlay)
         {
             if (PadNav.LayoutButton(GUILayout.Button("LOCAL PLAY", buttonStyle, GUILayout.Height(70f)))) { online = false; Go(MultiScreen.Mode); }
+            NoteGuideRect(0, GUILayoutUtility.GetLastRect());
             GUILayout.Label(L("同じWi-Fi、またはスマホのテザリングにつないだ端末どうしで遊びます(最大" + NetSession.MaxPlayers + "人)。"), smallStyle);
             GUILayout.Space(10f);
         }
         if (PadNav.LayoutButton(GUILayout.Button("ONLINE PLAY", buttonStyle, GUILayout.Height(70f)))) StartOnline();
+        NoteGuideRect(0, GUILayoutUtility.GetLastRect());
         GUILayout.Label(L("インターネットで、離れた場所の人と遊びます(最大" + NetSession.MaxPlayers + "人)。"), smallStyle);
         GUILayout.FlexibleSpace();
         // 2026-10-22: IP を直接入れる画面は開発版だけ(製品版では入口ごと出さない。以前は製品版にも出ていた)
@@ -332,10 +374,12 @@ public class NetDebugUI : MonoBehaviour
         GUILayout.Label(L("モードを選んでください"), labelStyle);
         GUILayout.Space(8f);
         if (PadNav.LayoutButton(GUILayout.Button("CO-OP", buttonStyle, GUILayout.Height(64f)))) { NetRunLauncher.SelectedMode = MultiplayerGameMode.Coop; Go(MultiScreen.Choose); }
+        ClearGuideRect(1); NoteGuideRect(1, GUILayoutUtility.GetLastRect());
         GUILayout.Label(L(Loc.Reviewed(LocPendingReview.CoopRuleDesc, LocPendingReview.CoopRuleDescOld)), smallStyle); // 2026-11-05: 長押しで FRONT から HP
         if (Loc.Ready(SupportDeparturePanel.MileShareNote)) GUILayout.Label(L(SupportDeparturePanel.MileShareNote), smallStyle); // 2026-10-15: 協力は獲得 MILE を参加人数で分配(レビュー後に各言語)
         GUILayout.Space(8f);
         if (PadNav.LayoutButton(GUILayout.Button("VERSUS", buttonStyle, GUILayout.Height(64f)))) { NetRunLauncher.SelectedMode = MultiplayerGameMode.Versus; Go(MultiScreen.Choose); }
+        ClearGuideRect(2); NoteGuideRect(2, GUILayoutUtility.GetLastRect());
         // 2026-12-06: 新しい決まり(死神に捕まったら即脱落・残り1人で WIN・生き残り優先の順位)。訳が入るまでは前の文
         GUILayout.Label(L(Loc.Reviewed(LocPendingReview.VersusRuleDesc2, Loc.Reviewed(LocPendingReview.VersusRuleDesc, LocPendingReview.VersusRuleDescOld))), smallStyle); // 2026-11-05: 死神の乱入時間と MILE ボーナス
         string takeHome = LocPendingReview.Pend(LocPendingReview.VersusTakeHomeNote2) ?? LocPendingReview.Pend(LocPendingReview.VersusTakeHomeNote);
@@ -357,9 +401,11 @@ public class NetDebugUI : MonoBehaviour
         GUI.enabled = !busy;
         // 2026-11-24(マスター依頼): ボタンの文言を動作に合わせる(CREATE GAME → 部屋を作成 / FIND GAME → 部屋に参加)。訳は LocRoomUi(エステルの確認の前は前の文)
         if (PadNav.LayoutButton(GUILayout.Button(L(LocRoomUi.T(LocRoomUi.CreateRoom)), buttonStyle, GUILayout.Height(70f)))) { if (online) CreateOnlineGame(); else CreateGame(); }
+        ClearGuideRect(3); NoteGuideRect(3, GUILayoutUtility.GetLastRect());
         GUILayout.Label(L(LocRoomUi.T(online ? LocRoomUi.CreateDescOnline : LocRoomUi.CreateDescLocal)), smallStyle);
         GUILayout.Space(10f);
         if (PadNav.LayoutButton(GUILayout.Button(L(LocRoomUi.T(LocRoomUi.JoinRoom)), buttonStyle, GUILayout.Height(70f)))) Go(online ? MultiScreen.OnlineFind : MultiScreen.Find);
+        NoteGuideRect(3, GUILayoutUtility.GetLastRect());
         GUILayout.Label(L(online ? "オンラインの部屋を探して参加します。" : "近くの部屋を探して参加します(IPの入力は不要)。"), smallStyle);
         GUI.enabled = true;
         if (busy) GUILayout.Label(L("部屋を作っています…"), labelStyle);

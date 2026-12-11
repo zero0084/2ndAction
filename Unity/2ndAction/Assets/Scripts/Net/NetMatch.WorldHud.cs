@@ -42,9 +42,15 @@ public partial class NetMatch
 
     float WorldLineHeight(float k) => WorldVisible && AnyWorld ? 18f * k : 0f;
 
+    // 2026-12-11 各画面の初回ガイド: 行が今出ているか / 画面の GUI 座標の行(ScreenGuide の WORLD EFFECT の吹き出し)
+    static int worldLineFrame = -100;
+    public static Rect GuideWorldLineRect { get; private set; }
+    public static bool WorldLineVisible => Time.frameCount - worldLineFrame <= 3 && GuideWorldLineRect.width > 0f;
+
     void DrawWorldLine(Rect row, float k)
     {
         LastWorldLineRect = row; WorldLinesDrawn++;
+        if (Event.current != null && Event.current.type == EventType.Repaint) { worldLineFrame = Time.frameCount; GuideWorldLineRect = ScreenGuide.ToScreen(row); }
         string text = WorldLineText();
         var st = HudStyle.LabelStyle(Mathf.RoundToInt(11f * k));
         st.fontStyle = FontStyle.Bold;

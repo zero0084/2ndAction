@@ -61,6 +61,10 @@ one keynav        keynav   600 -qaKeyNav "$(W "$OUT/keynav")"
 one portrait      portrait 1200 -qaPortrait "$(W "$OUT/portrait")"
 one result        result   600 -qaResult "$(W "$OUT/result")"
 one retry         retry    600 -qaRetry "$(W "$OUT/retry")"
+# 各画面の初回ガイド(2026-12-11): 初めてだけ出る・スキップ・「?」・背後へ通さない・お知らせと重ならない → 再起動しても出ない(ランキングは模擬)
+mkdir -p "$OUT/lbmock"
+one guide_main    guide    900 -qaGuide "$(W "$OUT/guide_main")" -gdPhase main -lbMock "$(W "$OUT/lbmock")" -lbMockPlayer me -noOpenUrl
+one guide_restart guide    300 -qaGuide "$(W "$OUT/guide_restart")" -gdPhase restart -lbMock "$(W "$OUT/lbmock")" -lbMockPlayer me -noOpenUrl
 # --- 遊び・性能
 one boss          boss     1500 -qaBoss "$(W "$OUT/boss")"
 one halt          halt     1500 -qaHalt "$(W "$OUT/halt")"

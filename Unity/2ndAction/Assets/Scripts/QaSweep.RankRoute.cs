@@ -75,7 +75,14 @@ public partial class QaSweep
             TutorialProgress.MarkEscapeGuideShown();
             SetPrivate(gm, "escapeUnlocked", true);
             PlayerController.QaEscapeHold = true; // 長押しの脱出(本物の入力の経路: TryConfirmEscape("hold") → 着地 → FinishRun)
-            w = 0f; while (!gm.IsGameOver && w < 30f) { yield return null; w += Time.unscaledDeltaTime; }
+            // 2026-12-11: 押した直後に穴へ落ちると、製品は「一度離すまで溜めない」(誤操作の防止)→ 押しっぱなしの試験は溜まらずに走り続けて失敗していた。人と同じく一度離して押し直す
+            var pcE = FindFirstObjectByType<PlayerController>();
+            w = 0f;
+            while (!gm.IsGameOver && w < 30f)
+            {
+                if (pcE != null && pcE.EscapeNeedsRelease) { PlayerController.QaEscapeHold = false; yield return null; yield return null; PlayerController.QaEscapeHold = true; L("[rr] fell while holding: released once and pressed again"); }
+                yield return null; w += Time.unscaledDeltaTime;
+            }
             PlayerController.QaEscapeHold = false;
             stopKeepAlive = true;
             var c = RunLedger.LastResult;
