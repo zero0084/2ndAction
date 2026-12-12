@@ -20,13 +20,13 @@
 | 項目 | 結果 |
 |---|---|
 | Android の事前確認(`build_closedtest.ps1 -Production -Check`、パスワード不要) | **すべて OK**: Unity 6000.6.10f1 とツール / 鍵のファイルと別名 upload / 定義 OMM_ADMOB;OMM_UNITY_IAP;OMM_IAP_TANGLE / レシート検証の鍵 / **versionCode 469 = お知らせ 469** / 空き 311 GB |
-| 製品版のコンパイル(ReleaseCompileCheck.RunAll: Windows・Android(広告/課金入り)・iOS) | **OK**(第6段の初回ガイドの後にも RunAll で windows/android/ios OK、guide/logs/compile_all.log。その後の変更は試験のコードだけ) |
+| 製品版のコンパイル(ReleaseCompileCheck.RunAll: Windows・Android(広告/課金入り)・iOS) | **OK**(第7段の操作ヒントの後に RunAll で windows/android/ios OK、hint/logs/compile_all.log。第6段の後も OK) |
 | ストアのリリースノート | ja/en(Google Play・App Store)に初回ガイドの1行を追加・エステルの確認済み。Google Play ja 407 / en 490 文字(500 まで)。[STORE_TEXT.md](STORE_TEXT.md) |
-| 30 言語 | 新しい 27 文(通報・ブロック等)と、各画面の初回ガイドの 31 文(ID 11497〜11527)は 29 言語の訳を反映済み(どちらもエステルの確認)。訳待ち 0(ReleaseBuildGuard が止めない) |
+| 30 言語 | 新しい 27 文(通報・ブロック等)と、各画面の初回ガイドの 31 文(ID 11497〜11527)、走行中の操作ヒントの 12 文(ID 11528〜11539)は 29 言語の訳を反映済み(どれもエステルの確認)。訳待ち 0(ReleaseBuildGuard が止めない) |
 | 広告 | Android は本番広告(BuildProduction が OMM_ADS_PROD を付ける。前回 468 と同じ)。iOS は Unity Cloud の App Store 用の設定に OMM_ADS_PROD(468 の時と同じ。ログの `[IosAdsVerify] OK: production ads` で確認) |
 | 課金 | Android: 広告なしパス(買い切り)の購入・復元が有効(レシート検証の鍵あり)。iOS: 課金なし(Build 9 と同じ。文言も iOS 用) |
 | 通信の版 | 26(`LanDiscovery.MultiplayerProtocolVersion`)。この更新で通信の中身は変えていない |
-| セーブの互換 | 形式(schema)は変えていない。新しい保存の項目は `Safety.BlockListV1`(ブロックの一覧、設定の扱い=引き継ぎのファイルに入らない)と、初回ガイドの印 `Guide.<画面>` 12 個(進行・Int、1 = 出した・無い = まだ。引き継ぎのファイルに入る)の 13 個だけ(一覧は BUILD_PLAN.md の 3)。468 の保存を 469 が読むのは、既存の項目を読むだけ |
+| セーブの互換 | 形式(schema)は変えていない。新しい保存の項目は `Safety.BlockListV1`(ブロックの一覧、設定の扱い=引き継ぎのファイルに入らない)と、初回ガイドの印 `Guide.<画面>` 12 個(進行・Int、1 = 出した・無い = まだ。引き継ぎのファイルに入る)、操作ヒントの設定 `ControlHintsV1`(設定・Int、無い = 出す)の 14 個だけ(一覧は BUILD_PLAN.md の 3)。468 の保存を 469 が読むのは、既存の項目を読むだけ |
 
 ## 3. 検証の結果(自動試験 / PC の複数クライアント / 実機 を分ける)
 ### 自動試験(PC、Windows の開発版・専用の保存)
@@ -41,6 +41,8 @@
 | お知らせ 469(-qaTitleNotes、en Android / ja iOS の見せ方 / ar) | **PASS** |
 | カード ARCANE LANTERN / RETURN BLADE / SPLIT PACT | 第1〜2段で修正と確認。最終の測り直しは下の PC の表 |
 | 回帰の全試験(第6段の最終、33 件 = 31 + ガイド 2、guide/regress) | **32 件 PASS**、rank_cont は穴に落ちた時の試験の押し方の揺れ → 試験を直して再試験 PASS。halt も PASS |
+| 回帰の全試験(第7段の最終、35 件 = 33 + 操作ヒント 2、hint/regress) | **34 件 PASS**、halt は 468 からある揺れ(natural_cave 83〜84/600)→ halt だけの再試験 PASS |
+| 走行中の操作ヒント(第7段、-qaHint) | **PASS**: 主 68/68 × 3 サイズ(横 1280×720・縦 450×800・1920×1080)、キャラ 14 人の行と実際の技、再起動 5/5 × 2、30 言語 × 3 サイズ(360×640 を含む)× 指/キー/パッド/マウス 360/360、縦の3つの見せ方。詳しくは [hint/REPORT_HINT.md](hint/REPORT_HINT.md) |
 | 各画面の初回ガイド(第6段、-qaGuide) | **PASS**: 主 98/98 × 3 サイズ(1280×720・縦 450×800・1920×1080)、再起動 14/14、30 言語 × 縦横で 780/780 手順が入る・安全な範囲・光る所を隠さない。詳しくは [guide/REPORT_GUIDE.md](guide/REPORT_GUIDE.md) |
 
 ### PC の複数クライアント(LOCAL / ONLINE は UGS development)
@@ -56,6 +58,7 @@
 | 同じフレームの脱落(4 人: P3・P4 を同時 → P2 → P1) | **PASS**: 同時の 2 人は距離の順(P4 105m = 3位、P3 101m = 4位)、P2 はカード選択中の脱落で 2位、P1 は距離が短くても最後の生存で WIN。各自の画面の順位・MILE が HOST の表と一致・例外 0(開発版だけの試験の入口 -netAutoHostOutMany を追加) |
 | 全員が同時に脱落(2 人) | **PASS**: WIN なし(両方 win=False)・距離の順(P2 #1、P1 #2)・「VERSUS RUN OVER (last player out)」。例外 0 |
 | WORLD EFFECT とマルチの画面(VERSUS 3 人・世界カード 3 枚・P3 は 15 秒で脱落) | **PASS**: 横 1280×720(en/ar/ja)・縦 450×800(de/th/my)で WORLD EFFECT の行と詳細、脱落の板、HUD の順位がはみ出し無し。脱落した人の世界カードは「合算の対象外」になり World Lv 17 → 14。例外 0 |
+| 操作ヒントとマルチ(VERSUS 4 人・横 640×360 ×2/縦 360×640/縦 450×800、世界カードあり/なし) | **PASS**: 参加者の表示・WORLD EFFECT の行と重なり 0、WORLD EFFECT の詳細を開いている間は隠れる、脱落後は出ない。例外 0 |
 | WORLD EFFECT の初回の吹き出し(VERSUS 3 人、ja/en/ar) | **PASS**: ラン中に出て、ランを止めない・詳細/8 秒で消える・例外 0 |
 | カード(1.6m / 6m、Lv 1/5/9) | **PASS**: ARCANE LANTERN は 1.6m で命中 12/13/14(カード無し 10)、6m も当たる。RETURN BLADE は 1.6m で 12/14/15。6m は 0 だが、行きの届く距離(約 4.3m)の外のため(仕様どおり・前から同じ)。SPLIT PACT は 13 命中・威力が前と同じ |
 
@@ -69,6 +72,7 @@
 | 本番広告の表示・課金の購入/復元(469) | 未確認(468 と同じ設定・同じコード) |
 | 縦横の実機の見え方(ノッチ・セーフエリア) | 未確認 |
 | 各画面の初回ガイドの実機(タッチ・Android の戻る・ノッチ・実物のパッド・更新後に既存データで 1 回ずつ出る) | 未確認 |
+| 操作ヒントの実機(指のフリック・長押しに干渉しない、端末の大きさ・ノッチ、実物のパッドの名前、更新後に既存データで ON) | 未確認 |
 
 ## 4. 公開の上のリスク
 | リスク | 影響 | 対策 |

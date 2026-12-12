@@ -1,0 +1,60 @@
+11528	[ms]	Paparkan Petunjuk Kawalan
+11529	[ms]	Memaparkan kawalan asas di tepi skrin semasa larian.
+11530	[ms]	Leret ke kiri/kanan
+11531	[ms]	{0} (sekali lagi di udara)
+11532	[ms]	Lompat Berganda
+11533	[ms]	{0} (di udara)
+11534	[ms]	Serangan Junam
+11535	[ms]	Cipta Penghalang
+11536	[ms]	Naikkan Ketinggian
+11537	[ms]	Turunkan Ketinggian
+11538	[ms]	Pulang
+11539	[ms]	Petunjuk kawalan kini dipaparkan semasa larian. Tetapkan “Paparkan Petunjuk Kawalan” kepada OFF dalam Tetapan untuk menyembunyikannya.
+11528	[my]	ထိန်းချုပ်မှုအညွှန်း ပြရန်
+11529	[my]	ပြေးနေစဉ် မျက်နှာပြင်အစွန်းတွင် အခြေခံထိန်းချုပ်နည်းများကို ပြသပါမည်။
+11530	[my]	ဘယ်/ညာ ပွတ်ဆွဲ
+11531	[my]	{0} (လေထဲတွင် ထပ်မံ)
+11532	[my]	နှစ်ဆင့်ခုန်
+11533	[my]	{0} (လေထဲတွင်)
+11534	[my]	ထိုးဆင်းတိုက်ခိုက်
+11535	[my]	မှော်စည်း ဖန်တီး
+11536	[my]	အမြင့်တိုး
+11537	[my]	အမြင့်လျှော့
+11538	[my]	ပြန်လာ
+11539	[my]	ပြေးနေစဉ် ထိန်းချုပ်မှုအညွှန်းများကို ပြသပေးပါသည်။ ဆက်တင်ရှိ «ထိန်းချုပ်မှုအညွှန်း ပြရန်» ကို OFF လုပ်၍ ဖျောက်ထားနိုင်ပါသည်။
+11528	[pl]	Pokaż wskazówki sterowania
+11529	[pl]	Wyświetla podstawowe sterowanie przy krawędzi ekranu podczas biegu.
+11530	[pl]	Przesuń w lewo/prawo
+11531	[pl]	{0} (ponownie w powietrzu)
+11532	[pl]	Podwójny skok
+11533	[pl]	{0} (w powietrzu)
+11534	[pl]	Atak z pikowania
+11535	[pl]	Stwórz barierę
+11536	[pl]	Zwiększ wysokość
+11537	[pl]	Zmniejsz wysokość
+11538	[pl]	Powrót
+11539	[pl]	Podczas biegu wyświetlane są teraz wskazówki sterowania. Aby je ukryć, ustaw „Pokaż wskazówki sterowania” na OFF w Ustawieniach.
+11528	[pt-BR]	Mostrar dicas de controle
+11529	[pt-BR]	Exibe os controles básicos na borda da tela durante a corrida.
+11530	[pt-BR]	Deslize à esquerda/direita
+11531	[pt-BR]	{0} (de novo no ar)
+11532	[pt-BR]	Pulo duplo
+11533	[pt-BR]	{0} (no ar)
+11534	[pt-BR]	Ataque em mergulho
+11535	[pt-BR]	Criar barreira
+11536	[pt-BR]	Subir
+11537	[pt-BR]	Descer
+11538	[pt-BR]	Voltar
+11539	[pt-BR]	Agora são exibidas dicas de controle durante a corrida. Para ocultá-las, defina “Mostrar dicas de controle” como OFF em Ajustes.
+11528	[ro]	Afișează indicații de control
+11529	[ro]	Afișează comenzile de bază la marginea ecranului în timpul cursei.
+11530	[ro]	Glisează la stânga/dreapta
+11531	[ro]	{0} (din nou în aer)
+11532	[ro]	Salt dublu
+11533	[ro]	{0} (în aer)
+11534	[ro]	Atac în plonjare
+11535	[ro]	Creează barieră
+11536	[ro]	Urcă
+11537	[ro]	Coboară
+11538	[ro]	Întoarcere
+11539	[ro]	Acum sunt afișate indicații de control în timpul cursei. Setează „Afișează indicații de control” pe OFF în Setări pentru a le ascunde.

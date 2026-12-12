@@ -4613,6 +4613,7 @@ public partial class GameManager : MonoBehaviour
             }
             EndHud();
             DrawEscapeTakeHome(); // 脱出の長押しの間: 今回の持ち帰り/帰還後の所持/ガチャの回数
+            DrawControlHint(); // 2026-12-12: 走行中の操作ヒント(GameManager.ControlHint.cs。表示だけ)
 
             // 開発ビルドではDEBUG TOOLSの中に表示する(リリースビルドのDebug Modeでは従来どおりここに出す)。
             if (DebugMode && !Debug.isDebugBuild) DrawDebugSpeedReadout(SafeLeft() + UiMargin, HudLeftColumnBottom + HudPanelGap + 4f);

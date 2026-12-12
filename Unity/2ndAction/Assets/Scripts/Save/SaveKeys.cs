@@ -132,6 +132,7 @@ public static class SaveKeys
         new Entry("ScreenShakeEnabled", SaveCategory.Settings, SaveType.Int, "画面揺れ"),
         new Entry("ObstacleWarnMode", SaveCategory.Settings, SaveType.Int, "障害物の警告(1 点滅あり / 2 輪郭のみ)"),
         new Entry("GlowIntensity", SaveCategory.Settings, SaveType.Float, "発光演出の強さ 0〜1"),
+        new Entry(GameSettings.ControlHintsKey, SaveCategory.Settings, SaveType.Int, "走行中の操作ヒント 1=出す/0=出さない(2026-12-12、無ければ出す)"),
         new Entry(GameSettings.MaxSpeedKey, SaveCategory.Settings, SaveType.Int, "最高速度 % (60〜120、5刻み。無ければ 100)"),
         new Entry(HudPrefs.ModeKey, SaveCategory.Settings, SaveType.Int, "画面情報の表示 0=標準/1=シンプル/2=非表示/3=カスタム(2026-10-31、無ければ標準)"),
         new Entry(HudPrefs.ItemsKey, SaveCategory.Settings, SaveType.Int, "カスタムで表示する項目(HudPrefs.Item のビット。無ければ全部)"),

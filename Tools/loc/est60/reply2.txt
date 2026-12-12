@@ -1,0 +1,60 @@
+11528	[es]	Mostrar consejos de control
+11529	[es]	Muestra los controles básicos en el borde de la pantalla durante la partida.
+11530	[es]	Desliza a izquierda/derecha
+11531	[es]	{0} (otra vez en el aire)
+11532	[es]	Doble salto
+11533	[es]	{0} (en el aire)
+11534	[es]	Ataque en picado
+11535	[es]	Crear barrera
+11536	[es]	Aumentar altura
+11537	[es]	Reducir altura
+11538	[es]	Volver
+11539	[es]	Ahora se muestran consejos de control durante la partida. Pon «Mostrar consejos de control» en OFF desde Ajustes para ocultarlos.
+11528	[fa]	نمایش نکات کنترل
+11529	[fa]	کنترل‌های اصلی هنگام دویدن در لبهٔ صفحه نمایش داده می‌شوند.
+11530	[fa]	به چپ یا راست بکش
+11531	[fa]	{0} (دوباره در هوا)
+11532	[fa]	پرش دوگانه
+11533	[fa]	{0} (در هوا)
+11534	[fa]	یورش فرودی
+11535	[fa]	ایجاد حصار
+11536	[fa]	افزایش ارتفاع
+11537	[fa]	کاهش ارتفاع
+11538	[fa]	بازگشت
+11539	[fa]	اکنون نکات کنترل هنگام دویدن نمایش داده می‌شوند. برای پنهان کردن آن‌ها، «نمایش نکات کنترل» را در تنظیمات روی OFF قرار دهید.
+11528	[fil]	Ipakita ang mga Tip sa Kontrol
+11529	[fil]	Ipinapakita ang mga pangunahing kontrol sa gilid ng screen habang tumatakbo.
+11530	[fil]	I-flick pakaliwa/pakanan
+11531	[fil]	{0} (ulit sa ere)
+11532	[fil]	Dobleng Talon
+11533	[fil]	{0} (sa ere)
+11534	[fil]	Atakeng Pagsisid
+11535	[fil]	Gumawa ng Harang
+11536	[fil]	Umakyat
+11537	[fil]	Bumaba
+11538	[fil]	Umuwi
+11539	[fil]	Ipinapakita na ang mga tip sa kontrol habang tumatakbo. I-set sa OFF ang “Ipakita ang mga Tip sa Kontrol” sa Setting para itago ang mga ito.
+11528	[fr]	Afficher les rappels de commandes
+11529	[fr]	Affiche les commandes de base au bord de l’écran pendant la partie.
+11530	[fr]	Glisse à gauche/droite
+11531	[fr]	{0} (à nouveau en l’air)
+11532	[fr]	Double saut
+11533	[fr]	{0} (en l’air)
+11534	[fr]	Attaque en piqué
+11535	[fr]	Créer une barrière
+11536	[fr]	Monter
+11537	[fr]	Descendre
+11538	[fr]	Retour
+11539	[fr]	Des rappels de commandes s’affichent désormais en partie. Réglez « Afficher les rappels de commandes » sur OFF dans les Options pour les masquer.
+11528	[hi]	नियंत्रण के टिप्स दिखाएँ
+11529	[hi]	रन के दौरान स्क्रीन के किनारे बुनियादी नियंत्रण दिखाए जाते हैं।
+11530	[hi]	बाएँ/दाएँ फ़्लिक
+11531	[hi]	{0} (हवा में फिर से)
+11532	[hi]	डबल जंप
+11533	[hi]	{0} (हवा में)
+11534	[hi]	गोता लगाकर हमला
+11535	[hi]	जादुई घेरा बनाएँ
+11536	[hi]	ऊँचाई बढ़ाएँ
+11537	[hi]	ऊँचाई घटाएँ
+11538	[hi]	वापसी
+11539	[hi]	अब रन के दौरान नियंत्रण के टिप्स दिखाए जाते हैं। इन्हें छिपाने के लिए सेटिंग्स में “नियंत्रण के टिप्स दिखाएँ” को OFF करें।

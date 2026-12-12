@@ -161,9 +161,11 @@ public class QuickChat : MonoBehaviour
 #endif
 
     // 受け取った文の吹き出し(左下。入力は取らない)
+    public static Rect LastBubbleArea { get; private set; } // 2026-12-12: 出ている吹き出しの範囲(画面の座標)。走行中の操作ヒントが重なったら薄くする
     void OnGUI()
     {
-        if (lines.Count == 0) return;
+        if (lines.Count == 0) { LastBubbleArea = Rect.zero; return; }
+        Rect area = Rect.zero;
         GUI.depth = -1950;
         float ts = UiScalePref.Menu(Mathf.Clamp(Mathf.Min(Screen.width, Screen.height) / 720f, 0.8f, 2.6f));
         Rect safe = StableSafeArea.Rect;
@@ -180,10 +182,12 @@ public class QuickChat : MonoBehaviour
             var r = new Rect(x, y, Mathf.Min(tw, Screen.width * 0.6f), 34f * ts);
             Color keep = GUI.color; GUI.color = new Color(1f, 1f, 1f, a);
             UiBackdrop.Draw(r, 0.8f);
+            area = area.width <= 0f ? r : Rect.MinMaxRect(Mathf.Min(area.xMin, r.xMin), Mathf.Min(area.yMin, r.yMin), Mathf.Max(area.xMax, r.xMax), Mathf.Max(area.yMax, r.yMax));
             GUI.color = keep;
             GUI.Label(new Rect(r.x + 12f * ts, r.y, r.width - 16f * ts, r.height), Loc.Shape(who) + "  " + text, st);
             y -= 40f * ts;
         }
+        LastBubbleArea = area;
     }
 
     // マルチの部屋の画面(NetDebugUI、GUILayout)の文のボタン。3 つずつ 3 段

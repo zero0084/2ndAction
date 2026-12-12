@@ -225,7 +225,7 @@ public partial class NetAutoTest
             if (Wc(shots[i] + 0.3f, "shotOpen" + i)) NetMatch.DebugSetWorldDetail(true);
             if (Wc(shots[i] + 1.0f, "shotD" + i))
             {
-                L($"WCHUDD i={i} role={role} me=P{me} detail={NetMatch.LastWorldDetailRect} open={NetMatch.WorldDetailOpen}");
+                L($"WCHUDD i={i} role={role} me=P{me} detail={NetMatch.LastWorldDetailRect} open={NetMatch.WorldDetailOpen} hintHidden={GameManager.LastControlHintHidden}");
                 ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(wcShotDir, $"wc_{role}_P{me}_{i}_detail.png"));
                 if (wcLang != "") { LocDebug.WriteReport(System.IO.Path.Combine(wcShotDir, $"loc_{wcLang}_{role}_P{me}_{i}.txt")); L($"WCLOC lang={wcLang} untranslated={LocDebug.UntranslatedShown.Count} partial={LocDebug.JapaneseShown.Count}"); }
             }

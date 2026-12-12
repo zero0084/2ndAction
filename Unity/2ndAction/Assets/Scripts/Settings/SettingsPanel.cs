@@ -39,6 +39,7 @@ public partial class SettingsPanel : MonoBehaviour
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
     public static float DebugGuideRowY = -1f; // 撮影用(2026-12-11): 「画面のガイド」の行の位置(中身の座標)
+    public static float DebugHintRowY = -1f; // 撮影用(2026-12-12): 「操作ヒントを表示する」の行の位置(中身の座標)
 #endif
     public static void DebugScroll(float y) { if (Instance != null) Instance.scroll.y = y; } // 撮影用(2026-10-31)
 #endif
@@ -602,7 +603,7 @@ public partial class SettingsPanel : MonoBehaviour
     // ---------------------------------------------------------------- 操作(2026-10-08: オートの個別設定)
     // 全体の ON/OFF と開始の速さ(今までの「補助開始速度」。距離ではなく走る速さで始まる)は今までどおり。
     // ボス戦でもオート / 自動攻撃 / 自動回避 を個別に切り替える。説明は実際に対応している範囲だけ(必ず避けられるとは書かない)
-    float MeasureControls() => HeadH + 4f + MeasureKeyRow() + MeasureMaxSpeed() + RowH * 5f + 22f * 6f + 12f + RowH + 22f + RowH + 22f * 2f; // 2026-12-11: 画面のガイドの行
+    float MeasureControls() => HeadH + 4f + MeasureKeyRow() + MeasureMaxSpeed() + RowH * 5f + 22f * 6f + 12f + RowH + 22f + RowH + 22f * 2f + RowH + 22f; // 2026-12-11: 画面のガイドの行 / 2026-12-12: 操作ヒントの行
     float DrawControls(float x, float y, float w, bool interactive)
     {
         var hsa = HighSpeedAssist.Instance;
@@ -868,6 +869,12 @@ public partial class SettingsPanel : MonoBehaviour
             Close();
         }
         y += RowH;
-        return Note(x, y, w, LocGuide.Src(LocGuide.SettingsNote));
+        y = Note(x, y, w, LocGuide.Src(LocGuide.SettingsNote));
+        // 2026-12-12 走行中の操作ヒント(GameManager.ControlHint.cs): OFF/ON。初期は ON。ラン中に変えるとすぐ反映
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        DebugHintRowY = y;
+#endif
+        y = ChoiceRow(x, y, w, LocControlHint.Src(LocControlHint.Setting), GameSettings.ControlHints ? 1 : 0, "OFF", "ON", interactive, c => GameSettings.SetControlHints(c == 1));
+        return Note(x, y, w, LocControlHint.Src(LocControlHint.SettingNote));
     }
 }

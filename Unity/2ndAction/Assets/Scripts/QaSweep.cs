@@ -81,6 +81,7 @@ public partial class QaSweep : MonoBehaviour
             if (a[i] == "-qaKneelShots") { mode = "kneelshots"; dir = a[i + 1]; } // 2026-10-21 大型ボスの膝つきの見た目
             if (a[i] == "-qaSafety") { mode = "safety"; dir = a[i + 1]; } // 2026-12-11 初回アップデート: 名前のフィルター/ブロック/通報
             if (a[i] == "-qaGuide") { mode = "guide"; dir = a[i + 1]; } // 2026-12-11 夜: 各画面の初回ガイド
+            if (a[i] == "-qaHint") { mode = "hint"; dir = a[i + 1]; } // 2026-12-12: 走行中の操作ヒント
             if (a[i] == "-qaPrivacy") { mode = "privacy"; dir = a[i + 1]; } // 2026-10-19 データとプライバシー(削除/ポリシー)
             if (a[i] == "-qaAcProbe") { mode = "acprobe"; dir = a[i + 1]; } // 2026-11-25 セキュリティ監査: 直接の書き込み/偽の送信の拒否(development)
             if (a[i] == "-qaRankRoute") { mode = "rankroute"; dir = a[i + 1]; } // 2026-10-27 ランキングの実際の経路(脱出 → RESULT → ホーム → 画面)
@@ -350,6 +351,7 @@ public partial class QaSweep : MonoBehaviour
         else if (mode == "privacy") yield return PrivacyMode();
         else if (mode == "safety") yield return SafetyMode();
         else if (mode == "guide") yield return GuideMode();
+        else if (mode == "hint") yield return ControlHintMode();
         else if (mode == "rankroute") yield return RankRouteMode();
         else if (mode == "acprobe") yield return AcProbeMode();
         else if (mode == "clearunlock") yield return ClearUnlockMode();

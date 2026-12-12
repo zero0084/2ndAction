@@ -1,0 +1,60 @@
+11528	[en]	Show Control Hints
+11529	[en]	Shows basic controls at the edge of the screen during runs.
+11530	[en]	Flick left/right
+11531	[en]	{0} (again in midair)
+11532	[en]	Double Jump
+11533	[en]	{0} (in midair)
+11534	[en]	Dive Attack
+11535	[en]	Cast Barrier
+11536	[en]	Raise Altitude
+11537	[en]	Lower Altitude
+11538	[en]	Return Home
+11539	[en]	Control hints are now displayed during runs. Set “Show Control Hints” to OFF in Settings to hide them.
+11528	[ar]	عرض تلميحات التحكم
+11529	[ar]	يعرض أدوات التحكم الأساسية عند حافة الشاشة أثناء الركض.
+11530	[ar]	اسحب يمينًا أو يسارًا
+11531	[ar]	{0} (مجددًا في الهواء)
+11532	[ar]	قفزة مزدوجة
+11533	[ar]	{0} (في الهواء)
+11534	[ar]	هجوم انقضاضي
+11535	[ar]	إنشاء حاجز
+11536	[ar]	زيادة الارتفاع
+11537	[ar]	خفض الارتفاع
+11538	[ar]	العودة
+11539	[ar]	تظهر الآن تلميحات التحكم أثناء الركض. لإخفائها، اضبط «عرض تلميحات التحكم» على OFF في الإعدادات.
+11528	[bn]	নিয়ন্ত্রণের টিপস দেখাও
+11529	[bn]	রানের সময় স্ক্রিনের পাশে মৌলিক নিয়ন্ত্রণগুলো দেখানো হয়।
+11530	[bn]	বাঁয়ে বা ডানে ফ্লিক
+11531	[bn]	{0} (শূন্যে আবার)
+11532	[bn]	ডাবল লাফ
+11533	[bn]	{0} (শূন্যে)
+11534	[bn]	নিচে ঝাঁপিয়ে আক্রমণ
+11535	[bn]	প্রতিরোধক ক্ষেত্র তৈরি
+11536	[bn]	উচ্চতা বাড়াও
+11537	[bn]	উচ্চতা কমাও
+11538	[bn]	হোমে ফেরো
+11539	[bn]	এখন রানের সময় নিয়ন্ত্রণের টিপস দেখানো হয়। সেটিংসে “নিয়ন্ত্রণের টিপস দেখাও” OFF করে এগুলো লুকাতে পারবে।
+11528	[cs]	Zobrazit tipy k ovládání
+11529	[cs]	Při běhu se u okraje obrazovky zobrazí základní ovládání.
+11530	[cs]	Švihni doleva či doprava
+11531	[cs]	{0} (znovu ve vzduchu)
+11532	[cs]	Dvojitý skok
+11533	[cs]	{0} (ve vzduchu)
+11534	[cs]	Střemhlavý útok
+11535	[cs]	Vytvořit bariéru
+11536	[cs]	Stoupat
+11537	[cs]	Klesat
+11538	[cs]	Návrat domů
+11539	[cs]	Při běhu se nyní zobrazují tipy k ovládání. V Nastavení je můžeš skrýt nastavením položky „Zobrazit tipy k ovládání“ na OFF.
+11528	[de]	Steuerungstipps anzeigen
+11529	[de]	Zeigt beim Lauf die Grundsteuerung am Bildschirmrand an.
+11530	[de]	Nach links/rechts wischen
+11531	[de]	{0} (erneut in der Luft)
+11532	[de]	Doppelsprung
+11533	[de]	{0} (in der Luft)
+11534	[de]	Sturzangriff
+11535	[de]	Barriere errichten
+11536	[de]	Aufsteigen
+11537	[de]	Absinken
+11538	[de]	Heimkehr
+11539	[de]	Beim Lauf werden jetzt Steuerungstipps angezeigt. Stelle „Steuerungstipps anzeigen“ in den Einstellungen auf OFF, um sie auszublenden.

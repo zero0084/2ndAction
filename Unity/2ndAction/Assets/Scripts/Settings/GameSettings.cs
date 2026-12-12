@@ -14,6 +14,9 @@ public static class GameSettings
     // 2026-10-24: 最高速度(自然に加速した時の上限)の倍率 %。60〜120、5刻み。値が無い(既存のセーブ)= 100(今までと同じ)。
     // 難易度ではなく「遊びやすい速さの好み」。キャラごとの速さの違い・速さのカード・一時的な加速には掛けない(PlayerController.NaturalMultiplierAt)
     public const string MaxSpeedKey = "MaxSpeedPercentV1";
+    // 2026-12-12: 走行中の操作ヒント(GameManager.ControlHint.cs)を出すか。値が無い(既存のセーブ・新規)= 出す。1 = 出す / 0 = 出さない
+    public const string ControlHintsKey = "ControlHintsV1";
+    static bool controlHints = true;
     public const int MaxSpeedMin = 60, MaxSpeedMax = 120, MaxSpeedStep = 5, MaxSpeedDefault = 100;
     static int maxSpeed = MaxSpeedDefault;
     static float aura = 0.6f;
@@ -31,6 +34,7 @@ public static class GameSettings
         obstacleWarn = Mathf.Clamp(SaveStore.GetInt(ObstacleWarnKey, 1), 1, 2);
         aura = Mathf.Clamp01(SaveStore.GetFloat(AuraKey, 0.6f));
         maxSpeed = SnapMaxSpeed(SaveStore.GetInt(MaxSpeedKey, MaxSpeedDefault));
+        controlHints = SaveStore.GetInt(ControlHintsKey, 1) != 0;
     }
 
     // 5% 刻みへ丸めて 60〜120 に収める(保存の値が壊れていても / タッチでも中途半端な値にしない)
@@ -47,6 +51,14 @@ public static class GameSettings
     public static void Reload() { loaded = false; } // セーブの初期化の後に読み直す(2026-10-01)
 
     public static bool ScreenShake { get { Load(); return shake; } }
+    public static bool ControlHints { get { Load(); return controlHints; } }
+    public static void SetControlHints(bool on)
+    {
+        Load();
+        controlHints = on;
+        SaveStore.SetInt(ControlHintsKey, on ? 1 : 0);
+        SaveStore.Save();
+    }
     public static float GlowIntensity { get { Load(); return glow; } }
     public static int ObstacleWarn { get { Load(); return obstacleWarn; } }
     public static float AuraIntensity { get { Load(); return aura; } }

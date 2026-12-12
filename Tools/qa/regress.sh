@@ -65,6 +65,8 @@ one retry         retry    600 -qaRetry "$(W "$OUT/retry")"
 mkdir -p "$OUT/lbmock"
 one guide_main    guide    900 -qaGuide "$(W "$OUT/guide_main")" -gdPhase main -lbMock "$(W "$OUT/lbmock")" -lbMockPlayer me -noOpenUrl
 one guide_restart guide    300 -qaGuide "$(W "$OUT/guide_restart")" -gdPhase restart -lbMock "$(W "$OUT/lbmock")" -lbMockPlayer me -noOpenUrl
+one hint_main     hint     900 -qaHint "$(W "$OUT/hint_main")" -htPhase main
+one hint_restart  hint     300 -qaHint "$(W "$OUT/hint_restart")" -htPhase restart
 # --- 遊び・性能
 one boss          boss     1500 -qaBoss "$(W "$OUT/boss")"
 one halt          halt     1500 -qaHalt "$(W "$OUT/halt")"
