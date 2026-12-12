@@ -1,0 +1,475 @@
+{
+ "W": 1080,
+ "H": 1920,
+ "dur": 30.0,
+ "version": "port_ja",
+ "cuts": [
+  {
+   "sect": "c1",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_rush.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_rush_pos.tsv",
+   "in": 0.55,
+   "dur": 1.48148,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "c1",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_rush.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_rush_pos.tsv",
+   "in": 2.1,
+   "dur": 1.48148,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "c2",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_rush.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_rush_pos.tsv",
+   "in": 4.3,
+   "dur": 1.11111,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "c2",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-noble_lady-natural_cave-4150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-noble_lady-natural_cave-4150_pos.tsv",
+   "in": 3.0,
+   "dur": 1.48148,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ],
+   "eq": 1.12
+  },
+  {
+   "sect": "c2",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-miko-sky_corridor-4150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-miko-sky_corridor-4150_pos.tsv",
+   "in": 3.5,
+   "dur": 1.48148,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "c3",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_cards\\raw\\cp_deck.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_cards\\raw\\cp_deck_pos.tsv",
+   "in": 6.95,
+   "dur": 0.74074,
+   "zoom": 1.0,
+   "track": false,
+   "cx": 0.5,
+   "cy": 0.5,
+   "cap_y": 0.62
+  },
+  {
+   "sect": "c3",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_cards\\raw\\cp_deck.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_cards\\raw\\cp_deck_pos.tsv",
+   "in": 9.2,
+   "dur": 0.74074,
+   "zoom": 1.0,
+   "track": false,
+   "cx": 0.5,
+   "cy": 0.5,
+   "cap_y": 0.62
+  },
+  {
+   "sect": "c3",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_cards\\raw\\cp_choice.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_cards\\raw\\cp_choice_pos.tsv",
+   "in": 3.45,
+   "dur": 1.85185,
+   "zoom": 1.0,
+   "track": false,
+   "cx": 0.5,
+   "cy": 0.5,
+   "cap_y": 0.19
+  },
+  {
+   "sect": "c3",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_rush.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_rush_pos.tsv",
+   "in": 7.75,
+   "dur": 1.48148,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ],
+   "cap_y": 0.38
+  },
+  {
+   "sect": "c4",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-gunslinger-wasteland_road-6150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-gunslinger-wasteland_road-6150_pos.tsv",
+   "in": 0.5,
+   "dur": 1.2963,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "c4",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-ninja-natural_cave-6150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-ninja-natural_cave-6150_pos.tsv",
+   "in": 5.2,
+   "dur": 1.2963,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ],
+   "eq": 1.12
+  },
+  {
+   "sect": "c4",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-mage-sky_corridor-6150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-mage-sky_corridor-6150_pos.tsv",
+   "in": 0.5,
+   "dur": 1.2963,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "c4",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-dragon_lancer-wasteland_road-4150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30s-dragon_lancer-wasteland_road-4150_pos.tsv",
+   "in": 5.2,
+   "dur": 1.2963,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "c5",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\mp_coop_port_ja\\p2_screen.mkv",
+   "pos": null,
+   "in": 147.2,
+   "dur": 2.03704,
+   "zoom": 1.0,
+   "track": false,
+   "cx": 0.5,
+   "cy": 0.5,
+   "se_gain": 0.0,
+   "crop_src": [
+    658,
+    2,
+    604,
+    1074
+   ]
+  },
+  {
+   "sect": "c5",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\mp_versus_port_ja\\p2_screen.mkv",
+   "pos": null,
+   "in": 40.2,
+   "dur": 2.03704,
+   "zoom": 1.0,
+   "track": false,
+   "cx": 0.5,
+   "cy": 0.5,
+   "se_gain": 0.0,
+   "crop_src": [
+    658,
+    2,
+    604,
+    1074
+   ]
+  },
+  {
+   "sect": "c6",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_boss_fight.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_boss_fight_pos.tsv",
+   "in": 8.55,
+   "dur": 0.92593,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "c6",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_boss_escape.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_boss_escape_pos.tsv",
+   "in": 1.25,
+   "dur": 0.92593,
+   "zoom": 1.0,
+   "track": false,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "sect": "c7",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_boss_escape.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_boss_escape_pos.tsv",
+   "in": 2.4,
+   "dur": 1.11111,
+   "zoom": 1.0,
+   "track": false,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "sect": "c7",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_boss_escape.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\t30_boss_escape_pos.tsv",
+   "in": 4.5,
+   "dur": 1.11111,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "c8",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\pv_boss_hydra.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\pv_boss_hydra_pos.tsv",
+   "in": 9.25,
+   "dur": 1.85185,
+   "zoom": 1.25,
+   "track": true,
+   "ax": 0.35,
+   "ay": 0.7,
+   "clamp_y": [
+    0.18,
+    1.0
+   ]
+  },
+  {
+   "sect": "title",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\pv_road.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\port_ja_play\\raw\\pv_road_pos.tsv",
+   "in": 3.3,
+   "dur": 2.96296,
+   "zoom": 1.25,
+   "track": false,
+   "cx": 0.5,
+   "cy": 0.6
+  }
+ ],
+ "captions": [
+  {
+   "y_keys": [],
+   "t0": 0.06,
+   "t1": 2.943,
+   "text": "どこまで走れる？",
+   "size": 104,
+   "y": 0.38,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 880
+  },
+  {
+   "y_keys": [],
+   "t0": 3.023,
+   "t1": 7.017,
+   "text": "指先ひとつで、\n駆け抜けろ。",
+   "size": 104,
+   "y": 0.38,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 880
+  },
+  {
+   "y_keys": [
+    [
+     7.718,
+     0.62
+    ],
+    [
+     8.459,
+     0.19
+    ],
+    [
+     10.31,
+     0.38
+    ]
+   ],
+   "t0": 7.097,
+   "t1": 11.832,
+   "text": "200種類のカードから、\n12枚を選べ。",
+   "size": 104,
+   "y": 0.62,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 880
+  },
+  {
+   "y_keys": [],
+   "t0": 11.912,
+   "t1": 17.017,
+   "text": "自分だけの戦い方を。",
+   "size": 104,
+   "y": 0.38,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 880
+  },
+  {
+   "y_keys": [],
+   "t0": 17.097,
+   "t1": 21.091,
+   "text": "共に走るか。\n競い合うか。",
+   "size": 104,
+   "y": 0.38,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 880
+  },
+  {
+   "y_keys": [],
+   "t0": 21.171,
+   "t1": 22.943,
+   "text": "ここで帰るか、",
+   "size": 104,
+   "y": 0.38,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 880
+  },
+  {
+   "y_keys": [],
+   "t0": 23.023,
+   "t1": 25.165,
+   "text": "それともまだ進むか、",
+   "size": 104,
+   "y": 0.38,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 880
+  },
+  {
+   "y_keys": [],
+   "t0": 25.245,
+   "t1": 27.017,
+   "text": "決めるのは\nプレイヤー！",
+   "size": 150,
+   "y": 0.36,
+   "color": [
+    232,
+    196,
+    102
+   ],
+   "style": "hero",
+   "max_w": 880
+  }
+ ],
+ "title": {
+  "t0": 27.0371,
+  "logo": "C:\\GameProject\\2ndAction\\Unity\\2ndAction\\Assets\\Art\\UI\\TitleLogoV2.png",
+  "logo_w": 0.86,
+  "logo_y": 0.36
+ },
+ "audio": {
+  "lufs": -14.0,
+  "se_gain": 0.55,
+  "bgm": [
+   {
+    "file": "C:\\GameProject\\2ndAction\\Unity\\2ndAction\\Assets\\Audio\\Placeholder\\Bgm\\bgm_boss_strong_n.wav",
+    "loop": true,
+    "at": 0.0,
+    "from": 0.0,
+    "dur": 27.2871,
+    "gain": 0.9,
+    "fade_out": 0.35
+   },
+   {
+    "file": "C:\\GameProject\\2ndAction\\Unity\\2ndAction\\Assets\\Audio\\Placeholder\\Jingle\\jingle_result.wav",
+    "at": 27.0171,
+    "from": 0.0,
+    "dur": 2.983,
+    "gain": 1.0,
+    "fade_out": 0.5
+   }
+  ]
+ }
+}

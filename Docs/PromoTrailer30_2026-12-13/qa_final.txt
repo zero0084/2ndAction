@@ -1,0 +1,30 @@
+== final/omm_trailer30_ja_1920x1080_60fps.mp4
+  video h264 High 1920x1080 60.000fps frames=1800 yuv420p None
+  audio aac 48000Hz ch=2 stereo
+  duration 30.000s container mov,mp4,m4a,3gp,3g2,mj2
+  loudness I=-14.0 LUFS LRA=3.5 LU true peak=-1.4 dBTP
+  sample peak dB ?
+  silence(<-45dB, >=0.4s) starts none
+  black(>=0.2s) none
+  freeze(>=0.6s) starts ['8.966667']
+  RESULT OK
+== final/omm_trailer30_en_1920x1080_60fps.mp4
+  video h264 High 1920x1080 60.000fps frames=1800 yuv420p None
+  audio aac 48000Hz ch=2 stereo
+  duration 30.000s container mov,mp4,m4a,3gp,3g2,mj2
+  loudness I=-14.0 LUFS LRA=3.4 LU true peak=-1.9 dBTP
+  sample peak dB ?
+  silence(<-45dB, >=0.4s) starts none
+  black(>=0.2s) none
+  freeze(>=0.6s) starts ['8.966667']
+  RESULT OK
+== final/omm_trailer30_ja_1080x1920_60fps.mp4
+  video h264 High 1080x1920 60.000fps frames=1800 yuv420p None
+  audio aac 48000Hz ch=2 stereo
+  duration 30.000s container mov,mp4,m4a,3gp,3g2,mj2
+  loudness I=-14.1 LUFS LRA=3.4 LU true peak=-1.9 dBTP
+  sample peak dB ?
+  silence(<-45dB, >=0.4s) starts none
+  black(>=0.2s) none
+  freeze(>=0.6s) starts ['8.583333']
+  RESULT OK

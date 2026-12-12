@@ -343,6 +343,7 @@ public partial class NetAutoTest : MonoBehaviour
 
     public static bool ShouldRun => Array.Exists(Environment.GetCommandLineArgs(), a => a.StartsWith("-netAuto"));
 
+    string autoLang = "";
     void Awake()
     {
         // 2026-10-24: ストア素材の撮影(-scClean): 開発用の表示(build の番号/DEV BUILD/TEST FILE)を出さない
@@ -353,6 +354,7 @@ public partial class NetAutoTest : MonoBehaviour
             string a = args[i];
             string next = i + 1 < args.Length ? args[i + 1] : "";
             if (ParseWorldArg(a, next) || ParseAuraArg(a, next) || ParseRulesArg(a, next) || ParseMapCardsArg(a, next) || ParseHFixArg(a, next) || ParseIFixArg(a, next) || ParseCardJArg(a, next) || ParseWcArg(a, next) || ParseSurvHudArg(a, next) || ParseReaperLArg(a, next) || ParseStaggerArg(a, next) || ParseChatArg(a, next) || ParseNaturalArg(a, next)) { } // 2026-11-06 マップ専用カード / 2026-11-07 崩しの倍率 / 2026-11-27 通常条件の通し試験
+            else if (a == "-netAutoLang") autoLang = next; // 2026-12-13 宣伝動画の撮影: 画面の言語(撮影用の保存だけ。-fileSave)
             else if (a == "-netAutoHost") role = "HOST";
             else if (a == "-netAutoJoin") { role = "JOIN"; joinIp = next; }
             else if (a == "-netAutoRoom") onlineRoom = next; // ONLINE: HOST が作る部屋の名前 / JOIN が一覧から探す名前
@@ -496,6 +498,7 @@ public partial class NetAutoTest : MonoBehaviour
         stepTime += Time.unscaledDeltaTime;
         ScanEnemySprites();
         GameManager gm = GameManager.Instance;
+        if (autoLang != "" && gm != null && Loc.Current != autoLang) { Loc.Set(autoLang, false); L($"LANG {Loc.Current}"); }
         StaggerPreTick(gm); // 2026-11-07 -netAutoChar
         AbuseTick(); // 2026-11-25 セキュリティ監査 -netAutoAbuseAt
         TeamRunTick(gm); // 2026-11-24 -netAutoTeamLog / -netAutoHoldChoiceSec / -netAutoPauseAt

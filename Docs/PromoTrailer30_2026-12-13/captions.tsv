@@ -1,0 +1,9 @@
+id	ja	en	note
+c1	どこまで走れる？	How far can you run?	0〜3秒 最初のインパクト
+c2	指先ひとつで、駆け抜けろ。	Swipe. Fight. Run.	3〜7秒 フリックのアクション
+c3	200種類のカードから、\n12枚を選べ。	Choose 12 cards from 200.	7〜12秒 カード(日本語は2行)
+c4	自分だけの戦い方を。	Fight your way.	12〜17秒 キャラとマップ
+c5	共に走るか。競い合うか。	Run together. Or race each other.	17〜21秒 マルチ
+c6	ここで帰るか、	Turn back here,	21〜23秒 正式なキャッチコピー(変更しない)
+c7	それともまだ進むか、	or keep going?	23〜25秒 正式なキャッチコピー(変更しない)
+c8	決めるのはプレイヤー！	The choice is yours!	25〜27秒 正式なキャッチコピー(大きく・金)

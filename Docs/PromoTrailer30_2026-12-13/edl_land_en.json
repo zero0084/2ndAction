@@ -1,0 +1,449 @@
+{
+ "W": 1920,
+ "H": 1080,
+ "dur": 30.0,
+ "version": "land_en",
+ "cuts": [
+  {
+   "sect": "c1",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_rush.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_rush_pos.tsv",
+   "in": 1.15,
+   "dur": 1.48148,
+   "zoom": 1.8,
+   "track": true,
+   "ax": 0.34,
+   "ay": 0.56,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c1",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_rush.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_rush_pos.tsv",
+   "in": 3.55,
+   "dur": 1.48148,
+   "zoom": 1.8,
+   "track": true,
+   "ax": 0.34,
+   "ay": 0.56,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c2",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\aerial.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\aerial_pos.tsv",
+   "in": 1.98,
+   "dur": 1.11111,
+   "zoom": 1.9,
+   "track": true,
+   "ax": 0.36,
+   "ay": 0.6,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c2",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\pf_combo.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\pf_combo_pos.tsv",
+   "in": 5.3,
+   "dur": 1.48148,
+   "zoom": 1.9,
+   "track": true,
+   "ax": 0.36,
+   "ay": 0.6,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c2",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\pf_combo.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\pf_combo_pos.tsv",
+   "in": 10.3,
+   "dur": 1.48148,
+   "zoom": 1.9,
+   "track": true,
+   "ax": 0.36,
+   "ay": 0.6,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c3",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_cards\\raw\\cp_deck.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_cards\\raw\\cp_deck_pos.tsv",
+   "in": 6.95,
+   "dur": 0.74074,
+   "zoom": 1.0,
+   "track": false,
+   "cap_y": 0.86
+  },
+  {
+   "sect": "c3",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_cards\\raw\\cp_deck.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_cards\\raw\\cp_deck_pos.tsv",
+   "in": 9.2,
+   "dur": 0.74074,
+   "zoom": 1.0,
+   "track": false,
+   "cap_y": 0.86
+  },
+  {
+   "sect": "c3",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_cards\\raw\\cp_choice.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_cards\\raw\\cp_choice_pos.tsv",
+   "in": 3.1,
+   "dur": 1.48148,
+   "zoom": 1.0,
+   "track": false,
+   "cap_y": 0.13
+  },
+  {
+   "sect": "c3",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_rush.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_rush_pos.tsv",
+   "in": 7.95,
+   "dur": 1.85185,
+   "zoom": 1.8,
+   "track": true,
+   "ax": 0.34,
+   "ay": 0.56,
+   "clamp_y": [
+    0.2,
+    0.9
+   ],
+   "cap_y": 0.82
+  },
+  {
+   "sect": "c4",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30s-gunslinger-wasteland_road-6150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30s-gunslinger-wasteland_road-6150_pos.tsv",
+   "in": 2.4,
+   "dur": 1.2963,
+   "zoom": 1.9,
+   "track": true,
+   "ax": 0.36,
+   "ay": 0.56,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c4",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30s-ninja-natural_cave-6150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30s-ninja-natural_cave-6150_pos.tsv",
+   "in": 1.0,
+   "dur": 1.2963,
+   "zoom": 1.9,
+   "track": true,
+   "ax": 0.36,
+   "ay": 0.56,
+   "clamp_y": [
+    0.2,
+    0.9
+   ],
+   "eq": 1.12
+  },
+  {
+   "sect": "c4",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30s-mage-sky_corridor-6150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30s-mage-sky_corridor-6150_pos.tsv",
+   "in": 2.7,
+   "dur": 1.2963,
+   "zoom": 1.9,
+   "track": true,
+   "ax": 0.36,
+   "ay": 0.56,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c4",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30s-dragon_lancer-wasteland_road-4150.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30s-dragon_lancer-wasteland_road-4150_pos.tsv",
+   "in": 2.4,
+   "dur": 1.2963,
+   "zoom": 1.9,
+   "track": true,
+   "ax": 0.36,
+   "ay": 0.56,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c5",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\mp_coop_land_en\\p2_screen.mkv",
+   "pos": null,
+   "in": 157.4,
+   "dur": 2.03704,
+   "zoom": 1.2,
+   "track": false,
+   "cx": 0.4167,
+   "cy": 0.4167,
+   "se_gain": 0.0
+  },
+  {
+   "sect": "c5",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\mp_versus_land_en\\p2_screen.mkv",
+   "pos": null,
+   "in": 28.4,
+   "dur": 2.03704,
+   "zoom": 1.2,
+   "track": false,
+   "cx": 0.4167,
+   "cy": 0.4167,
+   "se_gain": 0.0
+  },
+  {
+   "sect": "c6",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_boss_fight.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_boss_fight_pos.tsv",
+   "in": 8.25,
+   "dur": 0.92593,
+   "zoom": 1.5,
+   "track": true,
+   "ax": 0.38,
+   "ay": 0.6,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c6",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_boss_escape.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_boss_escape_pos.tsv",
+   "in": 1.6,
+   "dur": 0.92593,
+   "zoom": 1.0,
+   "track": false
+  },
+  {
+   "sect": "c7",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_boss_escape.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_boss_escape_pos.tsv",
+   "in": 2.75,
+   "dur": 1.11111,
+   "zoom": 1.0,
+   "track": false
+  },
+  {
+   "sect": "c7",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_boss_escape.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\t30_boss_escape_pos.tsv",
+   "in": 5.0,
+   "dur": 1.11111,
+   "zoom": 1.8,
+   "track": true,
+   "ax": 0.34,
+   "ay": 0.56,
+   "clamp_y": [
+    0.2,
+    0.9
+   ]
+  },
+  {
+   "sect": "c8",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\pv_boss_hydra.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\pv_boss_hydra_pos.tsv",
+   "in": 9.25,
+   "dur": 1.85185,
+   "zoom": 1.5,
+   "track": true,
+   "ax": 0.32,
+   "ay": 0.6,
+   "lock_y": 0.46
+  },
+  {
+   "sect": "title",
+   "src": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\pv_road.mkv",
+   "pos": "Docs/PromoTrailer30_2026-12-13/cap\\land_en_play\\raw\\pv_road_pos.tsv",
+   "in": 3.3,
+   "dur": 2.96296,
+   "zoom": 1.4,
+   "track": false,
+   "cx": 0.5,
+   "cy": 0.52
+  }
+ ],
+ "captions": [
+  {
+   "y_keys": [],
+   "t0": 0.06,
+   "t1": 2.943,
+   "text": "How far can you run?",
+   "size": 108,
+   "y": 0.84,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 1700
+  },
+  {
+   "y_keys": [],
+   "t0": 3.023,
+   "t1": 7.017,
+   "text": "Swipe. Fight. Run.",
+   "size": 108,
+   "y": 0.84,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 1700
+  },
+  {
+   "y_keys": [
+    [
+     7.718,
+     0.86
+    ],
+    [
+     8.459,
+     0.13
+    ],
+    [
+     9.94,
+     0.82
+    ]
+   ],
+   "t0": 7.097,
+   "t1": 11.832,
+   "text": "Choose 12 cards from 200.",
+   "size": 108,
+   "y": 0.86,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 1700
+  },
+  {
+   "y_keys": [],
+   "t0": 11.912,
+   "t1": 17.017,
+   "text": "Fight your way.",
+   "size": 108,
+   "y": 0.84,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 1700
+  },
+  {
+   "y_keys": [],
+   "t0": 17.097,
+   "t1": 21.091,
+   "text": "Run together. Or race each other.",
+   "size": 108,
+   "y": 0.84,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 1700
+  },
+  {
+   "y_keys": [],
+   "t0": 21.171,
+   "t1": 22.943,
+   "text": "Turn back here,",
+   "size": 108,
+   "y": 0.84,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 1700
+  },
+  {
+   "y_keys": [],
+   "t0": 23.023,
+   "t1": 25.165,
+   "text": "or keep going?",
+   "size": 108,
+   "y": 0.84,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "style": "normal",
+   "max_w": 1700
+  },
+  {
+   "y_keys": [],
+   "t0": 25.245,
+   "t1": 27.017,
+   "text": "The choice is yours!",
+   "size": 150,
+   "y": 0.8,
+   "color": [
+    232,
+    196,
+    102
+   ],
+   "style": "hero",
+   "max_w": 1700
+  }
+ ],
+ "title": {
+  "t0": 27.0371,
+  "logo": "C:\\GameProject\\2ndAction\\Unity\\2ndAction\\Assets\\Art\\UI\\TitleLogoV2.png",
+  "logo_w": 0.6,
+  "logo_y": 0.4
+ },
+ "audio": {
+  "lufs": -14.0,
+  "se_gain": 0.55,
+  "bgm": [
+   {
+    "file": "C:\\GameProject\\2ndAction\\Unity\\2ndAction\\Assets\\Audio\\Placeholder\\Bgm\\bgm_boss_strong_n.wav",
+    "loop": true,
+    "at": 0.0,
+    "from": 0.0,
+    "dur": 27.2871,
+    "gain": 0.9,
+    "fade_out": 0.35
+   },
+   {
+    "file": "C:\\GameProject\\2ndAction\\Unity\\2ndAction\\Assets\\Audio\\Placeholder\\Jingle\\jingle_result.wav",
+    "at": 27.0171,
+    "from": 0.0,
+    "dur": 2.983,
+    "gain": 1.0,
+    "fade_out": 0.5
+   }
+  ]
+ }
+}

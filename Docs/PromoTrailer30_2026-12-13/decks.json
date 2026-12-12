@@ -1,0 +1,67 @@
+{
+ "builds": [
+  {
+   "name": "mp_gun",
+   "character": "gunslinger",
+   "type": "1P",
+   "note": "宣伝動画30秒: P1 拳銃士(攻撃の組)",
+   "deck": [
+    "attack_up",
+    "attack_speed_up",
+    "double_attack",
+    "rapid_edge",
+    "sonic_blade",
+    "combo_master",
+    "chain_explosion",
+    "piercing_blade",
+    "shockwave",
+    "boss_killer",
+    "mob_killer",
+    "long_blade"
+   ],
+   "charCards": []
+  },
+  {
+   "name": "mp_sword",
+   "character": "swordsman",
+   "type": "2P",
+   "note": "宣伝動画30秒: P2(映す人)黒剣士、炎・雷・風・氷の見える能力",
+   "deck": [
+    "flame_blade",
+    "thunder_strike",
+    "chain_lightning",
+    "inferno",
+    "tornado",
+    "frost_edge",
+    "attack_speed_up",
+    "double_attack",
+    "attack_up",
+    "heart_up",
+    "vampire",
+    "wind_cutter"
+   ],
+   "charCards": []
+  },
+  {
+   "name": "mp_ninja",
+   "character": "ninja",
+   "type": "3P",
+   "note": "宣伝動画30秒: P3 忍者(速さの組)",
+   "deck": [
+    "speed_up",
+    "close_call",
+    "dive_boost",
+    "overdrive",
+    "momentum",
+    "sonic_edge",
+    "jump_power_up",
+    "jump_count_up",
+    "sky_runner",
+    "aegis_wings",
+    "seeker_wings",
+    "landing_wings"
+   ],
+   "charCards": []
+  }
+ ]
+}

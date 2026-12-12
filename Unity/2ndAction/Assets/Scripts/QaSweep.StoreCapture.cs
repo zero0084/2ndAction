@@ -110,6 +110,7 @@ public partial class QaSweep
                 "pf_combo" => PfComboShot(s),
                 "pf_land" => PfLandShot(s),
                 "pf_boss" => PfBossShot(s), // 2026-11-29: 2km の関門のボス(普通に走って迎える)
+                _ when s.StartsWith("t30") => T30Shot(s), // 2026-12-13 30 秒の宣伝動画(QaSweep.Promo30.cs)
                 _ => PvShot(s), // 2026-11-08 X の宣伝動画(QaSweep.PromoCapture.cs)
             };
             if (body == null) { L($"[capture] unknown shot {s}"); continue; }
@@ -146,6 +147,8 @@ public partial class QaSweep
         byte[] buf = null;
         int frames = 0;
         float t0 = Time.time;
+        // 2026-12-13: コマごとのプレイヤーの画面の位置(左下 0、画面に対する割合)→ raw/<name>_pos.tsv(編集でキャラを追って寄せる)
+        var posLog = new System.Text.StringBuilder("frame\tx\ty\tgrounded\n");
         while (!scRecStop)
         {
             ScApplyBgmMute();
@@ -189,6 +192,15 @@ public partial class QaSweep
                 AudioRenderer.Render(ab);
                 for (int i = 0; i < n; i++) pcm.Add((short)Mathf.Clamp(Mathf.RoundToInt(ab[i] * 32767f), -32768, 32767));
             }
+            {
+                var ppc = PlayerController.Instance; var cam = Camera.main;
+                if (ppc != null && cam != null)
+                {
+                    var sp = cam.WorldToScreenPoint(ppc.transform.position + Vector3.up * 0.6f);
+                    posLog.Append(frames).Append('\t').Append((sp.x / Screen.width).ToString("F4", System.Globalization.CultureInfo.InvariantCulture)).Append('\t')
+                          .Append((sp.y / Screen.height).ToString("F4", System.Globalization.CultureInfo.InvariantCulture)).Append('\t').Append(ppc.IsGrounded ? 1 : 0).Append('\n');
+                }
+            }
             frames++;
             scFrameNow = frames;
         }
@@ -198,6 +210,7 @@ public partial class QaSweep
         if (ffIn != null) { ffIn.Flush(); ffIn.Close(); }
         if (ff != null) { ff.WaitForExit(120000); }
         ScWriteWav(System.IO.Path.Combine(raw, name + ".wav"), pcm, ch, rate);
+        System.IO.File.WriteAllText(System.IO.Path.Combine(raw, name + "_pos.tsv"), posLog.ToString());
         float secs = frames / 60f;
         L($"[capture] {name}: {frames} frames ({secs:F1}s, game time {Time.time - t0:F1}s), audio {pcm.Count / (float)ch / rate:F1}s");
         Check(frames > 0, $"{name}: frames written");
