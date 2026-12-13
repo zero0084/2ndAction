@@ -177,3 +177,14 @@
 | ストアの文 | 「走行中の操作ヒント」の1行を追加(STORE_TEXT.md)。Google Play ja 458 / en 493 文字。Google Play の英語の短縮はエステルの確認待ち |
 | 版 | Android versionCode 469 / iOS 1.0.1 Build 10 のまま。ProjectSettings の AndroidBundleVersionCode は 12/12 01:09 のビルドの後 469 のままだった → 468 に戻した(ビルドのスクリプトが +1 して 469 で作るため。ProjectSettings はコミットしない) |
 | 再ビルド | 469 の AAB・APK はマスターが作り直す(`Builds/Production/OneMoreMile_v469.aab` は 12/12 01:25 の古い物で、上書きされる。APK と build.txt は無かった) |
+
+## 第8段の追加(2026-12-13・469 の本番ビルドの事前確認で NG 2 件)
+| 区分 | 内容 |
+|---|---|
+| NG | ① ProjectSettings の Android の定義に `OMM_ADS_PROD` が残っていた ② `AndroidKeystoreName` が空ではなかった(ほかに versionCode 469・bundleVersion `2026-12-12 0109` も残っていた。versionCode は先に 468 に戻し済み) |
+| 原因 | **2026-12-12 01:30:02 に Windows Update(`MoUsoCoreWorker.exe`)が PC を自動で再起動した**(システムのイベント 1074 → 109「Power Action Reboot」→ 13 → 01:30:42 起動)。その時 469 の本番ビルドは AAB を作り終えて(01:25)APK の Gradle の途中(ログの最後 01:29:08「Building Gradle project」)。Unity が途中で止められたので、`BuildAndroid.BuildRelease` の finally(定義・鍵の場所・番号を戻す)も、`build_closedtest.ps1` の finally(パスワードの消去・ProjectSettings の確認)も動かなかった。設定は AAB のビルドの時に Unity が ProjectSettings に書き出していたので、そのまま残った。スクリプトの不具合ではない |
+| 直したこと | ProjectSettings を控えてから(`Unity/2ndAction/Builds/SettingsBackup/`、git に入らない)、`OMM_ADS_PROD` だけを外し(`OMM_ADMOB;OMM_UNITY_IAP;OMM_IAP_TANGLE` はそのまま)、`AndroidKeystoreName` を空に。versionCode 468 はそのまま。ほかの設定は変えていない(差分は 2 行だけ)。鍵のファイルは触っていない |
+| パスワードの消し残り | 後片付けが動かなかったので、Library の Gradle のファイル 3 件・Unity のビルドの計画 1 組(8 件)・Gradle の翻訳済みスクリプト 4 件にパスワードが残っていた(どれもこの PC の中だけ、git に入らない物)。`build_closedtest.ps1` の後片付けの関数をそのまま 1 回だけ実行して消した(消した後の数え直しで 0 件。値は見ていない・どこにも書いていない)。ビルドのログ(%TEMP%)にパスワードの行は無かった |
+| 確認 | `build_closedtest.ps1 -Production -Check`(パスワード不要): **すべて OK**(定義・鍵の場所は空・versionCode は 469 になる・お知らせも 469)。注意 1 件 = 古い `OneMoreMile_v469.aab`(12/12 01:25、APK なし)が上書きされる |
+| 残っている設定(変えていない) | `androidUseCustomKeystore: 1`・`AndroidKeyaliasName: upload`(コミットされている元の値は 0 / 空)。事前確認の対象ではなく、ビルドのスクリプトがビルドの間だけ設定して元へ戻す値。いつからこの値かは記録が無い(12/05 の 468 のビルドは正常に終わっているので、その前から) |
+| 次から | ビルドの前に Windows Update を一時停止するか、アクティブ時間をビルドの時間にかける(30〜40 分の間に再起動されないように)。スクリプトの大きな改修はしていない |
