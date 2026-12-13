@@ -39,13 +39,13 @@
 1. 事前確認(パスワード不要・何も書き換えない。すべて OK になること)
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Production -Check
+powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "<KEYSTORE_PATH>" -Alias upload -Production -Check
 ```
 
 2. ビルド(パスワードを聞かれる。事前確認はここでも自動で行い、NG があればパスワードを聞く前に止まる)
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Production
+powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "<KEYSTORE_PATH>" -Alias upload -Production
 ```
 
 - パスワードは画面の入力欄で聞かれる(表示されない・保存されない)
@@ -55,7 +55,7 @@ powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystor
 ## ビルド後の確認(パスワード不要)
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File Tools\ads\verify_closedtest.ps1 -VersionCode 468 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Dir "Unity\2ndAction\Builds\Production" -Prefix OneMoreMile_v
+powershell -ExecutionPolicy Bypass -File Tools\ads\verify_closedtest.ps1 -VersionCode 468 -Keystore "<KEYSTORE_PATH>" -Alias upload -Dir "Unity\2ndAction\Builds\Production" -Prefix OneMoreMile_v
 ```
 
 - 2026-12-05 修正: 広告なしパスは購入できる版を合格とするよう判定を更新(11-19 から Play 決済へ接続済みのため)

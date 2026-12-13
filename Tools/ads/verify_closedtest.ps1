@@ -3,7 +3,7 @@
 #  ・署名: AAB は jarsigner、APK は apksigner で検証し、証明書の SHA-256 を鍵のファイルの証明書と比べる
 #  ・Target API(targetSdkVersion)/ minSdk / versionCode / versionName / debuggable
 # 使い方:
-#   powershell -ExecutionPolicy Bypass -File Tools\ads\verify_closedtest.ps1 -VersionCode 417 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload
+#   powershell -ExecutionPolicy Bypass -File Tools\ads\verify_closedtest.ps1 -VersionCode 417 -Keystore "<KEYSTORE_PATH>" -Alias upload
 #   (-Keystore を省くと、証明書の比較はせずに指紋だけ表示)
 param(
     [Parameter(Mandatory = $true)][string]$VersionCode,

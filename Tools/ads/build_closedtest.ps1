@@ -3,7 +3,7 @@
 # (ファイル・ログ・チャットには残らない。Unity の ProjectSettings にも残さない = BuildAndroid.BuildClosedTest がビルド後に戻す)。
 #
 # 使い方(Unity のエディタは閉じておく):
-#   powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "D:\keys\onemoremile-upload.jks" -Alias upload
+#   powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "<KEYSTORE_PATH>" -Alias upload
 # 出力: Unity\2ndAction\Builds\ClosedTest\OneMoreMile_ct<番号>.aab(Play へ上げる)/ .apk(端末で直接確かめる)/ _build.txt(使った設定)
 #
 # 2026-11-01 追加:
@@ -16,7 +16,7 @@
 #  未処理があれば最後に一覧を出して終了コード 2(成果物の確認の結果とは別)
 #  また、パスワードは Unity のビルドの計画(Library\Bee)と Gradle の翻訳済みスクリプト(~\.gradle\caches)にも写るので、それも消す
 # 2026-11-15: -Production で Play 配信用(製品版・本番広告。BuildAndroid.BuildProduction)。手順と後片付けは同じ
-#   powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "…\onemoremile-upload.jks" -Alias upload -Production
+#   powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "<KEYSTORE_PATH>" -Alias upload -Production
 #   出力: Unity\2ndAction\Builds\Production\OneMoreMile_v<番号>.aab(Play へ上げる)/ .apk / _build.txt
 #   ・お知らせの版(PatchNotesUi)と今回の versionCode が違う時、ビルドが失敗した時は、番号を進めずに止まる
 #   ・.apk も本番広告なので、端末で広告を何度も出す確認には使わない
@@ -25,7 +25,7 @@
 #   以前は 6000.5.6f1 に固定されていた(プロジェクトは 11-26 に 6000.6.10f1 へ更新済み)
 #  ・パスワードを聞く前に、事前確認(Unity・ツール・鍵のファイル・設定・番号・空き容量)を必ず行う。NG があればビルドしない
 #  ・-Check を付けると事前確認だけをして終わる(パスワードは聞かない。何も書き換えない)
-#   powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "…\onemoremile-upload.jks" -Alias upload -Production -Check
+#   powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "<KEYSTORE_PATH>" -Alias upload -Production -Check
 param(
     [Parameter(Mandatory = $true)][string]$Keystore,
     [Parameter(Mandatory = $true)][string]$Alias,

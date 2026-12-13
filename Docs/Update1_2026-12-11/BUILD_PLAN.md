@@ -57,13 +57,13 @@
 ## 5. ビルドの手順(承認の後、マスターが行う)
 Android は前回と同じ(Docs/Release_2026-12-05/README.md)。番号だけ 469。
 ```powershell
-powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Production -Check
+powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "<KEYSTORE_PATH>" -Alias upload -Production -Check
 ```
 ```powershell
-powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Production
+powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "<KEYSTORE_PATH>" -Alias upload -Production
 ```
 ```powershell
-powershell -ExecutionPolicy Bypass -File Tools\ads\verify_closedtest.ps1 -VersionCode 469 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Dir "Unity\2ndAction\Builds\Production" -Prefix OneMoreMile_v
+powershell -ExecutionPolicy Bypass -File Tools\ads\verify_closedtest.ps1 -VersionCode 469 -Keystore "<KEYSTORE_PATH>" -Alias upload -Dir "Unity\2ndAction\Builds\Production" -Prefix OneMoreMile_v
 ```
 iOS は Unity Cloud の更新用の設定(main)でビルド。ログで `BuildIOS: version 1.0.1 buildNumber 10` を確かめる。ログで `[IosAdsVerify] OK: production ads` と、ReleaseBuildGuard で止まっていないことを確かめる。
 

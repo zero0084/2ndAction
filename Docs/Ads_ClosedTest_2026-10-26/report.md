@@ -67,10 +67,10 @@
 
 1. マスターの PC で鍵を作ります(Unity に付いている keytool。パスワードは画面で入力し、チャットには書かないでください):
    ```
-   "C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\keytool.exe" -genkeypair -v -keystore D:\keys\onemoremile-upload.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
+   "C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\keytool.exe" -genkeypair -v -keystore <KEYSTORE_PATH> -alias upload -keyalg RSA -keysize 2048 -validity 10000
    ```
    - 保存場所はリポジトリの外(例 `D:\keys\`)。鍵のファイルとパスワードは別の場所にも控えてください(失うと更新を出せなくなります。Play アプリ署名を使えば鍵の再発行の申請はできます)。
-2. Unity を閉じて、`powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "D:\keys\onemoremile-upload.jks" -Alias upload` を実行します。パスワードを2回聞かれます。
+2. Unity を閉じて、`powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "<KEYSTORE_PATH>" -Alias upload` を実行します。パスワードを2回聞かれます。
    - 出力: `Builds\ClosedTest\OneMoreMile_ct<番号>.aab`(Play へ上げる)、`.apk`(実機で直接確かめる)、`_build.txt`(広告の設定が test であることを確認できる)
 3. Play Console で最初の AAB を上げる時に「Play アプリ署名」を有効にします(推奨。アプリの署名鍵は Google が管理し、マスターの鍵はアップロード専用になる)。
 

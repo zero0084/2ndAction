@@ -12,7 +12,7 @@
 1. Unity のエディターを閉じます。
 2. PowerShell で、`C:\GameProject\2ndAction` から次を実行します。
    ```
-   powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "C:\GameProject\OneMoreMileKeys\onemoremile-upload.jks" -Alias upload -Production
+   powershell -ExecutionPolicy Bypass -File Tools\ads\build_closedtest.ps1 -Keystore "<KEYSTORE_PATH>" -Alias upload -Production
    ```
 3. キーストアと鍵のパスワードを入力します。鍵を開けることを確かめてからビルドします(30〜40分)。
 4. 最後に自動の確認(verify_closedtest.ps1)が出ます。「すべて OK」と「後片付け: すべて完了」を確かめてください。

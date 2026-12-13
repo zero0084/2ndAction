@@ -186,5 +186,6 @@
 | 直したこと | ProjectSettings を控えてから(`Unity/2ndAction/Builds/SettingsBackup/`、git に入らない)、`OMM_ADS_PROD` だけを外し(`OMM_ADMOB;OMM_UNITY_IAP;OMM_IAP_TANGLE` はそのまま)、`AndroidKeystoreName` を空に。versionCode 468 はそのまま。ほかの設定は変えていない(差分は 2 行だけ)。鍵のファイルは触っていない |
 | パスワードの消し残り | 後片付けが動かなかったので、Library の Gradle のファイル 3 件・Unity のビルドの計画 1 組(8 件)・Gradle の翻訳済みスクリプト 4 件にパスワードが残っていた(どれもこの PC の中だけ、git に入らない物)。`build_closedtest.ps1` の後片付けの関数をそのまま 1 回だけ実行して消した(消した後の数え直しで 0 件。値は見ていない・どこにも書いていない)。ビルドのログ(%TEMP%)にパスワードの行は無かった |
 | 確認 | `build_closedtest.ps1 -Production -Check`(パスワード不要): **すべて OK**(定義・鍵の場所は空・versionCode は 469 になる・お知らせも 469)。注意 1 件 = 古い `OneMoreMile_v469.aab`(12/12 01:25、APK なし)が上書きされる |
-| 残っている設定(変えていない) | `androidUseCustomKeystore: 1`・`AndroidKeyaliasName: upload`(コミットされている元の値は 0 / 空)。事前確認の対象ではなく、ビルドのスクリプトがビルドの間だけ設定して元へ戻す値。いつからこの値かは記録が無い(12/05 の 468 のビルドは正常に終わっているので、その前から) |
+| 残っていた設定(2026-12-13 マスターの指示で元へ) | `androidUseCustomKeystore: 1`・`AndroidKeyaliasName: upload` も控え(`Builds/SettingsBackup/`)を取ってから、コミットされている元の値 `0`・空 に戻した(差分 2 行だけ。versionCode 468・ほかの設定はそのまま)。`-Production -Check` すべて OK |
 | 次から | ビルドの前に Windows Update を一時停止するか、アクティブ時間をビルドの時間にかける(30〜40 分の間に再起動されないように)。スクリプトの大きな改修はしていない |
+| 資料の鍵の場所 | GitHub の今の資料とツールのコメントの鍵のファイルの場所を `<KEYSTORE_PATH>` に置き換えた(6 ファイル 13 か所)。実際の鍵のファイルは移動・削除していない。Git の過去の履歴は変えていない(マスターの指示) |
