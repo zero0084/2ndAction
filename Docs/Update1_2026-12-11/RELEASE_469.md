@@ -1,6 +1,8 @@
 # 469 / iOS 1.0.1 (Build 10) を出す準備(2026-12-11)
 
 マスターの方針(2026-12-11): **12/12 の初回公開(Android 468 / iOS Build 9)の直後に、469 をできるだけ早く審査へ出す。**
+
+> **2026-12-13 の変更(マスター):** 469 のアップデート予定日を **2026/12/13** に変更。ゲーム内のお知らせ 469 の日付も 2026/12/13 にした(`PatchNotesUi.Notes`)。ストアのリリースノートに「走行中の操作ヒント」を追加(STORE_TEXT.md)。Android versionCode 469 / iOS 1.0.1 Build 10 は変えない。
 **Google Play・App Store への提出、公開の操作、UGS production の変更はしていない(マスターの承認の後)。鍵・パスワードはここにも Git にも書かない。**
 
 ## 1. 版
@@ -9,19 +11,20 @@
 | Android | AAB 468(タグ `release/android-v468` = 89e700b0、`Builds/Production/OneMoreMile_v468.*`) | **469**(main)。出力 `Builds/Production/OneMoreMile_v469.*`(468 を上書きしない) |
 | iOS | Version 1.0.0 / Build 9(タグ `release/ios-build9` = 44497cdd、**ブランチ `release/ios-1.0.0`** を同じ所に作った) | **Version 1.0.1 / Build 10**(main の `IosVersion.cs`) |
 | 通信の版 | 25 | **26** |
-| お知らせ | 468(日付 2026/12/05) | **469(日付 2026/12/12)** |
+| お知らせ | 468(日付 2026/12/05) | **469(日付 2026/12/13。2026-12-13 に 12/12 から変更)** |
 
 ### お知らせの日付の扱い
 - 日付は**表示だけ**(何とも比べない。「新しいお知らせ」の印は版の番号で決まる)。
 - 468 も仕上げた日(12/05)で、公開(12/12)と違う。469 も「版の日付」として 12/12 にした。**配るのが遅れても直さなくてよい**(版の日付として正しい)。直したい時は `PatchNotesUi.Notes` の 469 の date だけを変えて、最終ビルドの前にコミット。
-- 仮の日付(`--` を含む)のままだと製品版のビルドが止まる(ReleaseBuildGuard)。今は 12/12 なので止まらない。
+- 2026-12-13: マスターの指示で、469 のアップデート予定日 2026/12/13 に合わせて日付を 2026/12/13 に変えた。
+- 仮の日付(`--` を含む)のままだと製品版のビルドが止まる(ReleaseBuildGuard)。今は 12/13 なので止まらない。
 
 ## 2. ビルドの前の確認(この PC で済んだ物)
 | 項目 | 結果 |
 |---|---|
 | Android の事前確認(`build_closedtest.ps1 -Production -Check`、パスワード不要) | **すべて OK**: Unity 6000.6.10f1 とツール / 鍵のファイルと別名 upload / 定義 OMM_ADMOB;OMM_UNITY_IAP;OMM_IAP_TANGLE / レシート検証の鍵 / **versionCode 469 = お知らせ 469** / 空き 311 GB |
 | 製品版のコンパイル(ReleaseCompileCheck.RunAll: Windows・Android(広告/課金入り)・iOS) | **OK**(第7段の操作ヒントの後に RunAll で windows/android/ios OK、hint/logs/compile_all.log。第6段の後も OK) |
-| ストアのリリースノート | ja/en(Google Play・App Store)に初回ガイドの1行を追加・エステルの確認済み。Google Play ja 407 / en 490 文字(500 まで)。[STORE_TEXT.md](STORE_TEXT.md) |
+| ストアのリリースノート | 2026-12-13: ja/en(Google Play・App Store)に「走行中の操作ヒント」の1行を追加(STORE_TEXT.md)。Google Play ja 458 / en 493 文字(改行 2 文字でも ja 467 / en 500。500 まで)。日本語と App Store の英語はゲーム内のお知らせ 11539 の確認済みの文。**Google Play の英語は 500 に入れるため短くした案で、エステルの確認はまだ** |
 | 30 言語 | 新しい 27 文(通報・ブロック等)と、各画面の初回ガイドの 31 文(ID 11497〜11527)、走行中の操作ヒントの 12 文(ID 11528〜11539)は 29 言語の訳を反映済み(どれもエステルの確認)。訳待ち 0(ReleaseBuildGuard が止めない) |
 | 広告 | Android は本番広告(BuildProduction が OMM_ADS_PROD を付ける。前回 468 と同じ)。iOS は Unity Cloud の App Store 用の設定に OMM_ADS_PROD(468 の時と同じ。ログの `[IosAdsVerify] OK: production ads` で確認) |
 | 課金 | Android: 広告なしパス(買い切り)の購入・復元が有効(レシート検証の鍵あり)。iOS: 課金なし(Build 9 と同じ。文言も iOS 用) |
