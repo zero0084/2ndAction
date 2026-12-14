@@ -30,7 +30,7 @@ public class PatchNotesUi : MonoBehaviour
         //  2026-12-13: マスターの指示で 469 の配信予定日 2026/12/13 に変更。
         //  日付は表示だけで、何とも比べない。468 も仕上げた日(12/05)で、公開(12/12)と違う。配るのが遅れても版の日付として出す(直す必要は無い)。
         //  旧コメント: 日付は配る日が決まったら直す。文はエステルの確認待ち(LocPendingReview → 製品版のビルドは訳が入るまで止まる)
-        new Note { code = 469, date = "2026/12/13", changes = new[] {
+        new Note { code = 469, date = "2026/12/14", changes = new[] {
             LocNotes.N469a, LocNotes.N469b, LocNotes.N469c, LocNotes.N469d, LocNotes.N469e, LocNotes.N469f, LocGuide.Notes469, LocControlHint.Notes469, LocNotes.N469g, LocNotes.N469h } }, // 2026-12-11 夜: 各画面の初回ガイド(ID 11527) / 2026-12-12: 走行中の操作ヒント(ID 11539)
         new Note { code = 468, date = "2026/12/05", changes = new[] {
             LocNotes.N468a, LocNotes.N468b, LocNotes.N468c, LocNotes.N468d, LocNotes.N468e, LocNotes.N468f, LocNotes.N468g, LocNotes.N468h, LocNotes.N468i } },
