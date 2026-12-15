@@ -22,8 +22,8 @@ using UnityEngine;
 public class IosVersion : IPreprocessBuildWithReport, IPostprocessBuildWithReport
 {
     // 2026-12-11(マスター依頼): 初回アップデートは Version 1.0.1 / Build 10。初回公開の 1.0.0 / Build 9 はタグ release/ios-build9(44497cdd)とブランチ release/ios-1.0.0 から作る
-    public const string MarketingVersion = "1.0.1";
-    public const string BuildNumber = "11"; // 2026-12-15 マスター承認: 1.0.1 の 2 回目の提出(iOS の取り込みの決まり TextureImportRulesIos。Build 10 = 1.0.1 の最初)。旧: "10"、その前 "9" 2026-12-05 夜 マスター依頼: ATT を足した公開用の版は Build 9(8 = iPhone 専用・本番広告の Cloud #6、ATT 無しのため提出しない。7 は 11-22 の広告入りの版)
+    public const string MarketingVersion = "1.0.2";
+    public const string BuildNumber = "12"; // 1.0.2 Build 12 (LZ4HC)。旧 Build 11: 2026-12-15 マスター承認: 1.0.1 の 2 回目の提出(iOS の取り込みの決まり TextureImportRulesIos。Build 10 = 1.0.1 の最初)。旧: "10"、その前 "9" 2026-12-05 夜 マスター依頼: ATT を足した公開用の版は Build 9(8 = iPhone 専用・本番広告の Cloud #6、ATT 無しのため提出しない。7 は 11-22 の広告入りの版)
     public const bool IPhoneOnly = true;   // 2026-12-05: 公開は iPhone 専用
     // Apple の決まり: 1〜3 個の 0 以上の整数を点でつないだ物
     static readonly Regex Valid = new Regex(@"^\d+(\.\d+){0,2}$");
